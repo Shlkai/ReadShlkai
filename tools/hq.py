@@ -75,11 +75,13 @@ def cover(f):
             if rng and len(b) < 8000000: break  # arquivo inteiro já veio
         return why or 'sem imagem'
     finally: shutil.rmtree(tmp, ignore_errors=True)
+QUOTA = [0]
 def alt_pages(fid, name):
     tmp = tempfile.mkdtemp(); a = tmp + '/a'; out = []
     try:
         b = get(DL.format(fid), 'bytes=0-30000000')
         if not b: return out
+        if b[:15].lstrip().startswith(b'<'): QUOTA[0] += 1; return out
         open(a, 'wb').write(b)
         if b[:5] == b'%PDF-':
             if len(b) >= 30000000: b = get(DL.format(fid)); open(a, 'wb').write(b)
@@ -99,9 +101,10 @@ def alt_pages(fid, name):
         return out
     finally: shutil.rmtree(tmp, ignore_errors=True)
 if os.environ.get('MODE') == 'alt':
-    want = json.load(open(OUT + '/alt.json'))
+    want = [i for i in json.load(open(OUT + '/alt.json')) if not os.path.exists(f'{OUT}/alt/{i}_2.jpg')]
     from concurrent.futures import ThreadPoolExecutor
-    with ThreadPoolExecutor(8) as ex: res = list(ex.map(lambda i: (i, alt_pages(i, '')), want))
+    with ThreadPoolExecutor(8) as ex: res = list(ex.map(lambda i: (i, [] if QUOTA[0] > 20 else alt_pages(i, '')), want))
+    print('cota do Drive estourada' if QUOTA[0] > 20 else '')
     print('alt', sum(1 for _, r in res if r), 'de', len(want)); sys.exit(0)
 files = []
 crawl(ROOT, [], files)
@@ -111,9 +114,13 @@ import threading
 from concurrent.futures import ThreadPoolExecutor
 lock = threading.Lock(); done = [0]
 def work(f):
-    if time.time() - T0 > LIMIT: return
+    if time.time() - T0 > LIMIT or QUOTA[0] > 20: return
     err = cover(f)
     with lock:
+        if err and 'Quota exceeded' in err:
+            QUOTA[0] += 1
+            if QUOTA[0] == 21: print('  cota do Drive estourada, parando', flush=True)
+            return
         if err is None: idx['files'][f['id']] = f"{OUT}/{f['id']}.jpg"; idx['fail'].pop(f['id'], None); done[0] += 1
         else:
             fl = idx['fail'].setdefault(f['id'], {'n': 0}); fl['n'] += 1; fl['err'] = err; fl['name'] = f['path'] + '/' + f['name']; print('  falhou', f['name'], err)
