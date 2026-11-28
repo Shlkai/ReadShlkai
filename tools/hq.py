@@ -62,6 +62,8 @@ def cover(f):
             if b[:15].lstrip().startswith(b'<'):
                 t = re.search(rb'<title>(.*?)</title>', b, re.S); return 'Drive mandou pagina HTML (%d bytes) %s' % (len(b), t and t.group(1)[:80])
             if pdf or b[:5] == b'%PDF-':
+                for x in os.listdir(tmp):
+                    if x.startswith('p'): os.remove(os.path.join(tmp, x))
                 r1 = subprocess.run(['pdftoppm', '-f', '1', '-l', '1', '-jpeg', '-scale-to', '900', a, tmp + '/p'], capture_output=True)
                 pg = [x for x in os.listdir(tmp) if x.startswith('p')]
                 r2 = None
