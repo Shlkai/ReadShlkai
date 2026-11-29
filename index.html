@@ -704,6 +704,12 @@ dialog.sgdlg[open] { display: flex; }
 .sgd-tl .dotn { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font: 800 14px var(--font-display); background: var(--surface); border: 2px solid var(--c); color: var(--ink); z-index: 1; margin-top: 8px; }
 .sgd-tl li.lido .dotn { background: var(--c); color: #fff; }
 .sgd-tl li.falta .dotn { border-style: dashed; border-color: color-mix(in srgb, var(--ink) 30%, transparent); color: var(--muted); }
+.sgd-tl li.hp { grid-template-columns: 40px 1fr 44px; }
+.sgd-tl button.dotn { padding: 0; cursor: pointer; }
+.sgd-tl button.dotn:active { transform: scale(.92); }
+.sgd-play { align-self: center; width: 44px; height: 44px; border-radius: 50%; border: 0; display: grid; place-items: center; background: var(--c); color: #fff; box-shadow: 0 3px 10px color-mix(in srgb, var(--c) 40%, transparent); }
+.sgd-play svg { width: 18px; height: 18px; }
+.sgd-play:active { transform: scale(.92); }
 .sgd-tl li.sd .dotn { width: 26px; height: 26px; margin: 14px 7px 0; font-size: 11px; }
 .sgd-st { display: flex; gap: 12px; align-items: center; text-align: left; width: 100%; border: 1px solid var(--line); background: var(--surface); border-radius: 14px; padding: 10px 12px; color: var(--ink); min-width: 0; }
 button.sgd-st:hover { border-color: var(--c); }
@@ -872,7 +878,7 @@ button.sgd-st:hover { border-color: var(--c); }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 22</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 23</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -1038,7 +1044,7 @@ button.sgd-st:hover { border-color: var(--c); }
     <div>
       <h3>Fim do volume</h3>
       <p id="endTxt"></p>
-      <div class="row"><button class="btn primary" id="endNext" hidden>Abrir o próximo</button><button class="btn" id="endBack">Voltar à estante</button><button class="btn" id="endStay">Continuar aqui</button></div>
+      <div class="row"><button class="btn primary" id="endNext" hidden>Abrir o próximo</button><button class="btn primary" id="endSaga" hidden>Próximo na saga</button><button class="btn" id="endBack">Voltar à estante</button><button class="btn" id="endStay">Continuar aqui</button></div>
     </div>
   </div>
 </div>
@@ -1237,8 +1243,37 @@ function nameKey(name) {
   return k;
 }
 const kNorm = t => String(t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+// nomes abreviados de scan ("Btmn", "AsNtrn", "Aqmn", "Ttns", "BtmBslt") são a própria série da pasta:
+// compara o "esqueleto" sem vogais (fora a primeira letra de cada palavra), as iniciais e o nome sem artigo/"v2"
+const ABBR_SKIP = /^(v\d+|vol|[ivxlc]+|\d+|dc|tmnt|mcu|usa|eua)$/;
+const skelOf = t => t.split(' ').map(w => w[0] + w.slice(1).replace(/[aeiouy]/g, '')).join('');
+const isSubseq = (a, b) => { let i = 0; for (const c of b) if (c === a[i]) i++; return i === a.length; };
+function isAbbr(key) {
+  const ws = kNorm(key).split(' ').filter(w => w.length > 1 && /[a-z]/.test(w) && !ABBR_SKIP.test(w));
+  return ws.length > 0 && ws.filter(w => !/[aeiou]/.test(w.slice(1))).length * 2 >= ws.length;
+}
+function likeFolder(folder, key) {
+  const yrs = t => String(t).match(/\d{4}/g) || [];
+  if (yrs(key).some(y => !yrs(folder).includes(y))) return false; // "Guardiões da Galáxia (2013)" é outra fase
+  const vPart = /\(/.test(folder); // pasta "Titãs (2008)" já diz a fase: "Titãs V2" é ela mesma
+  const base = t => { let x = kNorm(String(t).replace(/\([^)]*\)/g, ' ')).replace(/^(o|a|os|as|the)\s+/, ''); if (vPart) x = x.replace(/\s+(v|vol|volume)(\s*\d+)?$/, ''); return x.trim(); };
+  const segs = String(folder).split(/\s+[-–:]\s+|:\s*/).filter(Boolean); // "Os Novos 52 - Batman": "Btmn" é o Batman
+  if (segs.length > 1 && isAbbr(key) && segs.some(x => likeFolder(x, key))) return true;
+  const f = base(folder), k = base(key);
+  if (!k || !f) return false;
+  if (k === f) return true;
+  const fs = skelOf(f), ks = skelOf(k).replace(/\s/g, '');
+  if (ks.length >= 3 && ks[0] === fs[0] && isSubseq(ks, fs)) return true;
+  if (k.replace(/\s/g, '') === f.split(' ').map(w => w[0]).join('')) return true; // "An" = Asa Noturna
+  return isAbbr(key) && k[0] === f[0];
+}
 // série de um arquivo que divide a pasta com outras fases: "Homem-Aranha" + "2018" -> "Homem-Aranha (2018)"
 function subSeries(folder, key) {
+  if (!/\s/.test(key) && /\S\.\S/.test(key)) key = key.replace(/\.+/g, ' ').trim(); // "Batman..A.Queda.do.Morcego"
+  const an = key.match(/^(.*?)\s*[-–:]?\s*(?:anual|annual)s?$/i);
+  if (an && /^\d{4}$/.test(an[1])) return `${folder} Anual (${an[1]})`;
+  if (an && an[1] && likeFolder(folder, an[1])) { const y = (folder.match(/\s*\([^)]*\)\s*$/) || [''])[0]; return `${folder.slice(0, folder.length - y.length).trim()} Anual${y ? ' ' + y.trim() : ''}`; }
+  if (likeFolder(folder, key)) return folder;
   if (/[A-ZÀ-Ú]{3}/.test(key) && key === key.toUpperCase()) key = key.toLowerCase().replace(/(^|[\s(-])(\p{L})/gu, (m, a, c) => a + c.toUpperCase()); // TUDO MAIÚSCULO vira Normal
   const nf = kNorm(folder), nk = kNorm(key);
   if (!nk || nk === nf || nf.includes(nk) || /^(extras?|tie-?ins?|especiais?)$/.test(nk)) return folder;
@@ -1253,7 +1288,18 @@ function nameFolder(files, folder) {
   const cnt = new Map(); let dup = false;
   for (const x of ps) if (x.p.volume) { if (cnt.has(x.p.volume)) dup = true; cnt.set(x.p.volume, 1); }
   const sub = folder && dup ? ps.map(x => subSeries(folder, nameKey(x.f.name))) : null;
-  if (sub) { const c = new Map(); sub.forEach(k => c.set(k, (c.get(k) || 0) + 1)); for (let i = 0; i < sub.length; i++) if (sub[i] !== folder && c.get(sub[i]) < 2 && ps.length > 3) sub[i] = folder; } // um arquivo solto com nome diferente fica na série da pasta
+  if (sub) { const c = new Map(); sub.forEach(k => c.set(k, (c.get(k) || 0) + 1)); for (let i = 0; i < sub.length; i++) if (sub[i] !== folder && c.get(sub[i]) < 2 && ps.length > 3 && !/ Anual\b/.test(sub[i])) sub[i] = folder; } // um arquivo solto com nome diferente fica na série da pasta
+  if (sub) { const c = new Map(); sub.forEach(k => c.set(k, (c.get(k) || 0) + 1)); const o = [...c].filter(([k]) => k !== folder); if (o.length === 1 && (c.get(folder) || 0) <= 2 && o[0][1] >= sub.length * 0.9) sub.fill(folder); } // "Ultimate Spider-Man" na pasta "Ultimate Homem-Aranha (2000)": a pasta inteira é uma série só
+  // a mesma série em duas versões ("Titãs #1.pdf" e "TTNS#1.cbr"): a versão de nome abreviado vira "(outra versão)" em vez de repetir os números
+  if (sub) {
+    const raw = ps.map(x => kNorm(nameKey(x.f.name))), grp = new Map();
+    sub.forEach((k, i) => { if (k === folder && ps[i].p.volume) { const g = grp.get(raw[i]) || []; g.push(ps[i].p.volume); grp.set(raw[i], g); } });
+    if (grp.size > 1) {
+      // a versão mais completa fica com o nome da série; no empate, a de nome por extenso
+      const big = [...grp].sort((a, b) => b[1].length - a[1].length || isAbbr(a[0]) - isAbbr(b[0]))[0][0], have = new Set(grp.get(big));
+      for (const [r, vols] of grp) if (r !== big && vols.length > 2 && vols.filter(v => have.has(v)).length > vols.length / 2) sub.forEach((k, i) => { if (raw[i] === r && k === folder) sub[i] = `${folder} (outra versão)`; });
+    }
+  }
   const split = sub && new Set(sub).size > 1; // só separa se houver mesmo mais de uma série na pasta
   ps.forEach((x, i) => { x.f.vol = x.p.volume; x.f.ser = split ? sub[i] : x.p.series; });
   return files;
@@ -1835,6 +1881,7 @@ async function syncDrive({ quiet = false } = {}) {
         have.add(f.id); fresh++;
         await saveBook(remoteBook(f, t0 - k++));
       }
+      if (renamed) sgMemo = null; // séries renomeadas mudam a ordem dentro das sagas
       if (fresh || renamed) scheduleRender();
     }
     // arquivo que saiu do Drive (ex.: versão trocada) sai da estante; só com a leitura completa e sem erro, nunca mais da metade, e nunca o que foi salvo offline
@@ -2864,6 +2911,23 @@ function sgHit(b, m, bp) {
   if (m.de != null || m.ate != null) { const v = parseFloat(b.volume); if (isNaN(v) || (m.de != null && v < m.de) || (m.ate != null && v > m.ate)) return false; }
   return true;
 }
+// ordem dentro de um passo: a série principal (a com mais edições) em número, depois anuais e especiais;
+// tira cópias repetidas ("#052" duas vezes, "(1).cbr") e a "(outra versão)" quando a mesma edição já está na principal
+function sgTidy(got, desc) {
+  const cnt = new Map(); got.forEach(b => cnt.set(b.series, (cnt.get(b.series) || 0) + 1));
+  const alt = b => / \(outra versão\)$/.test(b.series || '');
+  const fileKey = b => kNorm(String(b.source?.name || b.title || '').replace(/\s*\(\d\)(?=\.\w+$)/, '')) + '|' + (b.volume || '');
+  got.sort((a, b) => alt(a) - alt(b) || (cnt.get(b.series) - cnt.get(a.series)) || natural(a.series || '', b.series || '') || ((parseFloat(a.volume) || 0) - (parseFloat(b.volume) || 0)) * (desc ? -1 : 1) || natural(nice(a), nice(b)));
+  const seenF = new Set(), mainV = new Set(), out = [];
+  for (const b of got) {
+    const k = fileKey(b); if (seenF.has(k)) continue; seenF.add(k);
+    if (alt(b) && b.volume && mainV.has(b.series.replace(/ \(outra versão\)$/, '') + '#' + b.volume)) continue;
+    if (!alt(b) && b.volume) mainV.add(b.series + '#' + b.volume);
+    out.push(b);
+  }
+  got.length = 0; got.push(...out);
+  return got;
+}
 // índice: para cada passo, as edições do acervo em ordem; para cada edição, os passos onde ela entra
 function sgIndex() {
   if (!SAGA) return null;
@@ -2880,7 +2944,7 @@ function sgIndex() {
         const np = m._np || (m._np = kNorm(m.p)), got = [];
         for (const p of paths) if (p === np || p.endsWith(' ' + np) || (m.sub && (' ' + p + ' ').includes(' ' + np + ' '))) for (const b of byPath.get(p)) if (sgHit(b, m, p)) got.push(b);
         for (const b of loose) if (sgHit(b, m, '')) got.push(b);
-        got.sort((a, b) => ((parseFloat(a.volume) || 0) - (parseFloat(b.volume) || 0)) * (m.desc ? -1 : 1) || natural(nice(a), nice(b)));
+        sgTidy(got, m.desc);
         if (st.alt && l.length) break;
         l.push(...got.filter(b => !l.includes(b)));
       }
@@ -2971,25 +3035,41 @@ function openSaga(id, keepScroll) {
     <div class="sgd-stat"><span><b>${st.total}</b> partes</span><span><b>${st.own}</b> no acervo</span>${st.total - st.own ? `<span><b>${st.total - st.own}</b> faltam</span>` : ''}${st.books ? `<span><b>${st.rd}</b> de ${st.books} edições lidas</span>` : ''}</div>
     <div class="sgd-acts">${nextB ? `<button class="btn go" data-sgread="${nextB.id}"><svg class="i"><use href="#i-play"/></svg>${st.started ? 'Continuar' : 'Começar'}: ${esc(nice(nextB))}</button>` : ''}${st.books ? `<button class="btn ghost2" data-sglist="all">Ver tudo na ordem (${st.books})</button>` : ''}</div>
   </div>
-  <div class="sgd-filt"><div class="seg" id="sgdOnly"><button data-v="0" aria-pressed="${!only}">Todas as partes</button><button data-v="1" aria-pressed="${only}">Só o que tenho</button></div><span class="sgd-legend">Tracejado = não está no acervo</span></div>
+  <div class="sgd-filt"><div class="seg" id="sgdOnly"><button data-v="0" aria-pressed="${!only}">Todas as partes</button><button data-v="1" aria-pressed="${only}">Só o que tenho</button></div><span class="sgd-legend">Toque no número para marcar a parte como lida · ▶ abre a próxima edição · tracejado = falta no acervo</span></div>
   <ol class="sgd-tl">${steps.map(x => {
     const ss = sgStepState(x), rd = x.l.filter(b => b.finished).length, cur = st.curStep === x;
     const side = x.tipo === 'par' || x.tipo === 'tie';
-    const ow = x.l.length ? `<span class="ow"><span class="ok">${x.l.length} edição${x.l.length > 1 ? 'ões' : ''}</span>${rd ? `<span class="bar"><i style="width:${rd / x.l.length * 100}%"></i></span><span>${rd === x.l.length ? 'lida' + (x.l.length > 1 ? 's' : '') : rd + ' lida' + (rd > 1 ? 's' : '')}</span>` : ''}</span>` : `<span class="ow">Não está no acervo</span>`;
+    const ow = x.l.length ? `<span class="ow"><span class="ok">${x.l.length} ${x.l.length > 1 ? 'edições' : 'edição'}</span>${rd ? `<span class="bar"><i style="width:${rd / x.l.length * 100}%"></i></span><span>${rd === x.l.length ? 'lida' + (x.l.length > 1 ? 's' : '') : rd + ' lida' + (rd > 1 ? 's' : '')}</span>` : ''}</span>` : `<span class="ow">Não está no acervo</span>`;
     const inner = `${sgThumb(x)}<span class="tx"><span class="tg ${x.tipo}">${SG_TIPO[x.tipo] || ''}</span><b>${esc(x.t)}</b>${x.nota ? `<span class="nt">${esc(x.nota)}</span>` : ''}${ow}</span>${x.l.length ? '<svg class="i"><use href="#i-next"/></svg>' : ''}`;
-    return `<li class="${ss}${cur ? ' cur' : ''}${side ? ' sd' : ''}"><span class="dotn">${ss === 'lido' ? '✓' : x.i + 1}</span>${x.l.length ? `<button class="sgd-st" data-sgstep="${x.i}">${inner}</button>` : `<div class="sgd-st">${inner}</div>`}</li>`;
+    const nx = x.l.find(b => !b.finished);
+    const dot = x.l.length ? `<button class="dotn" data-sgmark="${x.i}" aria-label="${ss === 'lido' ? 'Desmarcar' : 'Marcar'} como lida: ${esc(x.t)}">${ss === 'lido' ? '✓' : x.i + 1}</button>` : `<span class="dotn">${x.i + 1}</span>`;
+    const play = nx ? `<button class="sgd-play" data-sgread="${nx.id}" aria-label="Ler ${esc(nice(nx))}"><svg class="i"><use href="#i-play"/></svg></button>` : '';
+    return `<li class="${ss}${cur ? ' cur' : ''}${side ? ' sd' : ''}${play ? ' hp' : ''}">${dot}${x.l.length ? `<button class="sgd-st" data-sgstep="${x.i}">${inner}</button>` : `<div class="sgd-st">${inner}</div>`}${play}</li>`;
   }).join('')}</ol>
   <div class="sgd-sec">${par.length ? `<h5>Acontece ao mesmo tempo</h5><div class="sgd-rel">${par.map(x => `<button data-sgstep="${x.i}" style="--c:${s.c}"><i></i><span>${esc(x.t)}</span></button>`).join('')}</div>` : ''}${rel('junto', 'Sagas paralelas')}${rel('antes', 'Leia antes')}${rel('depois', 'Continua em')}</div>
   <p class="sgd-src">Ordem montada a partir de guias de leitura (Comic Book Club, Popverse, Marvel.com, DC.com e wikis). Partes marcadas como "não está no acervo" são as que faltam baixar.</p>`;
   $$('dialog[open]').forEach(x => x !== d && x.close());
   if (!d.open) d.showModal();
-  if (!keepScroll) $('#sgdBody').scrollTop = 0;
+  if (!keepScroll) {
+    $('#sgdBody').scrollTop = 0;
+    // já começou: rola até a parte atual ("você está aqui")
+    const c = st.started && !st.done && $('#sgdBody .sgd-tl li.cur');
+    if (c) requestAnimationFrame(() => { const b = $('#sgdBody'); b.scrollTop = Math.max(0, c.getBoundingClientRect().top - b.getBoundingClientRect().top + b.scrollTop - b.clientHeight / 3); });
+  }
 }
 $('#sagaDlg').addEventListener('close', () => { sgOpen = ''; });
 $('#sgdBody').addEventListener('click', e => {
   const o = e.target.closest('#sgdOnly button'); if (o) { SGF.only = o.dataset.v === '1'; openSaga(sgOpen, true); return; }
   const r = e.target.closest('[data-sgread]'); if (r) { $('#sagaDlg').close(); openReader(r.dataset.sgread); return; }
   const s = sgMemo && sgMemo.byId.get(sgOpen); if (!s) return;
+  const mk = e.target.closest('[data-sgmark]');
+  if (mk) {
+    const x = s.steps[+mk.dataset.sgmark]; if (!x || !x.l.length) return;
+    const to = !x.l.every(b => b.finished);
+    Promise.all(x.l.map(b => { b.finished = to; if (to && !b.lastReadAt) b.lastReadAt = Date.now(); return saveBook(b); })).then(() => { openSaga(sgOpen, true); scheduleRender(); });
+    toast(to ? `“${x.t}” marcada como lida.` : `“${x.t}” voltou para não lida.`, 2200);
+    return;
+  }
   const stp = e.target.closest('[data-sgstep]'), all = e.target.closest('[data-sglist]');
   if (!stp && !all) return;
   const x = stp ? s.steps[+stp.dataset.sgstep] : null;
@@ -3024,7 +3104,7 @@ function sagaBoxFor(list) {
   const stepBtn = (s, x, cls, cap) => x ? (x.l.length ? `<button class="${cls}" data-sgjump="${s.id}|${x.i}"><small>${cap}</small>${esc(x.t)}</button>` : `<div class="${cls} miss"><small>${cap} · falta no acervo</small>${esc(x.t)}</div>`) : `<div class="${cls} miss"><small>${cap}</small>${cap === 'Antes' ? 'Começo da saga' : 'Fim da saga'}</div>`;
   const h = arr[0], s = h.s, cur = curOf(h), prev = s.steps[cur.i - 1], next = s.steps[cur.i + 1];
   const also = s.steps.filter(x => x.tipo === 'par' && x !== cur && x.l.length && !x.l.some(b => ids.has(b.id))).slice(0, 3);
-  const junto = (s.junto || []).map(id => ix.byId.get(id)).filter(Boolean).slice(0, 2);
+  const junto = (s.junto || []).map(id => ix.byId.get(id)).filter(o => o && !arr.some(x => x.s === o)).slice(0, 2); // sem repetir o que já aparece em "Também está em"
   let out = `<div class="sbx" style="--c:${s.c}">
       <div class="sbx-h"><span class="ic"><svg class="i"><use href="#i-saga"/></svg></span><div><small>${SG_TIPO[cur.tipo]} · parte ${cur.i + 1} de ${s.steps.length}</small><b>${esc(s.nome)}</b></div><button class="btn sm" data-saga="${esc(s.id)}">Ver saga</button></div>
       <div class="sbx-path">${stepBtn(s, prev, 'prev', 'Antes')}<span class="ar"><svg class="i"><use href="#i-next"/></svg></span>${stepBtn(s, next, 'next', 'Depois')}<div class="cur"><small>Você está aqui</small>${esc(cur.t)}${cur.nota ? ` <span style="color:var(--muted)">· ${esc(cur.nota)}</span>` : ''}</div></div>
@@ -3037,6 +3117,18 @@ $('#sagaBox').addEventListener('click', e => {
   const j = e.target.closest('[data-sgjump]'); if (j) { const [id, i] = j.dataset.sgjump.split('|'); const s = sgMemo?.byId.get(id); const x = s?.steps[+i]; if (x && x.l.length) sgShowList(x.t, `${s.nome} · parte ${x.i + 1} de ${s.steps.length}`, x.l.map(b => b.id), s.id); return; }
   if (e.target.closest('[data-sgmore]')) { navPush(); view = 'hq'; F = 'hq'; clearSel(); LIST = null; hqMode = 'sagas'; SGF.q = cleanTitle(serParts(serie).name); render(); scrollTo({ top: 0 }); }
 });
+// depois de terminar uma edição: a próxima não lida na ordem da saga mais específica em que ela está
+function sgNextAfter(b) {
+  const ix = sgIndex(); if (!ix || !b) return null;
+  const refs = (ix.bookRefs.get(b.id) || []).map(r => ({ ...r, s: ix.sagas[r.si] }));
+  refs.sort((a, c) => (/^linha-/.test(a.s.id) - /^linha-/.test(c.s.id)) || ((c.s.steps[c.i].tipo === 'main') - (a.s.steps[a.i].tipo === 'main')) || (a.s.steps.length - c.s.steps.length));
+  for (const r of refs) {
+    const order = [...new Set(r.s.steps.flatMap(x => x.l))], k = order.findIndex(x => x.id === b.id);
+    const n = order.slice(k + 1).find(x => !x.finished);
+    if (n) return { s: r.s, b: n };
+  }
+  return null;
+}
 function sagaLinesFor(b) {
   const ix = sgIndex(); if (!ix || !b) return '';
   const r = (ix.bookRefs.get(b.id) || []).slice(0, 4);
@@ -3222,6 +3314,11 @@ function showEnd() {
   const nx = nextInSeries(b);
   $('#endTxt').textContent = nx ? `Próximo da série: ${nx.title}` : 'Marcado como lido.';
   $('#endNext').hidden = !nx || !S.nextPrompt; $('#endNext').onclick = () => { $('#endCard').hidden = true; openReader(nx.id); };
+  // na ordem da saga, o próximo pode ser de outra série (ex.: tie-in); só mostra quando for diferente do próximo da série
+  const sn = typeof sgNextAfter === 'function' ? sgNextAfter(b) : null;
+  const showS = sn && (!nx || sn.b.id !== nx.id);
+  $('#endSaga').hidden = !showS;
+  if (showS) { $('#endTxt').textContent += (nx ? ' · ' : ' ') + `Na ordem de ${sn.s.nome}: ${nice(sn.b)}`; $('#endSaga').textContent = nx ? 'Próximo na saga' : 'Abrir o próximo da saga'; $('#endSaga').onclick = () => { $('#endCard').hidden = true; openReader(sn.b.id); }; }
   $('#endCard').hidden = false;
 }
 function nextInSeries(b) {
@@ -3971,8 +4068,8 @@ bindGestures($('#bkview'));
   checkInvite();
   // busca automática no máximo a cada 3 horas (cada busca percorre todas as pastas; muitas seguidas fazem o Google bloquear por um tempo)
   // nomes e números novos (v2): relê o Drive uma vez para corrigir as séries já na estante
-  const reName = S.nameV !== 2 && S.gkey && S.glinks.length;
-  if (reName) { S.nameV = 2; saveS(); }
+  const reName = S.nameV !== 3 && S.gkey && S.glinks.length;
+  if (reName) { S.nameV = 3; saveS(); } // 3: séries de nome abreviado ("Btmn") separadas pela pasta
   if (S.gkey && S.glinks.length && navigator.onLine && (reName || (S.gauto && Date.now() - (S.gtry || 0) > 3 * 3600e3))) setTimeout(() => syncDrive({ quiet: true }), 1500);
   else setTimeout(fetchCovers, 2500);
 })();
