@@ -891,7 +891,7 @@ button.sgd-st:hover { border-color: var(--c); }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 24</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 25</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -1129,7 +1129,7 @@ try { hqLoad(JSON.parse(localStorage.getItem('shikai.hqc') || '{}') || {}); } ca
 fetch('covers/hq/index.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => { if (!j || !j.files) return; const k = { files: j.files, pick: j.pick, bad: j.bad }; hqLoad(k); try { localStorage.setItem('shikai.hqc', JSON.stringify(k)); } catch (e) {} if (typeof scheduleRender === 'function') scheduleRender(); }).catch(() => {});
 function hqId(b) { return b && b.kind !== 'manga' && b.source?.type === 'drive' ? b.source.fileId : ''; }
 // HQ cuja 1ª página não é capa (créditos do scan, página de dentro) e sem capa certa: usa a capa geral da série com o número por cima
-function hqBad(b) { const id = hqId(b); return !!id && HQB.has(id) && !HQP[id] && !SCI.hqfix?.[id]; }
+function hqBad(b) { const id = hqId(b); if (!id || HQP[id] || SCI.hqfix?.[id]) return false; return HQB.has(id) || (!HQC[id] && !b.cover && !b.thumb && !b.webCover); }
 function hqOwn(b) { const id = hqId(b); if (!id) return ''; return SCI.hqfix?.[id] || HQP[id] || (HQB.has(id) ? '' : b.cover ? '' : HQC[id] || ''); }
 function hqSeriesCover(b) {
   const k = b.series || b.title; if (hqMemo.has(k) && hqMemo.get(k).n === books.length) return hqMemo.get(k).u;
