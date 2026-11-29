@@ -1,6 +1,6 @@
 # Capa oficial da edição buscada nas wikis (MediaWiki/Fandom) para HQs cujo arquivo não traz capa.
 # Lê covers/hq/web.json [{id, name, wiki, titles, q}] e grava covers/hq/web/<id>.jpg + covers/hq/web_res.json
-import json, os, subprocess, urllib.parse, urllib.request, time
+import json, os, re, subprocess, urllib.parse, urllib.request, time
 OUT = 'covers/hq'
 HOST = {'dc': 'dc.fandom.com', 'marvel': 'marvel.fandom.com', 'image': 'imagecomics.fandom.com', 'avp': 'avp.fandom.com',
         'avatar': 'avatar.fandom.com', 'hellboy': 'hellboy.fandom.com', 'tmnt': 'tmnt.fandom.com', 'darksouls': 'darksouls.fandom.com',
@@ -25,6 +25,21 @@ def image_of(w, title):
         src = pg.get('original', {}).get('source')
         if src: return pg.get('title'), src
     return None, None
+def image_from_text(w, title):
+    # páginas sem imagem principal: pega o Image1 = ... do modelo da edição
+    j = api(w, action='query', titles=title, prop='revisions', rvprop='content', rvslots='main')
+    for pg in (j.get('query', {}).get('pages', {}) or {}).values():
+        if 'missing' in pg: continue
+        txt = ((pg.get('revisions') or [{}])[0].get('slots', {}).get('main', {}) or {}).get('*', '')
+        m = re.search(r'\|\s*Image1?\s*=\s*([^|\n}]+)', txt)
+        if not m: continue
+        f = m.group(1).strip()
+        if not f: continue
+        k = api(w, action='query', titles='File:' + f, prop='imageinfo', iiprop='url')
+        for q in (k.get('query', {}).get('pages', {}) or {}).values():
+            u = (q.get('imageinfo') or [{}])[0].get('url')
+            if u: return pg.get('title'), u
+    return None, None
 def search(w, q):
     j = api(w, action='query', list='search', srsearch=q, srlimit=3)
     return [x['title'] for x in j.get('query', {}).get('search', [])]
@@ -37,10 +52,12 @@ for e in want:
     t = s = None
     for title in e['titles']:
         t, s = image_of(e['wiki'], title)
+        if not s: t, s = image_from_text(e['wiki'], title)
         if s: break
     if not s and e.get('q'):
         for title in search(e['wiki'], e['q']):
             t, s = image_of(e['wiki'], title)
+            if not s: t, s = image_from_text(e['wiki'], title)
             if s: break
     r = {'name': e['name'], 'page': t, 'src': s}
     if s:
