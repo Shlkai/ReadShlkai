@@ -1,0 +1,18 @@
+name: Capas das HQs pela internet
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+concurrency: { group: hq-capas, cancel-in-progress: false }
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/hqweb.py
+      - if: always()
+        run: |
+          git config user.name "shikai-capas"
+          git config user.email "actions@users.noreply.github.com"
+          git add covers/hq
+          git diff --cached --quiet || git commit -m "Capas das HQs pela internet"
+          git pull --rebase -q && git push
