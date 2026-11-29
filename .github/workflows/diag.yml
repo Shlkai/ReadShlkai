@@ -1,0 +1,16 @@
+name: Diagnostico de arquivo
+on:
+  workflow_dispatch:
+    inputs: { id: { description: 'id do arquivo no Drive' } }
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          sudo apt-get install -y -qq libarchive-tools unrar 7zip >/dev/null 2>&1 || sudo apt-get install -y -qq unrar-free p7zip-full >/dev/null
+          curl -sL -o a "https://drive.usercontent.google.com/download?id=${{ inputs.id }}&export=download&confirm=t"
+          ls -l a; file a; xxd a | head -4
+          echo == bsdtar; bsdtar -tvf a | head -20
+          echo == unrar; unrar l a | head -30
+          echo == 7z; (7zz l a || 7z l a) | head -30
+          echo == fim; xxd a | tail -3
