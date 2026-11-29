@@ -59,13 +59,13 @@ for e in want:
     if res.get(i, {}).get('img') and os.path.exists(res[i]['img']): continue
     t = s = None
     for title in e['titles']:
-        t, s = image_of(e['wiki'], title)
-        if not s: t, s = image_from_text(e['wiki'], title)
+        t, s = image_from_text(e['wiki'], title)
+        if not s: t, s = image_of(e['wiki'], title)
         if s: break
     if not s and e.get('q'):
         for title in search(e['wiki'], e['q']):
-            t, s = image_of(e['wiki'], title)
-            if not s: t, s = image_from_text(e['wiki'], title)
+            t, s = image_from_text(e['wiki'], title)
+            if not s: t, s = image_of(e['wiki'], title)
             if s: break
     r = {'name': e['name'], 'page': t, 'src': s}
     if s:
