@@ -1,0 +1,732 @@
+# Fonte das sagas do Shikai: gera ../sagas.json (python3 tools/sagas_src.py)
+# Cada passo: (tipo, título, nota, casamento)
+#   tipo: pre (prelúdio), main (principal), tie (tie-in), par (paralela), pos (depois)
+#   casamento: None = não está no acervo; dict ou lista de dicts:
+#     p  = pasta (fim do caminho no Drive, a partir de HQs/)
+#     de/ate = faixa de números de edição;  n = trecho/regex do nome do arquivo
+#     sub = True: vale também para as subpastas;  desc = True: ler do maior para o menor
+#   alt=True no passo: usa só o primeiro casamento que tiver edições (mesma coisa em duas pastas)
+import json, os, re
+
+L = []  # linhas
+S = []  # sagas
+
+
+def linha(id, nome, pub, cor, desc):
+    L.append(dict(id=id, nome=nome, pub=pub, cor=cor, desc=desc))
+
+
+def saga(id, linha, nome, orig, ano, resumo, passos, junto=(), antes=(), depois=(), cor=None, fim=None):
+    st = []
+    for x in passos:
+        tipo, t, nota, m = x[:4]
+        o = dict(tipo=tipo, t=t)
+        if nota: o['nota'] = nota
+        if m is not None: o['m'] = m if isinstance(m, list) else [m]
+        if len(x) > 4 and x[4]: o['alt'] = True
+        st.append(o)
+    d = dict(id=id, linha=linha, nome=nome, orig=orig, ano=ano, resumo=resumo, passos=st)
+    if fim: d['fim'] = fim
+    if junto: d['junto'] = list(junto)
+    if antes: d['antes'] = list(antes)
+    if depois: d['depois'] = list(depois)
+    if cor: d['cor'] = cor
+    S.append(d)
+
+
+DC, MV = 'DC Comics/', 'Marvel/'
+B16 = DC + 'Batman/Séries Mensais Completas (1940 - 2026)/Batman (2016-2025)'
+BN52 = DC + 'Batman/Séries Mensais Completas (1940 - 2026)/Os Novos 52 - Batman'
+SUP23 = DC + 'Superman/Séries Mensais Completas (1938 - 2026)/Superman (2023-Atual)'
+N52 = DC + 'Os Novos 52/'
+
+
+def r(p, de=None, ate=None, **k):
+    d = dict(p=p)
+    if de is not None: d['de'] = de
+    if ate is not None: d['ate'] = ate
+    d.update(k)
+    return d
+
+
+# ───────────────────────── linhas ─────────────────────────
+linha('dc-crises', 'DC · As grandes crises', 'DC', '#2F6FE0', 'Os eventos que reiniciam e redesenham o Universo DC, da Crise de 1985 ao DC K.O.')
+linha('dc-batman', 'Batman e Gotham', 'DC', '#8A8F98', 'As fases do Morcego em ordem, com os crossovers da família Batman.')
+linha('dc-lanterna', 'Lanterna Verde', 'DC', '#2BB673', 'Hal Jordan e a Tropa, do Amanhecer Esmeralda à Noite Mais Densa.')
+linha('dc-hoje', 'DC hoje: Tudo ou Nada e Absoluto', 'DC', '#E0A82F', 'A DC de 2023 em diante: Amanhecer DC, Universo Absoluto e o torneio DC K.O.')
+linha('dc-outros', 'DC · Outros mundos', 'DC', '#7A5CD6', 'Histórias fora da cronologia principal: DCeased, Injustiça e os Elseworlds.')
+linha('mv-xmen', 'X-Men', 'Marvel', '#E8B21A', 'Dos Fabulosos X-Men de 1963 à era Krakoa e às Sombras do Amanhã.')
+linha('mv-eventos', 'Marvel · Grandes eventos', 'Marvel', '#D63A3A', 'Invasões, guerras e crises que mexem com o Universo Marvel inteiro.')
+linha('mv-aranha', 'Homem-Aranha e simbiontes', 'Marvel', '#E23A4E', 'Peter, Miles, Venom e Carnificina, nas ordens certas.')
+linha('mv-ultimate', 'Universo Ultimate', 'Marvel', '#3A8DDE', 'O Ultimate de 2000 (onde nasceu o Miles) e o novo Ultimate de 2023.')
+linha('mv-herois', 'Heróis de rua e cósmicos', 'Marvel', '#B0477A', 'Demolidor, Cavaleiro da Lua, Guardiões da Galáxia, Hulk e Thor.')
+linha('outros', 'Outras editoras', 'Outras', '#4FB3A9', 'Invencível, Kick-Ass, Tartarugas Ninja, Transformers, Alien e Predador.')
+
+# ───────────────────────── DC · crises ─────────────────────────
+saga('linha-dc', 'dc-crises', 'Linha do tempo do Universo DC', 'DC Universe timeline', 1985,
+     'Um mapa das grandes sagas da DC na ordem em que aconteceram. Use para saber o que vem antes e depois de cada fase.',
+     [('main', 'Crise nas Infinitas Terras', '1985-86 · o grande reinício', r(DC + 'Crise nas Infinitas Terras (1985)')),
+      ('main', 'Lendas', '1986-87', None),
+      ('main', 'Invasão!', '1988-89', r(DC + 'Saga Invasão (1990-1991)')),
+      ('main', 'Batman: A Queda do Morcego', '1993-94', r(DC + 'Batman/A Queda do Morcego (1993)')),
+      ('main', 'Zero Hora: Crise no Tempo', '1994', r(DC + 'Crises/Crise no Tempo - Zero Hora (1994)', desc=True)),
+      ('main', 'A Noite Final', '1996', r(DC + 'A Noite Final')),
+      ('main', 'Crise de Identidade', '2004', None),
+      ('main', 'Crise Infinita', '2005-06', r(DC + 'Crises/Crise Infinita (2005)')),
+      ('main', '52', '2006-07', None),
+      ('main', 'Crise Final', '2008', None),
+      ('main', 'A Noite Mais Densa', '2009-10', r(DC + 'Lanterna Verde/Lanterna Verde (2005)', 43, 52)),
+      ('main', 'Ponto de Ignição (Flashpoint)', '2011', r(DC + 'Flash/Flashpoint')),
+      ('main', 'Os Novos 52', '2011-16', r(BN52, 1, 11)),
+      ('main', 'Convergência', '2015', None),
+      ('main', 'DC Renascimento', '2016', r(DC + 'DC Renascimento')),
+      ('main', 'Heróis em Crise', '2018-19', r(DC + 'Crises/Heróis em Crise (2018)')),
+      ('main', 'Noites de Trevas: Metal', '2017-18', None),
+      ('main', 'Death Metal', '2020-21', None),
+      ('main', 'Fronteira Infinita', '2021', r(DC + 'Supergirl/Supergirl: Mulher do Amanhã')),
+      ('main', 'Amanhecer DC', '2023', r(SUP23, 1, 12)),
+      ('main', 'Poder Absoluto', '2024', None),
+      ('main', 'DC Tudo ou Nada', '2024', r(DC + 'DC Tudo ou Nada (Especial)', n='especial')),
+      ('main', 'DC K.O.', '2025-26', r(DC + 'DC K.O. (2025)'))],
+     depois=['dc-ko'])
+
+saga('crise-infinitas', 'dc-crises', 'Crise nas Infinitas Terras', 'Crisis on Infinite Earths', 1985,
+     'O Monitor e o Antimonitor travam a guerra que destrói o Multiverso. Morrem a Supergirl e o Flash (Barry Allen), e sobra uma Terra só. Tudo o que vem depois na DC parte daqui.',
+     [('main', 'Crise nas Infinitas Terras', '#1-12 · Marv Wolfman e George Pérez', r(DC + 'Crise nas Infinitas Terras (1985)')),
+      ('pos', 'Origens Secretas (1986)', 'as origens refeitas depois da Crise', r(DC + 'Origens Secretas/Origens Secretas (1986)')),
+      ('pos', 'Superman: O Homem de Aço', '1986 · John Byrne recomeça o Superman', None),
+      ('pos', 'Batman: Ano Um', '1987 · Frank Miller', None),
+      ('pos', 'Lendas', '1986-87 · nasce a Liga pós-Crise', None)],
+     depois=['invasao', 'zero-hora'])
+
+saga('invasao', 'dc-crises', 'Invasão!', 'Invasion!', 1988,
+     'Uma aliança de impérios alienígenas liderada pelos Dominadores invade a Terra. O acervo tem a saga completa em 37 partes, já numeradas na ordem de leitura.',
+     [('pre', 'Lendas', '1986-87', None),
+      ('main', 'Saga Invasão (37 partes)', 'leia na ordem dos números: Invasão #1, as revistas ligadas e o #3', r(DC + 'Saga Invasão (1990-1991)')),
+      ('pos', 'Legião 89', 'última parte do pacote', r(DC + 'Saga Invasão (1990-1991)', n='legi'))],
+     antes=['crise-infinitas'])
+
+saga('zero-hora', 'dc-crises', 'Era Hal Jordan: do Crepúsculo Esmeralda à Noite Final', 'Emerald Twilight · Zero Hour · Final Night', 1994,
+     'Hal Jordan enlouquece com a destruição de Coast City, vira o Parallax e tenta refazer o tempo em Zero Hora. Na Noite Final ele se redime salvando o Sol.',
+     [('pre', 'Lanterna Verde: Crepúsculo Esmeralda', 'Lanterna Verde #48-50 (1994) · Hal vira Parallax', r(DC + 'Lanterna Verde/Lanterna Verde: Crepúsculo Esmeralda (1994)')),
+      ('main', 'Zero Hora: Crise no Tempo', '#4 a #0 · a numeração é regressiva: comece no #4 e termine no #0', r(DC + 'Crises/Crise no Tempo - Zero Hora (1994)', desc=True)),
+      ('main', 'A Noite Final', '#1-4 + prólogo (1996) · o Devorador de Sóis apaga o Sol', r(DC + 'A Noite Final', n='^(?!.*Lanterna).*')),
+      ('pos', 'Lanterna Verde #81', 'o funeral de Hal Jordan (1996)', r(DC + 'A Noite Final', n='Lanterna'))],
+     antes=['lv-90'], depois=['lv-johns'])
+
+saga('crise-infinita', 'dc-crises', 'Crise Infinita', 'Infinite Crisis', 2005,
+     'Os sobreviventes da primeira Crise voltam para "consertar" a Terra. Projeto OMAC e Vilões Unidos são as minisséries que preparam o terreno.',
+     [('pre', 'Crise de Identidade', '2004 · Brad Meltzer', None),
+      ('pre', 'Contagem Regressiva para Crise Infinita', '2005', None),
+      ('tie', 'Especiais: Projeto OMAC e Vilões Unidos', 'leia antes do #1', r(DC + 'Crises/Crise Infinita - Especiais')),
+      ('main', 'Crise Infinita', '#1-7 · Geoff Johns', r(DC + 'Crises/Crise Infinita (2005)')),
+      ('pos', '52', '2006-07 · o ano sem Superman, Batman e Mulher-Maravilha', None),
+      ('pos', 'Adão Negro: A Era Negra', '2007-08 · depois de 52', r(DC + 'Adão Negro - A Era Negra (2007-2008)'))],
+     junto=['lv-johns'], depois=['flashpoint'])
+
+saga('flashpoint', 'dc-crises', 'Ponto de Ignição (Flashpoint)', 'Flashpoint', 2011,
+     'Barry Allen acorda num mundo onde Atlantes e Amazonas estão em guerra e o Batman é Thomas Wayne. O fim dessa história cria Os Novos 52.',
+     [('pre', 'The Flash (2010)', '#1-12 · Geoff Johns, o caminho até o Flashpoint', r(DC + 'Flash/The Flash (2010)')),
+      ('main', 'Flashpoint', '#1-5', r(DC + 'Flash/Flashpoint')),
+      ('pos', 'Os Novos 52', 'a DC recomeça do #1 em setembro de 2011', r(BN52, 0, 11))],
+     depois=['batman-snyder', 'novos52'])
+
+saga('novos52', 'dc-crises', 'Os Novos 52', 'The New 52', 2011,
+     'Depois do Flashpoint a DC relançou 52 revistas no #1 ao mesmo tempo. Estas são as do acervo, para ler lado a lado.',
+     [('main', 'Batman', '#1-52 · Scott Snyder e Greg Capullo', r(BN52)),
+      ('par', 'Batman: O Cavaleiro das Trevas', 'série paralela do Morcego', r(N52 + 'Batman: O Cavaleiro das Trevas')),
+      ('par', 'Asa Noturna', '#0-30', r(N52 + 'Asa Noturna')),
+      ('par', 'Capuz Vermelho e os Foras da Lei', '#0-40', r(N52 + 'Capuz Vermelho e os Fora da Lei')),
+      ('par', 'Superman', '#0-52', r(N52 + 'Superman')),
+      ('par', 'Action Comics', 'Grant Morrison abre com o Superman jovem', r(N52 + 'Action Comics')),
+      ('par', 'Lanterna Verde', '#1-20 fecha a fase de Geoff Johns', r(N52 + 'Lanterna Verde')),
+      ('par', 'Lanterna Verde: Os Novos Guardiões', '', r(N52 + 'Lanterna Verde: Os Novos Guardiões')),
+      ('par', 'Flash', 'Francis Manapul e Brian Buccellato', r(N52 + 'Flash')),
+      ('par', 'Aquaman', 'Geoff Johns e Ivan Reis', r(N52 + 'Aquaman')),
+      ('par', 'Esquadrão Suicida', '', r(N52 + 'Esquadrão Suicida')),
+      ('par', 'Constantine', '', r(N52 + 'Constantine')),
+      ('par', 'Arlequina', 'Amanda Conner e Jimmy Palmiotti', r(N52 + 'Arlequina')),
+      ('pos', 'Fim dos Futuros', 'os especiais de 2014 que olham 5 anos à frente', r(N52, n='fim dos futuros', sub=True)),
+      ('pos', 'Constantine: O Hellblazer', '2015 · fase DC You', r(N52 + 'Constantine O Hellblazer'))],
+     antes=['flashpoint'], depois=['renascimento'], junto=['batman-snyder'])
+
+saga('renascimento', 'dc-crises', 'DC Renascimento', 'DC Rebirth', 2016,
+     'Wally West volta do esquecimento e avisa que alguém roubou anos da DC. O mistério leva ao bóton do Comediante e ao Relógio do Juízo Final.',
+     [('pre', 'Watchmen', 'Alan Moore e Dave Gibbons · base do mistério do Renascimento', r('Vertigo/Watchmen')),
+      ('main', 'Universo DC Renascimento #1', 'Geoff Johns · leia primeiro', r(DC + 'DC Renascimento')),
+      ('par', 'Batman (2016)', 'Tom King', r(B16, 1, 85)),
+      ('par', 'Detective Comics (2016)', '#934 em diante · James Tynion IV', r(DC + 'Batman/Detective Comics (2016)', 934, 981)),
+      ('par', 'Asa Noturna (2016)', '', r(DC + 'Asa Noturna/Asa Noturna (2016 - Atualmente)')),
+      ('par', 'Capuz Vermelho e os Foras da Lei (2016)', '', r(DC + 'Capuz Vermelho/Capuz Vermelho e os Foras da Lei (2016)')),
+      ('par', 'Arlequina (2016)', '', r(DC + 'Arlequina/Arlequina Vol.3 (2016-2020)')),
+      ('par', 'Superman (2018)', 'Brian Michael Bendis', r(DC + 'Superman/Séries Mensais Completas (1938 - 2026)/Superman (2018-2023)')),
+      ('pos', 'Heróis em Crise', '2018-19 · Tom King', r(DC + 'Crises/Heróis em Crise (2018)')),
+      ('pos', 'Relógio do Juízo Final', '2017-19 · o fim do mistério', None)],
+     antes=['novos52'], junto=['batman-king', 'monstros'], depois=['metal'])
+
+saga('metal', 'dc-crises', 'Multiverso Sombrio: Metal ao Fronteira Infinita', 'Dark Nights: Metal · Death Metal · Infinite Frontier', 2017,
+     'Batman descobre o Multiverso das Trevas e solta o Batman que Ri. Os "Batmen" infectados continuam em Batman/Superman, até o Death Metal refazer tudo na Fronteira Infinita.',
+     [('main', 'Noites de Trevas: Metal', '2017-18', None),
+      ('main', 'O Batman que Ri', '2019', None),
+      ('tie', 'Batman/Superman (2019)', '#1-6 · Quem são os Batmen infectados?', r(DC + 'Batman-Superman V2 (2019-2020)', 1, 6)),
+      ('par', 'Batman/Superman (2019)', '#7-9', r(DC + 'Batman-Superman V2 (2019-2020)', 7, 9)),
+      ('main', 'Death Metal', '2020-21', None),
+      ('pos', 'Supergirl: Mulher do Amanhã', '2021-22 · Tom King, na Fronteira Infinita', r(DC + 'Supergirl/Supergirl: Mulher do Amanhã'))],
+     antes=['renascimento'], depois=['amanhecer'])
+
+# ───────────────────────── Batman ─────────────────────────
+saga('queda', 'dc-batman', 'A Queda do Morcego', 'Knightfall', 1993,
+     'Bane solta todos os presos do Arkham, cansa o Batman até o limite e quebra as costas dele. Azrael veste o manto em seguida.',
+     [('pre', 'Batman: A Vingança de Bane', '1993', None),
+      ('main', 'A Queda do Morcego', 'Batman #491-497 e Detective Comics #659-663 · intercalados como no acervo', r(DC + 'Batman/A Queda do Morcego (1993)')),
+      ('pos', 'A Cruzada (Knightquest)', 'Azrael como Batman', None),
+      ('pos', 'A Volta do Cavaleiro (KnightsEnd)', 'Bruce retoma o manto', None)])
+
+saga('batman-morrison', 'dc-batman', 'Batman de Grant Morrison', 'Batman & Robin · The Return of Bruce Wayne', 2009,
+     'Com Bruce perdido no tempo depois da Crise Final, Dick Grayson vira Batman e Damian vira Robin. O Retorno de Bruce Wayne acontece AO MESMO TEMPO que Batman & Robin #10-16.',
+     [('pre', 'Batman: O Filho do Demônio', '1987 · a história que deu origem ao Damian', r(DC + 'Batman/Batman: O Filho do Demônio (1987)')),
+      ('pre', 'Batman e Filho · Batman R.I.P.', '2006-08', None),
+      ('pre', 'Crise Final', '2008 · Bruce "morre" e vai parar no passado', None),
+      ('main', 'Batman & Robin', '#1-9 · Dick e Damian', r(DC + 'Batman/Batman & Robin (2009)', 1, 9)),
+      ('main', 'Batman & Robin', '#10-16 · leia junto com O Retorno de Bruce Wayne', r(DC + 'Batman/Batman & Robin (2009)', 10, 16)),
+      ('par', 'Batman: O Retorno de Bruce Wayne', '#1-6 · Bruce atravessa as eras de volta', r(DC + 'Batman - O Retorno de Bruce Wayne (2010)')),
+      ('pos', 'Batman & Robin', '#17-26 · Peter Tomasi', r(DC + 'Batman/Batman & Robin (2009)', 17, 26)),
+      ('pos', 'Batman Incorporated', '2010-13', None)],
+     depois=['batman-snyder'])
+
+saga('batman-snyder', 'dc-batman', 'Batman de Scott Snyder (Os Novos 52)', 'The New 52 Batman', 2011,
+     'A Corte das Corujas, o Coringa da Morte da Família, o Ano Zero e o Fim de Jogo. Os crossovers da família Batman estão marcados no ponto certo.',
+     [('main', 'Corte das Corujas', 'Batman #1-7', r(BN52, 1, 7)),
+      ('main', 'Noite das Corujas', 'Batman #8-11', r(BN52, 8, 11)),
+      ('tie', 'Noite das Corujas: Asa Noturna', 'Asa Noturna #8-9', r(N52 + 'Asa Noturna', 8, 9)),
+      ('tie', 'Noite das Corujas: Batman: O Cavaleiro das Trevas', '#9', r(N52 + 'Batman: O Cavaleiro das Trevas', 9, 9)),
+      ('tie', 'Noite das Corujas: Capuz Vermelho', 'Capuz Vermelho e os Foras da Lei #9', r(N52 + 'Capuz Vermelho e os Fora da Lei', 9, 9)),
+      ('main', 'Batman #0 e #12', 'origem rápida e uma história solta', r(BN52, n='#0?(0|12)\\b')),
+      ('main', 'A Morte da Família', 'Batman #13-17 · o Coringa volta', r(BN52, 13, 17)),
+      ('tie', 'Morte da Família: Asa Noturna', '#15-16', r(N52 + 'Asa Noturna', 15, 16)),
+      ('tie', 'Morte da Família: Capuz Vermelho', '#15-17', r(N52 + 'Capuz Vermelho e os Fora da Lei', 15, 17)),
+      ('tie', 'Morte da Família: Esquadrão Suicida', '#14-15', r(N52 + 'Esquadrão Suicida', 14, 15)),
+      ('main', 'Réquiem', 'Batman #18-20', r(BN52, 18, 20)),
+      ('main', 'Ano Zero', 'Batman #21-33 (o mês dos vilões #23.x no meio)', r(BN52, 21, 33)),
+      ('main', 'Fim de Jogo', 'Batman #34-40 · o último duelo com o Coringa', r(BN52, 34, 40)),
+      ('par', 'Batman Eterno', 'semanal #1-52, acontece junto com Fim de Jogo', r(N52 + 'Batman Eterno')),
+      ('main', 'Superpesado', 'Batman #41-52 · Gordon de armadura', r(BN52, 41, 52)),
+      ('pos', 'DC Renascimento', 'Tom King assume', r(B16, 1, 6))],
+     antes=['flashpoint'], junto=['novos52'], depois=['batman-king'])
+
+saga('monstros', 'dc-batman', 'A Noite dos Homens-Monstro', 'Night of the Monster Men', 2016,
+     'Primeiro crossover da família Batman no Renascimento: Hugo Strange solta monstros gigantes em Gotham durante uma tempestade.',
+     [('main', 'Parte 1-2', 'Batman #7 · Asa Noturna #5', [r(B16, 7, 7), r(DC + 'Asa Noturna/Asa Noturna (2016 - Atualmente)', 5, 5)]),
+      ('main', 'Parte 3-4', 'Detective Comics #941 · Batman #8', [r(DC + 'Batman/Detective Comics (2016)', 941, 941), r(B16, 8, 8)]),
+      ('main', 'Parte 5-6', 'Asa Noturna #6 · Detective Comics #942', [r(DC + 'Asa Noturna/Asa Noturna (2016 - Atualmente)', 6, 6), r(DC + 'Batman/Detective Comics (2016)', 942, 942)])],
+     junto=['batman-king'])
+
+saga('batman-king', 'dc-batman', 'Batman do Renascimento ao Silêncio 2', 'Batman (2016-2025)', 2016,
+     'A revista mensal do Batman de 2016 a 2025: Tom King (até o #85), James Tynion IV (Guerra do Coringa, Estado de Medo) e Chip Zdarsky, até o Silêncio 2 de Jeph Loeb e Jim Lee.',
+     [('main', 'Eu Sou Gotham · Eu Sou Suicida · Eu Sou Bane', 'Batman #1-24 · Tom King', r(B16, 1, 24)),
+      ('par', 'A Noite dos Homens-Monstro', 'crossover no #7-8', r(B16, 7, 8)),
+      ('main', 'A Guerra de Piadas e Charadas', 'Batman #25-32', r(B16, 25, 32)),
+      ('main', 'Rumo ao casamento', 'Batman #33-50', r(B16, 33, 50)),
+      ('main', 'Depois do altar', 'Batman #51-74 · Frio, Frio, Frio · Pesadelos · A Queda e os Caídos', r(B16, 51, 74)),
+      ('main', 'A Cidade de Bane', 'Batman #75-85 · fim da fase de Tom King', r(B16, 75, 85)),
+      ('pos', 'Heróis em Crise', 'Tom King, ao mesmo tempo que o #60-70', r(DC + 'Crises/Heróis em Crise (2018)')),
+      ('main', 'Seus Planos Sombrios', 'Batman #86-94 · James Tynion IV', r(B16, 86, 94)),
+      ('main', 'Guerra do Coringa', 'Batman #95-100 + especial Zona de Guerra', [r(B16, 95, 100), r(B16, n='zn grr|zona de guerra')]),
+      ('main', 'Histórias de Fantasma e Estado de Medo', 'Batman #101-117 + Estado de Medo Ômega', [r(B16, 101, 117), r(B16, n='estd md|estado de medo')]),
+      ('main', 'Abismo', 'Batman #118-124', r(B16, 118, 124)),
+      ('main', 'Chip Zdarsky', 'Batman #125-136 · Falha Segura e o Coringa Ano Um', r(B16, 125, 136)),
+      ('main', 'Guerra de Gotham', 'Batman #137-138', r(B16, 137, 138)),
+      ('tie', 'Guerra de Gotham: Capuz Vermelho', '#1-2', r(DC + 'Capuz Vermelho/Guerra de Gotham - Capuz Vermelho')),
+      ('main', 'Zdarsky até o fim', 'Batman #139-157', r(B16, 139, 157)),
+      ('main', 'Silêncio 2', 'Batman #158-162 · Jeph Loeb e Jim Lee', r(DC + 'Batman/Batman - Silencio 2 (2025)')),
+      ('par', 'Detective Comics (2016)', '#934-1100 · a outra mensal da família Batman', r(DC + 'Batman/Detective Comics (2016)')),
+      ('pos', 'Batman (2025)', 'novo #1 de Matt Fraction no DC Tudo ou Nada', r(DC + 'Batman/Séries Mensais Completas (1940 - 2026)/Batman (2025-Atual)'))],
+     antes=['batman-snyder'], junto=['renascimento', 'monstros'], depois=['tudo-ou-nada'])
+
+saga('batman-classicos', 'dc-batman', 'Batman: clássicos fora de ordem', 'Batman essentials', 1986,
+     'Histórias fechadas que você pode ler a qualquer momento. Estão em ordem de publicação.',
+     [('main', 'Batman: O Cavaleiro das Trevas', '1986 · Frank Miller', r(DC + 'Batman/Batman: O Cavaleiro das Trevas (1986)')),
+      ('main', 'Batman: Ano Um', '1987 · Frank Miller', None),
+      ('main', 'Batman: O Filho do Demônio', '1987', r(DC + 'Batman/Batman: O Filho do Demônio (1987)')),
+      ('main', 'A Piada Mortal', '1988 · Alan Moore (na coleção do Batman)', r(DC + 'Batman (coleção)', n='piada mortal')),
+      ('main', 'Lendas do Cavaleiro das Trevas: Estufa', '1993', r(DC + 'Batman - Lendas do Cavaleiro das Trevas - Estufa (1993)')),
+      ('main', 'O Longo Dia das Bruxas', '1996-97 · Jeph Loeb e Tim Sale', None),
+      ('main', 'Lendas do Cavaleiro das Trevas: Mais Sombrio que a Morte', '2006', r(DC + 'Batman - Lendas do Cavaleiro das Trevas - Mais Sombrio Que a Morte (2006)')),
+      ('main', 'Batman: O Último Cavaleiro da Terra', '2019 · Snyder e Capullo', r(DC + 'Batman/Batman - O Último Cavaleiro da Terra (2019)')),
+      ('main', 'Batman: Três Coringas', '2020 · Geoff Johns', r(DC + 'Batman/Batman – Três Coringas (2020)'))])
+
+# ───────────────────────── Lanterna Verde ─────────────────────────
+saga('lv-90', 'dc-lanterna', 'Hal Jordan nos anos 90', 'Emerald Dawn · Green Lantern vol. 3', 1989,
+     'A origem de Hal recontada e a fase mensal que termina com a destruição de Coast City.',
+     [('main', 'Amanhecer Esmeralda I', '1989-90 · #1-6, a origem', r(DC + 'Lanterna Verde/Lanterna Verde: Amanhecer Esmeralda I (1989)')),
+      ('main', 'Amanhecer Esmeralda II', '1991', None),
+      ('main', 'Lanterna Verde (1990)', '#1-5 · Gerard Jones', r(DC + 'Lanterna Verde/Lanterna Verde (1990)')),
+      ('par', 'Lanterna Verde: Mosaico', '1992 · John Stewart', r(DC + 'Lanterna Verde/Lanterna Verde: Mosaico (1992)')),
+      ('pos', 'Crepúsculo Esmeralda', 'Lanterna Verde #48-50 (1994)', r(DC + 'Lanterna Verde/Lanterna Verde: Crepúsculo Esmeralda (1994)'))],
+     depois=['zero-hora'])
+
+saga('lv-johns', 'dc-lanterna', 'Lanterna Verde de Geoff Johns', 'Green Lantern by Geoff Johns', 2004,
+     'A fase mais famosa do Lanterna: Hal volta, a Tropa Sinestro declara guerra, surgem as lanternas de todas as cores e chega A Noite Mais Densa.',
+     [('main', 'Lanterna Verde: Renascimento', '#1-6 · Hal Jordan volta', r(DC + 'Lanterna Verde/Lanterna Verde: Renascimento (2004)')),
+      ('par', 'Tropa dos Lanternas Verdes: Recarga', '2005 · a Tropa se reconstrói', r(DC + 'Tropa dos Lanternas Verdes/Tropa dos Lanternas Verdes: Recarga (2005)')),
+      ('main', 'Sem Medo · Vingança · Procurado: Hal Jordan', 'Lanterna Verde #1-20', r(DC + 'Lanterna Verde/Lanterna Verde (2005)', 1, 20)),
+      ('main', 'A Guerra dos Anéis (Tropa Sinestro)', 'Lanterna Verde #21-25 + especial da Tropa Sinestro', r(DC + 'Lanterna Verde/Lanterna Verde (2005)', 21, 25)),
+      ('main', 'Os Lanternas Alfa', 'Lanterna Verde #26-28', r(DC + 'Lanterna Verde/Lanterna Verde (2005)', 26, 28)),
+      ('main', 'Origem Secreta', 'Lanterna Verde #29-35', r(DC + 'Lanterna Verde/Lanterna Verde (2005)', 29, 35)),
+      ('main', 'A Fúria dos Lanternas Vermelhos', 'Lanterna Verde #36-38', r(DC + 'Lanterna Verde/Lanterna Verde (2005)', 36, 38)),
+      ('main', 'Agente Laranja', 'Lanterna Verde #39-42', r(DC + 'Lanterna Verde/Lanterna Verde (2005)', 39, 42)),
+      ('main', 'A Noite Mais Densa', 'Lanterna Verde #43-52 · a minissérie principal Blackest Night #0-8 não está no acervo', r(DC + 'Lanterna Verde/Lanterna Verde (2005)', 43, 52)),
+      ('main', 'O Dia Mais Claro', 'Lanterna Verde #53-62', r(DC + 'Lanterna Verde/Lanterna Verde (2005)', 53, 62)),
+      ('main', 'A Guerra dos Lanternas Verdes', 'Lanterna Verde #63-67', r(DC + 'Lanterna Verde/Lanterna Verde (2005)', 63, 67)),
+      ('pos', 'Flashpoint', '2011', r(DC + 'Flash/Flashpoint')),
+      ('main', 'Lanterna Verde (Novos 52)', '#1-20 · Sinestro com o anel verde até A Ira do Primeiro Lanterna', r(N52 + 'Lanterna Verde', 1, 20)),
+      ('par', 'Lanterna Verde: Os Novos Guardiões', '#1-20, ao mesmo tempo', r(N52 + 'Lanterna Verde: Os Novos Guardiões', 1, 20)),
+      ('pos', 'Lanterna Verde (Novos 52) #21 em diante', 'Robert Venditti', r(N52 + 'Lanterna Verde', 21, 52))],
+     antes=['zero-hora'], junto=['crise-infinita'])
+
+saga('lv-hoje', 'dc-lanterna', 'Lanterna Verde: de 2018 até hoje', 'Green Lantern 2018-today', 2018,
+     'Grant Morrison transforma Hal num policial espacial, depois Jeremy Adams traz Hal de volta à Terra no Amanhecer DC.',
+     [('main', 'Lanterna Verde: Enfrente Meu Poder', '2018-19 · #1-12 · Grant Morrison', r(DC + 'Lanterna Verde/Lanterna Verde - Enfrente Meu Poder (2018)')),
+      ('main', 'Lanternas Verdes: Blackstars', '2019 · continuação de Morrison', r(DC + 'Lanterna Verde/Lanternas Verdes: BlackStars (2019)')),
+      ('par', 'Lanterna Verde: 80 Anos', 'especial 2020', r(DC + 'Lanterna Verde/Lanterna Verde - 80 Anos (2020)')),
+      ('main', 'Lanterna Verde (2023)', 'Jeremy Adams · Amanhecer DC', r(DC + 'Lanterna Verde/Lanterna Verde (2023 - Atualmente)')),
+      ('par', 'Tropa dos Lanternas Verdes (2025)', 'no DC Tudo ou Nada', r(DC + 'Tropa dos Lanternas Verdes/Tropa dos Lanternas Verdes (2025 - Atual)')),
+      ('par', 'Lanterna Verde Absoluto', 'outro universo, no Absoluto', r(DC + 'Universo Absoluto/Lanterna Verde Absoluto'))],
+     junto=['amanhecer'])
+
+# ───────────────────────── DC hoje ─────────────────────────
+saga('amanhecer', 'dc-hoje', 'Amanhecer DC', 'Dawn of DC', 2023,
+     'Depois da Crise Sombria (2022) a DC renovou as revistas principais. Estas saíram juntas entre 2023 e 2024 e dá para ler lado a lado.',
+     [('pre', 'Crise Sombria nas Infinitas Terras', '2022', None),
+      ('main', 'Superman (2023)', '#1-12 · Joshua Williamson', r(SUP23, 1, 12)),
+      ('main', 'Casa de Brainiac', 'Superman #13-15 (com Action Comics #1064-1066, fora do acervo)', r(SUP23, 13, 15)),
+      ('par', 'Terrores dos Cavaleiros: Superman', 'evento Knight Terrors (2023)', r(DC + 'Superman/Séries Mensais Completas (1938 - 2026)/Superman - Especiais e Eventos', n='terrores')),
+      ('par', 'Mulher-Maravilha (2023)', 'Tom King', r(DC + 'Mulher Maravilha/Mulher Maravilha (2023)')),
+      ('par', 'Titãs (2023)', 'Tom Taylor · Mundo Fera', r(DC + 'Titãs/Titãs (2023)', 1, 27)),
+      ('par', 'The Flash (2023)', 'Simon Spurrier', r(DC + 'Flash/The Flash (2023)')),
+      ('par', 'Lanterna Verde (2023)', 'Jeremy Adams', r(DC + 'Lanterna Verde/Lanterna Verde (2023 - Atualmente)')),
+      ('par', 'Arqueiro Verde (2023)', 'Chris Condon', r(DC + 'Arqueiro Verde/Arqueiro Verde (2024-Atual)')),
+      ('par', 'Batman de Chip Zdarsky', 'Batman #131-157', r(B16, 131, 157)),
+      ('pos', 'Poder Absoluto', '2024 · Amanda Waller tira os poderes dos heróis', None)],
+     antes=['metal'], depois=['tudo-ou-nada'])
+
+saga('tudo-ou-nada', 'dc-hoje', 'DC Tudo ou Nada', 'DC All In', 2024,
+     'O especial de outubro de 2024 divide a DC em duas: o Universo DC de sempre (Tudo ou Nada) e o novo Universo Absoluto, criado quando Darkseid se sacrifica.',
+     [('pre', 'Poder Absoluto', '2024', None),
+      ('main', 'DC Tudo ou Nada: Especial #1', 'leia primeiro', r(DC + 'DC Tudo ou Nada (Especial)', n='especial')),
+      ('par', 'Darkseid vs. o Mundo', 'extra do mesmo pacote', r(DC + 'DC Tudo ou Nada (Especial)', n='darkseid')),
+      ('main', 'Liga da Justiça Sem Limites', '#1-10 · Mark Waid', r(DC + 'Liga da Justiça/Liga da Justiça Sem Limites (2025)', 1, 10)),
+      ('par', 'Superman (2023)', '#20-30', r(SUP23, 20, 30)),
+      ('par', 'Batman (2025)', 'Matt Fraction', r(DC + 'Batman/Séries Mensais Completas (1940 - 2026)/Batman (2025-Atual)')),
+      ('par', 'Tropa dos Lanternas Verdes (2025)', '', r(DC + 'Tropa dos Lanternas Verdes/Tropa dos Lanternas Verdes (2025 - Atual)')),
+      ('par', 'Supergirl (2025)', '', r(DC + 'Supergirl/Supergirl (2025-Atual)')),
+      ('par', 'Batgirl (2024)', '', r(DC + 'Batgirl/Batgirl (2024)')),
+      ('par', 'Senhor Incrível (2025)', '', r(DC + 'Senhor Incrível (2025)')),
+      ('pos', 'DC K.O.', 'o torneio de 2025-26', r(DC + 'DC K.O. (2025)'))],
+     junto=['absoluto'], depois=['dc-ko'])
+
+saga('absoluto', 'dc-hoje', 'Universo Absoluto', 'Absolute Universe', 2024,
+     'Um universo novo onde a Trindade começa sem as vantagens de sempre: Bruce sem fortuna, Diana criada no inferno, Kal-El sem Smallville. Ordem de lançamento.',
+     [('pre', 'DC Tudo ou Nada: Especial #1', 'out. 2024 · onde nasce o Universo Absoluto', r(DC + 'DC Tudo ou Nada (Especial)', n='especial')),
+      ('main', 'Batman Absoluto', 'out. 2024 · Scott Snyder e Nick Dragotta', r(DC + 'Universo Absoluto/Batman Absoluto')),
+      ('main', 'Mulher-Maravilha Absoluta', 'nov. 2024 · Kelly Thompson', r(DC + 'Universo Absoluto/Mulher Maravilha Absoluta')),
+      ('main', 'Superman Absoluto', 'nov. 2024 · Jason Aaron', r(DC + 'Universo Absoluto/Superman Absoluto')),
+      ('main', 'Flash Absoluto', 'mar. 2025 · Jeff Lemire', r(DC + 'Universo Absoluto/Flash Absoluto')),
+      ('main', 'Caçador de Marte Absoluto', 'mar. 2025 · Deniz Camp', r(DC + 'Universo Absoluto/Caçador de Marte Absoluto')),
+      ('main', 'Lanterna Verde Absoluto', 'abr. 2025 · Al Ewing', r(DC + 'Universo Absoluto/Lanterna Verde Absoluto')),
+      ('pos', 'Absolute Evil', 'out. 2025', None),
+      ('pos', 'Mulher-Gato Absoluta', '2026', r(DC + 'Universo Absoluto/Mulher Gato Absoluta')),
+      ('pos', 'Arqueiro Verde Absoluto', '2026', r(DC + 'Universo Absoluto/Arqueiro Verde Absoluto')),
+      ('par', 'Cassandra Cain', 'especial', r(DC + 'Universo Absoluto/Cassandra Cain'))],
+     junto=['tudo-ou-nada', 'dc-ko'])
+
+saga('dc-ko', 'dc-hoje', 'DC K.O.', 'DC K.O.', 2025,
+     'Darkseid volta e só um campeão pode pará-lo: o Superman organiza um torneio com heróis e vilões para escolher quem vai receber o poder Ômega. Segundo capítulo da história de Darkseid que começou no Tudo ou Nada.',
+     [('pre', 'DC Tudo ou Nada: Especial #1', 'onde a história de Darkseid começa', r(DC + 'DC Tudo ou Nada (Especial)', n='especial')),
+      ('pre', 'Liga da Justiça Sem Limites #6-11', 'o tempo "quebrado"', None),
+      ('pre', 'Superman #28-30', '', r(SUP23, 28, 30)),
+      ('pre', 'Liga da Justiça: O Ato Ômega · Aquaman #11', 'set.-out. 2025', None),
+      ('main', 'DC K.O. #1', 'out. 2025', r(DC + 'DC K.O. (2025)', 1, 1)),
+      ('tie', 'Titãs #28 · Superman #31', 'logo depois do #1', [r(DC + 'Titãs/Titãs (2023)', 28, 28), r(SUP23, 31, 31)]),
+      ('tie', 'Flash #26 · Liga Sem Limites #12 · Knightfight #1', '', None),
+      ('tie', 'Titãs #29', '', r(DC + 'Titãs/Titãs (2023)', 29, 29)),
+      ('main', 'DC K.O. #2', 'nov. 2025', r(DC + 'DC K.O. (2025)', 2, 2)),
+      ('tie', 'Superman #32-33 · Titãs #30', 'as lutas da chave', [r(SUP23, 32, 33), r(DC + 'Titãs/Titãs (2023)', 30, 30)]),
+      ('tie', 'Lutas especiais', 'Superman vs. Capitão Átomo, Mulher-Maravilha vs. Lobo, Arlequina vs. Zatanna, Capuz Vermelho vs. Coringa', None),
+      ('main', 'DC K.O. #3', '', r(DC + 'DC K.O. (2025)', 3, 3)),
+      ('tie', 'Titãs #31 · Superman #34', '', [r(DC + 'Titãs/Titãs (2023)', 31, 31), r(SUP23, 34, 34)]),
+      ('main', 'DC K.O. #4', '', r(DC + 'DC K.O. (2025)', 4, 4)),
+      ('tie', 'Titãs #32 · Superman #35', 'fim da fase de Titãs e do arco do Superman', [r(DC + 'Titãs/Titãs (2023)', 32, 32), r(SUP23, 35, 35)]),
+      ('main', 'DC K.O. #5', 'final', r(DC + 'DC K.O. (2025)', 5, 5)),
+      ('pos', 'Superman #36 em diante', 'começa a história do Prime', r(SUP23, 36, 99))],
+     antes=['tudo-ou-nada'], junto=['absoluto'])
+
+# ───────────────────────── DC · outros mundos ─────────────────────────
+saga('dceased', 'dc-outros', 'DCeased', 'DCeased', 2019,
+     'A Equação Anti-Vida vira um vírus zumbi e infecta a Terra pela internet. As outras séries acontecem durante e depois da história principal.',
+     [('main', 'DCeased', '#1-6 · Tom Taylor', r(DC + 'Dceased/Dceased (2019)', n='de 006')),
+      ('par', 'DCeased: Um Bom Dia para Morrer', 'especial, acontece durante o surto', r(DC + 'Dceased/Dceased (2019)', n='bom dia')),
+      ('par', 'DCeased: Imortais', '#1-3 · os vilões durante o fim do mundo', r(DC + 'Dceased/Dceased: Imortais')),
+      ('par', 'DCeased: Esperança no Fim do Mundo', '#1-15 · histórias durante a epidemia', r(DC + 'Dceased/Dceased: Esperança no Fim do Mundo')),
+      ('pos', 'DCeased: Planeta Morto', '#1-7 · cinco anos depois', r(DC + 'Dceased/Dceased: Planeta Morto')),
+      ('pos', 'DCeased: A Guerra dos Deuses Desmortos', '#1-8 · o final', r(DC + 'Dceased/Dceased: A Guerra dos Deuses Desmortos'))])
+
+saga('injustica', 'dc-outros', 'Injustiça: Deuses Entre Nós', 'Injustice: Gods Among Us', 2013,
+     'O Coringa engana o Superman e destrói Metrópolis. O Superman vira um tirano, e o Batman lidera a resistência. Prelúdio do jogo.',
+     [('main', 'Ano Um', '12 arcos', r(DC + 'Injustiça - Deuses Entre Nós Ano 1 (2013)')),
+      ('pos', 'Anos Dois a Cinco', '', None),
+      ('pos', 'Injustiça 2', '', None)])
+
+saga('elseworlds-superman', 'dc-outros', 'Superman: histórias fechadas', 'Superman essentials', 1999,
+     'Leituras do Superman que funcionam sozinhas, em ordem de publicação.',
+     [('main', 'Superman: As Quatro Estações', '1999 · Loeb e Sale', [r(DC + 'Superman - As Quatro Estações (1999)'), r(DC + 'Superman/Superman: As Quatro Estações')], True),
+      ('main', 'Superman: Brainiac', '2008 · Action Comics #866-870, Geoff Johns', r(DC + 'Superman/Superman - Brainiac (2008)')),
+      ('main', 'Superman: Terra Um', '2010', r(DC + 'Superman/Superman: Terra Um')),
+      ('main', 'Superman: Perdido', '2023 · Christopher Priest', r(DC + 'Superman/Superman – Perdido (2023)'))])
+
+# ───────────────────────── X-Men ─────────────────────────
+saga('xmen-classicos', 'mv-xmen', 'X-Men: os clássicos (1963-1993)', 'Uncanny X-Men classics', 1963,
+     'Da primeira equipe de Stan Lee e Jack Kirby à fase de Chris Claremont e aos crossovers dos anos 90.',
+     [('main', 'Fabulosos X-Men #1-99', '1963-76', r(MV + 'Fabulosos X-Men (V.1) (1963-2011)')),
+      ('main', 'A Saga da Fênix Negra', 'Fabulosos X-Men #129-137 (1980)', r(MV + 'X-Men - A Saga da Fênix Negra (1980)')),
+      ('main', 'Deus Ama, o Homem Mata', '1982 · graphic novel', r(MV + 'X-Men - Deus Ama o Homem Mata (1982)')),
+      ('main', 'O Massacre de Mutantes', '1986', r(MV + 'X-Men - Massacre dos Mutantes (1986)')),
+      ('main', 'Programa de Extermínio', '1990-91 · X-Tinction Agenda', r(MV + 'X-Men - Programa de Extermínio (1991)')),
+      ('main', 'X-Men (1991) #1-13', 'a equipe azul de Claremont e Jim Lee', r(MV + '(1) X-Men - 001-113', 1, 13)),
+      ('main', 'A Canção do Carrasco', '1992-93 · 13 partes', r(MV + 'X-Men - A Canção do Carrasco (1992)')),
+      ('main', 'Atrações Fatais', '1993 · Magneto arranca o adamantium do Wolverine', r(MV + 'X-Men - Atrações Fatais (1993)')),
+      ('main', 'Laços de Sangue', '1993 · com os Vingadores', r(MV + 'X-Men - Laços de Sangue (1993)')),
+      ('pos', 'X-Men (1991) #14-113', 'continua até 2001', r(MV + '(1) X-Men - 001-113', 14, 113)),
+      ('pos', 'A Era do Apocalipse', '1995', None)],
+     depois=['xmen-moderno'])
+
+saga('xmen-moderno', 'mv-xmen', 'X-Men: de Morrison a Vingadores vs. X-Men', 'New X-Men · House of M · AvX', 2001,
+     'Os Novos X-Men de Grant Morrison, a Dinastia M que quase acaba com os mutantes e a guerra contra os Vingadores pela Fênix.',
+     [('main', 'Novos X-Men #114-156', '2001-04 · Grant Morrison', r(MV + '(2) X-Men (Novos X-men) - 114-156')),
+      ('main', 'X-Men #157-165', '2004-05', r(MV + '(3) X-Men - 157-207', 157, 165)),
+      ('main', 'Dinastia M', '2005 · "Chega de mutantes"', r(MV + 'Dinastia M')),
+      ('pos', 'Dizimação: O Filho de M', '2006 · Mercúrio depois da Dinastia', r(MV + 'Dizimação - Herdeiro M')),
+      ('pos', 'Dizimação: Esquadrão Sentinela O*N*E', '2006', r(MV + 'X-Men - Dizimação M - Esquadrão Sentinela:ONE (2006)')),
+      ('main', 'X-Men #166-207', '2005-08 · até o Complexo de Messias', r(MV + '(3) X-Men - 157-207', 166, 207)),
+      ('main', 'X-Men: Legado #208-275', '2008-12 · Xavier e depois Vampira', r(MV + '(4) X-Men (Legacy) - 208-275')),
+      ('par', 'X-Men (2010)', 'Victor Gischler · A Maldição dos Mutantes', r(MV + 'X-Men (vol lançado paralelo ao 1991) (2010-2012)')),
+      ('main', 'Vingadores vs. X-Men', '2012 · com as tie-ins já na ordem', r(MV + 'Vingadores Vs X-Men (2012)')),
+      ('tie', 'Fabulosos X-Men (2012)', 'Kieron Gillen, liga com VvX', r(MV + 'Fabulosos X-Men (V.2) (2012)')),
+      ('pos', 'Fabulosos X-Men (2013)', 'Brian Michael Bendis, depois de VvX', r(MV + 'Fabulosos X-Men (V.3) (2013-2015)')),
+      ('par', 'X-Men (2013)', 'Brian Wood · a equipe só de mulheres', r(MV + 'X-Men (2013)')),
+      ('pos', 'X-Men: Vermelhos (2018)', 'Tom Taylor · Jean Grey de volta', r(MV + 'X-Men: Vermelhos Vol 1 (2018)'))],
+     antes=['xmen-classicos'], depois=['krakoa'], junto=['linha-marvel'])
+
+saga('krakoa', 'mv-xmen', 'Era Krakoa', 'House of X · Powers of X · Krakoan Age', 2019,
+     'Jonathan Hickman cria uma nação mutante na ilha viva de Krakoa. Dinastia X e Poderes dos X se leem intercalados: D1, P1, P2, D2, D3, D4, P3, D5, P4, P5, D6, P6.',
+     [('main', 'Dinastia X', '#1-6 · intercale com Poderes dos X', r(MV + 'X-Men - Dinastia X (2019)')),
+      ('main', 'Poderes dos X', '#1-6', r(MV + 'X-Men - Poderes dos X (2019)')),
+      ('main', 'X-Men (2019)', '#1-21 · Hickman', r(MV + 'X-Men (2019)')),
+      ('pos', 'X de Espadas', '2020', None),
+      ('main', 'Inferno', '2021-22 · #1-4, o fim da fase Hickman', r(MV + 'X-Men Inferno (2021)')),
+      ('par', 'X-Men: Vermelhos (2022)', 'Al Ewing · Marte', r(MV + 'X-Men: Vermelhos Vol 2 (2022)')),
+      ('par', 'Legião de X', '2022 · Si Spurrier', r(MV + 'X-Men - Legião de X (2022)')),
+      ('main', 'X-Men (2021)', 'Gerry Duggan · a equipe pública', r(MV + 'X-Men (2021)')),
+      ('main', 'O Julgamento de Magneto', '2021-22 · #1-5', r(MV + 'X-Men - O Julgamento de Magneto (2022)')),
+      ('main', 'V.X.E.: Dia do Julgamento', '2022 · com tie-ins', r(MV + 'Dia do Julgamento (2022)')),
+      ('main', 'Baile do Inferno 2023', 'a noite que derruba Krakoa', r(MV + 'X-Men - Baile do Inferno (2023)')),
+      ('main', 'A Queda da Dinastia X', '2024 · #1-5', r(MV + 'X-Men - A Queda da Dinastia X (2024)')),
+      ('par', 'A Ressurreição de Magneto', '2024 · #1-4', r(MV + 'X-Men - A Ressurreição de Magneto')),
+      ('pos', 'A Ascensão dos Poderes dos X', '2024', None)],
+     antes=['xmen-moderno'], depois=['das-cinzas'])
+
+saga('das-cinzas', 'mv-xmen', 'Das Cinzas → Era da Revelação → Sombras do Amanhã', 'From the Ashes · Age of Revelation · Shadows of Tomorrow', 2024,
+     'Depois de Krakoa, Ciclope monta a equipe no Alasca (Jed MacKay). No fim de 2025 a Era da Revelação pula 10 anos no futuro, e em 2026 começam as Sombras do Amanhã.',
+     [('main', 'X-Men (2024) #1-18', 'Das Cinzas · Jed MacKay', r(MV + 'X-Men (2024)', 1, 18)),
+      ('par', 'Excepcionais X-Men', 'Eve Ewing', r(MV + 'Excepcionais X-Men (2026)')),
+      ('par', 'Magia (2025)', '#1-10 · Ashley Allen', r(MV + 'Magia (2025)')),
+      ('pre', 'X-Men #19-22', 'prólogo da Era da Revelação', r(MV + 'X-Men (2024)', 19, 22)),
+      ('main', 'Era da Revelação: Abertura', 'out. 2025', r(MV + 'X-Men: A era do Revelação (2025)', n='abertura')),
+      ('tie', 'Incríveis X-Men', '#1-3 · a equipe do futuro', r(MV + 'X-Men: A era do Revelação (2025)', n='incr')),
+      ('tie', 'Binário, Laura Kinney: Dentes-de-Sabre, Vampira Tempestade e outras', '20 minisséries de 3 edições', None),
+      ('main', 'Era da Revelação: Final', 'dez. 2025', None),
+      ('pos', 'X-Men (2024) #23 em diante', 'Sombras do Amanhã · 2026', r(MV + 'X-Men (2024)', 23, 99)),
+      ('pos', 'Ciclope (2026)', 'Sombras do Amanhã', r(MV + 'Ciclope (2026)')),
+      ('pos', 'Geração X-23 (2026)', 'Sombras do Amanhã', r(MV + 'Geração X-23 (2026)')),
+      ('pos', 'Vampira (2026)', '', r(MV + 'Vampira (2026)')),
+      ('pos', 'Magia e Colossus (2026)', '', r(MV + 'Magia e Colossus (2026)')),
+      ('pos', 'X-Men: Outback (2026)', '', r(MV + 'X-Men Outback (2026)'))],
+     antes=['krakoa'])
+
+# ───────────────────────── Marvel · eventos ─────────────────────────
+saga('linha-marvel', 'mv-eventos', 'Linha do tempo dos eventos Marvel', 'Marvel events timeline', 2005,
+     'Os grandes eventos da Marvel em sequência, da Dinastia M ao Armagedom. Cada um bagunça o status quo que o próximo herda.',
+     [('main', 'Dinastia M', '2005', r(MV + 'Dinastia M')),
+      ('main', 'Guerra Civil', '2006-07', None),
+      ('main', 'Illuminati', '2006-07 · os segredos por trás de tudo', r(MV + 'Illuminati', n='^2007')),
+      ('main', 'Guerra Silenciosa', '2007 · Inumanos', r(MV + 'Guerra Silenciosa (2007)')),
+      ('main', 'Invasão Secreta', '2008 · os Skrulls', r(MV + 'Invasão Secreta (2008)')),
+      ('main', 'Reinado Sombrio', '2009 · Norman Osborn no comando', r(MV + 'Vingadores Sombrios (2009)')),
+      ('main', 'Cerco', '2010', None),
+      ('main', 'Terra das Sombras', '2010 · Demolidor', r(MV + 'Terra das Sombras')),
+      ('main', 'A Essência do Medo', '2011', r(MV + 'Essência do Medo (2010)')),
+      ('main', 'Ilha-Aranha', '2011', r(MV + 'Ilha-Aranha')),
+      ('main', 'Vingadores vs. X-Men', '2012', r(MV + 'Vingadores Vs X-Men (2012)')),
+      ('main', 'A Era de Ultron', '2013', r(MV + 'Era de Ultron (2013)')),
+      ('main', 'Pecado Original', '2014', r(MV + 'Pecado Original')),
+      ('main', 'Guerras Secretas', '2015 · o fim do Universo Ultimate', r(MV + 'Guerras Secretas (2015)')),
+      ('main', 'Guerra Civil II', '2016', None),
+      ('main', 'Guerra dos Reinos', '2019', None),
+      ('main', 'Dark Ages', '2021', r(MV + 'Dark Ages (2021)')),
+      ('main', 'Darkhold', '2021-22', r(MV + 'Darkhold')),
+      ('main', 'V.X.E.: Dia do Julgamento', '2022', r(MV + 'Dia do Julgamento (2022)')),
+      ('main', 'Darkweb', '2022-23', r(MV + 'Darkweb')),
+      ('main', 'Um Mundo nas Mãos do Destino', '2025', r(MV + 'Um Mundo nas Mãos do Destino (2025)')),
+      ('main', 'Vingadores: Armagedom', '2026', r(MV + 'Vingadores - Armageddon (2026)'))],
+     depois=['armagedom'])
+
+saga('reinado-sombrio', 'mv-eventos', 'Invasão Secreta e Reinado Sombrio', 'Secret Invasion · Dark Reign', 2007,
+     'Os Illuminati escondem segredos, os Skrulls se infiltram em tudo, e quem salva o dia é Norman Osborn, que ganha o comando dos heróis e monta os Vingadores Sombrios.',
+     [('pre', 'Illuminati', '2007 · #1-5', r(MV + 'Illuminati', n='^2007')),
+      ('pre', 'Guerra Silenciosa', '2007 · #1-6, os Inumanos atacam', r(MV + 'Guerra Silenciosa (2007)')),
+      ('main', 'Invasão Secreta', '2008 · #1-8', r(MV + 'Invasão Secreta (2008)')),
+      ('tie', 'Jovens Vingadores e Fugitivos: Invasão Secreta', '', r(MV + 'Jovens Vingadores', n='invas')),
+      ('main', 'Vingadores Sombrios', '2009 · #1-16', r(MV + 'Vingadores Sombrios (2009)')),
+      ('tie', 'Reinado Sombrio: Jovens Vingadores', '#1-5', r(MV + 'Jovens Vingadores', n='reinado')),
+      ('pos', 'Cerco', '2010 · o fim do Reinado Sombrio', None)],
+     depois=['essencia'])
+
+saga('essencia', 'mv-eventos', 'A Essência do Medo', 'Fear Itself', 2011,
+     'A Serpente, irmão de Odin, desperta e entrega martelos mágicos aos Dignos. As edições 7.1 a 7.3 e Os Dignos fecham a história.',
+     [('main', 'A Essência do Medo', '#1-7', r(MV + 'Essência do Medo (2010)', n='^cap')),
+      ('pos', 'Epílogos 7.1 · 7.2 · 7.3', 'Capitão América, Thor, Homem de Ferro', r(MV + 'Essência do Medo (2010)', n='^7\\.')),
+      ('par', 'Os Dignos', '', r(MV + 'Essência do Medo (2010)', n='dignos'))],
+     antes=['reinado-sombrio'])
+
+saga('guerras-secretas', 'mv-eventos', 'Guerras Secretas (2015)', 'Secret Wars', 2015,
+     'As incursões destroem os universos até sobrar o Mundo Bélico do Doutor Destino. Fim do Universo Ultimate e começo da Marvel atual.',
+     [('pre', 'Era de Ultron', '2013', r(MV + 'Era de Ultron (2013)')),
+      ('pre', 'Pecado Original', '2014 · #0-8', r(MV + 'Pecado Original')),
+      ('pre', 'Vingadores e Novos Vingadores de Hickman', '2012-15', None),
+      ('main', 'Guerras Secretas', '#0-9', r(MV + 'Guerras Secretas (2015)')),
+      ('par', 'Esquadrão Supremo (2016)', 'o Esquadrão depois das Guerras', r(MV + 'Esquadrão Supremo', n='^2016')),
+      ('pos', 'O que Aconteceria se o Universo Ultimate sobrevivesse às Guerras Secretas?', '', r(MV + 'O Que Aconteceria Se'))],
+     junto=['ultimate-classico'])
+
+saga('armagedom', 'mv-eventos', 'Destino → Vingadores: Armagedom', 'One World Under Doom · Avengers: Armageddon', 2025,
+     'O Doutor Destino vira o Mago Supremo e governa a Terra. Quando cai, o Hulk Vermelho toma a Latvéria e leva ao Armagedom de Chip Zdarsky, que muda os Vingadores.',
+     [('main', 'Um Mundo nas Mãos do Destino', '2025 · #1-9, Ryan North', r(MV + 'Um Mundo nas Mãos do Destino (2025)')),
+      ('par', 'Capitão América (2025) #1-5', 'Chip Zdarsky, durante o Destino', r(MV + 'Capitão América (2025)', 1, 5)),
+      ('pre', 'A Vontade do Destino', 'dez. 2025', None),
+      ('pre', 'Capitão América #6-11', 'prólogo do Armagedom', r(MV + 'Capitão América (2025)', 6, 11)),
+      ('pre', 'Wolverine: Armas do Armagedom', '#1-4', None),
+      ('main', 'Vingadores: Armagedom #1', 'jun. 2026', r(MV + 'Vingadores - Armageddon (2026)', 1, 1)),
+      ('tie', 'Capitão América #12-13', '', r(MV + 'Capitão América (2025)', 12, 13)),
+      ('main', 'Vingadores: Armagedom #2', 'jul. 2026', r(MV + 'Vingadores - Armageddon (2026)', 2, 2)),
+      ('tie', 'Capitão América #14', '', r(MV + 'Capitão América (2025)', 14, 14)),
+      ('main', 'Vingadores: Armagedom #3', 'ago. 2026', r(MV + 'Vingadores - Armageddon (2026)', 3, 3)),
+      ('tie', 'Capitão América #15', '', r(MV + 'Capitão América (2025)', 15, 15)),
+      ('main', 'Vingadores: Armagedom #4-5', 'set.-out. 2026 · o final', r(MV + 'Vingadores - Armageddon (2026)', 4, 5)),
+      ('tie', 'Capitão América #16', '', r(MV + 'Capitão América (2025)', 16, 16)),
+      ('par', 'Homem de Ferro (2026)', 'saiu junto', r(MV + 'Homem de Ferro (2026)'))],
+     antes=['linha-marvel'])
+
+saga('zumbis', 'mv-eventos', 'Marvel Zumbis', 'Marvel Zombies', 2006,
+     'Num universo paralelo, os heróis viram zumbis famintos. Leia em ordem.',
+     [('main', 'Marvel Zumbis', '2006 · #1-5', r(MV + 'Marvel Zombies I (2006)')),
+      ('main', 'Marvel Zumbis 2', '2007 · #1-5', r(MV + 'Marvel Zombies II (2007)'))])
+
+saga('marvel-dc', 'mv-eventos', 'Encontros Marvel e DC', 'Marvel/DC crossovers', 1981,
+     'As vezes em que as duas editoras se encontraram, em ordem de publicação.',
+     [('main', 'Batman vs. Hulk', '1981', r(DC + 'Batman/Batman Vs Hulk')),
+      ('main', 'Marvel vs. DC', '1996 · #1-4', r(MV + 'Marvel Vs DC')),
+      ('main', 'Batman/Deadpool', '2025', r('DC-MARVEL CROSSOVER/Batman-Deadpool')),
+      ('main', 'Superman/Homem-Aranha', '2026 · as duas edições', r('DC-MARVEL CROSSOVER/Superman-Homem Aranha'))])
+
+# ───────────────────────── Homem-Aranha ─────────────────────────
+saga('aranha', 'mv-aranha', 'Homem-Aranha: sagas do acervo', 'Spider-Man', 1962,
+     'As histórias do Peter Parker que estão no acervo, em ordem de publicação.',
+     [('main', 'Amazing Fantasy', '1962 · #15, a primeira aparição', r(MV + 'Amazing Fantasy')),
+      ('main', 'Perseguição', '1994', r(MV + 'Homem-Aranha: Perseguição (1994)')),
+      ('main', 'Espetacular Homem-Aranha (2003)', '#1-27 · Paul Jenkins', r(MV + 'Espetacular Homem-Aranha (2003)')),
+      ('main', 'O Amigão da Vizinhança (2005)', 'durante a Guerra Civil', r(MV + 'Homem-Aranha: Amigão da Vizinhança (2005)')),
+      ('main', 'Ilha-Aranha', '2011 · com tie-ins', r(MV + 'Ilha-Aranha')),
+      ('main', 'Guerra Sinistra', '2021 · #1-4', r(MV + 'Guerra Sinistra')),
+      ('main', 'Darkweb', '2022-23 · Ben Reilly vira Caos', r(MV + 'Darkweb')),
+      ('main', 'O Espantoso Homem-Aranha (2025)', 'Joe Kelly', r(MV + 'O Espantoso Homem-Aranha (2025)')),
+      ('par', 'Superman/Homem-Aranha', '2026', r('DC-MARVEL CROSSOVER/Superman-Homem Aranha'))],
+     junto=['simbiontes'])
+
+saga('simbiontes', 'mv-aranha', 'Venom e Carnificina', 'Venom · Absolute Carnage · King in Black', 2017,
+     'A saga dos simbiontes de Donny Cates: o deus Knull, Carnificina Absoluta e o Rei de Preto, com o que veio depois.',
+     [('pre', 'Venomverso', '2017 · No Limiar do Venomverso e Venomverso #1-5', r(MV + 'Venomverse', n='^(?!extremo)')),
+      ('main', 'Venom (2018)', '#1-35 · Donny Cates', r(MV + 'Venom', n='^2018')),
+      ('main', 'Carnificina Absoluta', '2019 · #1-5', r(MV + 'Carnificina', n='absoluta')),
+      ('main', 'Rei de Preto', '2020-21', None),
+      ('main', 'Carnificina Extrema', '2021', r(MV + 'Carnificina', n='extrema')),
+      ('pos', 'Venom (2021)', 'Al Ewing e Ram V', r(MV + 'Venom', n='^2021')),
+      ('pos', 'Carnificina (2022)', '', r(MV + 'Carnificina', n='\\(2022\\)')),
+      ('par', 'Extremo Venomverso', '2023', r(MV + 'Venomverse', n='^extremo'))])
+
+# ───────────────────────── Ultimate ─────────────────────────
+saga('ultimate-classico', 'mv-ultimate', 'Universo Ultimate (2000-2015)', 'Ultimate Marvel', 2000,
+     'O Homem-Aranha recontado do zero por Bendis e Bagley. Depois do Ultimato e da Morte do Homem-Aranha, Miles Morales assume, até as Guerras Secretas levarem Miles para a Terra principal.',
+     [('main', 'Ultimate Homem-Aranha', '#1-128 · 2000-08', r(MV + 'Ultimate Homem-Aranha (2000)', 1, 128)),
+      ('pre', 'Marcha para o Ultimato', 'Ultimate Origins, Os Supremos e Ultimate X-Men', r(MV + 'Ultimato', n='marcha')),
+      ('tie', 'Ultimate Homem-Aranha #129-133', 'tie-ins do Ultimato', r(MV + 'Ultimate Homem-Aranha (2000)', 129, 133)),
+      ('main', 'Ultimato', '2008-09 · #1-5', [r(MV + 'Ultimato (2008)'), r(MV + 'Ultimato', n='^cap')], True),
+      ('main', 'Ultimate Comics Homem-Aranha', '2009-11 · inclui A Morte do Homem-Aranha (#156-160)', r(MV + 'Ultimate Comics Homem-Aranha (2009)')),
+      ('main', 'Ultimate Comics Homem-Aranha (Miles Morales)', '2011-13 · #1-28', [r(MV + 'Ultimate Homem-Aranha Vol.2 (2011)'), r(MV + 'Miles Morales', n='v2 \\(2011\\)')], True),
+      ('main', 'Miles Morales: Ultimate Homem-Aranha', '2014-15 · #1-12', [r(MV + 'O Ultimate Homem-Aranha (2015)'), r(MV + 'Miles Morales', n='\\(2014\\)')], True),
+      ('main', 'Guerras Secretas', '2015 · o fim do Universo Ultimate', r(MV + 'Guerras Secretas (2015)')),
+      ('pos', 'Homem-Aranha (2016)', 'Miles na Terra principal', [r(MV + 'Miles Morales: Homem-Aranha (2016)'), r(MV + 'Miles Morales', n='^homem-aranha \\(2016\\)|2016')], True),
+      ('pos', 'Miles Morales: Homem-Aranha (2019)', 'Saladin Ahmed', [r(MV + 'Miles Morales: Homem-Aranha (2019)'), r(MV + 'Miles Morales', n='2019')], True),
+      ('pos', 'Miles Morales: Homem-Aranha (2023)', 'Cody Ziglar', [r(MV + 'Miles Morales: Homem-Aranha (2023)'), r(MV + 'Miles Morales', n='^2023')], True),
+      ('pos', 'Miles Morales: Homem-Aranha (2026)', '', r(MV + 'Miles Morales: Homem-Aranha (2026)'))],
+     depois=['ultimate-novo'])
+
+saga('ultimate-novo', 'mv-ultimate', 'Novo Universo Ultimate (Terra-6160)', 'Ultimate Universe 2023', 2023,
+     'O Criador refaz um mundo sem heróis, e Jonathan Hickman reinicia o Ultimate. O relógio do Criador dá dois anos até o fim da linha, em 2026.',
+     [('main', 'Invasão Ultimate', '2023 · #1-4', r(MV + 'Ultimate (2024) - Início do Novo Universo', n='invas')),
+      ('main', 'Universo Ultimate #1', 'dez. 2023 · forma Os Supremos', r(MV + 'Ultimate (2024) - Início do Novo Universo', n='^(?!.*invas)')),
+      ('main', 'Ultimate Homem-Aranha', 'jan. 2024 · Peter casado e com filhos', r(MV + 'Ultimate (2024) - Homem-Aranha')),
+      ('par', 'Ultimate Pantera Negra', 'fev. 2024', None),
+      ('main', 'Ultimate X-Men', 'mar. 2024 · Peach Momoko', r(MV + 'Ultimate (2024) - X-Men')),
+      ('main', 'Os Supremos', 'jun. 2024 · Deniz Camp', r(MV + 'Ultimate (2024) - Os Supremos')),
+      ('main', 'Universo Ultimate: Ano 1', 'dez. 2024', r(MV + 'Ultimate (2024) - Universo Ultimate', n='ano 1')),
+      ('main', 'Ultimate Wolverine', 'jan. 2025', r(MV + 'Ultimate (2024) - Wolverine')),
+      ('main', 'Ultimate Homem-Aranha: Incursão', '2025 · #1-5, Miles do novo Ultimate', r(MV + 'Ultimate (2024) - Incursão Ultimate')),
+      ('main', 'Universo Ultimate: Ano 2', 'dez. 2025', r(MV + 'Ultimate (2024) - Universo Ultimate', n='ano 2')),
+      ('main', 'Ultimate Endgame', '2026 · #1-5, o fim da linha', None),
+      ('pos', 'Renascimento: Impacto Ultimate', 'maio 2026 · o que sobra do Ultimate na Terra principal', r(MV + 'Renascimento - Impacto Ultimate (2026)'))],
+     antes=['ultimate-classico'])
+
+# ───────────────────────── heróis ─────────────────────────
+saga('demolidor', 'mv-herois', 'Demolidor: ordem de leitura', 'Daredevil reading order', 1979,
+     'Do Demolidor de Frank Miller à fase atual. As minisséries especiais estão no ponto em que encaixam melhor.',
+     [('main', 'Demolidor por Frank Miller e Klaus Janson', '1979-83 · Elektra e o Tentáculo', r(MV + 'Demolidor por Frank Miller & Klaus Janson')),
+      ('main', 'Demolidor: A Queda de Murdock (Renascido)', '1986 · Daredevil #227-233', r(MV + 'Demolidor - Renascido')),
+      ('par', 'Demolidor: O Homem Sem Medo', '1993 · origem por Miller', None),
+      ('par', 'Demolidor: Ninja', '2000', r(MV + 'Demolidor: Ninja (2000)')),
+      ('par', 'Demolidor: Amarelo', '2001 · Loeb e Sale, o começo', r(MV + 'Demolidor: Amarelo (2001)')),
+      ('par', 'Demolidor vs. Justiceiro', '2005', r(MV + 'Demolidor vs. Justiceiro (2005)')),
+      ('par', 'Demolidor: Redenção', '2005', r(MV + 'Demolidor - Redenção')),
+      ('par', 'Demolidor: Jack Batalhador Murdock', '2007 · o pai de Matt', r(MV + 'Demolidor: Jack Batalhador Murdock (2007)')),
+      ('main', 'Terra das Sombras', '2010 · Matt possuído pelo Tentáculo', r(MV + 'Terra das Sombras')),
+      ('main', 'Demolidor (2011)', 'Mark Waid', r(MV + 'Demolidor (2011-2014)')),
+      ('main', 'Demolidor (2014)', 'Mark Waid em São Francisco', r(MV + 'Demolidor (2014-2015)')),
+      ('main', 'Demolidor (2015)', 'Charles Soule', r(MV + 'Demolidor (2015-2018)')),
+      ('main', 'Demolidor (2019)', 'Chip Zdarsky', r(MV + 'Demolidor (2019-2021)')),
+      ('pre', 'O Reinado do Demônio', '2021-22', None),
+      ('main', 'Demolidor (2022)', 'Zdarsky, parte 2', r(MV + 'Demolidor (2022-2023)')),
+      ('par', 'Demolidor: A Mulher Sem Medo (2022)', 'Elektra, junto com Zdarsky', r(MV + 'Demolidor - A Mulher Sem Medo (2022)')),
+      ('main', 'Demolidor (2023)', 'Saladin Ahmed', r(MV + 'Demolidor (2023-2025)')),
+      ('tie', 'Demolidor: Guerra de Gangues', '2023-24', r(MV + 'Demolidor - Guerra de Gangues (2023)')),
+      ('par', 'Demolidor: A Mulher Sem Medo (2024)', '', r(MV + 'Demolidor - A Mulher Sem Medo (2024)')),
+      ('main', 'Demolidor (2026)', '', r(MV + 'Demolidor (2026)')),
+      ('par', 'Demolidor 2099', 'futuro alternativo', r(MV + 'Demolidor (2099)'))])
+
+saga('cavaleiro-lua', 'mv-herois', 'Cavaleiro da Lua: ordem de leitura', 'Moon Knight reading order', 1980,
+     'Marc Spector e Khonshu do começo até 2026. Na fase de Jed MacKay, depois da morte de Marc no #30, vem A Vingança do Cavaleiro da Lua.',
+     [('main', 'Cavaleiro da Lua (1980)', 'Doug Moench e Bill Sienkiewicz', r(MV + 'Cavaleiro da Lua (1980)')),
+      ('main', 'Punhos de Khonshu (1985)', '#1-6', r(MV + 'Cavaleiro da Lua: Punhos de Khonshu (1985)')),
+      ('main', 'Cavaleiro da Lua (1998)', '#1-4', r(MV + 'Cavaleiro da Lua (1998)')),
+      ('main', 'Cavaleiro da Lua (1999)', '#1-4', r(MV + 'Cavaleiro da Lua (1999)')),
+      ('main', 'Cavaleiro da Lua (2006)', 'Charlie Huston', r(MV + 'Cavaleiro da Lua (2006)')),
+      ('main', 'A Vingança do Cavaleiro da Lua (2009)', '#1-10', r(MV + 'A Vingança do Cavaleiro da Lua (2009)')),
+      ('main', 'Cavaleiro da Lua (2011)', 'Bendis e Maleev', r(MV + 'Cavaleiro da Lua (2011)')),
+      ('main', 'Cavaleiro da Lua (2014)', 'Warren Ellis e outros', r(MV + 'Cavaleiro da Lua (2014)')),
+      ('main', 'Cavaleiro da Lua (2016)', 'Jeff Lemire', r(MV + 'Cavaleiro da Lua (2016)')),
+      ('main', 'Cavaleiro da Lua (2021)', '#1-30 · Jed MacKay', r(MV + 'Cavaleiro da Lua (2021)')),
+      ('par', 'Cavaleiro da Lua: Preto, Branco e Sangue', '2022 · antologia', r(MV + 'Cavaleiro da Lua - Preto, Branco e Sangue')),
+      ('par', 'Cavaleiro da Lua: Cidade dos Mortos', '2023', r(MV + 'Cavaleiro da Lua - Cidade dos Mortos (2023)')),
+      ('main', 'A Vingança do Cavaleiro da Lua (2024)', '#1-9 · depois da morte de Marc', r(MV + 'A Vingança do Cavaleiro da Lua (2024)')),
+      ('main', 'Cavaleiro da Lua: Punho de Khonshu (2024)', 'Marc volta', r(MV + 'Cavaleiro da Lua: Punhos de Khonshu (2024)')),
+      ('par', 'As Fases do Cavaleiro da Lua', '2024', r(MV + 'As Fases do Cavaleiro da Lua (2024)')),
+      ('main', 'Marc Spector: Cavaleiro da Lua (2026)', '', r(MV + 'Cavaleiro da Lua (2026)'))])
+
+saga('cosmico', 'mv-herois', 'Guardiões da Galáxia e o lado cósmico', 'Cosmic Marvel', 2007,
+     'Depois de Aniquilação, Peter Quill monta os Guardiões modernos. Ordem das fases dos Guardiões e do Senhor das Estrelas.',
+     [('pre', 'Aniquilação', '2006', None),
+      ('pre', 'Aniquilação: Conquista · Senhor das Estrelas', '2007 · #1-4', r(MV + 'Senhor Das Estrelas', n='^2007')),
+      ('main', 'Guardiões da Galáxia (2008)', 'Abnett e Lanning', r(MV + 'Guardiões da Galáxia', n='^2008')),
+      ('pos', 'Guerra dos Reis · O Imperativo Thanos', '2009-10', None),
+      ('main', 'Guardiões da Galáxia (2013)', 'Brian Michael Bendis', r(MV + 'Guardiões da Galáxia', n='^2013')),
+      ('par', 'Senhor das Estrelas (2014)', '', r(MV + 'Senhor Das Estrelas', n='^2014')),
+      ('main', 'Guardiões da Galáxia (2015)', '', r(MV + 'Guardiões da Galáxia', n='^2015')),
+      ('par', 'Senhor das Estrelas (2015)', '', r(MV + 'Senhor Das Estrelas', n='^2015')),
+      ('main', 'Guardiões da Galáxia (2017)', 'Gerry Duggan', r(MV + 'Guardiões da Galáxia', n='^2017')),
+      ('main', 'Guardiões da Galáxia (2019)', 'Donny Cates', r(MV + 'Guardiões da Galáxia', n='^2019')),
+      ('main', 'Guardiões da Galáxia (2020)', 'Al Ewing', r(MV + 'Guardiões da Galáxia', n='^2020')),
+      ('main', 'Guardiões da Galáxia (2023)', 'Collin Kelly e Jackson Lanzing', r(MV + 'Guardiões da Galáxia', n='^2023')),
+      ('par', 'Thanos (2019)', 'Tini Howard', r(MV + 'Thanos', n='^2019'))])
+
+saga('thor', 'mv-herois', 'Thor: as fases do acervo', 'Thor reading order', 1966,
+     'As fases do Thor na ordem: Stan Lee e Jack Kirby, Matt Fraction, Jason Aaron e Donny Cates.',
+     [('main', 'Thor clássico', '#127-139 (1966-67) · Stan Lee e Jack Kirby', r(MV + 'Thor', n='^volume 01')),
+      ('par', 'Era do Trovão', '2008', r(MV + 'Thor', n='era do trov')),
+      ('main', 'O Poderoso Thor (2011)', 'Matt Fraction', r(MV + 'Thor', n='poderoso thor')),
+      ('par', 'Thor: Céus e Terra · Homem de Ferro e Thor', '2011', r(MV + 'Thor', n='c[eé]us e terra|homem de ferro e thor')),
+      ('main', 'Thor: Deus do Trovão (2013)', 'Jason Aaron · Gorr, o Carniceiro dos Deuses', r(MV + 'Thor', n='deus do trov')),
+      ('pos', 'Thor (2014) e O Poderoso Thor (2015)', 'Jane Foster como Thor', None),
+      ('main', 'Thor (2018)', 'Jason Aaron, até a Guerra dos Reinos', r(MV + 'Thor', n='^2018')),
+      ('main', 'Thor (2020)', 'Donny Cates', r(MV + 'Thor', n='^2020'))])
+
+saga('hulk', 'mv-herois', 'Hulk moderno', 'Immortal Hulk and after', 2018,
+     'O Imortal Hulk de Al Ewing transformou o Hulk em terror. Infernal Hulk continua o lado sombrio.',
+     [('pre', 'Hulk: Cinza', '2003 · Loeb e Sale, o começo do Hulk', r(MV + 'Hulk: Cinza (2003)')),
+      ('main', 'Imortal Hulk', '2018-21 · Al Ewing', r(MV + 'Imortal Hulk')),
+      ('main', 'Infernal Hulk', '2025 · Phillip Kennedy Johnson', r(MV + 'Infernal Hulk (2025)')),
+      ('par', 'Infernal Hulk vs. Wolverine', '', r(MV + 'Infernal Hulk - Guerra Hulk (2025)'))])
+
+# ───────────────────────── outras editoras ─────────────────────────
+saga('invencivel', 'outros', 'Invencível', 'Invincible', 2003,
+     'Mark Grayson descobre que o pai, Omni-Man, não veio à Terra para protegê-la. A série tem 144 edições; os spin-offs estão no ponto em que encaixam.',
+     [('main', 'Invencível #1-144', '2003-18 · Robert Kirkman', [r('Image/Invencível (coleção completa)', 0, 144), r('Image/Invencível (2003)')], True),
+      ('par', 'Invencível Apresenta: Atom Eve', '2007 · a origem da Eve', r('Image/Invencível Apresenta: Atom Eve (2007)')),
+      ('par', 'Invencível Apresenta: Atom Eve e Rex Splode', '2009', r('Image/Invencível Apresenta: Rex Splode e Atom Eve (2009)')),
+      ('par', 'Guardiões do Globo', '2010-11 · #1-6', r('Image/Invencível - Guardiões do Globo (2010)')),
+      ('pos', 'Battle Beast', '2026', r('Image/Invencível - Battle Beast (2026)'))])
+
+saga('kickass', 'outros', 'Kick-Ass e Hit-Girl', 'Kick-Ass', 2008,
+     'Mark Millar e John Romita Jr. A minissérie da Hit-Girl acontece entre Kick-Ass 1 e Kick-Ass 2.',
+     [('main', 'Kick-Ass', '#1-8', r('Icon/Kick-Ass 1 (2007)')),
+      ('main', 'Hit-Girl', '#1-5 · entre o 1 e o 2', r('Icon/Hit-Girl (2012)')),
+      ('main', 'Kick-Ass 2', '#1-7', r('Icon/Kick-Ass 2 (2010)')),
+      ('pos', 'Kick-Ass 3', '', None)])
+
+saga('tmnt', 'outros', 'Tartarugas Ninja (IDW)', 'TMNT', 2011,
+     'A fase da IDW de Kevin Eastman e Tom Waltz, e O Último Ronin, o futuro sombrio das tartarugas.',
+     [('main', 'Tartarugas Ninja (2011)', '#1-50', r('IDW/Tartarugas Ninjas (2011)')),
+      ('par', 'Especiais', 'Prelúdio para Vingança e outros', r('IDW/Tartarugas Ninjas - Especiais')),
+      ('main', 'O Último Ronin', '2020-22 · #1-5', r('IDW/O Último Ronin - Anos Perdidos', n='de 05')),
+      ('pos', 'O Último Ronin: Anos Perdidos', '2023 · prequência', r('IDW/O Último Ronin - Anos Perdidos', n='anos perdidos')),
+      ('par', 'Tartarugas Ninja: Nexo de Batalha', '2026', r('IDW/Tartarugas Ninjas - Nexo de Batalha (2026)'))])
+
+saga('transformers', 'outros', 'Transformers', 'Transformers', 2002,
+     'A Guerra Interior mostra Cybertron antes da Terra; A Era das Trevas é a continuação. Transformers (2019) é outra continuidade.',
+     [('main', 'A Guerra Interior', '2002 · #0-6', r('IDW/Transformers - A Guerra Interior (2002)')),
+      ('main', 'A Era das Trevas', '2003 · continuação', r('IDW/Transformers - A Era das Trevas (2003)')),
+      ('par', 'Transformers (2019)', 'outra continuidade · Brian Ruckley', r('IDW/Transformers (2019)'))])
+
+saga('alien-predador', 'outros', 'Alien e Predador', 'Alien · Predator · AvP', 1979,
+     'Os quadrinhos das duas franquias e os encontros entre elas, em ordem de publicação.',
+     [('main', 'Alien: A História Ilustrada', '1979', r('Dark Horse Comics/Alien – A História Ilustrada (1979)')),
+      ('main', 'Aliens', '1988 · Mark Verheiden', r('Dark Horse Comics/Aliens (1988)')),
+      ('main', 'Predador: Selva de Pedra', '1989', r('Dark Horse Comics/Predador (1989)')),
+      ('main', 'Alien vs. Predador: Três Mundos em Guerra', '2010', r('Dark Horse Comics/Alien vs. Predador – Três Mundos em Guerra (2010)')),
+      ('main', 'Predador: Vida e Morte', '2016 · parte do crossover Vida e Morte', r('Dark Horse Comics/Predador – Vida e Morte (2016)')),
+      ('pos', 'Predador: Sanguinário', '2026 · Marvel', r(MV + 'Predador - Sanguinário (2026)')),
+      ('pos', 'Predador vs. Planeta dos Macacos', '2026 · Marvel', r(MV + 'Predador Vs Planeta dos Macacos (2026)'))])
+
+saga('power-rangers', 'outros', 'Power Rangers (BOOM!)', 'Power Rangers', 2017,
+     'Go Go Power Rangers se passa nos primeiros dias da equipe, ao lado de Mighty Morphin. Prime e Sem Limites são as fases novas.',
+     [('par', 'Mighty Morphin Power Rangers', '2016-', None),
+      ('main', "Saban's Go Go Power Rangers", '2017 · o começo da equipe', r('BOOM!/Power Rangers/[2017] Saban\'s Go Go Power Rangers')),
+      ('main', 'Power Rangers Prime', '2024-25', r('BOOM!/Power Rangers/[2024] Power Rangers Prime')),
+      ('main', 'Power Rangers: Sem Limites', '2026', r('BOOM!/Power Rangers/[2026] Power Rangers: Sem limites'))])
+
+for s in S:
+    assert s['linha'] in {l['id'] for l in L}, s['id']
+    for k in ('junto', 'antes', 'depois'):
+        for x in s.get(k, []): assert x in {t['id'] for t in S}, (s['id'], x)
+
+out = os.path.join(os.path.dirname(__file__), '..', 'sagas.json')
+with open(out, 'w', encoding='utf-8') as f:
+    json.dump(dict(v=1, linhas=L, sagas=S), f, ensure_ascii=False, separators=(',', ':'))
+print(len(S), 'sagas,', sum(len(s['passos']) for s in S), 'passos')

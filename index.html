@@ -595,6 +595,150 @@ button.tag:hover { color: var(--ink); border-color: var(--muted); }
   .filters .sp { display: none; }
   .reader[data-layout="dupla"] { --maxw: 50vw; }
 }
+/* ---------- sagas e ordem de leitura ---------- */
+.hqseg { display: inline-flex; padding: 3px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); margin: -4px 0 16px; }
+.hqseg button { height: 34px; padding: 0 16px; border: 0; border-radius: 999px; background: none; color: var(--muted); font: 600 14px var(--font-body); display: inline-flex; align-items: center; gap: 7px; }
+.hqseg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.hqseg svg { width: 16px; height: 16px; }
+.sg-intro { position: relative; overflow: hidden; border-radius: 18px; padding: 22px 20px 18px; margin-bottom: 18px; background:
+  radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--seal) 38%, transparent) 0%, transparent 55%),
+  radial-gradient(90% 120% at 0% 100%, color-mix(in srgb, #3A6FE0 30%, transparent) 0%, transparent 60%), var(--surface);
+  border: 1px solid var(--line); }
+.sg-intro::after { content: ""; position: absolute; inset: 0; background-image: radial-gradient(var(--tone) 1.2px, transparent 1.3px); background-size: 7px 7px; mask-image: linear-gradient(100deg, transparent 35%, #000); pointer-events: none; }
+.sg-intro h3 { margin: 0 0 4px; font: 800 clamp(22px, 5.4vw, 30px)/1.1 var(--font-display); letter-spacing: -.02em; position: relative; z-index: 1; }
+.sg-intro p { margin: 0; color: var(--muted); font-size: 14px; position: relative; z-index: 1; max-width: 60ch; }
+.sg-stats { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; position: relative; z-index: 1; }
+.sg-stats span { display: inline-flex; align-items: baseline; gap: 5px; padding: 6px 11px; border-radius: 10px; background: color-mix(in srgb, var(--bg) 70%, transparent); border: 1px solid var(--line); font-size: 12.5px; color: var(--muted); }
+.sg-stats b { font: 800 16px var(--font-display); color: var(--ink); }
+.sg-tools { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 8px; }
+.sg-tools .fsearch { flex: 1 1 220px; margin: 0; height: 40px; background: var(--surface); }
+.sg-chips { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 4px 0 10px; }
+.sg-chips::-webkit-scrollbar { display: none; }
+.sg-chips button { flex: none; height: 32px; padding: 0 13px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 13px; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; }
+.sg-chips button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.sg-chips .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--c, var(--accent)); }
+.sg-chips .tog { margin-left: auto; }
+.sg-line { margin: 10px 0 22px; }
+.sg-line > header { display: flex; align-items: center; gap: 10px; }
+.sg-line > header i { width: 4px; align-self: stretch; border-radius: 4px; background: var(--c); }
+.sg-line h4 { margin: 0; font: 700 18px/1.2 var(--font-display); }
+.sg-line header p { margin: 2px 0 0; color: var(--muted); font-size: 12.5px; }
+.sg-rail { display: grid; grid-auto-flow: column; grid-auto-columns: clamp(232px, 68vw, 290px); gap: 12px; overflow-x: auto; padding: 12px 8px 8px; margin: 0 -8px; scroll-snap-type: x proximity; scrollbar-width: none; overscroll-behavior-x: contain; }
+.sg-rail::-webkit-scrollbar { display: none; }
+.sg-card { scroll-snap-align: start; text-align: left; border: 1px solid var(--line); background: var(--surface); border-radius: 16px; padding: 0; overflow: hidden; color: var(--ink); display: flex; flex-direction: column; transition: transform .18s, box-shadow .18s; }
+.sg-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+.sg-card:active { transform: scale(.98); }
+.sg-art { position: relative; height: 138px; overflow: hidden; background: linear-gradient(135deg, color-mix(in srgb, var(--c) 70%, #000) 0%, color-mix(in srgb, var(--c) 35%, var(--bg)) 100%); }
+.sg-art::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.16) 1.3px, transparent 1.4px); background-size: 8px 8px; }
+.sg-art .blur { position: absolute; inset: -20px; background-size: cover; background-position: center; filter: blur(18px) saturate(1.2) brightness(.7); opacity: .85; }
+.sg-art .fan { position: absolute; left: 16px; bottom: -26px; display: flex; }
+.sg-art .fan img, .sg-art .fan .ph { width: 74px; aspect-ratio: 2/3; object-fit: cover; border-radius: 4px 6px 6px 4px; box-shadow: 0 8px 20px rgba(0,0,0,.45); margin-right: -34px; background: var(--raised); }
+.sg-art .fan > :nth-child(1) { transform: rotate(-7deg) translateY(6px); z-index: 3; }
+.sg-art .fan > :nth-child(2) { transform: rotate(2deg) translateY(-4px); z-index: 2; }
+.sg-art .fan > :nth-child(3) { transform: rotate(10deg) translateY(2px); z-index: 1; }
+.sg-art .ph { display: grid; place-items: center; font: 800 22px var(--font-display); color: rgba(255,255,255,.85); background: color-mix(in srgb, var(--c) 60%, #111) !important; }
+.sg-year { position: absolute; right: 12px; top: 12px; font: 800 30px/1 var(--font-display); letter-spacing: -.04em; color: rgba(255,255,255,.92); text-shadow: 0 2px 12px rgba(0,0,0,.4); }
+.sg-flag { position: absolute; right: 12px; bottom: 10px; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; background: rgba(0,0,0,.45); color: #fff; backdrop-filter: blur(4px); }
+.sg-flag.done { background: var(--mark); color: #1a1a1a; }
+.sg-body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 3px; flex: 1; }
+.sg-body b { font: 700 15.5px/1.25 var(--font-display); }
+.sg-body .o { color: var(--muted); font-size: 12px; font-style: italic; }
+.sg-meter { position: relative; height: 6px; border-radius: 6px; background: color-mix(in srgb, var(--ink) 10%, transparent); overflow: hidden; margin-top: auto; }
+.sg-meter i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 6px; }
+.sg-meter .own { background: color-mix(in srgb, var(--c) 45%, transparent); }
+.sg-meter .rd { background: var(--c); }
+.sg-body .m { font-size: 12px; color: var(--muted); margin-top: 6px; }
+.sg-none { color: var(--muted); padding: 30px 4px; text-align: center; }
+/* caixa dentro da série */
+.sagabox { margin: -4px 0 18px; display: grid; gap: 10px; }
+.sbx { border-radius: 14px; border: 1px solid color-mix(in srgb, var(--c) 45%, var(--line)); background: linear-gradient(100deg, color-mix(in srgb, var(--c) 15%, var(--surface)), var(--surface) 70%); padding: 12px 14px; }
+.sbx-h { display: flex; align-items: center; gap: 10px; }
+.sbx-h .ic { flex: none; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: var(--c); color: #fff; }
+.sbx-h .ic svg { width: 18px; height: 18px; }
+.sbx-h div { flex: 1; min-width: 0; }
+.sbx-h small { display: block; color: var(--muted); font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; }
+.sbx-h b { display: block; font: 700 15.5px/1.25 var(--font-display); }
+.sbx-h .btn { flex: none; }
+.sbx-more { margin: 0; padding: 0 2px; }
+.sbx-more button { border-color: color-mix(in srgb, var(--c) 50%, var(--line)); }
+.sbx-path { display: grid; grid-template-columns: 1fr auto 1fr; gap: 6px; align-items: stretch; margin-top: 10px; }
+.sbx-path > button, .sbx-path > div { min-width: 0; text-align: left; border: 1px solid var(--line); background: var(--bg); border-radius: 10px; padding: 7px 9px; color: var(--ink); font-size: 12.5px; line-height: 1.25; }
+.sbx-path > .cur { grid-column: 1 / -1; order: -1; border-color: var(--c); background: color-mix(in srgb, var(--c) 14%, var(--bg)); }
+.sbx-path small { display: block; color: var(--muted); font-size: 10.5px; text-transform: uppercase; letter-spacing: .05em; font-weight: 700; margin-bottom: 1px; }
+.sbx-path .miss { opacity: .62; border-style: dashed; }
+.sbx-path .ar { align-self: center; color: var(--muted); }
+.sbx-path .ar svg { width: 16px; height: 16px; }
+.sbx-also { margin-top: 9px; display: flex; gap: 6px; flex-wrap: wrap; align-items: center; font-size: 12px; color: var(--muted); }
+.sbx-also button { height: 28px; padding: 0 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font-size: 12px; }
+.sagamore { justify-self: start; }
+/* detalhe da saga */
+dialog.sgdlg { width: min(720px, 100vw); max-width: 100vw; height: min(100dvh, 940px); max-height: 100dvh; overflow: hidden; display: none; flex-direction: column; }
+dialog.sgdlg[open] { display: flex; }
+@media (max-width: 720px) { dialog.sgdlg { height: 100dvh; border-radius: 0; border: 0; margin: 0; } }
+.sgd-scroll { overflow-y: auto; overscroll-behavior: contain; flex: 1; }
+.sgd-head { position: relative; padding: calc(16px + env(safe-area-inset-top, 0px)) 18px 18px; overflow: hidden; color: #fff; background: linear-gradient(160deg, color-mix(in srgb, var(--c) 75%, #050505), color-mix(in srgb, var(--c) 30%, #0b0b0b)); }
+.sgd-head .blur { position: absolute; inset: -30px; background-size: cover; background-position: center 20%; filter: blur(26px) saturate(1.2) brightness(.55); opacity: .9; }
+.sgd-head::after { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.12) 1.3px, transparent 1.4px); background-size: 8px 8px; mask-image: linear-gradient(180deg, #000, transparent 85%); pointer-events: none; }
+.sgd-head > * { position: relative; z-index: 1; }
+.sgd-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+.sgd-bar .btn { color: #fff; background: rgba(0,0,0,.3); border-color: rgba(255,255,255,.2); }
+.sgd-bar span { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; opacity: .85; }
+.sgd-top { display: flex; gap: 16px; align-items: flex-end; }
+.sgd-top .fan { position: relative; flex: none; width: 96px; height: 140px; }
+.sgd-top .fan img, .sgd-top .fan .ph { position: absolute; width: 86px; aspect-ratio: 2/3; object-fit: cover; border-radius: 4px 7px 7px 4px; box-shadow: 0 10px 26px rgba(0,0,0,.5); }
+.sgd-top .fan > :nth-child(1) { left: 0; top: 4px; transform: rotate(-6deg); z-index: 3; }
+.sgd-top .fan > :nth-child(2) { left: 10px; top: 0; transform: rotate(4deg); z-index: 2; opacity: .85; }
+.sgd-top .fan .ph { display: grid; place-items: center; background: rgba(255,255,255,.12); font: 800 28px var(--font-display); }
+.sgd-top h2 { margin: 0; font: 800 clamp(22px, 6vw, 32px)/1.08 var(--font-display); letter-spacing: -.02em; }
+.sgd-top .o { font-size: 13px; opacity: .75; font-style: italic; margin-top: 3px; }
+.sgd-head p.r { margin: 14px 0 0; font-size: 14px; line-height: 1.5; opacity: .92; max-width: 62ch; }
+.sgd-stat { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+.sgd-stat span { font-size: 12.5px; padding: 5px 10px; border-radius: 999px; background: rgba(0,0,0,.32); border: 1px solid rgba(255,255,255,.16); }
+.sgd-stat b { font-weight: 800; }
+.sgd-acts { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+.sgd-acts .btn.go { background: #fff; color: #111; border-color: transparent; font-weight: 700; }
+.sgd-acts .btn.ghost2 { background: rgba(255,255,255,.12); color: #fff; border-color: rgba(255,255,255,.25); }
+.sgd-tl { list-style: none; margin: 0; padding: 18px 16px 8px 14px; position: relative; }
+.sgd-tl::before { content: ""; position: absolute; left: 33px; top: 30px; bottom: 30px; width: 2px; background: linear-gradient(var(--c), color-mix(in srgb, var(--c) 20%, transparent)); border-radius: 2px; }
+.sgd-tl li { position: relative; display: grid; grid-template-columns: 40px 1fr; gap: 10px; margin-bottom: 10px; }
+.sgd-tl .dotn { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font: 800 14px var(--font-display); background: var(--surface); border: 2px solid var(--c); color: var(--ink); z-index: 1; margin-top: 8px; }
+.sgd-tl li.lido .dotn { background: var(--c); color: #fff; }
+.sgd-tl li.falta .dotn { border-style: dashed; border-color: color-mix(in srgb, var(--ink) 30%, transparent); color: var(--muted); }
+.sgd-tl li.sd .dotn { width: 26px; height: 26px; margin: 14px 7px 0; font-size: 11px; }
+.sgd-st { display: flex; gap: 12px; align-items: center; text-align: left; width: 100%; border: 1px solid var(--line); background: var(--surface); border-radius: 14px; padding: 10px 12px; color: var(--ink); min-width: 0; }
+button.sgd-st:hover { border-color: var(--c); }
+.sgd-tl li.falta .sgd-st { background: transparent; border-style: dashed; }
+.sgd-tl li.cur .sgd-st { border-color: var(--c); box-shadow: 0 0 0 3px color-mix(in srgb, var(--c) 22%, transparent); }
+.sgd-st .th { flex: none; width: 46px; aspect-ratio: 2/3; border-radius: 3px 5px 5px 3px; overflow: hidden; background: var(--raised); box-shadow: 0 2px 6px rgba(0,0,0,.25); }
+.sgd-st .th img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sgd-st .th.no { display: grid; place-items: center; color: var(--muted); box-shadow: none; border: 1px dashed var(--line); background: none; }
+.sgd-st .th.no svg { width: 18px; height: 18px; }
+.sgd-st .tx { flex: 1; min-width: 0; }
+.sgd-st .tg { display: inline-block; font-size: 10.5px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; padding: 2px 7px; border-radius: 6px; margin-bottom: 3px; background: color-mix(in srgb, var(--c) 18%, transparent); color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
+.sgd-st .tg.tie { background: color-mix(in srgb, var(--mark) 25%, transparent); color: color-mix(in srgb, var(--mark) 45%, var(--ink)); }
+.sgd-st .tg.par, .sgd-st .tg.pos, .sgd-st .tg.pre { background: color-mix(in srgb, var(--ink) 9%, transparent); color: var(--muted); }
+.sgd-st b { display: block; font: 700 15px/1.25 var(--font-display); }
+.sgd-st .nt { display: block; color: var(--muted); font-size: 12.5px; margin-top: 1px; }
+.sgd-st .ow { display: flex; align-items: center; gap: 8px; margin-top: 6px; font-size: 12px; color: var(--muted); }
+.sgd-st .ow .bar { flex: 1; max-width: 120px; height: 4px; border-radius: 4px; background: color-mix(in srgb, var(--ink) 10%, transparent); overflow: hidden; }
+.sgd-st .ow .bar i { display: block; height: 100%; background: var(--c); }
+.sgd-st .ow .ok { color: color-mix(in srgb, var(--c) 75%, var(--ink)); font-weight: 600; }
+.sgd-st > svg.i { flex: none; color: var(--muted); }
+.sgd-sec { padding: 4px 18px 18px; }
+.sgd-sec h5 { margin: 12px 0 8px; font: 700 13px var(--font-body); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.sgd-rel { display: flex; gap: 8px; flex-wrap: wrap; }
+.sgd-rel button { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 13px; text-align: left; }
+.sgd-rel button i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); flex: none; }
+.sgd-rel small { color: var(--muted); }
+.sgd-filt { display: flex; gap: 8px; align-items: center; padding: 14px 18px 0; flex-wrap: wrap; }
+.sgd-filt .seg button { font-size: 13px; }
+.sgd-legend { font-size: 12px; color: var(--muted); }
+.sgd-src { font-size: 11.5px; color: var(--muted); padding: 0 18px calc(20px + env(safe-area-inset-bottom, 0px)); }
+.esaga { display: grid; gap: 6px; margin: 4px 0 2px; }
+.esaga button { display: flex; align-items: center; gap: 9px; text-align: left; padding: 8px 10px; border-radius: 10px; border: 1px solid color-mix(in srgb, var(--c) 45%, var(--line)); background: color-mix(in srgb, var(--c) 10%, var(--raised)); color: var(--ink); font-size: 13px; }
+.esaga button i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); flex: none; }
+.esaga small { color: var(--muted); display: block; font-size: 11.5px; }
+@media (prefers-reduced-motion: reduce) { .sg-card, .sg-card:hover { transition: none; transform: none; } }
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -616,6 +760,8 @@ button.tag:hover { color: var(--ink); border-color: var(--muted); }
   <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9.2-9A5 5 0 0 1 12 6a5 5 0 0 1 9.2 5C19 15.6 12 20 12 20z"/></symbol>
   <symbol id="i-img" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="9.5" cy="9.5" r="1.6"/><path d="m20 15-4.5-4.5L6 20"/></symbol>
   <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+  <symbol id="i-saga" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="12" r="2.2"/><circle cx="6" cy="18" r="2.2"/><path d="M8.2 6H13a3 3 0 0 1 3 3v.8M15.8 12H11a3 3 0 0 0-3 3v.8"/></symbol>
+  <symbol id="i-shelf" viewBox="0 0 24 24"><path d="M5 4v16M10 4v16M15 5l4 14.5M3 20h18"/></symbol>
   <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
 </svg>
 
@@ -641,6 +787,8 @@ button.tag:hover { color: var(--ink); border-color: var(--muted); }
   <div id="rows" hidden></div>
   <section id="libSec" hidden>
     <h2 class="sec"><span id="libTitle">Estante</span> <small id="libCount"></small></h2>
+    <div class="hqseg" id="hqSeg" role="group" aria-label="Modo das HQs" hidden><button data-m="estante" aria-pressed="true"><svg class="i"><use href="#i-shelf"/></svg>Estante</button><button data-m="sagas" aria-pressed="false"><svg class="i"><use href="#i-saga"/></svg>Sagas e ordem</button></div>
+    <div id="sagaSec" hidden></div>
     <div class="libwrap">
       <aside class="side" id="side" aria-label="Filtros">
         <div class="sidehead"><b>Filtros</b><button class="btn ghost sm" id="fClear" hidden>Limpar</button><button class="btn icon ghost" id="sideX" aria-label="Fechar filtros"><svg class="i"><use href="#i-x"/></svg></button></div>
@@ -663,6 +811,7 @@ button.tag:hover { color: var(--ink); border-color: var(--muted); }
         <div class="perbar" id="perBar" role="toolbar" aria-label="Personagens" hidden></div>
         <div class="perbar" id="eqBar" role="toolbar" aria-label="Equipes" hidden></div>
     <div class="serhead" id="serHead" hidden><button class="btn icon ghost" id="serBack" aria-label="Voltar para todas"><svg class="i"><use href="#i-back"/></svg></button><div class="sh-t"><b id="serHeadT"></b><small id="serHeadM"></small></div><button class="btn icon ghost" id="serWeb" aria-label="Trocar as capas pelas da internet" title="Capas da internet" hidden><svg class="i"><use href="#i-img"/></svg></button><button class="btn sm" id="serOff"><svg class="i"><use href="#i-dl"/></svg><span>Salvar série offline</span></button></div>
+    <div class="sagabox" id="sagaBox" hidden></div>
     <div class="grid" id="grid"></div>
     <div class="gridmore" id="gridMore" hidden aria-hidden="true"></div>
     <p class="hint" id="noRes" hidden>Nada encontrado com esses filtros.</p>
@@ -723,7 +872,7 @@ button.tag:hover { color: var(--ink); border-color: var(--muted); }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 21</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 22</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -805,6 +954,7 @@ button.tag:hover { color: var(--ink); border-color: var(--muted); }
 </dialog>
 
 <!-- Editar volume -->
+<dialog id="sagaDlg" class="sgdlg" aria-label="Saga"><div class="sgd-scroll" id="sgdBody"></div></dialog>
 <dialog id="editDlg">
   <div class="dh"><h3>Detalhes do volume</h3><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <form class="db" id="editForm">
@@ -823,6 +973,7 @@ button.tag:hover { color: var(--ink); border-color: var(--muted); }
     <datalist id="tagList"></datalist>
     <div class="srow">Tipo <div class="seg" id="eKind"><button type="button" data-v="manga">Mangá</button><button type="button" data-v="hq">HQ</button><button type="button" data-v="livro">Livro</button></div></div>
     <p class="hint" id="eInfo"></p>
+    <div class="esaga" id="eSaga" hidden></div>
     <div class="row">
       <button class="btn primary" type="submit">Salvar</button>
       <button class="btn" type="button" id="eFav"><svg class="i"><use href="#i-heart"/></svg><span>Favoritar</span></button>
@@ -2131,7 +2282,12 @@ function render() {
   $('#tabs').hidden = !has;
   measureTop();
   if (!has) return;
+  const sg = view === 'hq' && !query && hqMode === 'sagas' && !LIST;
+  $('#hqSeg').hidden = !(view === 'hq' && !query && !LIST && !SEL.ser.size);
+  $$('#hqSeg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.m === (sg ? 'sagas' : 'estante'))));
+  $('#sagaSec').hidden = !sg; $('.libwrap').hidden = sg;
   if (home) { renderHome(); return; }
+  if (sg) { renderSagas(); return; }
   renderGrid();
 }
 function moveInk() {
@@ -2227,7 +2383,8 @@ function renderGrid() {
   $('#serieList').innerHTML = [...new Set(books.map(b => b.series).filter(Boolean))].sort(natural).map(s => `<option value="${esc(s)}">`).join('');
   $('#sortSel').value = S.sort;
   const q = query.toLowerCase();
-  const base = books.filter(b => (F === 'tudo' || b.kind === F || (F === 'fav' && b.fav)) && (!q || [b.title, b.series, b.author, pubOf(b), KL[b.kind], ...(b.tags || [])].join(' ').toLowerCase().includes(q)));
+  const byId = LIST ? new Map(books.map(b => [b.id, b])) : null;
+  const base = LIST ? LIST.ids.map(id => byId.get(id)).filter(Boolean) : books.filter(b => (F === 'tudo' || b.kind === F || (F === 'fav' && b.fav)) && (!q || [b.title, b.series, b.author, pubOf(b), KL[b.kind], ...(b.tags || [])].join(' ').toLowerCase().includes(q)));
   const FD = [
     { k: 'kind', t: 'Tipo', of: b => [b.kind], lab: v => ({ manga: 'Mangás', hq: 'HQs', livro: 'Livros' })[v], show: F === 'tudo' || F === 'fav' },
     { k: 'pub', t: 'Editora', of: b => [pubOf(b)], lab: v => v || 'Sem editora', search: 'editora', top: 8 },
@@ -2296,9 +2453,9 @@ function renderGrid() {
     title: (a, b) => natural(a.title, b.title),
     serie: (a, b) => natural(a.series || a.title, b.series || b.title) || (+a.volume || 0) - (+b.volume || 0) || natural(a.title, b.title)
   };
-  list.sort(serie ? sorters.serie : (sorters[S.sort] || sorters.added));
+  if (!LIST) list.sort(serie ? sorters.serie : (sorters[S.sort] || sorters.added));
   // sagas: volumes da mesma série viram uma pilha só; tocar nela abre a série em ordem
-  const grouped = ['manga', 'hq', 'livro', 'tudo'].includes(F) && !SEL.ser.size && !q;
+  const grouped = ['manga', 'hq', 'livro', 'tudo'].includes(F) && !SEL.ser.size && !q && !LIST;
   let items = list.map(b => ({ b }));
   if (grouped) {
     const bySer = new Map(); list.forEach(b => { if (b.series) { const a = bySer.get(b.series); a ? a.push(b) : bySer.set(b.series, [b]); } });
@@ -2331,9 +2488,11 @@ function renderGrid() {
   }
   $('#libCount').textContent = `${books.length} volume${books.length === 1 ? '' : 's'}`;
   $('#noRes').hidden = list.length > 0;
-  $('#serHead').hidden = !serie || !list.length;
+  $('#serHead').hidden = !(serie || LIST) || !list.length;
+  const sbx = serie && !q && !LIST ? sagaBoxFor(list) : ''; $('#sagaBox').hidden = !sbx; if (sbx) $('#sagaBox').innerHTML = sbx;
   $('#serWeb').hidden = !serie || list[0]?.kind !== 'manga';
   if (serie) { const l = list; const all = books.filter(x => x.series === serie), k = all.filter(saved).length; $('#serOff').classList.toggle('on', k === all.length); $('#serOff span').textContent = k === all.length ? 'Série salva offline' : k ? `Salvar o resto offline (${k}/${all.length})` : 'Salvar série offline'; $('#serOff use').setAttribute('href', k === all.length ? '#i-saved' : '#i-dl'); $('#serHeadT').textContent = cleanTitle(serParts(serie).name); $('#serHeadM').textContent = [pubOf(l[0] || {}), `${l.length} ${unitsOf(l)}`, seriesProgress(l)].filter(Boolean).join(' · '); }
+  if (LIST && !serie) { const k = list.filter(saved).length; $('#serOff').classList.toggle('on', k === list.length); $('#serOff span').textContent = k === list.length ? 'Tudo salvo offline' : 'Salvar offline'; $('#serOff use').setAttribute('href', k === list.length ? '#i-saved' : '#i-dl'); $('#libCount').textContent = `${list.length} ediç${list.length === 1 ? 'ão' : 'ões'}`; $('#serHeadT').textContent = LIST.title; $('#serHeadM').textContent = [LIST.sub, seriesProgress(list)].filter(Boolean).join(' · '); $('#libTitle').textContent = 'Ordem de leitura'; }
   const cardOf = ({ b, s: sn, l, vh, ch, vol }) => {
     if (vh) return vh.obra ? `<div class="vhead"><img src="${vh.url}" alt="" loading="lazy"><div><b>${esc(vh.obra)}</b><small>${isFinite(vh.a) ? `Volumes ${vh.a} a ${vh.z} · ` : ''}${vh.n} arquivo${vh.n > 1 ? 's' : ''}</small></div></div>` : `<div class="vhead">${vh.url ? `<img src="${vh.url}" alt="" loading="lazy">` : ''}<div><b>${vh.v ? 'Volume ' + esc(vh.v) : 'Capítulos novos'}</b><small>${isFinite(vh.a) ? (vh.a === vh.z ? `Capítulo ${vh.a}` : `Capítulos ${vh.a} a ${vh.z}`) : ''} · ${vh.n} arquivo${vh.n > 1 ? 's' : ''}</small></div></div>`;
     if (sn) {
@@ -2430,8 +2589,8 @@ const perClick = e => {
   SEL.ser.clear(); render(); scrollTo({ top: Math.min(scrollY, $('#libSec').offsetTop - 70), behavior: 'smooth' });
 };
 $('#perBar').addEventListener('click', perClick); $('#eqBar').addEventListener('click', perClick);
-$('#serBack').onclick = () => { SEL.ser.clear(); render(); };
-$('#serOff').onclick = () => serie && saveSeriesOffline(books.filter(x => x.series === serie).sort((a, b) => (+a.volume || 0) - (+b.volume || 0)));
+$('#serBack').onclick = () => { if (LIST) { if (!navPop()) { LIST = null; render(); } return; } SEL.ser.clear(); render(); };
+$('#serOff').onclick = () => LIST && !serie ? saveSeriesOffline(LIST.ids.map(id => books.find(b => b.id === id)).filter(Boolean)) : serie && saveSeriesOffline(books.filter(x => x.series === serie).sort((a, b) => (+a.volume || 0) - (+b.volume || 0)));
 $('#grid').addEventListener('click', e => { const sc = e.target.closest('[data-series]'); if (sc) { navPush(); SEL.ser.clear(); SEL.ser.add(sc.dataset.series); render(); $('#libSec').scrollIntoView({ block: 'start' }); } });
 // ler sem internet: "salvo" = arquivo no aparelho e marcado para não sair na limpeza automática
 const saved = b => !!(b && b.keep && !b.remote);
@@ -2485,7 +2644,7 @@ let qT; $('#q').addEventListener('input', e => { query = e.target.value; clearTi
 // Histórico de navegação (aba, série, busca, filtros) para o botão Voltar do celular
 const NAV = [];
 function navPush() {
-  NAV.push({ view, q: query, y: scrollY, sel: Object.fromEntries(Object.entries(SEL).map(([k, v]) => [k, [...v]])) });
+  NAV.push({ view, q: query, y: scrollY, hq: hqMode, list: LIST, saga: sgOpen, sel: Object.fromEntries(Object.entries(SEL).map(([k, v]) => [k, [...v]])) });
   if (NAV.length > 30) NAV.shift();
 }
 function navPop() {
@@ -2493,7 +2652,9 @@ function navPop() {
   view = s.view; F = ['manga', 'hq', 'livro', 'fav'].includes(view) ? view : 'tudo'; serie = '';
   for (const k in SEL) { SEL[k].clear(); (s.sel[k] || []).forEach(v => SEL[k].add(v)); }
   query = s.q; $('#q').value = s.q; $('#top').classList.toggle('searching', !!s.q);
+  hqMode = s.hq || hqMode; LIST = s.list || null;
   render(); requestAnimationFrame(() => scrollTo({ top: s.y }));
+  if (s.saga) openSaga(s.saga);
   return true;
 }
 function setView(v) {
@@ -2507,7 +2668,7 @@ function setView(v) {
   setViewNow(v);
 }
 function setViewNow(v) {
-  view = v; F = ['manga', 'hq', 'livro', 'fav'].includes(v) ? v : 'tudo'; serie = ''; clearSel(); query = ''; $('#q').value = ''; $('#top').classList.remove('searching');
+  view = v; F = ['manga', 'hq', 'livro', 'fav'].includes(v) ? v : 'tudo'; serie = ''; clearSel(); query = ''; LIST = null; $('#q').value = ''; $('#top').classList.remove('searching');
   render(); scrollTo({ top: 0 });
 }
 $('#home').onclick = e => { e.preventDefault(); setView('inicio'); };
@@ -2539,6 +2700,7 @@ function openEdit(id) {
   syncOffBtns();
   $('#eToggleRead').textContent = editing.finished ? 'Marcar como não lido' : 'Marcar como lido';
   $('#eDelConfirm').hidden = true;
+  { const h = sagaLinesFor(editing); $('#eSaga').hidden = !h; $('#eSaga').innerHTML = h; }
   $('#editDlg').showModal();
 }
 $('#editForm').onsubmit = async e => {
@@ -2686,6 +2848,200 @@ async function checkInvite(text) {
   showInvite();
 }
 $('#invCodeForm').addEventListener('submit', e => { e.preventDefault(); const v = $('#invCode').value.trim(); if (!v) { $('#invCode').focus(); return; } checkInvite(v); });
+/* ---------------- sagas e ordem de leitura (sagas.json) ---------------- */
+// sagas.json lista sagas/eventos com os passos em ordem; cada passo aponta para pastas do Drive (+ faixa de números)
+var SAGA = null; try { SAGA = JSON.parse(localStorage.getItem('shikai.sagas') || 'null'); } catch (e) {}
+fetch('sagas.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => { if (!j || !j.sagas) return; SAGA = j; sgMemo = null; try { localStorage.setItem('shikai.sagas', JSON.stringify(j)); } catch (e) {} if (typeof scheduleRender === 'function') scheduleRender(); }).catch(() => {});
+var hqMode = "estante", LIST = null, sgMemo = null, sgMemoKey = "", sgOpen = "";
+var SGF = { pub: '', q: '', own: false, only: false };
+var SG_TIPO = { pre: 'Prelúdio', main: 'Principal', tie: 'Tie-in', par: 'Paralela', pos: 'Depois' };
+var sgRe = new Map();
+function sgHit(b, m, bp) {
+  const np = m._np || (m._np = kNorm(m.p));
+  if (bp) { if (!(bp === np || bp.endsWith(' ' + np) || (m.sub && (' ' + bp + ' ').includes(' ' + np + ' ')))) return false; }
+  else if (kNorm(b.series) !== (m._last || (m._last = kNorm(m.p.split('/').pop())))) return false; // volume importado do aparelho: compara pela série
+  if (m.n) { let re = sgRe.get(m.n); if (!re) { try { re = new RegExp(m.n, 'i'); } catch (e) { re = /$^/; } sgRe.set(m.n, re); } if (!re.test(b.source?.name || b.title || '')) return false; }
+  if (m.de != null || m.ate != null) { const v = parseFloat(b.volume); if (isNaN(v) || (m.de != null && v < m.de) || (m.ate != null && v > m.ate)) return false; }
+  return true;
+}
+// índice: para cada passo, as edições do acervo em ordem; para cada edição, os passos onde ela entra
+function sgIndex() {
+  if (!SAGA) return null;
+  const key = books.length + '|' + (books[0]?.id || '') + '|' + (books[books.length - 1]?.id || '') + '|' + SAGA.sagas.length;
+  if (sgMemo && sgMemoKey === key) return sgMemo;
+  const byPath = new Map(), loose = [];
+  for (const b of books) { if (b.kind === 'manga' || b.kind === 'livro') continue; const p = kNorm(b.path); if (!p) { loose.push(b); continue; } let a = byPath.get(p); if (!a) byPath.set(p, a = []); a.push(b); }
+  const paths = [...byPath.keys()];
+  const bookRefs = new Map(), lines = new Map((SAGA.linhas || []).map(l => [l.id, l]));
+  const sagas = SAGA.sagas.map((s, si) => {
+    const steps = s.passos.map((st, i) => {
+      let l = [];
+      if (st.m) for (const m of st.m) {
+        const np = m._np || (m._np = kNorm(m.p)), got = [];
+        for (const p of paths) if (p === np || p.endsWith(' ' + np) || (m.sub && (' ' + p + ' ').includes(' ' + np + ' '))) for (const b of byPath.get(p)) if (sgHit(b, m, p)) got.push(b);
+        for (const b of loose) if (sgHit(b, m, '')) got.push(b);
+        got.sort((a, b) => ((parseFloat(a.volume) || 0) - (parseFloat(b.volume) || 0)) * (m.desc ? -1 : 1) || natural(nice(a), nice(b)));
+        if (st.alt && l.length) break;
+        l.push(...got.filter(b => !l.includes(b)));
+      }
+      l.forEach(b => { let r = bookRefs.get(b.id); if (!r) bookRefs.set(b.id, r = []); if (!r.some(x => x.si === si && x.i === i)) r.push({ si, i }); });
+      return { ...st, l, i };
+    });
+    const ln = lines.get(s.linha) || {};
+    return { ...s, si, steps, ln, c: s.cor || ln.cor || '#74C4B2', pub: ln.pub || '' };
+  });
+  sgMemo = { sagas, byId: new Map(sagas.map(s => [s.id, s])), bookRefs, lines: SAGA.linhas || [] };
+  sgMemoKey = key;
+  return sgMemo;
+}
+function sgStats(s) {
+  const own = s.steps.filter(x => x.m && x.l.length), all = [...new Set(s.steps.flatMap(x => x.l))];
+  const rd = all.filter(b => b.finished).length;
+  const next = s.steps.flatMap(x => x.l).find(b => !b.finished) || null;
+  const curStep = s.steps.find(x => x.l.some(b => !b.finished));
+  return { own: own.length, total: s.steps.length, books: all.length, rd, next, curStep, started: all.some(b => b.finished || b.lastReadAt), done: all.length > 0 && rd === all.length };
+}
+const sgStepState = st => !st.l.length ? 'falta' : st.l.every(b => b.finished) ? 'lido' : st.l.some(b => b.finished || b.lastReadAt) ? 'lendo' : 'novo';
+function sgCovers(s, n = 3) {
+  const out = [], seen = new Set();
+  for (const st of s.steps) { if (st.tipo !== 'main' && out.length) continue; const b = st.l.find(x => cover(x)); if (b && !seen.has(cover(b))) { seen.add(cover(b)); out.push(cover(b)); } if (out.length >= n) break; }
+  if (out.length < n) for (const st of s.steps) { const b = st.l.find(x => cover(x) && !seen.has(cover(x))); if (b) { seen.add(cover(b)); out.push(cover(b)); } if (out.length >= n) break; }
+  return out;
+}
+const sgInit = t => esc(String(t).replace(/^(a|o|as|os)\s+/i, '').trim().slice(0, 1).toUpperCase());
+function sgCard(s) {
+  const st = sgStats(s), cv = sgCovers(s);
+  const fan = cv.length ? cv.map(u => `<img src="${u}" alt="" loading="lazy">`).join('') : `<span class="ph">${sgInit(s.nome)}</span>`;
+  const m = st.books ? `${st.own} de ${st.total} partes no acervo${st.rd ? ` · ${st.rd} lida${st.rd > 1 ? 's' : ''}` : ''}` : 'Nenhuma parte no acervo ainda';
+  return `<button class="sg-card" data-saga="${esc(s.id)}" style="--c:${s.c}">
+    <div class="sg-art">${cv[0] ? `<div class="blur" style="background-image:url('${cv[0]}')"></div>` : ''}<div class="fan">${fan}</div><span class="sg-year">${s.ano}</span>${st.done ? '<span class="sg-flag done">Completa</span>' : st.started ? '<span class="sg-flag">Lendo</span>' : ''}</div>
+    <div class="sg-body"><b>${esc(s.nome)}</b>${s.orig && s.orig !== s.nome ? `<span class="o">${esc(s.orig)}</span>` : ''}
+      <div class="m">${m}</div>
+      <div class="sg-meter"><i class="own" style="width:${st.own / st.total * 100}%"></i><i class="rd" style="width:${st.books ? st.rd / st.books * st.own / st.total * 100 : 0}%"></i></div>
+    </div></button>`;
+}
+function renderSagas() {
+  const box = $('#sagaSec'), ix = sgIndex();
+  $('#libTitle').textContent = 'HQs'; $('#libCount').textContent = '';
+  if (!ix) { box.innerHTML = '<p class="sg-none">Carregando as sagas…</p>'; return; }
+  const q = kNorm(SGF.q);
+  const pass = s => (!SGF.pub || s.pub === SGF.pub) && (!SGF.own || s.steps.some(x => x.l.length)) && (!q || kNorm([s.nome, s.orig, s.resumo, s.ln.nome, ...s.steps.map(x => x.t + ' ' + (x.nota || ''))].join(' ')).includes(q));
+  const shown = ix.sagas.filter(pass);
+  const placed = new Set(); ix.sagas.forEach(s => s.steps.forEach(x => x.l.forEach(b => placed.add(b.id))));
+  const ownSteps = ix.sagas.reduce((a, s) => a + s.steps.filter(x => x.l.length).length, 0), allSteps = ix.sagas.reduce((a, s) => a + s.steps.length, 0);
+  const going = ix.sagas.filter(s => { const t = sgStats(s); return t.started && !t.done; });
+  const pubs = [...new Set(ix.sagas.map(s => s.pub).filter(Boolean))];
+  let h = `<div class="sg-intro"><h3>Sagas e ordem de leitura</h3><p>Os grandes eventos, fases e crossovers das HQs, em ordem. Toque numa saga para ver o que ler primeiro, o que acontece ao mesmo tempo e o que falta no acervo.</p>
+    <div class="sg-stats"><span><b>${ix.sagas.length}</b> sagas</span><span><b>${placed.size.toLocaleString('pt-BR')}</b> HQs suas com lugar na ordem</span><span><b>${ownSteps}</b> de ${allSteps} partes no acervo</span></div></div>
+    <div class="sg-tools"><label class="fsearch"><svg class="i"><use href="#i-search"/></svg><input id="sgQ" type="search" placeholder="Procurar saga, herói ou evento…" value="${esc(SGF.q)}" autocomplete="off"></label></div>
+    <div class="sg-chips" id="sgChips"><button data-sgpub="" aria-pressed="${!SGF.pub}">Todas</button>${pubs.map(p => `<button data-sgpub="${esc(p)}" aria-pressed="${SGF.pub === p}">${esc(p)}</button>`).join('')}<button class="tog" data-sgown aria-pressed="${SGF.own}">Só com HQs que tenho</button></div>`;
+  if (going.length && !q && !SGF.pub) h += `<section class="sg-line" style="--c:var(--mark)"><header><i></i><div><h4>Continuar sagas</h4><p>Onde você já começou a ler.</p></div></header><div class="sg-rail">${going.map(sgCard).join('')}</div></section>`;
+  for (const ln of ix.lines) {
+    const l = shown.filter(s => s.linha === ln.id).sort((a, b) => a.ano - b.ano || natural(a.nome, b.nome));
+    if (!l.length) continue;
+    h += `<section class="sg-line" style="--c:${ln.cor}"><header><i></i><div><h4>${esc(ln.nome)}</h4><p>${esc(ln.desc || '')}</p></div></header><div class="sg-rail">${l.map(sgCard).join('')}</div></section>`;
+  }
+  if (!shown.length) h += `<p class="sg-none">Nenhuma saga com “${esc(SGF.q)}”.</p>`;
+  const f = document.activeElement?.id === 'sgQ';
+  box.innerHTML = h;
+  if (f) { const i = $('#sgQ'); i.focus({ preventScroll: true }); i.setSelectionRange(i.value.length, i.value.length); }
+}
+$('#sagaSec').addEventListener('input', e => { if (e.target.id === 'sgQ') { SGF.q = e.target.value; clearTimeout(SGF.t); SGF.t = setTimeout(renderSagas, 120); } });
+$('#sagaSec').addEventListener('click', e => {
+  const p = e.target.closest('[data-sgpub]'); if (p) { SGF.pub = p.dataset.sgpub; renderSagas(); return; }
+  if (e.target.closest('[data-sgown]')) { SGF.own = !SGF.own; renderSagas(); return; }
+});
+document.addEventListener('click', e => { const c = e.target.closest('[data-saga]'); if (c) { e.preventDefault(); openSaga(c.dataset.saga); } });
+$$('#hqSeg button').forEach(b => b.onclick = () => { if (hqMode === b.dataset.m) return; navPush(); hqMode = b.dataset.m; LIST = null; SEL.ser.clear(); render(); scrollTo({ top: 0 }); });
+function sgThumb(st) { const b = st.l.find(x => cover(x)); return b ? `<span class="th"><img src="${cover(b)}" alt="" loading="lazy"></span>` : st.l.length ? `<span class="th">${phCover(st.l[0], st.t)}</span>` : `<span class="th no"><svg class="i"><use href="#i-cloud"/></svg></span>`; }
+function openSaga(id, keepScroll) {
+  const ix = sgIndex(); const s = ix && ix.byId.get(id); if (!s) return;
+  sgOpen = id;
+  const st = sgStats(s), cv = sgCovers(s, 2), d = $('#sagaDlg');
+  d.style.setProperty('--c', s.c);
+  const only = SGF.only;
+  const steps = s.steps.filter(x => !only || x.l.length);
+  const nextB = st.next;
+  const rel = (k, t) => (s[k] || []).map(x => ix.byId.get(x)).filter(Boolean).length ? `<h5>${t}</h5><div class="sgd-rel">${s[k].map(x => ix.byId.get(x)).filter(Boolean).map(o => `<button data-saga="${esc(o.id)}" style="--c:${o.c}"><i></i><span>${esc(o.nome)} <small>${o.ano}</small></span></button>`).join('')}</div>` : '';
+  const par = s.steps.filter(x => x.tipo === 'par' && x.l.length);
+  $('#sgdBody').innerHTML = `<div class="sgd-head">${cv[0] ? `<div class="blur" style="background-image:url('${cv[0]}')"></div>` : ''}
+    <div class="sgd-bar"><button class="btn icon" data-close aria-label="Fechar"><svg class="i"><use href="#i-back"/></svg></button><span>${esc(s.ln.nome || '')}</span><span></span></div>
+    <div class="sgd-top"><div class="fan">${cv.length ? cv.map(u => `<img src="${u}" alt="">`).join('') : `<span class="ph">${sgInit(s.nome)}</span>`}</div><div><h2>${esc(s.nome)}</h2>${s.orig && s.orig !== s.nome ? `<div class="o">${esc(s.orig)} · ${s.ano}</div>` : `<div class="o">${s.ano}</div>`}</div></div>
+    <p class="r">${esc(s.resumo || '')}</p>
+    <div class="sgd-stat"><span><b>${st.total}</b> partes</span><span><b>${st.own}</b> no acervo</span>${st.total - st.own ? `<span><b>${st.total - st.own}</b> faltam</span>` : ''}${st.books ? `<span><b>${st.rd}</b> de ${st.books} edições lidas</span>` : ''}</div>
+    <div class="sgd-acts">${nextB ? `<button class="btn go" data-sgread="${nextB.id}"><svg class="i"><use href="#i-play"/></svg>${st.started ? 'Continuar' : 'Começar'}: ${esc(nice(nextB))}</button>` : ''}${st.books ? `<button class="btn ghost2" data-sglist="all">Ver tudo na ordem (${st.books})</button>` : ''}</div>
+  </div>
+  <div class="sgd-filt"><div class="seg" id="sgdOnly"><button data-v="0" aria-pressed="${!only}">Todas as partes</button><button data-v="1" aria-pressed="${only}">Só o que tenho</button></div><span class="sgd-legend">Tracejado = não está no acervo</span></div>
+  <ol class="sgd-tl">${steps.map(x => {
+    const ss = sgStepState(x), rd = x.l.filter(b => b.finished).length, cur = st.curStep === x;
+    const side = x.tipo === 'par' || x.tipo === 'tie';
+    const ow = x.l.length ? `<span class="ow"><span class="ok">${x.l.length} edição${x.l.length > 1 ? 'ões' : ''}</span>${rd ? `<span class="bar"><i style="width:${rd / x.l.length * 100}%"></i></span><span>${rd === x.l.length ? 'lida' + (x.l.length > 1 ? 's' : '') : rd + ' lida' + (rd > 1 ? 's' : '')}</span>` : ''}</span>` : `<span class="ow">Não está no acervo</span>`;
+    const inner = `${sgThumb(x)}<span class="tx"><span class="tg ${x.tipo}">${SG_TIPO[x.tipo] || ''}</span><b>${esc(x.t)}</b>${x.nota ? `<span class="nt">${esc(x.nota)}</span>` : ''}${ow}</span>${x.l.length ? '<svg class="i"><use href="#i-next"/></svg>' : ''}`;
+    return `<li class="${ss}${cur ? ' cur' : ''}${side ? ' sd' : ''}"><span class="dotn">${ss === 'lido' ? '✓' : x.i + 1}</span>${x.l.length ? `<button class="sgd-st" data-sgstep="${x.i}">${inner}</button>` : `<div class="sgd-st">${inner}</div>`}</li>`;
+  }).join('')}</ol>
+  <div class="sgd-sec">${par.length ? `<h5>Acontece ao mesmo tempo</h5><div class="sgd-rel">${par.map(x => `<button data-sgstep="${x.i}" style="--c:${s.c}"><i></i><span>${esc(x.t)}</span></button>`).join('')}</div>` : ''}${rel('junto', 'Sagas paralelas')}${rel('antes', 'Leia antes')}${rel('depois', 'Continua em')}</div>
+  <p class="sgd-src">Ordem montada a partir de guias de leitura (Comic Book Club, Popverse, Marvel.com, DC.com e wikis). Partes marcadas como "não está no acervo" são as que faltam baixar.</p>`;
+  $$('dialog[open]').forEach(x => x !== d && x.close());
+  if (!d.open) d.showModal();
+  if (!keepScroll) $('#sgdBody').scrollTop = 0;
+}
+$('#sagaDlg').addEventListener('close', () => { sgOpen = ''; });
+$('#sgdBody').addEventListener('click', e => {
+  const o = e.target.closest('#sgdOnly button'); if (o) { SGF.only = o.dataset.v === '1'; openSaga(sgOpen, true); return; }
+  const r = e.target.closest('[data-sgread]'); if (r) { $('#sagaDlg').close(); openReader(r.dataset.sgread); return; }
+  const s = sgMemo && sgMemo.byId.get(sgOpen); if (!s) return;
+  const stp = e.target.closest('[data-sgstep]'), all = e.target.closest('[data-sglist]');
+  if (!stp && !all) return;
+  const x = stp ? s.steps[+stp.dataset.sgstep] : null;
+  const l = x ? x.l : [...new Set(s.steps.flatMap(y => y.l))];
+  if (!l.length) return;
+  sgShowList(x ? x.t : s.nome, x ? `${s.nome} · parte ${x.i + 1} de ${s.steps.length}` : `${s.nome} · ${l.length} edições na ordem de leitura`, l.map(b => b.id), s.id);
+});
+function sgShowList(title, sub, ids, from) {
+  const back = sgOpen || from || '';
+  if ($('#sagaDlg').open) $('#sagaDlg').close();
+  navPush(); if (NAV.length) NAV[NAV.length - 1].saga = back;
+  view = 'hq'; F = 'hq'; clearSel(); query = ''; $('#q').value = ''; hqMode = 'estante';
+  LIST = { title, sub, ids };
+  render(); requestAnimationFrame(() => scrollTo({ top: Math.max(0, $('#libSec').getBoundingClientRect().top + scrollY - $('#top').offsetHeight - 4) }));
+}
+// dentro de uma série: em que saga ela entra, o que vem antes e depois
+function sagaBoxFor(list) {
+  const ix = sgIndex(); if (!ix || !list.length || list[0].kind === 'manga' || list[0].kind === 'livro') return '';
+  const hits = new Map();
+  for (const b of list) for (const r of ix.bookRefs.get(b.id) || []) { const h = hits.get(r.si) || { si: r.si, steps: new Set(), n: 0 }; h.steps.add(r.i); h.n++; hits.set(r.si, h); }
+  if (!hits.size) return '';
+  // primeiro a saga em que a série é parte principal e mais específica; as linhas do tempo gerais por último
+  const lastB = list.filter(b => b.lastReadAt).sort((a, b) => b.lastReadAt - a.lastReadAt)[0], lastR = lastB ? (ix.bookRefs.get(lastB.id) || []) : [];
+  const arr = [...hits.values()].map(h => ({ ...h, s: ix.sagas[h.si] })).sort((a, b) => {
+    const al = lastR.some(r => r.si === a.si), bl = lastR.some(r => r.si === b.si); if (al !== bl) return bl - al;
+    const am = [...a.steps].some(i => a.s.steps[i].tipo === 'main'), bm = [...b.steps].some(i => b.s.steps[i].tipo === 'main');
+    return (/^linha-/.test(a.s.id) - /^linha-/.test(b.s.id)) || (bm - am) || (b.n - a.n) || (a.s.steps.length - b.s.steps.length);
+  });
+  const ids = new Set(list.map(b => b.id));
+  // "você está aqui": a parte com a próxima edição não lida desta série
+  const curOf = h => { const lr = lastB && !lastB.finished && lastR.find(r => r.si === h.si); if (lr) return h.s.steps[lr.i]; const idx = [...h.steps].sort((a, b) => a - b); return h.s.steps[idx.find(i => h.s.steps[i].l.some(b => ids.has(b.id) && !b.finished)) ?? idx[idx.length - 1]]; };
+  const stepBtn = (s, x, cls, cap) => x ? (x.l.length ? `<button class="${cls}" data-sgjump="${s.id}|${x.i}"><small>${cap}</small>${esc(x.t)}</button>` : `<div class="${cls} miss"><small>${cap} · falta no acervo</small>${esc(x.t)}</div>`) : `<div class="${cls} miss"><small>${cap}</small>${cap === 'Antes' ? 'Começo da saga' : 'Fim da saga'}</div>`;
+  const h = arr[0], s = h.s, cur = curOf(h), prev = s.steps[cur.i - 1], next = s.steps[cur.i + 1];
+  const also = s.steps.filter(x => x.tipo === 'par' && x !== cur && x.l.length && !x.l.some(b => ids.has(b.id))).slice(0, 3);
+  const junto = (s.junto || []).map(id => ix.byId.get(id)).filter(Boolean).slice(0, 2);
+  let out = `<div class="sbx" style="--c:${s.c}">
+      <div class="sbx-h"><span class="ic"><svg class="i"><use href="#i-saga"/></svg></span><div><small>${SG_TIPO[cur.tipo]} · parte ${cur.i + 1} de ${s.steps.length}</small><b>${esc(s.nome)}</b></div><button class="btn sm" data-saga="${esc(s.id)}">Ver saga</button></div>
+      <div class="sbx-path">${stepBtn(s, prev, 'prev', 'Antes')}<span class="ar"><svg class="i"><use href="#i-next"/></svg></span>${stepBtn(s, next, 'next', 'Depois')}<div class="cur"><small>Você está aqui</small>${esc(cur.t)}${cur.nota ? ` <span style="color:var(--muted)">· ${esc(cur.nota)}</span>` : ''}</div></div>
+      ${also.length || junto.length ? `<div class="sbx-also"><span>Ao mesmo tempo:</span>${also.map(x => `<button data-sgjump="${s.id}|${x.i}">${esc(x.t)}</button>`).join('')}${junto.map(o => `<button data-saga="${esc(o.id)}">${esc(o.nome)}</button>`).join('')}</div>` : ''}
+    </div>`;
+  if (arr.length > 1) out += `<div class="sbx-also sbx-more"><span>Também está em:</span>${arr.slice(1, 7).map(o => { const c = curOf(o); return `<button data-saga="${esc(o.s.id)}" style="--c:${o.s.c}">${esc(o.s.nome)} <small style="color:var(--muted)">parte ${c.i + 1}/${o.s.steps.length}</small></button>`; }).join('')}</div>`;
+  return out;
+}
+$('#sagaBox').addEventListener('click', e => {
+  const j = e.target.closest('[data-sgjump]'); if (j) { const [id, i] = j.dataset.sgjump.split('|'); const s = sgMemo?.byId.get(id); const x = s?.steps[+i]; if (x && x.l.length) sgShowList(x.t, `${s.nome} · parte ${x.i + 1} de ${s.steps.length}`, x.l.map(b => b.id), s.id); return; }
+  if (e.target.closest('[data-sgmore]')) { navPush(); view = 'hq'; F = 'hq'; clearSel(); LIST = null; hqMode = 'sagas'; SGF.q = cleanTitle(serParts(serie).name); render(); scrollTo({ top: 0 }); }
+});
+function sagaLinesFor(b) {
+  const ix = sgIndex(); if (!ix || !b) return '';
+  const r = (ix.bookRefs.get(b.id) || []).slice(0, 4);
+  return r.map(({ si, i }) => { const s = ix.sagas[si], x = s.steps[i]; return `<button type="button" data-saga="${esc(s.id)}" style="--c:${s.c}"><i></i><span>${esc(s.nome)}<small>${SG_TIPO[x.tipo]} · parte ${i + 1} de ${s.steps.length}: ${esc(x.t)}</small></span></button>`; }).join('');
+}
 // app Android: o botão Voltar do celular fecha o que estiver aberto antes de sair do app
 window.shikaiBack = () => {
   const dl = [...document.querySelectorAll('dialog[open]')].pop(); if (dl) { dl.close(); return true; }
