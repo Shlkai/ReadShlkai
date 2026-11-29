@@ -723,7 +723,7 @@ button.tag:hover { color: var(--ink); border-color: var(--muted); }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 20</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 21</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -2389,7 +2389,7 @@ document.addEventListener('click', e => {
   const o = e.target.closest('[data-open]'); if (o) { openReader(o.dataset.open); return; }
   const ed = e.target.closest('[data-edit]'); if (ed) { openEdit(ed.dataset.edit); return; }
   const fv = e.target.closest('[data-fav]'); if (fv) { toggleFav(fv.dataset.fav); return; }
-  const tg = e.target.closest('[data-tag]'); if (tg) { view = 'tudo'; F = 'tudo'; clearSel(); SEL.tag.add(tg.dataset.tag); query = ''; $('#q').value = ''; render(); scrollTo({ top: 0 }); return; }
+  const tg = e.target.closest('[data-tag]'); if (tg) { navPush(); view = 'tudo'; F = 'tudo'; clearSel(); SEL.tag.add(tg.dataset.tag); query = ''; $('#q').value = ''; render(); scrollTo({ top: 0 }); return; }
   const hd = e.target.closest('[data-hero]'); if (hd) { showHero(+hd.dataset.hero); return; }
   const ra = e.target.closest('[data-rail]'); if (ra) { const rl = ra.parentElement.querySelector('.rail'); rl.scrollBy({ left: +ra.dataset.rail * rl.clientWidth * .85, behavior: 'smooth' }); return; }
   const tv = e.target.closest('[data-view]'); if (tv) { setView(tv.dataset.view); return; }
@@ -2432,7 +2432,7 @@ const perClick = e => {
 $('#perBar').addEventListener('click', perClick); $('#eqBar').addEventListener('click', perClick);
 $('#serBack').onclick = () => { SEL.ser.clear(); render(); };
 $('#serOff').onclick = () => serie && saveSeriesOffline(books.filter(x => x.series === serie).sort((a, b) => (+a.volume || 0) - (+b.volume || 0)));
-$('#grid').addEventListener('click', e => { const sc = e.target.closest('[data-series]'); if (sc) { SEL.ser.clear(); SEL.ser.add(sc.dataset.series); render(); $('#libSec').scrollIntoView({ block: 'start' }); } });
+$('#grid').addEventListener('click', e => { const sc = e.target.closest('[data-series]'); if (sc) { navPush(); SEL.ser.clear(); SEL.ser.add(sc.dataset.series); render(); $('#libSec').scrollIntoView({ block: 'start' }); } });
 // ler sem internet: "salvo" = arquivo no aparelho e marcado para não sair na limpeza automática
 const saved = b => !!(b && b.keep && !b.remote);
 async function toggleOff(id, quiet) {
@@ -2482,7 +2482,22 @@ async function toggleFav(id) {
 }
 $('#sortSel').onchange = e => { S.sort = e.target.value; saveS(); render(); };
 let qT; $('#q').addEventListener('input', e => { query = e.target.value; clearTimeout(qT); qT = setTimeout(render, 220); });
+// Histórico de navegação (aba, série, busca, filtros) para o botão Voltar do celular
+const NAV = [];
+function navPush() {
+  NAV.push({ view, q: query, y: scrollY, sel: Object.fromEntries(Object.entries(SEL).map(([k, v]) => [k, [...v]])) });
+  if (NAV.length > 30) NAV.shift();
+}
+function navPop() {
+  const s = NAV.pop(); if (!s) return false;
+  view = s.view; F = ['manga', 'hq', 'livro', 'fav'].includes(view) ? view : 'tudo'; serie = '';
+  for (const k in SEL) { SEL[k].clear(); (s.sel[k] || []).forEach(v => SEL[k].add(v)); }
+  query = s.q; $('#q').value = s.q; $('#top').classList.toggle('searching', !!s.q);
+  render(); requestAnimationFrame(() => scrollTo({ top: s.y }));
+  return true;
+}
 function setView(v) {
+  if (v !== view || query || Object.values(SEL).some(x => x.size)) navPush();
   if (document.startViewTransition && v !== view && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.documentElement.classList.add('vt');
     const t = document.startViewTransition(() => setViewNow(v));
@@ -2676,8 +2691,14 @@ window.shikaiBack = () => {
   const dl = [...document.querySelectorAll('dialog[open]')].pop(); if (dl) { dl.close(); return true; }
   if (!rd.hidden) { if (!$('#bub').hidden) { closeBubble(); return true; } if (!$('#rOpts').hidden) { $('#rOpts').hidden = true; return true; } if (document.fullscreenElement) { document.exitFullscreen().catch(() => {}); return true; } closeReader(); return true; }
   if ($('#side').classList.contains('open')) { sideOpen(false); return true; }
+  if ($('#top').classList.contains('searching') && query) { query = ''; $('#q').value = ''; $('#top').classList.remove('searching'); render(); return true; }
+  if (navPop()) return true;
   if (!$('#serHead').hidden) { $('#serBack').click(); return true; }
-  return false;
+  if (view !== 'inicio') { setViewNow('inicio'); return true; }
+  if (scrollY > 200) { scrollTo({ top: 0, behavior: 'smooth' }); return true; }
+  // na tela inicial: precisa apertar Voltar duas vezes para sair
+  const now = Date.now(); if (now - (window.shikaiBackT || 0) < 2000) return false;
+  window.shikaiBackT = now; toast('Aperte Voltar de novo para sair', 2000); return true;
 };
 if (/ShikaiApp/.test(navigator.userAgent)) { $('#apkHint').hidden = true; document.querySelectorAll('[data-act="folder"]').forEach(b => b.hidden = true); } // no app, escolher pasta inteira não funciona
 addEventListener('hashchange', () => checkInvite()); // link aberto numa aba que já estava no Shikai
