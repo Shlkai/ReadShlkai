@@ -43,6 +43,14 @@ def image_from_text(w, title):
 def search(w, q):
     j = api(w, action='query', list='search', srsearch=q, srlimit=3)
     return [x['title'] for x in j.get('query', {}).get('search', [])]
+if os.environ.get('PROBE'):
+    for t in os.environ['PROBE'].split('|'):
+        w, title = t.split(':', 1)
+        j = api(w, action='query', titles=title, prop='pageimages|revisions', piprop='original', rvprop='content', rvslots='main')
+        for pg in (j.get('query', {}).get('pages', {}) or {}).values():
+            txt = ((pg.get('revisions') or [{}])[0].get('slots', {}).get('main', {}) or {}).get('*', '')
+            print('PROBE', title, '| missing' if 'missing' in pg else '', pg.get('original', {}).get('source'), re.findall(r'Image1?[^=\n]*=[^\n]*', txt)[:3], txt[:150].replace('\n', ' '))
+    raise SystemExit
 want = json.load(open(OUT + '/web.json'))
 res = json.load(open(OUT + '/web_res.json')) if os.path.exists(OUT + '/web_res.json') else {}
 os.makedirs(OUT + '/web', exist_ok=True)
