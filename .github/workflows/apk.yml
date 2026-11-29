@@ -1,0 +1,29 @@
+name: App Android (APK)
+on:
+  push:
+    paths: ['android/**', '.github/workflows/apk.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.9' }
+      - name: Montar o APK
+        env: { VERSION_CODE: '${{ github.run_number }}' }
+        run: gradle -p android --no-daemon assembleRelease
+      - name: Publicar o APK (link fixo .../releases/latest/download/Shikai.apk)
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk Shikai.apk
+          gh release delete app --yes --cleanup-tag || true
+          gh release create app Shikai.apk --target "$GITHUB_SHA" --latest \
+            --title "Shikai para Android (versão 1.${{ github.run_number }})" \
+            --notes "Baixe o Shikai.apk abaixo e abra no celular. O app abre o site https://shlkai.github.io/ReadShlkai/, então as novidades do site chegam sozinhas, sem baixar de novo."
+      - uses: actions/upload-artifact@v4
+        with: { name: Shikai-apk, path: Shikai.apk }

@@ -252,6 +252,9 @@ body.sidelock { overflow: hidden; }
 .empty h1 { font: 800 clamp(28px, 4vw, 40px)/1.08 var(--font-display); letter-spacing: -.025em; margin: 0 0 12px; text-wrap: balance; }
 .empty p { color: var(--muted); max-width: 52ch; margin: 0 0 20px; }
 .empty .acts { display: flex; flex-wrap: wrap; gap: 10px; }
+.empty .invcode { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px; margin: 0 0 22px; max-width: 460px; }
+.empty .invcode .f { flex: 1 1 220px; margin: 0; }
+.empty .invcode input { text-transform: uppercase; letter-spacing: .06em; }
 .empty ol { margin: 22px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; color: var(--muted); font-size: 14px; }
 .empty ol b { color: var(--ink); font-weight: 600; }
 .stack { position: relative; height: 280px; }
@@ -671,6 +674,10 @@ button.tag:hover { color: var(--ink); border-color: var(--muted); }
       <div>
         <h1>Sua estante ainda está vazia.</h1>
         <p>Traga os mangás, HQs e livros que você já tem. Eles ficam guardados neste aparelho e abrem mesmo sem internet.</p>
+        <form class="invcode" id="invCodeForm" autocomplete="off">
+          <label class="f" for="invCode">Recebeu um código de convite?<input id="invCode" placeholder="Ex.: SHIKAI-AB12-CD34" autocapitalize="characters" spellcheck="false"></label>
+          <button class="btn primary" id="invCodeGo" type="submit">Entrar</button>
+        </form>
         <div class="acts">
           <button class="btn primary" data-act="files"><svg class="i"><use href="#i-plus"/></svg>Escolher arquivos</button>
           <button class="btn" data-act="folder"><svg class="i"><use href="#i-folder"/></svg>Importar uma pasta</button>
@@ -716,7 +723,7 @@ button.tag:hover { color: var(--ink); border-color: var(--muted); }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 19</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 20</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -771,8 +778,9 @@ button.tag:hover { color: var(--ink); border-color: var(--muted); }
         <div class="row"><button class="btn primary" id="invCopy">Copiar link</button></div>
         <p class="hint">Mande só para quem você confia: quem tiver esse link consegue ver os arquivos das pastas. Peça para abrir no Chrome (não dentro do WhatsApp). Se não abrir sozinho, a pessoa cola o link no campo "Recebeu um convite?" logo abaixo.</p>
       </div>
-      <label class="f" for="invPaste">Recebeu um convite? Cole o link aqui<input id="invPaste" placeholder="https://…#convite=…" autocomplete="off"></label>
+      <label class="f" for="invPaste">Recebeu um convite? Cole o link ou digite o código<input id="invPaste" placeholder="https://…#convite=…  ou  SHIKAI-AB12-CD34" autocomplete="off"></label>
       <div class="row"><button class="btn" id="invUse">Usar convite</button></div>
+      <p class="hint" id="apkHint">No Android, dá para instalar o Shikai como aplicativo: <a href="https://github.com/Shlkai/ReadShlkai/releases/latest/download/Shikai.apk" style="color:var(--accent);font-weight:600">baixar o Shikai.apk</a>. Ele abre este mesmo site, então toda novidade chega sozinha.</p>
     </div>
     <div class="group">
       <h4>Espaço neste aparelho</h4>
@@ -2588,8 +2596,10 @@ $('#sNext').onchange = e => { S.nextPrompt = e.target.checked; saveS(); };
 $('#bkpOut').onclick = () => {
   const data = { app: 'shikai', v: 1, em: new Date().toISOString(), settings: { ...S, gkey: '' },
     books: books.map(b => ({ key: bookKey(b), title: b.title, series: b.series, volume: b.volume, kind: b.kind, author: b.author, tags: b.tags, fav: b.fav, page: b.page, pos: b.pos, finished: b.finished, lastReadAt: b.lastReadAt, prefs: b.prefs })) };
+  const fname = `shikai-copia-${new Date().toISOString().slice(0, 10)}.json`;
+  if (window.ShikaiAndroid && ShikaiAndroid.save) { try { ShikaiAndroid.save(JSON.stringify(data, null, 1), fname); return; } catch (e) {} } // app Android: salva em Downloads
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' }));
-  a.download = `shikai-copia-${new Date().toISOString().slice(0, 10)}.json`; document.body.appendChild(a); a.click(); a.remove();
+  a.download = fname; document.body.appendChild(a); a.click(); a.remove();
   toast('Cópia gerada. Se nada baixou, este navegador bloqueou o download.');
 };
 $('#bkpIn').onclick = () => $('#bkpFile').click();
@@ -2620,15 +2630,56 @@ $('#invCopy').onclick = () => {
   catch (e) { $('#invLink').select(); toast('Selecionei o link. Copie com Ctrl+C ou segurando o dedo.'); }
 };
 let invite = null;
-function checkInvite(text) {
-  const m = String(text != null ? text : location.hash).match(/#?convite=([\w-]+)/); if (!m) { if (text != null) toast('Não achei um convite nesse link. Copie o link inteiro de novo.'); return; }
+// Código curto de convite (ex.: SHIKAI-AB12-CD34): convites.json no site guarda o convite cifrado com o próprio código
+// (PBKDF2 + AES-GCM). Sem o código, a lista não revela nada. tools/convite.mjs cria novos códigos.
+const normCode = c => String(c).toUpperCase().replace(/[^A-Z0-9]/g, '');
+const ub64 = t => Uint8Array.from(atob(t), c => c.charCodeAt(0));
+async function shortInvite(c) {
+  const n = normCode(c);
+  if (n.length < 4) { toast('Esse código está curto demais. Confira com quem mandou.'); return null; }
+  let list = null;
+  for (const u of ['convites.json', 'https://shlkai.github.io/ReadShlkai/convites.json']) {
+    try { const r = await fetch(u, { cache: 'no-cache' }); if (r.ok) { list = (await r.json()).c || {}; break; } } catch (e) {}
+  }
+  if (!list) { toast('Não consegui conferir o código. Veja se o aparelho está com internet.', 5000); return null; }
+  const enc = new TextEncoder();
+  try {
+    const id = [...new Uint8Array(await crypto.subtle.digest('SHA-256', enc.encode('shikai:' + n)))].map(x => x.toString(16).padStart(2, '0')).join('');
+    const e = list[id]; if (!e) { toast('Não achei esse código. Confira as letras e os números.', 5000); return null; }
+    const base = await crypto.subtle.importKey('raw', enc.encode(n), 'PBKDF2', false, ['deriveKey']);
+    const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: ub64(e.s), iterations: e.i }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+    const inv = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: ub64(e.iv) }, key, ub64(e.d))));
+    if (!inv.k || !Array.isArray(inv.l)) throw 0;
+    return inv;
+  } catch (er) { toast('Esse código não abriu. Peça o código de novo.'); return null; }
+}
+function showInvite() {
+  $('#invTxt').textContent = `Alguém compartilhou ${invite.l.length} pasta${invite.l.length > 1 ? 's' : ''} de mangás, HQs e livros com você. Ao aceitar, o Shikai baixa os volumes para este aparelho e passa a buscar novidades sempre que você abrir o app. Seu progresso fica só com você.`;
+  if (!$('#invDlg').open) $('#invDlg').showModal();
+}
+async function checkInvite(text) {
+  const src = String(text != null ? text : location.hash);
+  let m = src.match(/#?convite=([\w-]+)/);
+  const c = src.match(/#?codigo=([\w-]+)/) || (!m && text != null && /^[\w -]{4,40}$/.test(src.trim()) && !/^[\w-]{41,}$/.test(src.trim()) ? [0, src.trim()] : null);
+  if (!m && text != null && /^[\w-]{41,}$/.test(src.trim())) m = [0, src.trim()]; // código longo colado sem o link
+  if (c || m) { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} }
+  if (c) { const inv = await shortInvite(c[1]); if (!inv) return; invite = inv; showInvite(); return; }
+  if (!m) { if (text != null) toast('Não achei um convite nesse link. Copie o link inteiro de novo.'); return; }
   try { invite = b64d(m[1]); if (!invite.k || !Array.isArray(invite.l)) throw 0; }
   catch (e) { toast('Esse convite parece incompleto. Peça o link de novo.'); invite = null; }
-  try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
   if (!invite) return;
-  $('#invTxt').textContent = `Alguém compartilhou ${invite.l.length} pasta${invite.l.length > 1 ? 's' : ''} de mangás, HQs e livros com você. Ao aceitar, o Shikai baixa os volumes para este aparelho e passa a buscar novidades sempre que você abrir o app. Seu progresso fica só com você.`;
-  $('#invDlg').showModal();
+  showInvite();
 }
+$('#invCodeForm').addEventListener('submit', e => { e.preventDefault(); const v = $('#invCode').value.trim(); if (!v) { $('#invCode').focus(); return; } checkInvite(v); });
+// app Android: o botão Voltar do celular fecha o que estiver aberto antes de sair do app
+window.shikaiBack = () => {
+  const dl = [...document.querySelectorAll('dialog[open]')].pop(); if (dl) { dl.close(); return true; }
+  if (!rd.hidden) { if (!$('#bub').hidden) { closeBubble(); return true; } if (!$('#rOpts').hidden) { $('#rOpts').hidden = true; return true; } if (document.fullscreenElement) { document.exitFullscreen().catch(() => {}); return true; } closeReader(); return true; }
+  if ($('#side').classList.contains('open')) { sideOpen(false); return true; }
+  if (!$('#serHead').hidden) { $('#serBack').click(); return true; }
+  return false;
+};
+if (/ShikaiApp/.test(navigator.userAgent)) { $('#apkHint').hidden = true; document.querySelectorAll('[data-act="folder"]').forEach(b => b.hidden = true); } // no app, escolher pasta inteira não funciona
 addEventListener('hashchange', () => checkInvite()); // link aberto numa aba que já estava no Shikai
 $('#invUse').onclick = () => { const v = $('#invPaste').value.trim(); if (!v) return; $('#invPaste').value = ''; if ($('#setDlg').open) $('#setDlg').close(); checkInvite(v); };
 $('#invYes').onclick = () => {
@@ -2956,7 +3007,7 @@ function startComic(b, doc) {
   if (!S.seenTapHint) { const h = $('#tapHint'); h.classList.add('show'); setTimeout(() => h.classList.remove('show'), 2600); S.seenTapHint = true; saveS(); }
   keepAwake();
 }
-async function keepAwake() { if (!S.awake) return; try { R.lock = await navigator.wakeLock?.request('screen'); } catch (e) {} }
+async function keepAwake() { if (!S.awake) return; try { window.ShikaiAndroid?.awake?.(true); } catch (e) {} try { R.lock = await navigator.wakeLock?.request('screen'); } catch (e) {} }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && !rd.hidden) keepAwake(); });
 function syncFavBtn() { const f = $('#rFav'); if (!R.book) return; syncOffBtn(); f.setAttribute('aria-pressed', String(!!R.book.fav)); f.setAttribute('aria-label', R.book.fav ? 'Tirar dos favoritos' : 'Favoritar'); }
 $('#rFav').onclick = () => R.book && toggleFav(R.book.id);
@@ -3007,7 +3058,7 @@ function closeReader() {
   rd.hidden = true; document.body.style.overflow = '';
   $('#spread').innerHTML = ''; $('#vscroll').innerHTML = '';
   if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
-  try { R.lock && R.lock.release(); } catch (e) {}
+  try { R.lock && R.lock.release(); } catch (e) {} try { window.ShikaiAndroid?.awake?.(false); } catch (e) {}
   render();
 }
 $('#rClose').onclick = closeReader;
@@ -3510,7 +3561,7 @@ function closeBookReader() {
   $('#bkContent').innerHTML = ''; $('#bkview').hidden = true; $('#stage').hidden = false; rd.dataset.mode = 'comic';
   rd.hidden = true; document.body.style.overflow = '';
   if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
-  try { R.lock && R.lock.release(); } catch (e) {}
+  try { R.lock && R.lock.release(); } catch (e) {} try { window.ShikaiAndroid?.awake?.(false); } catch (e) {}
   render();
 }
 // toques no livro
