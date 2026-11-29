@@ -581,8 +581,9 @@
 },
 "1MG8gyspp9ouYCbSxDp5MisFOwn4cLbka": {
 "name": "Dark Horse Comics/Hellboy – Apaixonado (2022)/Hb Apaixonado 05 (SQ - Arte HQ).cbr",
-"page": null,
-"src": null
+"page": "The Key to It All",
+"src": "https://static.wikia.nocookie.net/hellboy/images/4/49/Hellboy_in_Love_5.jpg/revision/latest?cb=20230215004035",
+"img": "covers/hq/web/1MG8gyspp9ouYCbSxDp5MisFOwn4cLbka.jpg"
 },
 "1-yg4YhtKltCwVLqMGMHxdQrZUBfS9GT9": {
 "name": "IDW/Tartarugas Ninjas - Nexo de Batalha (2026)/Tartarugas Ninja - Nexo de Batalha 01 (2026).cbr",
@@ -1338,5 +1339,10 @@
 "page": "The Big Fat Kill",
 "src": "https://static.wikia.nocookie.net/darkhorse/images/4/4e/Bfk5.png/revision/latest?cb=20080625103143",
 "img": "covers/hq/web/1NenGJ6b-EwWGmxwBy0hrOp5dykFhRLKQ.jpg"
+},
+"1fcz7ro2dpuibGVQFTMizdDUmK5G3sEdm": {
+"name": "IDW/Tartarugas Ninjas (2011)/Tartarugas Ninja 04 (2012).cbr",
+"page": null,
+"src": null
 }
 }
