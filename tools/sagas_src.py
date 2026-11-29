@@ -60,6 +60,9 @@ linha('mv-eventos', 'Marvel · Grandes eventos', 'Marvel', '#D63A3A', 'Invasões
 linha('mv-aranha', 'Homem-Aranha e simbiontes', 'Marvel', '#E23A4E', 'Peter, Miles, Venom e Carnificina, nas ordens certas.')
 linha('mv-ultimate', 'Universo Ultimate', 'Marvel', '#3A8DDE', 'O Ultimate de 2000 (onde nasceu o Miles) e o novo Ultimate de 2023.')
 linha('mv-herois', 'Heróis de rua e cósmicos', 'Marvel', '#B0477A', 'Demolidor, Cavaleiro da Lua, Guardiões da Galáxia, Hulk e Thor.')
+linha('mv-personagens', 'Marvel · Personagens', 'Marvel', '#C2563A', 'Loki, Surfista Prateado, Magneto, Visão, Jovens Vingadores, Drácula e Motoqueiro Fantasma: as fases de cada um.')
+linha('dc-equipes', 'DC · Titãs e Asa Noturna', 'DC', '#E06A2F', 'Dick Grayson e os Titãs, das séries dos anos 90 aos Jovens Titãs de 2026.')
+linha('vertigo', 'Vertigo', 'Vertigo', '#6B7D3A', 'Sandman e Hellblazer: as séries da Vertigo em ordem, com as fases de cada roteirista.')
 linha('outros', 'Outras editoras', 'Outras', '#4FB3A9', 'Invencível, Kick-Ass, Tartarugas Ninja, Transformers, Alien e Predador.')
 
 # ───────────────────────── DC · crises ─────────────────────────
@@ -554,8 +557,12 @@ saga('aranha', 'mv-aranha', 'Homem-Aranha: sagas do acervo', 'Spider-Man', 1962,
 
 saga('simbiontes', 'mv-aranha', 'Venom e Carnificina', 'Venom · Absolute Carnage · King in Black', 2017,
      'A saga dos simbiontes de Donny Cates: o deus Knull, Carnificina Absoluta e o Rei de Preto, com o que veio depois.',
-     [('pre', 'Venomverso', '2017 · No Limiar do Venomverso e Venomverso #1-5', r(MV + 'Venomverse', n='^(?!extremo)')),
+     [('pre', 'Venom: Protetor Letal', '1993 · #1-5, a primeira série do Venom', r(MV + 'Venom', n='^protetor letal')),
+      ('pre', 'Venom (2011)', 'Rick Remender · Flash Thompson como Agente Venom', r(MV + 'Venom', n='^2011')),
+      ('pre', 'Venom (2017)', 'Mike Costa · Eddie volta a ser o Venom', r(MV + 'Venom', n='^2017')),
+      ('pre', 'Venomverso', '2017 · No Limiar do Venomverso e Venomverso #1-5', [r(MV + 'Venomverse', n='^(?!extremo)'), r(MV + 'Venom', n='limiar')]),
       ('main', 'Venom (2018)', '#1-35 · Donny Cates', r(MV + 'Venom', n='^2018')),
+      ('par', 'Venomizados', '2018 · #1-5, os heróis tomados pelos simbiontes', r(MV + 'Venom', n='^venomizados')),
       ('main', 'Carnificina Absoluta', '2019 · #1-5', r(MV + 'Carnificina', n='absoluta')),
       ('main', 'Rei de Preto', '2020-21', None),
       ('main', 'Carnificina Extrema', '2021', r(MV + 'Carnificina', n='extrema')),
@@ -657,14 +664,20 @@ saga('cosmico', 'mv-herois', 'Guardiões da Galáxia e o lado cósmico', 'Cosmic
       ('par', 'Thanos (2019)', 'Tini Howard', r(MV + 'Thanos', n='^2019'))])
 
 saga('thor', 'mv-herois', 'Thor: as fases do acervo', 'Thor reading order', 1966,
-     'As fases do Thor na ordem: Stan Lee e Jack Kirby, Matt Fraction, Jason Aaron e Donny Cates.',
+     'As fases do Thor na ordem: Stan Lee e Jack Kirby, J. Michael Straczynski, Matt Fraction, Jason Aaron e Donny Cates.',
      [('main', 'Thor clássico', '#127-139 (1966-67) · Stan Lee e Jack Kirby', r(MV + 'Thor', n='^volume 01')),
+      ('par', 'Vingadores Origens: Thor', '2012 · recontando a origem', r(MV + 'Thor', n='vingadores origens')),
+      ('main', 'Thor: O Renascer dos Deuses', '2007 · J. Michael Straczynski, Thor volta e reergue Asgard', r(MV + 'Thor', n='^o renascer')),
+      ('main', 'Thor: Em Nome do Pai', '2008-09 · Straczynski, continuação', r(MV + 'Thor', n='^em nome do pai')),
       ('par', 'Era do Trovão', '2008', r(MV + 'Thor', n='era do trov')),
+      ('par', 'Thor: Por Asgard', '2010 · #1-6, fora da cronologia', r(MV + 'Thor', n='^por asgard')),
+      ('par', 'Ultimate Comics Thor', '2010 · #1-4, Jonathan Hickman (Universo Ultimate)', r(MV + 'Thor', n='^ultimate comics')),
       ('main', 'O Poderoso Thor (2011)', 'Matt Fraction', r(MV + 'Thor', n='poderoso thor')),
       ('par', 'Thor: Céus e Terra · Homem de Ferro e Thor', '2011', r(MV + 'Thor', n='c[eé]us e terra|homem de ferro e thor')),
       ('main', 'Thor: Deus do Trovão (2013)', 'Jason Aaron · Gorr, o Carniceiro dos Deuses', r(MV + 'Thor', n='deus do trov')),
       ('pos', 'Thor (2014) e O Poderoso Thor (2015)', 'Jane Foster como Thor', None),
       ('main', 'Thor (2018)', 'Jason Aaron, até a Guerra dos Reinos', r(MV + 'Thor', n='^2018')),
+      ('main', 'Rei Thor', '2019 · #1-4, o fim da fase de Jason Aaron', r(MV + 'Thor', n='^2019')),
       ('main', 'Thor (2020)', 'Donny Cates', r(MV + 'Thor', n='^2020'))])
 
 saga('hulk', 'mv-herois', 'Hulk moderno', 'Immortal Hulk and after', 2018,
@@ -677,9 +690,10 @@ saga('hulk', 'mv-herois', 'Hulk moderno', 'Immortal Hulk and after', 2018,
 # ───────────────────────── outras editoras ─────────────────────────
 saga('invencivel', 'outros', 'Invencível', 'Invincible', 2003,
      'Mark Grayson descobre que o pai, Omni-Man, não veio à Terra para protegê-la. A série tem 144 edições; os spin-offs estão no ponto em que encaixam.',
-     [('main', 'Invencível #1-144', '2003-18 · Robert Kirkman', [r('Image/Invencível (coleção completa)', 0, 144), r('Image/Invencível (2003)')], True),
-      ('par', 'Invencível Apresenta: Atom Eve', '2007 · a origem da Eve', r('Image/Invencível Apresenta: Atom Eve (2007)')),
-      ('par', 'Invencível Apresenta: Atom Eve e Rex Splode', '2009', r('Image/Invencível Apresenta: Rex Splode e Atom Eve (2009)')),
+     [('main', 'Invencível #1-144', '2003-18 · Robert Kirkman', [r('Image/Invencível (coleção completa)', 0, 144, n='^(?!extras)'), r('Image/Invencível (2003)')], True),
+      ('par', 'Invencível Apresenta: Atom Eve', '2007 · a origem da Eve', [r('Image/Invencível Apresenta: Atom Eve (2007)'), r('Image/Invencível (coleção completa)', n='^extras - atom eve - ')], True),
+      ('par', 'Invencível Apresenta: Atom Eve e Rex Splode', '2009', [r('Image/Invencível Apresenta: Rex Splode e Atom Eve (2009)'), r('Image/Invencível (coleção completa)', n='^extras - atom eve & rex')], True),
+      ('par', 'Science Dog', '2010 · especial', r('Image/Invencível (coleção completa)', n='^extras - science dog')),
       ('par', 'Guardiões do Globo', '2010-11 · #1-6', r('Image/Invencível - Guardiões do Globo (2010)')),
       ('pos', 'Battle Beast', '2026', r('Image/Invencível - Battle Beast (2026)'))])
 
@@ -720,6 +734,121 @@ saga('power-rangers', 'outros', 'Power Rangers (BOOM!)', 'Power Rangers', 2017,
       ('main', "Saban's Go Go Power Rangers", '2017 · o começo da equipe', r('BOOM!/Power Rangers/[2017] Saban\'s Go Go Power Rangers')),
       ('main', 'Power Rangers Prime', '2024-25', r('BOOM!/Power Rangers/[2024] Power Rangers Prime')),
       ('main', 'Power Rangers: Sem Limites', '2026', r('BOOM!/Power Rangers/[2026] Power Rangers: Sem limites'))])
+
+# ───────────────────────── Marvel · personagens ─────────────────────────
+saga('jovens-vingadores', 'mv-personagens', 'Jovens Vingadores', 'Young Avengers', 2005,
+     'Os adolescentes de Allan Heinberg e Jim Cheung, depois a fase pop de Kieron Gillen e Jamie McKelvie. Os especiais e tie-ins estão onde acontecem.',
+     [('main', 'Jovens Vingadores #1-12', '2005-06 · Allan Heinberg e Jim Cheung', r(MV + 'Jovens Vingadores', n='^jovens vingadores #1 ')),
+      ('tie', 'Jovens Vingadores e Fugitivos: Guerra Civil', '2006 · #1-4', r(MV + 'Jovens Vingadores', n='fugitivos . guerra civil')),
+      ('par', 'Jovens Vingadores Apresentam', '2008 · #1-6, um herói por edição', r(MV + 'Jovens Vingadores', n='^jovens vingadores apresentam')),
+      ('tie', 'Jovens Vingadores e Fugitivos: Invasão Secreta', '2008', r(MV + 'Jovens Vingadores', n='fugitivos . invas')),
+      ('tie', 'Reinado Sombrio: Jovens Vingadores', '2009 · #1-5', r(MV + 'Jovens Vingadores', n='^reinado sombrio')),
+      ('tie', 'O Cerco: Jovens Vingadores', '2010', r(MV + 'Jovens Vingadores', n='^o cerco')),
+      ('main', 'Vingadores: A Cruzada das Crianças', '2010-12 · #1-9, Wanda e Wiccano', None),
+      ('main', 'Jovens Vingadores (2013)', '#1-15 · Kieron Gillen e Jamie McKelvie', r(MV + 'Jovens Vingadores', n='^jovens vingadores #2 '))],
+     junto=['reinado-sombrio'])
+
+saga('loki', 'mv-personagens', 'Loki: ordem de leitura', 'Loki reading order', 2004,
+     'O deus da trapaça em quatro fases: a minissérie em que ele toma Asgard, a infância contada por Robert Rodi, o Agente de Asgard de Al Ewing e a campanha para presidente.',
+     [('main', 'Loki (2004)', '#1-4 · Robert Rodi e Esad Ribic, Loki governa Asgard', r(MV + 'Loki', n='^2004')),
+      ('main', 'Loki (2010)', '#1-4 · Rodi, a juventude de Loki', r(MV + 'Loki', n='^2010')),
+      ('main', 'Loki: Agente de Asgard (2014)', '#1-17 · Al Ewing', r(MV + 'Loki', n='^2014')),
+      ('main', 'Vote Loki', '2016 · #1-4', r(MV + 'Loki', n='^vote loki')),
+      ('par', 'Crocodiloki', 'Infinity Comics, para ler a qualquer hora', r(MV + 'Loki', n='^crocodiloki'))],
+     antes=['thor'])
+
+saga('surfista', 'mv-personagens', 'Surfista Prateado', 'Silver Surfer', 1968,
+     'Norrin Radd, o arauto de Galactus, da série de Stan Lee e John Buscema até a trilogia moderna de Donny Cates e Ron Marz.',
+     [('main', 'Surfista Prateado (1968)', '#1-18 · Stan Lee e John Buscema', r(MV + 'Surfista Prateado', n='\\(1968\\)')),
+      ('par', 'Surfista Prateado: Parábola', '1988 · Stan Lee e Moebius', r(MV + 'Surfista Prateado', n='parábola|parabola')),
+      ('main', 'Surfista Prateado: Réquiem', '2007 · #1-4, J. Michael Straczynski, o fim do Surfista', [r(MV + 'Surfista Prateado - Requiem'), r(MV + 'Surfista Prateado', n='requiem')], True),
+      ('main', 'Surfista Prateado Negro', '2019 · #1-5, Donny Cates, depois de Knull', r(MV + 'Surfista Prateado', n='negro')),
+      ('main', 'Surfista Prateado Renasce', '2022-23 · #1-5, Ron Marz e Ron Lim', r(MV + 'Surfista Prateado', n='renasce')),
+      ('main', 'Surfista Prateado: Luz Fantasma', '2023 · continua Renasce', r(MV + 'Surfista Prateado', n='^luz fantasma'))],
+     junto=['simbiontes'])
+
+saga('magneto', 'mv-personagens', 'Magneto', 'Magneto', 2000,
+     'O Mestre do Magnetismo sozinho: a infância em Auschwitz, a vida de vilão e a fase de anti-herói de Cullen Bunn.',
+     [('main', 'Magneto: Testamento', '#1-5 · a infância de Max Eisenhardt (publicada aqui como 2010)', r(MV + 'Magneto', n='^2010')),
+      ('main', 'Magneto: Sedução Sombria', '2000 · #1-4', r(MV + 'Magneto', n='^2000')),
+      ('main', 'Magneto: Não Sou Herói', '2011-12 · #1-4', r(MV + 'Magneto', n='^2011')),
+      ('main', 'Magneto (2014)', '#1-21 · Cullen Bunn', r(MV + 'Magneto', n='^2014')),
+      ('pos', 'X-Men: O Julgamento de Magneto', '2021 · era Krakoa', r(MV + 'X-Men - O Julgamento de Magneto (2022)')),
+      ('pos', 'X-Men: A Ressurreição de Magneto', '2024', r(MV + 'X-Men - A Ressurreição de Magneto'))],
+     antes=['xmen-classicos'], depois=['krakoa'])
+
+saga('visao', 'mv-personagens', 'Visão', 'Vision', 1989,
+     'O androide dos Vingadores: a reconstrução por John Byrne, a minissérie de 2002 e a obra-prima de Tom King, em que o Visão tenta ter uma família.',
+     [('pre', 'Vingadores Origens: Visão', '2012', r(MV + 'Visão', n='vingadores origens')),
+      ('main', 'A Busca pelo Visão', '1989 · Vingadores da Costa Oeste #42-50, John Byrne', r(MV + 'Visão', n='busca pelo vis')),
+      ('main', 'Visão (2002)', '#1-4 · Avengers Icons', r(MV + 'Visão', n='^2001')),
+      ('main', 'Visão (2015)', '#1-12 · Tom King e Gabriel Hernandez Walta', r(MV + 'Visão', n='^2015'))])
+
+saga('dracula', 'mv-personagens', 'A Tumba de Drácula', 'The Tomb of Dracula', 1972,
+     'Marv Wolfman e Gene Colan, 70 edições: Drácula contra Quincy Harker, Rachel van Helsing, Frank Drake e Blade, que estreia no #10.',
+     [('main', 'A Tumba de Drácula #1-9', '1972-73', r(MV + 'Drácula', 1, 9)),
+      ('main', 'A Tumba de Drácula #10-30', 'Blade aparece no #10', r(MV + 'Drácula', 10, 30)),
+      ('main', 'A Tumba de Drácula #31-50', '', r(MV + 'Drácula', 31, 50)),
+      ('main', 'A Tumba de Drácula #51-70', 'até o fim, 1979', r(MV + 'Drácula', 51, 70))])
+
+saga('motoqueiro', 'mv-personagens', 'Motoqueiro Fantasma', 'Ghost Rider', 2006,
+     'Johnny Blaze de volta do Inferno com Daniel Way, e a fase de Benjamin Percy em 2022.',
+     [('main', 'Motoqueiro Fantasma (2006)', '#1-35 · Daniel Way, depois Jason Aaron', r(MV + 'Motoqueiro Fantasma (2006)')),
+      ('main', 'Motoqueiro Fantasma (2022)', 'Benjamin Percy', r(MV + 'Motoqueiro Fantasma (2022)'))])
+
+# ───────────────────────── DC · Titãs e Asa Noturna ─────────────────────────
+saga('titas', 'dc-equipes', 'Titãs', 'Titans', 2008,
+     'Os Titãs originais reunidos por Judd Winick em 2008, a fase de Tom Taylor com Asa Noturna na liderança e os Jovens Titãs de 2026.',
+     [('main', 'Titãs (2008)', '#1-38 e anual · Judd Winick', r(DC + 'Titãs/Titãs (2008)')),
+      ('main', 'Titãs (2023)', 'Tom Taylor · Mundo Fera, Amanhecer DC', [r(DC + 'Titãs/Titãs (2023)', n='^ttns'), r(DC + 'Titãs/Titãs (2023)')], True),
+      ('main', 'Jovens Titãs (2026)', '', r(DC + 'Titãs/Jovens Titãs (2026)'))],
+     junto=['asa-noturna'])
+
+saga('asa-noturna', 'dc-equipes', 'Asa Noturna', 'Nightwing', 1995,
+     'Dick Grayson depois de Robin: a minissérie de 1995, a série de Chuck Dixon em Blüdhaven, Os Novos 52 e a fase do Renascimento até Tom Taylor.',
+     [('main', 'Asa Noturna (1995)', 'minissérie · Dennis O\'Neil', r(DC + 'Asa Noturna/Asa Noturna (1995)')),
+      ('par', 'Asa Noturna: O Retorno de Alfred', '1996', r(DC + 'Asa Noturna/Asa Noturna: O Retorno de Alfred (1996)')),
+      ('main', 'Asa Noturna (1996)', 'Chuck Dixon · Blüdhaven', r(DC + 'Asa Noturna/Asa Noturna (1996)')),
+      ('main', 'Asa Noturna (Os Novos 52)', '2011-14 · #0-30', r(N52 + 'Asa Noturna')),
+      ('main', 'Asa Noturna (2016)', 'Renascimento, depois Tom Taylor', r(DC + 'Asa Noturna/Asa Noturna (2016 - Atualmente)'))],
+     junto=['titas'], antes=['batman-classicos'])
+
+# ───────────────────────── Vertigo ─────────────────────────
+SDM = 'Vertigo/Sandman (1989)'
+saga('sandman', 'vertigo', 'Sandman', 'The Sandman', 1989,
+     'Neil Gaiman, 75 edições. Cada arco é um encadernado; Fábulas e Reflexões junta as edições soltas. Leia na ordem dos números.',
+     [('pre', 'Sandman: Prelúdio', '2013-15 · Overture, o que veio antes do #1', None),
+      ('main', 'Prelúdios e Noturnos', '#1-8 · Morpheus escapa da prisão', r(SDM, 1, 8)),
+      ('main', 'A Casa de Bonecas', '#9-16 · o vórtice e o Coríntio', r(SDM, 9, 16)),
+      ('main', 'Terra dos Sonhos', '#17-20 · contos, inclui Sonho de Mil Gatos', r(SDM, 17, 20)),
+      ('main', 'Estação das Brumas', '#21-28 · a chave do Inferno', r(SDM, 21, 28)),
+      ('par', 'Fábulas e Reflexões (parte 1)', '#29-31 · histórias soltas', r(SDM, 29, 31)),
+      ('main', 'Um Jogo de Você', '#32-37 · Barbie e a Terra de Sonhos dela', r(SDM, 32, 37)),
+      ('par', 'Fábulas e Reflexões (parte 2)', '#38-40', r(SDM, 38, 40)),
+      ('main', 'Vidas Breves', '#41-49 · Delírio procura Destruição', r(SDM, 41, 49)),
+      ('par', 'Fábulas e Reflexões: Ramadã', '#50', r(SDM, 50, 50)),
+      ('main', 'Fim dos Mundos', '#51-56 · histórias numa estalagem', r(SDM, 51, 56)),
+      ('main', 'Entes Queridos', '#57-69 · as Fúrias', r(SDM, 57, 69)),
+      ('main', 'A Vigília', '#70-72', r(SDM, 70, 72)),
+      ('main', 'Despertar', '#73-75 · o fim', r(SDM, 73, 75)),
+      ('pos', 'Sandman: Noites sem Fim', '2003 · uma história de cada Perpétuo', None)])
+
+HB = 'Vertigo/Hellblazer (1988)'
+saga('hellblazer', 'vertigo', 'Hellblazer: John Constantine', 'Hellblazer', 1988,
+     'A série mais longa da Vertigo, 300 edições, em fases de cada roteirista. Depois veio o Constantine dos Novos 52.',
+     [('main', 'Jamie Delano', '#1-40 · 1988-90, o começo', r(HB, 1, 40)),
+      ('main', 'Garth Ennis', '#41-83 · Hábitos Perigosos, o câncer de John', r(HB, 41, 83)),
+      ('main', 'Eddie Campbell e convidados', '#84-88', r(HB, 84, 88)),
+      ('main', 'Paul Jenkins', '#89-128', r(HB, 89, 128)),
+      ('main', 'Garth Ennis volta e convidados', '#129-133', r(HB, 129, 133)),
+      ('main', 'Warren Ellis', '#134-143 · Assombrado', r(HB, 134, 143)),
+      ('main', 'Brian Azzarello', '#144-174 · Constantine preso nos EUA', r(HB, 144, 174)),
+      ('main', 'Mike Carey', '#175-215', r(HB, 175, 215)),
+      ('main', 'Denise Mina e Andy Diggle', '#216-249', r(HB, 216, 249)),
+      ('main', 'Peter Milligan', '#250-300 · o fim', r(HB, 250, 300)),
+      ('pos', 'Constantine (Os Novos 52)', '2013', r(N52 + 'Constantine')),
+      ('pos', 'Constantine: O Hellblazer', '2015', r(N52 + 'Constantine O Hellblazer')),
+      ('par', 'John Constantine: A Brigada dos Encapotados', '', r(DC + 'John Constantine - A Brigada dos Encapotados'))])
 
 for s in S:
     assert s['linha'] in {l['id'] for l in L}, s['id']
