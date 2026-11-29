@@ -8,6 +8,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq >/dev/null && sudo apt-get install -y -qq imagemagick >/dev/null
       - run: python3 tools/hqweb.py
       - if: always()
         run: |
