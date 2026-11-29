@@ -1,0 +1,32 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'io.github.shlkai.shikai'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'io.github.shlkai.shikai'
+        minSdk 24
+        targetSdk 34
+        // versionCode vem do número da execução no GitHub Actions, para o Android aceitar instalar por cima
+        versionCode Integer.parseInt(System.getenv('VERSION_CODE') ?: '1')
+        versionName '1.' + (System.getenv('VERSION_CODE') ?: '0')
+    }
+    signingConfigs {
+        shikai {
+            storeFile file('shikai.keystore')
+            storePassword 'shikai-app'
+            keyAlias 'shikai'
+            keyPassword 'shikai-app'
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.shikai
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
