@@ -891,7 +891,7 @@ button.sgd-st:hover { border-color: var(--c); }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 25</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 26</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -1495,7 +1495,24 @@ async function rarToCbz(blob, j) {
   let ex;
   try { ex = await ShikaiUnrar.createExtractorFromData({ data: await blob.arrayBuffer(), wasmBinary: rarWasm.slice(0) }); }
   catch (e) { throw new Error(/password|senha/i.test(String(e && e.message)) ? 'Esse CBR tem senha.' : 'Esse CBR parece estar danificado.'); }
-  const names = [...ex.getFileList().fileHeaders].filter(h => !h.flags.directory && IMG_RE.test(h.name) && !/(^|\/)(__MACOSX|\.)/.test(h.name)).map(h => h.name);
+  const heads = [...ex.getFileList().fileHeaders].filter(h => !h.flags.directory && !/(^|\/)(__MACOSX|\.)/.test(h.name));
+  const names = heads.filter(h => IMG_RE.test(h.name)).map(h => h.name);
+  // CBR que só guarda outros CBR/CBZ dentro (edição dividida em partes): junta as partes em ordem
+  const parts = heads.filter(h => /\.(cbr|cbz|rar|zip)$/i.test(h.name)).map(h => h.name).sort(natural);
+  if (!names.length && parts.length && (j.depth || 0) < 2) {
+    const zip = new JSZip(); let k = 0;
+    const got = [];
+    for (const f of ex.extract({ files: parts }).files) if (f.extraction) got.push({ name: f.fileHeader.name, data: f.extraction.slice() });
+    for (const f of got) {
+      k++; upd(j, { msg: `Abrindo parte ${k} de ${got.length}`, pct: .05 + .8 * k / got.length });
+      let inner = new Blob([f.data]);
+      if (await sniff(inner, f.name) === 'rar') { j.depth = (j.depth || 0) + 1; inner = await rarToCbz(inner, j); j.depth--; }
+      const z = await JSZip.loadAsync(inner);
+      for (const n of Object.keys(z.files).filter(n => !z.files[n].dir && IMG_RE.test(n)).sort(natural)) zip.file(`p${String(k).padStart(2, '0')}/${n}`, await z.files[n].async('uint8array'), { binary: true });
+    }
+    if (!Object.keys(zip.files).length) throw new Error('Esse CBR não tem imagens dentro.');
+    return await zip.generateAsync({ type: 'blob', compression: 'STORE' });
+  }
   if (!names.length) throw new Error('Esse CBR não tem imagens dentro.');
   const zip = new JSZip(); let k = 0;
   try {
