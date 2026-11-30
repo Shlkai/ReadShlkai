@@ -752,6 +752,61 @@ button.sgd-st:hover { border-color: var(--c); }
 .sg-miss li span { color: var(--muted); }
 .sgd-miss li { color: var(--muted); } .sgd-miss li b { color: var(--ink); font-weight: 600; }
 .sgd-miss.ok h5 { color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
+
+/* abertura animada de cada saga: efeito do tema + capas das edições piscando (personagens de relance) */
+.sgfx { position: absolute; inset: 0; z-index: 30; pointer-events: none; overflow: hidden; animation: sgfxOut .45s ease 1.35s forwards; }
+@keyframes sgfxOut { to { opacity: 0; visibility: hidden; } }
+.sgfx .dim { position: absolute; inset: 0; background: radial-gradient(circle at 50% 42%, color-mix(in srgb, var(--c) 35%, transparent), rgba(0,0,0,.55) 70%); animation: fxFade 1.8s ease both; }
+@keyframes fxFade { 0% { opacity: 0; } 12% { opacity: 1; } 75% { opacity: 1; } 100% { opacity: 0; } }
+.sgfx .gl { position: absolute; width: 96px; aspect-ratio: 2/3; border-radius: 4px; object-fit: cover; box-shadow: 0 10px 30px rgba(0,0,0,.6), 0 0 0 2px color-mix(in srgb, var(--c) 70%, #fff); opacity: 0; animation: fxGlimpse .55s cubic-bezier(.2,.8,.2,1) var(--d) both; }
+@keyframes fxGlimpse { 0% { opacity: 0; transform: translate(-50%, -50%) scale(.6) rotate(var(--r)); filter: brightness(2.2); } 30% { opacity: 1; transform: translate(-50%, -50%) scale(1.05) rotate(var(--r)); filter: brightness(1); } 75% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -50%) scale(1.12) rotate(var(--r)); } }
+.sgfx .p { position: absolute; left: 50%; top: 42%; }
+.sgfx svg.big { position: absolute; left: 50%; top: 42%; width: min(70vw, 300px); height: min(70vw, 300px); transform: translate(-50%, -50%); overflow: visible; }
+/* morcegos */
+.t-bats .p { width: 58px; height: 58px; color: color-mix(in srgb, var(--c) 20%, #050505); filter: drop-shadow(0 0 4px rgba(255,255,255,.7)); animation: fxFly 1.15s ease-out var(--d) both; }
+@keyframes fxFly { from { transform: translate(-50%, -50%) scale(.4); opacity: 0; } 15% { opacity: 1; } 70% { opacity: 1; } to { transform: translate(calc(-50% + var(--x)), calc(-50% + var(--y))) scale(1.9) rotate(var(--r)); opacity: 0; } }
+/* teia, rachadura, relógio, X: traço desenhando */
+.sgfx .draw { fill: none; stroke: var(--k, #fff); stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 400; stroke-dashoffset: 400; animation: fxDraw .8s ease-out var(--d, 0s) forwards; }
+@keyframes fxDraw { to { stroke-dashoffset: 0; } }
+.t-web svg.big, .t-crack svg.big, .t-x svg.big, .t-clock svg.big { animation: fxPop 1.6s ease both; }
+@keyframes fxPop { 0% { opacity: 0; transform: translate(-50%, -50%) scale(.7); } 15% { opacity: 1; } 70% { opacity: 1; transform: translate(-50%, -50%) scale(1); } 100% { opacity: 0; transform: translate(-50%, -50%) scale(1.15); } }
+.t-x .draw { stroke-width: 22; stroke: var(--c); filter: drop-shadow(0 0 10px var(--c)); }
+.t-clock .hand { stroke: #fff; stroke-width: 5; stroke-linecap: round; transform-origin: 100px 100px; animation: fxSpin 1.3s cubic-bezier(.6,0,.4,1) both; }
+.t-clock .hand.h { stroke-width: 7; animation-duration: 1.3s; animation-name: fxSpinS; }
+@keyframes fxSpin { from { transform: rotate(0); } to { transform: rotate(-1080deg); } }
+@keyframes fxSpinS { from { transform: rotate(0); } to { transform: rotate(-270deg); } }
+/* ondas (crises), anel (Lanterna), raio */
+.t-wave .p, .t-ring .p { width: 60px; height: 60px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 24px var(--c), inset 0 0 18px var(--c); animation: fxWave 1.2s ease-out var(--d) both; }
+.t-ring .p { border: 7px solid var(--c); box-shadow: 0 0 40px var(--c), inset 0 0 30px var(--c); }
+@keyframes fxWave { from { transform: translate(-50%, -50%) scale(.1); opacity: 1; } to { transform: translate(-50%, -50%) scale(9); opacity: 0; } }
+.sgfx .flash { position: absolute; inset: 0; background: #fff; opacity: 0; animation: fxFlash .5s ease-out var(--d, .05s) both; }
+@keyframes fxFlash { 0% { opacity: 0; } 15% { opacity: .85; } 100% { opacity: 0; } }
+.t-bolt svg.big path { fill: #FFE34D; filter: drop-shadow(0 0 18px #FFE34D) drop-shadow(0 0 40px var(--c)); }
+.t-bolt svg.big { animation: fxBolt 1.4s steps(1, end) both, fxPop 1.6s ease both; }
+@keyframes fxBolt { 0%, 18%, 30% { opacity: 1; } 12%, 24% { opacity: .2; } }
+/* gosma (simbiontes), sangue */
+.t-goo .p, .t-drip .p { top: 0; width: var(--w); height: 0; margin-left: var(--x); background: #050505; border-radius: 0 0 999px 999px; box-shadow: 0 0 12px rgba(0,0,0,.6); animation: fxDrip .9s cubic-bezier(.5,0,.3,1) var(--d) both; }
+.t-drip .p { background: linear-gradient(#5a0508, #a3141a); }
+@keyframes fxDrip { to { height: var(--h); } }
+/* chamas */
+.t-fire .p { top: auto; bottom: -30px; width: var(--w); height: var(--w); margin-left: var(--x); border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: radial-gradient(circle at 50% 70%, #FFE680, #FF8A1F 45%, #D7261E 75%, transparent 76%); filter: blur(1px); animation: fxRise 1.2s ease-out var(--d) both; }
+@keyframes fxRise { from { transform: translateY(0) scale(.6); opacity: 0; } 25% { opacity: 1; } to { transform: translateY(calc(-1 * var(--h))) scale(1.4); opacity: 0; } }
+/* estrelas (cósmico, Star Wars), velocidade */
+.t-stars .p { width: 2px; height: var(--len); background: linear-gradient(transparent, #fff); border-radius: 2px; transform-origin: 50% 0; animation: fxStar .9s ease-in var(--d) both; }
+@keyframes fxStar { from { transform: rotate(var(--a)) translateY(10px) scaleY(.1); opacity: 0; } 30% { opacity: 1; } to { transform: rotate(var(--a)) translateY(60vh) scaleY(1); opacity: 0; } }
+/* areia (Sandman) */
+.t-sand .p { width: 5px; height: 5px; border-radius: 50%; background: #E9C46A; box-shadow: 0 0 6px #E9C46A; animation: fxSand 1.3s ease-out var(--d) both; }
+@keyframes fxSand { from { transform: rotate(0) translateX(0); opacity: 0; } 20% { opacity: 1; } to { transform: rotate(var(--a)) translateX(var(--rad)); opacity: 0; } }
+/* nascer do sol / lua */
+.t-sun .p { top: 70%; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, #fff 0%, color-mix(in srgb, var(--c) 80%, #FFD166) 35%, transparent 70%); animation: fxSun 1.5s ease-out both; }
+@keyframes fxSun { from { transform: translate(-50%, 40%) scale(.5); opacity: 0; } 40% { opacity: 1; } to { transform: translate(-50%, -60%) scale(1.6); opacity: 0; } }
+.t-moon .p { width: 120px; height: 120px; border-radius: 50%; box-shadow: -22px 10px 0 0 #F4F1E8; filter: drop-shadow(0 0 20px #fff); animation: fxMoon 1.5s ease-out both; }
+@keyframes fxMoon { from { transform: translate(-30%, 30%) scale(.6); opacity: 0; } 35% { opacity: 1; } to { transform: translate(-30%, -40%) scale(1.1); opacity: 0; } }
+/* padrão: faixa de cor atravessando */
+.t-sweep .p { left: -60%; top: 0; width: 60%; height: 100%; background: linear-gradient(100deg, transparent, color-mix(in srgb, var(--c) 70%, #fff), transparent); transform: skewX(-18deg); animation: fxSweep .9s ease-in-out both; }
+@keyframes fxSweep { to { left: 120%; } }
+@media (prefers-reduced-motion: reduce) { .sgfx { display: none; } }
+
 .sgd-src { font-size: 11.5px; color: var(--muted); padding: 0 18px calc(20px + env(safe-area-inset-bottom, 0px)); }
 .esaga { display: grid; gap: 6px; margin: 4px 0 2px; }
 .esaga button { display: flex; align-items: center; gap: 9px; text-align: left; padding: 8px 10px; border-radius: 10px; border: 1px solid color-mix(in srgb, var(--c) 45%, var(--line)); background: color-mix(in srgb, var(--c) 10%, var(--raised)); color: var(--ink); font-size: 13px; }
@@ -891,7 +946,7 @@ button.sgd-st:hover { border-color: var(--c); }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 26</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 27</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -3073,6 +3128,48 @@ $('#sagaSec').addEventListener('click', e => {
 document.addEventListener('click', e => { const c = e.target.closest('[data-saga]'); if (c) { e.preventDefault(); openSaga(c.dataset.saga); } });
 $$('#hqSeg button').forEach(b => b.onclick = () => { if (hqMode === b.dataset.m) return; navPush(); hqMode = b.dataset.m; LIST = null; SEL.ser.clear(); render(); scrollTo({ top: 0 }); });
 function sgThumb(st) { const b = st.l.find(x => cover(x)); return b ? `<span class="th"><img src="${cover(b)}" alt="" loading="lazy"></span>` : st.l.length ? `<span class="th">${phCover(st.l[0], st.t)}</span>` : `<span class="th no"><svg class="i"><use href="#i-cloud"/></svg></span>`; }
+
+// abertura animada: cada saga tem um tema (morcegos no Batman, teia no Homem-Aranha, anel no Lanterna...)
+// e as capas das edições dela piscam de relance, mostrando os personagens. Não bloqueia o toque.
+var SG_FXT = {
+  'crise-infinitas': 'wave', 'crise-infinita': 'wave', 'linha-dc': 'wave', 'metal': 'wave', novos52: 'wave', 'tudo-ou-nada': 'wave', absoluto: 'wave', 'next-level': 'wave', 'linha-marvel': 'wave', 'guerras-secretas': 'wave', armagedom: 'wave', 'ultimate-classico': 'wave', 'ultimate-novo': 'wave', 'reinado-sombrio': 'wave',
+  flashpoint: 'bolt', thor: 'bolt', 'dc-ko': 'bolt', milestone: 'bolt', invencivel: 'bolt',
+  'zero-hora': 'clock', queda: 'crack', injustica: 'crack', essencia: 'crack', hulk: 'crack', justiceiro: 'crack', 'marvel-dc': 'crack',
+  invasao: 'stars', cosmico: 'stars', surfista: 'stars', 'star-wars': 'stars', 'quarto-mundo': 'stars', sonic: 'stars', esquadrao: 'stars',
+  amanhecer: 'sun', renascimento: 'sun', 'elseworlds-superman': 'sun', sentinela: 'sun', 'mulher-maravilha': 'sun', 'liga-classica': 'sun',
+  'cavaleiro-lua': 'moon', 'asa-noturna': 'moon', titas: 'moon',
+  aranha: 'web', 'ilha-aranha': 'web', darkweb: 'web', demolidor: 'web', simbiontes: 'goo',
+  dceased: 'drip', zumbis: 'drip', dracula: 'drip', 'alien-predador': 'drip',
+  motoqueiro: 'fire', hellblazer: 'fire', spawn: 'fire', hellboy: 'fire', estranho: 'fire',
+  sandman: 'sand', patrulha: 'sand', loki: 'sand', magneto: 'ring', visao: 'ring', inumanos: 'ring'
+};
+var SG_FXL = { 'dc-batman': 'bats', 'dc-lanterna': 'ring', 'mv-xmen': 'x', 'mv-aranha': 'web', 'vertigo': 'sand' };
+function sgFx(s) {
+  try { if (matchMedia('(prefers-reduced-motion: reduce)').matches) return; } catch (e) {}
+  const d = $('#sagaDlg'); d.querySelectorAll('.sgfx').forEach(x => x.remove());
+  const t = SG_FXT[s.id] || SG_FXL[s.linha] || 'sweep', R = (a, b) => a + Math.random() * (b - a);
+  const P = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
+  let fx = '';
+  if (t === 'bats') fx = P(13, i => `<svg class="p" viewBox="0 0 24 24" style="--d:${(i * .05).toFixed(2)}s;--x:${R(-190, 190)|0}px;--y:${R(-320, 260)|0}px;--r:${R(-40, 40)|0}deg"><path fill="currentColor" d="M12 7c-.6 1.3-1.6 2-3 2-.9-1.3-3.4-2.1-7-1.5 1.7 1.3 2.6 3 2.5 5.3 1.3-.9 2.8-1 4.4-.3.9.8 1.9 1.9 3.1 3.5 1.2-1.6 2.2-2.7 3.1-3.5 1.6-.7 3.1-.6 4.4.3-.1-2.3.8-4 2.5-5.3-3.6-.6-6.1.2-7 1.5-1.4 0-2.4-.7-3-2z"/></svg>`);
+  else if (t === 'web') fx = `<svg class="big" viewBox="0 0 200 200" style="--k:${s.id === 'darkweb' ? '#ff5a6a' : '#fff'}">${P(8, i => { const a = i * Math.PI / 4; return `<line class="draw" style="--d:${(i * .03).toFixed(2)}s" x1="100" y1="100" x2="${(100 + 98 * Math.cos(a)).toFixed(1)}" y2="${(100 + 98 * Math.sin(a)).toFixed(1)}"/>`; })}${P(4, k => `<polygon class="draw" style="--d:${(.25 + k * .1).toFixed(2)}s" points="${P(8, i => { const a = i * Math.PI / 4, rr = 22 + k * 22; return `${(100 + rr * Math.cos(a)).toFixed(1)},${(100 + rr * Math.sin(a)).toFixed(1)} `; })}"/>`)}</svg>`;
+  else if (t === 'crack') fx = `<div class="flash"></div><svg class="big" viewBox="0 0 200 200">${P(7, i => { let x = 100, y = 100, pts = '100,100'; const a = i * 2 * Math.PI / 7 + R(-.3, .3); for (let k = 1; k <= 5; k++) { x = 100 + k * 19 * Math.cos(a) + R(-9, 9); y = 100 + k * 19 * Math.sin(a) + R(-9, 9); pts += ` ${x.toFixed(1)},${y.toFixed(1)}`; } return `<polyline class="draw" style="--d:${(i * .03).toFixed(2)}s;stroke-width:3" points="${pts}"/>`; })}</svg>`;
+  else if (t === 'clock') fx = `<svg class="big" viewBox="0 0 200 200"><circle class="draw" cx="100" cy="100" r="80" style="stroke-width:4"/>${P(12, i => { const a = i * Math.PI / 6; return `<line class="draw" style="--d:${(.1 + i * .02).toFixed(2)}s;stroke-width:4" x1="${(100 + 68 * Math.cos(a)).toFixed(1)}" y1="${(100 + 68 * Math.sin(a)).toFixed(1)}" x2="${(100 + 78 * Math.cos(a)).toFixed(1)}" y2="${(100 + 78 * Math.sin(a)).toFixed(1)}"/>`; })}<line class="hand h" x1="100" y1="100" x2="100" y2="58"/><line class="hand" x1="100" y1="100" x2="100" y2="34"/></svg>`;
+  else if (t === 'x') fx = `<svg class="big" viewBox="0 0 200 200"><circle class="draw" cx="100" cy="100" r="86" style="stroke-width:8;--d:.05s"/><line class="draw" x1="52" y1="52" x2="148" y2="148" style="--d:.15s"/><line class="draw" x1="148" y1="52" x2="52" y2="148" style="--d:.3s"/></svg>`;
+  else if (t === 'wave' || t === 'ring') fx = `<div class="flash" style="--d:.0s"></div>` + P(3, i => `<div class="p" style="--d:${(i * .18).toFixed(2)}s"></div>`);
+  else if (t === 'bolt') fx = `<div class="flash" style="--d:.08s"></div><div class="flash" style="--d:.3s"></div><svg class="big" viewBox="0 0 100 100"><path d="M58 4 22 56h22l-8 40 42-58H54z"/></svg>`;
+  else if (t === 'goo' || t === 'drip') fx = P(9, i => `<span class="p" style="left:0;--x:${(i * 11.5 + R(0, 6)).toFixed(1)}vw;--w:${R(26, 58)|0}px;--h:${R(18, 60)|0}vh;--d:${R(0, .3).toFixed(2)}s"></span>`);
+  else if (t === 'fire') fx = P(14, i => `<span class="p" style="left:0;--x:${(i * 7.3 + R(-3, 3)).toFixed(1)}vw;--w:${R(50, 110)|0}px;--h:${R(25, 60)|0}vh;--d:${R(0, .35).toFixed(2)}s"></span>`);
+  else if (t === 'stars') fx = P(28, i => `<span class="p" style="--a:${(i * 360 / 28 + R(-5, 5)).toFixed(1)}deg;--len:${R(40, 140)|0}px;--d:${R(0, .3).toFixed(2)}s"></span>`);
+  else if (t === 'sand') fx = P(34, i => `<span class="p" style="--a:${R(180, 540)|0}deg;--rad:${R(80, 220)|0}px;--d:${R(0, .4).toFixed(2)}s"></span>`);
+  else fx = `<div class="p"></div>`;
+  // personagens de relance: capas das partes da saga, uma de cada vez em lugares diferentes
+  const cv = []; for (const x of s.steps) { const b = x.l.find(y => cover(y) && !cv.includes(cover(y))); if (b) cv.push(cover(b)); if (cv.length >= 4) break; }
+  const spots = [[28, 30], [72, 36], [32, 64], [70, 68]];
+  const gl = cv.map((u, i) => `<img class="gl" src="${u}" alt="" style="left:${spots[i][0]}%;top:${spots[i][1]}%;--r:${R(-10, 10)|0}deg;--d:${(.25 + i * .22).toFixed(2)}s">`).join('');
+  const el = document.createElement('div'); el.className = `sgfx t-${t}`; el.style.setProperty('--c', s.c); el.setAttribute('aria-hidden', 'true');
+  el.innerHTML = `<div class="dim"></div>${fx}${gl}`;
+  d.appendChild(el); setTimeout(() => el.remove(), 1900);
+}
 function openSaga(id, keepScroll) {
   const ix = sgIndex(); const s = ix && ix.byId.get(id); if (!s) return;
   sgOpen = id;
@@ -3107,6 +3204,7 @@ function openSaga(id, keepScroll) {
   $$('dialog[open]').forEach(x => x !== d && x.close());
   if (!d.open) d.showModal();
   if (!keepScroll) {
+    sgFx(s);
     $('#sgdBody').scrollTop = 0;
     // já começou: rola até a parte atual ("você está aqui")
     const c = st.started && !st.done && $('#sgdBody .sgd-tl li.cur');
