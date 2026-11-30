@@ -15,7 +15,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.9' }
       - name: Montar o APK
-        env: { VERSION_CODE: '${{ github.run_number }}' }
+        env: { VERSION_CODE: '${{ github.run_number }}', SHIKAI_CODIGO: '${{ secrets.SHIKAI_CODIGO }}' }
         run: gradle -p android --no-daemon assembleRelease
       - name: Publicar o APK (link fixo .../releases/latest/download/Shikai.apk)
         env: { GH_TOKEN: '${{ github.token }}' }

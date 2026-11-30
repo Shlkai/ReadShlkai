@@ -10,6 +10,8 @@ android {
         // versionCode vem do número da execução no GitHub Actions, para o Android aceitar instalar por cima
         versionCode Integer.parseInt(System.getenv('VERSION_CODE') ?: '1')
         versionName '1.' + (System.getenv('VERSION_CODE') ?: '0')
+        // código da biblioteca: vem do segredo SHIKAI_CODIGO do GitHub, nunca fica no código público
+        resValue 'string', 'codigo', (System.getenv('SHIKAI_CODIGO') ?: '')
     }
     signingConfigs {
         shikai {
