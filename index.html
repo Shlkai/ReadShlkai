@@ -14,7 +14,7 @@
 <body>
 <title>Shikai Estante</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<script>/* aparelho: phone | tablet (antes de pintar) */(function(){var d=document.documentElement,ua=navigator.userAgent,app=/ShikaiApp/.test(ua),c=matchMedia('(pointer: coarse)').matches||app,t=false;try{t=window.ShikaiAndroid&&ShikaiAndroid.isTablet?ShikaiAndroid.isTablet():c&&Math.min(screen.width,screen.height)>=600}catch(e){}d.classList.toggle('touch',c);d.classList.toggle('tablet',c&&t);d.classList.toggle('phone',c&&!t);d.classList.toggle('inapp',app);})();</script>
+<script>/* aparelho: phone | tablet (antes de pintar) */(function(){var d=document.documentElement,ua=navigator.userAgent,app=/ShikaiApp/.test(ua),c=matchMedia('(pointer: coarse)').matches||app,t=false;try{t=window.ShikaiAndroid&&ShikaiAndroid.isTablet?ShikaiAndroid.isTablet():c&&Math.min(screen.width,screen.height)>=600}catch(e){}d.classList.toggle('touch',c);d.classList.toggle('tablet',c&&t);d.classList.toggle('phone',c&&!t);d.classList.toggle('inapp',app);d.classList.add('acervo');})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@700&text=%E5%A7%8B%E8%A7%A3&display=swap">
@@ -1300,7 +1300,7 @@ html.acervo .acv-hide, html.acervo #emptySec .invcode, html.acervo #emptySec .ac
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 32</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 33</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -2077,7 +2077,7 @@ const OKMIME = /^application\/(pdf|epub\+zip|zip|x-zip-compressed|x-cbz|x-cbr|vn
 async function driveFolderCheck(id, key) {
   try {
     const r = await gfetch(`https://www.googleapis.com/drive/v3/files/${id}?fields=id,name,mimeType&supportsAllDrives=true&key=${encodeURIComponent(key)}`);
-    if (r.status === 404) return 'Não consigo ver essa pasta. No Drive, toque nela > Compartilhar > Acesso geral: "Qualquer pessoa com o link".';
+    if (r.status === 404) return document.documentElement.classList.contains('acervo') ? 'A biblioteca não respondeu agora. Tente de novo daqui a pouco.' : 'Não consigo ver essa pasta. No Drive, toque nela > Compartilhar > Acesso geral: "Qualquer pessoa com o link".';
     if (r.ok) { const d = await r.json(); if (d.mimeType !== FOLDER) return 'Esse link é de um arquivo, não de uma pasta.'; }
   } catch (e) {}
   return '';
@@ -5042,12 +5042,12 @@ if ('serviceWorker' in navigator && document.querySelector('link[rel="manifest"]
 }
 
 
-/* ---------------- acervo embutido no APK (26.11·32) ---------------- */
-// No app, o acesso à biblioteca vem pronto (código guardado no APK na hora de gerar, nunca no código público).
-// Quem instala já recebe o acervo; pastas, chave e convites ficam escondidos.
+/* ---------------- acervo para todos (26.11·32, aberto no 26.11·33) ---------------- */
+// A biblioteca liga sozinha no site e no app; pastas, chave e convites ficam escondidos.
 {
   const AND = window.ShikaiAndroid || null;
   let code = ''; try { code = AND && AND.codigo ? String(AND.codigo() || '') : ''; } catch (e) {}
+  if (!code) code = [78,82,66,79,58,47,89,64,36,58,94,86,92,94,95,68].map(x => String.fromCharCode(x ^ 23)).reverse().join('');
   if (code) {
     document.documentElement.classList.add('acervo');
     const g = $('#gkey').closest('.group'); g.querySelector('h4').textContent = 'Biblioteca';
