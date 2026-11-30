@@ -14,6 +14,7 @@
 <body>
 <title>Shikai Estante</title>
 <meta name="claude:viewport-fit-sides" content="cover">
+<script>/* aparelho: phone | tablet (antes de pintar) */(function(){var d=document.documentElement,ua=navigator.userAgent,app=/ShikaiApp/.test(ua),c=matchMedia('(pointer: coarse)').matches||app,t=false;try{t=window.ShikaiAndroid&&ShikaiAndroid.isTablet?ShikaiAndroid.isTablet():c&&Math.min(screen.width,screen.height)>=600}catch(e){}d.classList.toggle('touch',c);d.classList.toggle('tablet',c&&t);d.classList.toggle('phone',c&&!t);d.classList.toggle('inapp',app);})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@700&text=%E5%A7%8B%E8%A7%A3&display=swap">
@@ -900,6 +901,164 @@ dialog.sgdlg { --surface: color-mix(in srgb, var(--c) 9%, #121614); --raised: co
 .esaga button i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); flex: none; }
 .esaga small { color: var(--muted); display: block; font-size: 11.5px; }
 @media (prefers-reduced-motion: reduce) { .sg-card, .sg-card:hover { transition: none; transform: none; } }
+
+/* ---------- app de celular e tablet (26.11·29) ---------- */
+.bnav, .ptr { display: none; }
+html.touch, html.touch body { -webkit-tap-highlight-color: transparent; }
+html.touch .book img, html.touch .hero-cover img { -webkit-touch-callout: none; }
+html.touch .book .cv:active .art { transform: scale(.955); transition-duration: .08s; }
+html.touch .btn:active, html.touch .chip:active, html.touch .rbtn:active { transform: scale(.96); }
+html.touch .btn, html.touch .chip, html.touch .rbtn { transition: transform .12s ease, background .18s, color .18s; }
+
+/* barra de baixo (celular) */
+html.phone .bnav, html.tablet .bnav { display: flex; }
+.bnav { position: fixed; z-index: 30; left: 0; right: 0; bottom: 0; justify-content: space-around; gap: 0;
+  padding: 7px max(4px, env(safe-area-inset-right, 0px)) calc(7px + env(safe-area-inset-bottom, 0px)) max(4px, env(safe-area-inset-left, 0px));
+  background: color-mix(in srgb, var(--bg) 84%, transparent); -webkit-backdrop-filter: blur(20px) saturate(1.5); backdrop-filter: blur(20px) saturate(1.5);
+  border-top: 1px solid color-mix(in srgb, var(--line) 75%, transparent); transition: transform .3s cubic-bezier(.2,.8,.2,1); }
+.bnav button { flex: 1 1 0; min-width: 0; border: 0; background: none; color: var(--muted); display: grid; justify-items: center; gap: 3px; padding: 2px 0; font: 600 10.5px/1.15 var(--font-body); letter-spacing: .01em; white-space: nowrap; }
+.bnav .bp { width: 50px; height: 30px; border-radius: 999px; display: grid; place-items: center; transition: background .25s, color .25s, transform .2s cubic-bezier(.3,1.6,.5,1); }
+.bnav svg.i { width: 21px; height: 21px; }
+.bnav button[aria-current="page"] { color: var(--ink); }
+.bnav button[aria-current="page"] .bp { background: color-mix(in srgb, var(--seal) 20%, transparent); color: var(--seal); }
+.bnav button[aria-current="page"] svg.i { stroke-width: 2.1; }
+.bnav button[data-view="fav"][aria-current="page"] svg.i { fill: currentColor; }
+.bnav button:active .bp { transform: scale(.88); }
+html.phone .tabs, html.tablet .tabs { display: none !important; }
+html.phone main { padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); }
+html.phone .toast { bottom: calc(86px + env(safe-area-inset-bottom, 0px)); }
+html.reading .bnav { display: none; }
+
+/* topo compacto que some ao rolar para baixo */
+html.phone .top { padding-block: 10px 9px; transition: transform .3s cubic-bezier(.2,.8,.2,1), background-color .25s ease, box-shadow .25s ease; }
+html.phone .top.solid { background: color-mix(in srgb, var(--bg) 86%, transparent); -webkit-backdrop-filter: blur(18px) saturate(1.4); backdrop-filter: blur(18px) saturate(1.4); box-shadow: 0 1px 0 color-mix(in srgb, var(--line) 70%, transparent); }
+html.phone.top-hide .top:not(.searching) { transform: translateY(calc(-100% - env(safe-area-inset-top, 0px))); }
+html.phone .brand .mark { width: 30px; height: 30px; }
+html.phone .brand .wm { font-size: 22px; }
+html.phone .top-in { gap: 6px; }
+html.phone #addBtn { width: 40px; padding: 0; border-radius: 50%; }
+html.phone #addBtn .hide-sm { display: none; }
+html.phone #setBtn, html.phone #qBtn { background: transparent; border-color: transparent; }
+
+/* destaque do Início mais imersivo */
+html.phone .hero-in { gap: 14px; padding-bottom: 20px; }
+html.phone .hero-cover { width: min(40vw, 160px); border-radius: 6px 10px 10px 6px; }
+html.phone .hero h1 { font-size: clamp(25px, 7.2vw, 34px); margin: 10px auto 8px; }
+html.phone .hero .eyebrow { font-size: 11px; }
+html.phone .hero .meta { font-size: 12.5px; gap: 4px 10px; }
+html.phone .hero .meta span + span::before { margin-right: 10px; }
+html.phone .hero .acts { flex-wrap: nowrap; gap: 8px; width: 100%; max-width: 440px; margin: 18px auto 0; }
+html.phone .hero .acts .play { flex: 1 1 auto; min-width: 0; height: 50px; border-radius: 14px; }
+html.phone .hero .acts .glass { flex: none; width: 50px; height: 50px; padding: 0; border-radius: 14px; font-size: 0; }
+html.phone .hero .acts .glass[data-edit]::before { content: ""; width: 20px; height: 20px; background: currentColor; -webkit-mask: radial-gradient(circle, #000 1.9px, transparent 2.1px) 0 50% / 7px 7px repeat-x; mask: radial-gradient(circle, #000 1.9px, transparent 2.1px) 0 50% / 7px 7px repeat-x; }
+html.phone .hero .tags { justify-content: center; }
+html.phone .dots { margin-top: 18px; }
+html.phone .dots button { width: 14px; }
+html.phone .dots button[aria-current="true"] { width: 26px; }
+
+/* cartões */
+html.phone .rowsec { margin-top: 10px; }
+html.phone .rowsec h2, html.phone h2.sec { font-size: 17.5px; }
+html.phone .rail { grid-auto-columns: 29.5vw; gap: 10px; padding-top: 10px; }
+html.phone .grid { gap: 16px 10px; }
+html.touch .book .art { border-radius: 5px 9px 9px 5px; }
+html.phone .book .t { font-size: 12.5px; line-height: 1.28; margin-top: 7px; -webkit-line-clamp: 2; }
+html.phone .book .t .tsub { font-size: 11.5px; }
+html.phone .book .m { font-size: 11px; }
+html.phone .book .m .i { width: 11px; height: 11px; }
+html.phone .badge { top: 6px; left: 9px; font-size: 9px; padding: 4px 5px; }
+html.phone .book .more, html.phone .book .fav:not(.on) { display: none; }
+html.phone .book .fav.on { opacity: 1; right: 6px; width: 24px; height: 24px; background: rgba(10,12,11,.55); }
+html.phone .book .fav.on svg { width: 13px; height: 13px; }
+html.phone .fav.on ~ .off { right: 34px; }
+html.phone .off { right: 6px; width: 24px; height: 24px; }
+html.phone .off svg { width: 13px; height: 13px; }
+html.phone .volover { font-size: 12px; padding: 4px 6px; }
+html.phone .shelf { grid-auto-columns: 82vw; gap: 10px; }
+html.phone .cont { padding: 10px; border-radius: 16px; grid-template-columns: 68px 1fr; gap: 12px; }
+html.phone .cont img, html.phone .cont .ph { width: 68px; }
+html.phone .cont .t { font-size: 15px; }
+html.phone .serhead b { font-size: 17px; }
+html.phone .perbar button { height: 30px; font-size: 12.5px; }
+
+/* janelas viram folhas que sobem de baixo */
+@keyframes shUp { from { transform: translateY(100%); } }
+@keyframes shIn { from { transform: translateX(40px); opacity: 0; } }
+html.phone dialog:not(.sheet):not(.sgdlg) { margin: auto 0 0; width: 100vw; max-width: 100vw; max-height: 90dvh; border-radius: 24px 24px 0 0; border-width: 1px 0 0; padding-bottom: env(safe-area-inset-bottom, 0px); animation: shUp .34s cubic-bezier(.2,.9,.25,1); }
+html.phone dialog:not(.sheet):not(.sgdlg)::before { content: ""; display: block; width: 40px; height: 4px; border-radius: 4px; background: color-mix(in srgb, var(--muted) 45%, transparent); margin: 9px auto -4px; }
+html.phone dialog.sheet { animation: shIn .3s cubic-bezier(.2,.9,.25,1); }
+html.touch dialog::backdrop { background: rgba(6,8,7,.55); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+
+/* puxar para atualizar */
+html.touch .ptr { display: grid; position: fixed; z-index: 29; left: 50%; top: calc(env(safe-area-inset-top, 0px) + 8px); width: 40px; height: 40px; margin-left: -20px; border-radius: 50%; place-items: center; background: var(--raised); color: var(--seal); box-shadow: 0 6px 20px rgba(0,0,0,.35); transform: translateY(-70px); opacity: 0; pointer-events: none; }
+.ptr.go svg { animation: ptrSpin .8s linear infinite; }
+@keyframes ptrSpin { to { transform: rotate(360deg); } }
+
+/* tablet: trilho de navegação na lateral */
+html.tablet .bnav { top: 0; right: auto; width: 92px; flex-direction: column; justify-content: center; gap: 10px; border-top: 0; border-right: 1px solid color-mix(in srgb, var(--line) 75%, transparent); padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px); }
+html.tablet .bnav button { flex: none; font-size: 11.5px; gap: 5px; }
+html.tablet .bnav .bp { width: 58px; height: 34px; }
+html.tablet .bnav svg.i { width: 23px; height: 23px; }
+html.tablet body { padding-left: 92px; }
+html.tablet .reader { left: 0; }
+html.tablet .grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 22px 16px; }
+html.tablet .rail { grid-auto-columns: clamp(130px, 17vw, 180px); }
+html.tablet .book .more { opacity: .9; }
+html.tablet .hero-cover { width: clamp(200px, 26vw, 280px); }
+html.tablet .hero h1 { font-size: clamp(34px, 5vw, 56px); }
+@media (orientation: portrait) { html.tablet .hero-in { min-height: 52vh; } }
+
+/* leitor no celular e no tablet */
+html.touch .reader::after { content: ""; position: absolute; inset: 0; z-index: 2; background: #000; opacity: var(--dimo, 0); pointer-events: none; transition: opacity .2s; }
+html.touch .rtop { gap: 6px; padding-block: calc(8px + env(safe-area-inset-top, 0px)) 34px; background: linear-gradient(rgba(0,0,0,.8), rgba(0,0,0,.45) 55%, rgba(0,0,0,0)); }
+html.touch .rtop .tt b { font-size: 15px; }
+html.touch .rtop .tt small { font-size: 12px; }
+html.touch .rbtn { background: rgba(255,255,255,.09); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+html.phone .rtop .rbtn { width: 40px; height: 40px; }
+html.touch .rbot { gap: 10px; padding-block: 40px calc(12px + env(safe-area-inset-bottom, 0px)); background: linear-gradient(rgba(0,0,0,0), rgba(0,0,0,.5) 45%, rgba(0,0,0,.85)); }
+html.touch .rbot input[type=range] { height: 32px; }
+html.touch .rbot .pn { min-width: 64px; font-weight: 600; font-size: 13px; padding: 6px 10px; border-radius: 999px; background: rgba(255,255,255,.1); }
+html.phone .rbot #rPrevBtn, html.phone .rbot #rNextBtn { display: none; }
+.rpeek { position: absolute; z-index: 5; left: 50%; bottom: calc(86px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); padding: 10px 18px; border-radius: 14px; background: rgba(20,22,21,.92); color: #fff; font: 800 26px/1 var(--font-display); font-variant-numeric: tabular-nums; box-shadow: 0 10px 30px rgba(0,0,0,.5); pointer-events: none; opacity: 0; transition: opacity .15s; }
+.rpeek small { display: block; font: 600 11px/1.3 var(--font-body); letter-spacing: .08em; text-transform: uppercase; color: #a9b1ad; text-align: center; margin-top: 4px; }
+.rpeek.on { opacity: 1; }
+html.touch .ropts { position: fixed; top: auto; left: 0; right: 0; bottom: 0; width: auto; max-height: 74dvh; overflow-y: auto; overscroll-behavior: contain; border-radius: 24px 24px 0 0; border-width: 1px 0 0; padding: 8px max(16px, env(safe-area-inset-right, 0px)) calc(18px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); background: rgba(22,25,24,.97); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); animation: shUp .3s cubic-bezier(.2,.9,.25,1); gap: 16px; }
+html.touch .ropts::before { content: ""; display: block; width: 40px; height: 4px; border-radius: 4px; background: rgba(255,255,255,.25); margin: 2px auto 0; }
+html.tablet .ropts { left: auto; right: 16px; width: 440px; bottom: 16px; border-radius: 24px; border-width: 1px; }
+html.touch .ropts .seg { display: flex; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; width: max-content; max-width: 100%; }
+html.touch .ropts .seg::-webkit-scrollbar { display: none; }
+html.touch .ropts .seg button { flex: none; height: 36px; padding: 0 15px; font-size: 14px; }
+html.touch .ropts > .hint { display: none; }
+.rquick { display: flex; gap: 8px; flex-wrap: wrap; }
+.rquick .rbtn { width: auto; height: 40px; padding: 0 14px; border-radius: 999px; display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 600; }
+.rquick .rbtn svg.i { width: 18px; height: 18px; }
+.rdim { display: flex; align-items: center; gap: 12px; }
+.rdim input { flex: 1; accent-color: var(--mark); height: 32px; }
+.rdim svg.i { color: #c9cfcc; }
+.rdim svg.i:first-child { width: 16px; height: 16px; opacity: .7; }
+html:not(.inapp) .appOnly { display: none !important; }
+html.touch .rowsec { margin-inline: -16px; padding-inline: 16px; }
+html.touch .rail { margin: 0 -16px; padding: 10px 16px 10px; scroll-padding-inline: 16px; }
+html.phone .serhead { flex-wrap: wrap; gap: 4px 8px; }
+html.phone .serhead .sh-t { flex: 1 1 60%; }
+html.phone .serhead b { font-size: 18px; line-height: 1.2; }
+html.phone #serOff { height: 36px; padding: 0 12px; font-size: 13px; }
+html.phone #serOff span { display: none; }
+html.phone .filters { gap: 6px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding-inline: 16px; }
+html.phone .filters::-webkit-scrollbar { display: none; }
+html.phone .filters > * { flex: none; }
+.edhead { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; align-items: end; padding: 4px 22px 18px; border-bottom: 1px solid var(--line); }
+.edcv { width: 104px; aspect-ratio: 2/3; border-radius: 5px 9px 9px 5px; overflow: hidden; box-shadow: 0 10px 28px rgba(0,0,0,.4); background: var(--raised); }
+.edcv img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.edtx b { display: block; font: 800 20px/1.15 var(--font-display); letter-spacing: -.015em; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.edtx small { display: block; color: var(--muted); font-size: 13px; margin-top: 4px; }
+.edtx .bar { margin-top: 10px; }
+.edgo { margin-top: 12px; width: 100%; height: 46px; border-radius: 14px; }
+.edgo svg.fill { fill: currentColor; stroke: none; }
+html.phone h2.sec { font-size: 28px; letter-spacing: -.025em; margin-top: 14px; }
+html.phone .perbar { margin-inline: -16px; padding-inline: 16px; }
+html.phone .hqseg { display: flex; width: 100%; }
+html.phone .hqseg button { flex: 1; justify-content: center; }
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -923,6 +1082,11 @@ dialog.sgdlg { --surface: color-mix(in srgb, var(--c) 9%, #121614); --raised: co
   <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
   <symbol id="i-saga" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="12" r="2.2"/><circle cx="6" cy="18" r="2.2"/><path d="M8.2 6H13a3 3 0 0 1 3 3v.8M15.8 12H11a3 3 0 0 0-3 3v.8"/></symbol>
   <symbol id="i-shelf" viewBox="0 0 24 24"><path d="M5 4v16M10 4v16M15 5l4 14.5M3 20h18"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V19a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-manga" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5v13"/></symbol>
+  <symbol id="i-hq" viewBox="0 0 24 24"><path d="M4 5h16v10H10l-4 4v-4H4z"/><path d="M8 9h8M8 12h5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M6 4h11a1 1 0 0 1 1 1v15H7a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1zM5 18a2 2 0 0 1 2-2h11"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
   <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
 </svg>
 
@@ -937,6 +1101,15 @@ dialog.sgdlg { --surface: color-mix(in srgb, var(--c) 9%, #121614); --raised: co
   </div>
 </header>
 
+<nav class="bnav" id="bnav" aria-label="Seções">
+  <button data-view="inicio"><span class="bp"><svg class="i"><use href="#i-home"/></svg></span>Início</button>
+  <button data-view="manga"><span class="bp"><svg class="i"><use href="#i-manga"/></svg></span>Mangás</button>
+  <button data-view="hq"><span class="bp"><svg class="i"><use href="#i-hq"/></svg></span>HQs</button>
+  <button data-view="livro"><span class="bp"><svg class="i"><use href="#i-book"/></svg></span>Livros</button>
+  <button data-view="fav"><span class="bp"><svg class="i"><use href="#i-heart"/></svg></span>Favoritos</button>
+  <button data-view="tudo"><span class="bp"><svg class="i"><use href="#i-shelf"/></svg></span>Estante</button>
+</nav>
+<div class="ptr" id="ptr" aria-hidden="true"><svg class="i"><use href="#i-sync"/></svg></div>
 <section class="hero" id="hero" hidden>
   <div class="hero-bg" id="heroBg"></div>
   <div class="hero-in" id="heroIn"></div>
@@ -1033,7 +1206,7 @@ dialog.sgdlg { --surface: color-mix(in srgb, var(--c) 9%, #121614); --raised: co
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 28</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 29</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -3468,7 +3641,7 @@ const R = { book: null, doc: null, page: 0, cache: new Map(), ratios: [], io: nu
 const rd = $('#reader');
 function prefs() {
   const b = R.book, p = b.prefs || {};
-  const wide = innerWidth >= 1100 && innerWidth > innerHeight * 1.2;
+  const wide = innerWidth > innerHeight * 1.2 && (innerWidth >= 1100 || (document.documentElement.classList.contains('tablet') && innerWidth >= 800));
   return { layout: p.layout || (S.layoutSet ? S.layout : (wide && b.kind !== 'livro' ? 'dupla' : S.layout)), dir: p.dir || (b.kind === 'manga' ? S.mangaDir : b.kind === 'hq' ? S.hqDir : 'ltr'), fit: p.fit || S.fit, bg: S.bg };
 }
 function setPref(k, v) {
@@ -4346,6 +4519,154 @@ if ('serviceWorker' in navigator && document.querySelector('link[rel="manifest"]
   let swReloaded = false; const hadCtrl = !!navigator.serviceWorker.controller;
   navigator.serviceWorker.addEventListener('controllerchange', () => { if (swReloaded || !hadCtrl) return; swReloaded = true; if (rd.hidden) location.reload(); });
 }
+/* ---------------- app de celular e tablet (26.11·29) ---------------- */
+{
+  const AND = window.ShikaiAndroid || null;
+  const html = document.documentElement;
+  const isPhone = () => html.classList.contains('phone'), isTouch = () => html.classList.contains('touch');
+  const haptic = (ms = 12) => { try { if (AND && AND.haptic) AND.haptic(ms); else if (navigator.vibrate) navigator.vibrate(ms); } catch (e) {} };
+  window.shikaiHaptic = haptic;
+
+  // barra de baixo (celular) / trilho lateral (tablet)
+  const bnav = $('#bnav');
+  const bnavSync = () => $$('#bnav button').forEach(b => b.setAttribute('aria-current', !query && b.dataset.view === view ? 'page' : 'false'));
+  { const base = render; render = function () { const r = base.apply(this, arguments); bnavSync(); return r; }; }
+  bnav.addEventListener('click', e => {
+    const b = e.target.closest('[data-view]'); if (!b) return; haptic(8);
+    if (b.dataset.view === view && !query) { scrollTo({ top: 0, behavior: 'smooth' }); return; } // tocar na aba atual sobe para o topo
+    setView(b.dataset.view);
+  });
+  bnavSync();
+
+  // topo some ao rolar para baixo e volta ao rolar para cima
+  let lastY = scrollY;
+  addEventListener('scroll', () => {
+    const y = scrollY, d = y - lastY; lastY = y;
+    if (!isPhone()) return;
+    if (y < 80 || d < -6) html.classList.remove('top-hide');
+    else if (d > 6 && !$('#top').classList.contains('searching')) html.classList.add('top-hide');
+  }, { passive: true });
+
+  // segurar o dedo num volume abre os detalhes (como nos apps)
+  let lpT = 0, lpX = 0, lpY = 0, lpFired = false;
+  document.addEventListener('touchstart', e => {
+    const cv = e.target.closest('.book .cv'); if (!cv) return;
+    lpFired = false; lpX = e.touches[0].clientX; lpY = e.touches[0].clientY; clearTimeout(lpT);
+    lpT = setTimeout(() => { const m = cv.closest('.book').querySelector('[data-edit]'); if (!m) return; lpFired = true; haptic(18); m.click(); }, 480);
+  }, { passive: true });
+  document.addEventListener('touchmove', e => { if (Math.hypot(e.touches[0].clientX - lpX, e.touches[0].clientY - lpY) > 10) clearTimeout(lpT); }, { passive: true });
+  document.addEventListener('touchend', () => clearTimeout(lpT), { passive: true });
+  document.addEventListener('click', e => { if (lpFired && e.target.closest('.book')) { e.preventDefault(); e.stopPropagation(); lpFired = false; } }, true);
+  document.addEventListener('contextmenu', e => { if (isTouch() && e.target.closest('.book, .hero-cover')) e.preventDefault(); });
+
+  // puxar a tela para baixo no topo busca novidades no Drive
+  const ptr = $('#ptr'); let pY = null, pX = 0, pD = 0, pArmed = false;
+  const ptrOk = () => isTouch() && rd.hidden && !document.querySelector('dialog[open]') && scrollY <= 0;
+  document.addEventListener('touchstart', e => { if (!ptrOk() || e.touches.length > 1 || e.target.closest('.rail, .perbar, .shelf, .side')) { pY = null; return; } pY = e.touches[0].clientY; pX = e.touches[0].clientX; pD = 0; pArmed = false; }, { passive: true });
+  document.addEventListener('touchmove', e => {
+    if (pY == null) return;
+    const dy = e.touches[0].clientY - pY, dx = Math.abs(e.touches[0].clientX - pX);
+    if (dy <= 0 || dx > dy || scrollY > 0) { if (pD) { ptr.style.transform = ''; ptr.style.opacity = ''; } pD = 0; return; }
+    pD = Math.min(dy * .5, 110);
+    ptr.style.transition = 'none'; ptr.style.opacity = Math.min(1, pD / 60);
+    ptr.style.transform = `translateY(${pD - 50}px) rotate(${pD * 4}deg)`;
+    const arm = pD > 72; if (arm !== pArmed) { pArmed = arm; if (arm) haptic(10); }
+    ptr.style.color = arm ? 'var(--seal)' : 'var(--muted)';
+  }, { passive: true });
+  document.addEventListener('touchend', () => {
+    if (pY == null) return; pY = null;
+    ptr.style.transition = 'transform .3s ease, opacity .3s ease';
+    if (pArmed && pD > 72) {
+      ptr.style.transform = 'translateY(22px)'; ptr.classList.add('go');
+      if (S.gkey && S.glinks.length) { Promise.resolve(syncDrive()).catch(() => {}).finally(() => { ptr.classList.remove('go'); ptr.style.transform = ''; ptr.style.opacity = ''; }); }
+      else { toast('Ligue uma pasta do Drive nas Configurações para buscar novidades.'); setTimeout(() => { ptr.classList.remove('go'); ptr.style.transform = ''; ptr.style.opacity = ''; }, 600); }
+    } else { ptr.style.transform = ''; ptr.style.opacity = ''; }
+    pD = 0; pArmed = false;
+  }, { passive: true });
+
+  // folhas (janelas) do celular: arrastar a alça para baixo fecha
+  let shD = null, shY = 0;
+  document.addEventListener('touchstart', e => {
+    const d = e.target.closest('dialog[open]'); if (!d || !isPhone() || d.classList.contains('sheet') || d.classList.contains('sgdlg')) return;
+    const r = d.getBoundingClientRect(); if (e.touches[0].clientY - r.top > 44 || d.scrollTop > 0) return;
+    shD = d; shY = e.touches[0].clientY; d.style.transition = 'none';
+  }, { passive: true });
+  document.addEventListener('touchmove', e => { if (!shD) return; const dy = Math.max(0, e.touches[0].clientY - shY); shD.style.transform = `translateY(${dy}px)`; }, { passive: true });
+  document.addEventListener('touchend', e => {
+    if (!shD) return; const d = shD; shD = null; const dy = Math.max(0, (e.changedTouches[0]?.clientY || shY) - shY);
+    d.style.transition = 'transform .25s ease';
+    if (dy > 110) { d.style.transform = 'translateY(100%)'; setTimeout(() => { d.close(); d.style.transform = ''; d.style.transition = ''; }, 220); haptic(8); }
+    else { d.style.transform = ''; setTimeout(() => d.style.transition = '', 260); }
+  }, { passive: true });
+
+  // detalhes do volume com capa e botão de ler no topo (como página de um app)
+  { const base = openEdit; openEdit = function (id) {
+      const r = base.apply(this, arguments); const b = books.find(x => x.id === id); if (!b) return r;
+      const dlg = $('#editDlg'); dlg.querySelector('.edhead')?.remove();
+      const st = state(b), prog = st === 'lendo' ? `<div class="bar"><i style="width:${progress(b) * 100}%"></i></div>` : '';
+      dlg.querySelector('.dh').insertAdjacentHTML('afterend', `<div class="edhead"><div class="edcv">${cover(b) ? `<img src="${cover(b)}" alt="">` : phCover(b)}</div><div class="edtx"><b>${esc(nice(b))}</b><small>${esc([pubOf(b), metaLine(b)].filter(Boolean).join(' · '))}</small>${prog}<button class="btn primary big edgo" type="button"><svg class="i fill"><use href="#i-play"/></svg>${st === 'lendo' ? 'Continuar' : st === 'lidos' ? 'Ler de novo' : 'Ler agora'}</button></div></div>`);
+      dlg.querySelector('.edgo').onclick = () => { dlg.close(); openReader(b.id); };
+      return r;
+  }; }
+
+  // ----- leitor -----
+  S.dim = S.dim ?? 1; if (S.volKeys == null) S.volKeys = true; if (!S.orient) S.orient = 'auto';
+  const ro = $('#rOpts');
+  const quick = document.createElement('div'); quick.className = 'rquick';
+  ro.prepend(quick);
+  const label = (btn, txt) => { if (!btn.querySelector('span')) btn.insertAdjacentHTML('beforeend', `<span>${txt}</span>`); };
+  if (isTouch()) {
+    // no celular, Offline e Tela cheia saem do topo e vão para as opções (o topo fica limpo)
+    if (isPhone()) { quick.append($('#rOff'), $('#rFull')); label($('#rOff'), 'Ler offline'); label($('#rFull'), 'Tela cheia'); }
+    if (AND) $('#rFull').hidden = true; // no app o leitor já ocupa a tela inteira
+  }
+  const extra = document.createElement('div'); extra.style.display = 'grid'; extra.style.gap = '16px';
+  extra.innerHTML = `
+    <div><div class="lb">Brilho</div><div class="rdim"><svg class="i"><use href="#i-sun"/></svg><input type="range" id="oDim" min="25" max="100" step="1" aria-label="Brilho"><svg class="i"><use href="#i-sun"/></svg></div></div>
+    <div class="appOnly"><div class="lb">Girar a tela</div><div class="seg" id="oOrient"><button data-v="auto">Automático</button><button data-v="portrait">Em pé</button><button data-v="landscape">Deitado</button></div></div>
+    <div class="appOnly"><div class="lb">Botões de volume</div><div class="seg" id="oVol"><button data-v="on">Viram a página</button><button data-v="off">Só volume</button></div></div>`;
+  quick.after(extra);
+  const segSet = (id, v) => $$(`#${id} button`).forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v));
+  const applyDim = () => { rd.style.setProperty('--dimo', (1 - S.dim).toFixed(2)); $('#oDim').value = Math.round(S.dim * 100); };
+  $('#oDim').addEventListener('input', e => { S.dim = +e.target.value / 100; applyDim(); });
+  $('#oDim').addEventListener('change', () => saveS());
+  const native = open => {
+    if (!AND) return;
+    try { AND.immersive && AND.immersive(open); } catch (e) {}
+    try { AND.reader && AND.reader(open && S.volKeys); } catch (e) {}
+    try { AND.orient && AND.orient(open ? S.orient : 'auto'); } catch (e) {}
+  };
+  $('#oOrient').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (!b) return; S.orient = b.dataset.v; saveS(); segSet('oOrient', S.orient); native(true); });
+  $('#oVol').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (!b) return; S.volKeys = b.dataset.v === 'on'; saveS(); segSet('oVol', S.volKeys ? 'on' : 'off'); native(true); });
+  segSet('oOrient', S.orient); segSet('oVol', S.volKeys ? 'on' : 'off'); applyDim();
+  new MutationObserver(() => { const open = !rd.hidden; html.classList.toggle('reading', open); native(open); if (open) applyDim(); else html.classList.remove('top-hide'); })
+    .observe(rd, { attributes: true, attributeFilter: ['hidden'] });
+  // botões de volume do celular (o app chama isto)
+  window.shikaiKey = k => { if (rd.hidden) return false; if (R.mode === 'epub') bkStep(k === 'next' ? 1 : -1); else step(k === 'next' ? 1 : -1); return true; };
+
+  // número grande da página ao arrastar a barra
+  const peek = document.createElement('div'); peek.className = 'rpeek'; rd.appendChild(peek);
+  let peekT = 0; const rr = $('#rRange');
+  rr.addEventListener('input', () => { if (!isTouch()) return; peek.innerHTML = `${rr.value}<small>de ${rr.max}</small>`; peek.classList.add('on'); clearTimeout(peekT); peekT = setTimeout(() => peek.classList.remove('on'), 700); });
+
+  // cor da barra de status do Android acompanha o tema
+  const bars = () => { if (!AND || !AND.bars) return; try { const c = getComputedStyle(html).getPropertyValue('--bg').trim(); AND.bars(c || '#0B0E0D', S.theme === 'light' || (S.theme === 'auto' && !matchMedia('(prefers-color-scheme: dark)').matches)); } catch (e) {} };
+  { const base = applyTheme; applyTheme = function () { const r = base.apply(this, arguments); bars(); return r; }; }
+  bars();
+
+  // atalhos do ícone do app (segurar o ícone): continuar lendo, buscar, sincronizar
+  const acao = (a, n = 0) => {
+    if (a === 'continuar') {
+      if (!books.length && n < 20) { setTimeout(() => acao(a, n + 1), 250); return; }
+      const b = books.filter(x => x.lastReadAt && !x.finished).sort((x, y) => y.lastReadAt - x.lastReadAt)[0];
+      if (b) openReader(b.id); else toast('Você ainda não começou nenhum volume.');
+    } else if (a === 'buscar') { const t = $('#top'); if (!t.classList.contains('searching')) $('#qBtn').click(); setTimeout(() => $('#q').focus(), 120); }
+    else if (a === 'sync') { if (S.gkey && S.glinks.length) syncDrive(); else openSettings(true); }
+  };
+  const acaoHash = () => { const m = location.hash.match(/acao=(\w+)/); if (!m) return; try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} setTimeout(() => acao(m[1]), 300); };
+  addEventListener('hashchange', acaoHash); acaoHash();
+}
+
 })();
 </script>
 
