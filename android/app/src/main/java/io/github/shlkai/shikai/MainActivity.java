@@ -5,6 +5,9 @@ import android.app.Activity;
 import android.content.ActivityNotFoundException;
 import android.content.ContentValues;
 import android.content.Intent;
+import android.content.pm.ActivityInfo;
+import android.view.HapticFeedbackConstants;
+import android.view.KeyEvent;
 import android.graphics.Color;
 import android.net.Uri;
 import android.os.Build;
@@ -45,15 +48,16 @@ public class MainActivity extends Activity {
     View fullView;
     WebChromeClient.CustomViewCallback fullCb;
     ValueCallback<Uri[]> pickCb;
+    volatile boolean volKeys = false;
+    boolean immersive = false;
 
     @SuppressLint({"SetJavaScriptEnabled", "JavascriptInterface"})
     @Override
     protected void onCreate(Bundle saved) {
         super.onCreate(saved);
         root = new FrameLayout(this);
-        root.setBackgroundColor(Color.parseColor("#111513"));
         web = new WebView(this);
-        web.setBackgroundColor(Color.parseColor("#111513"));
+        web.setBackgroundColor(Color.TRANSPARENT); // a tela de abertura (logo) aparece até o site desenhar
         root.addView(web, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         setContentView(root);
 
@@ -89,6 +93,7 @@ public class MainActivity extends Activity {
         Uri u = it == null ? null : it.getData();
         if (u == null) return null;
         if ("shikai".equals(u.getScheme())) {
+            if ("acao".equals(u.getHost()) && u.getLastPathSegment() != null) return "acao=" + Uri.encode(u.getLastPathSegment());
             String c = u.getLastPathSegment();
             if (c == null) c = u.getHost();
             return c == null ? null : "codigo=" + Uri.encode(c);
@@ -119,6 +124,24 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onResume() { super.onResume(); web.onResume(); }
+
+    /** Botões de volume viram a página enquanto o leitor está aberto (opção no leitor). */
+    @Override
+    public boolean dispatchKeyEvent(KeyEvent e) {
+        int k = e.getKeyCode();
+        if (volKeys && (k == KeyEvent.KEYCODE_VOLUME_DOWN || k == KeyEvent.KEYCODE_VOLUME_UP)) {
+            if (e.getAction() == KeyEvent.ACTION_DOWN)
+                web.evaluateJavascript("window.shikaiKey && shikaiKey('" + (k == KeyEvent.KEYCODE_VOLUME_DOWN ? "next" : "prev") + "')", null);
+            return true;
+        }
+        return super.dispatchKeyEvent(e);
+    }
+
+    @Override
+    public void onWindowFocusChanged(boolean has) {
+        super.onWindowFocusChanged(has);
+        if (has && immersive) esconderBarras(true);
+    }
 
     @Override
     public void onBackPressed() {
@@ -220,6 +243,49 @@ public class MainActivity extends Activity {
 
     /** Funções que o site chama quando está dentro do app (window.ShikaiAndroid). */
     class Ponte {
+        @JavascriptInterface
+        public boolean isTablet() { return getResources().getConfiguration().smallestScreenWidthDp >= 600; }
+
+        @JavascriptInterface
+        public void haptic(int ms) {
+            runOnUiThread(() -> web.performHapticFeedback(ms >= 15 ? HapticFeedbackConstants.LONG_PRESS : HapticFeedbackConstants.KEYBOARD_TAP));
+        }
+
+        /** Leitor ocupa a tela inteira (some a barra de status e a de navegação). */
+        @JavascriptInterface
+        public void immersive(boolean on) { runOnUiThread(() -> { immersive = on; if (fullView == null) esconderBarras(on); }); }
+
+        @JavascriptInterface
+        public void reader(boolean volumeKeys) { volKeys = volumeKeys; }
+
+        @JavascriptInterface
+        public void orient(String v) {
+            runOnUiThread(() -> setRequestedOrientation("portrait".equals(v) ? ActivityInfo.SCREEN_ORIENTATION_SENSOR_PORTRAIT
+                : "landscape".equals(v) ? ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE : ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED));
+        }
+
+        /** Cor das barras do sistema acompanha o tema do app. */
+        @JavascriptInterface
+        public void bars(String color, boolean light) {
+            runOnUiThread(() -> {
+                try {
+                    int c = Color.parseColor(color.length() == 4 ? "#" + color.charAt(1) + color.charAt(1) + color.charAt(2) + color.charAt(2) + color.charAt(3) + color.charAt(3) : color);
+                    Window w = getWindow(); w.setStatusBarColor(c); w.setNavigationBarColor(c);
+                    if (!immersive) {
+                        int f = 0;
+                        if (light) { f |= View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR; if (Build.VERSION.SDK_INT >= 26) f |= View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR; }
+                        w.getDecorView().setSystemUiVisibility(f);
+                    }
+                    root.setBackgroundColor(c);
+                } catch (Exception e) { }
+            });
+        }
+
+        @JavascriptInterface
+        public void share(String text) {
+            runOnUiThread(() -> { Intent it = new Intent(Intent.ACTION_SEND); it.setType("text/plain"); it.putExtra(Intent.EXTRA_TEXT, text); startActivity(Intent.createChooser(it, "Compartilhar")); });
+        }
+
         @JavascriptInterface
         public void awake(boolean on) {
             runOnUiThread(() -> {

@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Shikai</string>
+    <string name="at_continuar">Continuar lendo</string>
+    <string name="at_buscar">Buscar</string>
+    <string name="at_sync">Buscar novidades</string>
     <color name="icone_fundo">#221E1C</color>
-    <color name="fundo">#111513</color>
+    <color name="fundo">#0B0E0D</color>
     <style name="Tema" parent="android:Theme.Material.NoActionBar">
-        <item name="android:windowBackground">@color/fundo</item>
+        <item name="android:windowBackground">@drawable/splash</item>
         <item name="android:statusBarColor">@color/fundo</item>
         <item name="android:navigationBarColor">@color/fundo</item>
     </style>

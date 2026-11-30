@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="continuar" android:enabled="true" android:icon="@drawable/atalho_ler" android:shortcutShortLabel="@string/at_continuar">
+        <intent android:action="android.intent.action.VIEW" android:data="shikai://acao/continuar" android:targetPackage="io.github.shlkai.shikai" android:targetClass="io.github.shlkai.shikai.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="buscar" android:enabled="true" android:icon="@drawable/atalho_buscar" android:shortcutShortLabel="@string/at_buscar">
+        <intent android:action="android.intent.action.VIEW" android:data="shikai://acao/buscar" android:targetPackage="io.github.shlkai.shikai" android:targetClass="io.github.shlkai.shikai.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="sync" android:enabled="true" android:icon="@drawable/atalho_sync" android:shortcutShortLabel="@string/at_sync">
+        <intent android:action="android.intent.action.VIEW" android:data="shikai://acao/sync" android:targetPackage="io.github.shlkai.shikai" android:targetClass="io.github.shlkai.shikai.MainActivity" />
+    </shortcut>
+</shortcuts>
