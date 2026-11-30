@@ -754,6 +754,93 @@ button.sgd-st:hover { border-color: var(--c); }
 .sgd-miss.ok h5 { color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
 
 /* abertura animada de cada saga: efeito do tema + capas das edições piscando (personagens de relance) */
+/* saga imersiva (26.11·28): tela sempre escura tingida com a cor da saga */
+dialog.sgdlg { --surface: color-mix(in srgb, var(--c) 9%, #121614); --raised: color-mix(in srgb, var(--c) 12%, #1a201e); --ink: #F1F4F1; --muted: #A3ADA8; --line: color-mix(in srgb, var(--c) 22%, #29312f); color-scheme: dark; color: var(--ink); background: #0A0D0C; }
+.sgdlg .sgd-scroll { background: radial-gradient(120% 60% at 50% 0%, color-mix(in srgb, var(--c) 30%, transparent), transparent 70%) #0A0D0C; scroll-behavior: auto; }
+.sgx-bar { position: sticky; top: 0; z-index: 6; height: calc(58px + env(safe-area-inset-top, 0px)); margin-bottom: calc(-58px - env(safe-area-inset-top, 0px)); padding: env(safe-area-inset-top, 0px) 12px 0; display: grid; grid-template-columns: 44px 1fr 44px; align-items: center; gap: 8px; transition: background .25s, box-shadow .25s; }
+.sgx-bar .btn { width: 40px; height: 40px; color: #fff; background: rgba(0,0,0,.35); border: 1px solid rgba(255,255,255,.18); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.sgx-bar .tt { text-align: center; font: 700 15px var(--font-display); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; opacity: 0; transform: translateY(6px); transition: opacity .25s, transform .25s; }
+.sgx-bar.solid { background: color-mix(in srgb, color-mix(in srgb, var(--c) 22%, #0b0e0d) 82%, transparent); backdrop-filter: blur(16px) saturate(1.3); -webkit-backdrop-filter: blur(16px) saturate(1.3); box-shadow: 0 1px 0 rgba(255,255,255,.07); }
+.sgx-bar.solid .tt { opacity: 1; transform: none; }
+.sgx-bar.solid .btn { background: transparent; border-color: transparent; }
+.sgx-hero { position: relative; overflow: hidden; padding: calc(70px + env(safe-area-inset-top, 0px)) 20px 26px; text-align: center; color: #fff; isolation: isolate; }
+.sgx-bg { position: absolute; inset: -40px -40px 0; z-index: -2; background-size: cover; background-position: center 25%; filter: blur(30px) saturate(1.35) brightness(.6); transform: scale(1.15); will-change: transform; }
+.sgx-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(10,13,12,.15) 0%, rgba(10,13,12,.35) 55%, #0A0D0C 100%), radial-gradient(circle at 50% 35%, color-mix(in srgb, var(--c) 40%, transparent), transparent 65%); }
+.sgx-hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background-image: radial-gradient(rgba(255,255,255,.10) 1.2px, transparent 1.3px); background-size: 7px 7px; mask-image: linear-gradient(180deg, #000 0%, transparent 70%); -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 70%); pointer-events: none; }
+.sgx-poster { position: relative; height: 210px; margin: 0 auto 18px; width: 260px; }
+.sgx-poster img, .sgx-poster .ph { position: absolute; left: 50%; bottom: 0; width: 128px; aspect-ratio: 2/3; object-fit: cover; border-radius: 4px 8px 8px 4px; box-shadow: 0 18px 40px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.12); animation: sgxIn .6s cubic-bezier(.2,.8,.2,1) both; }
+.sgx-poster > :nth-child(1) { z-index: 3; transform: translateX(-50%); }
+.sgx-poster > :nth-child(2) { z-index: 2; width: 104px; transform: translateX(-118%) rotate(-9deg); filter: brightness(.7); animation-delay: .08s; }
+.sgx-poster > :nth-child(3) { z-index: 1; width: 104px; transform: translateX(18%) rotate(9deg); filter: brightness(.7); animation-delay: .14s; }
+.sgx-poster .ph { display: grid; place-items: center; background: color-mix(in srgb, var(--c) 45%, #111); font: 800 44px var(--font-display); transform: translateX(-50%); }
+@keyframes sgxIn { from { opacity: 0; translate: 0 18px; } }
+.sgx-eye { display: inline-flex; gap: 6px; align-items: center; font-size: 11.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 5px 11px; border-radius: 999px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.16); }
+.sgx-eye i { width: 7px; height: 7px; border-radius: 50%; background: var(--c); box-shadow: 0 0 8px var(--c); }
+.sgx-hero h2 { margin: 12px auto 4px; max-width: 18ch; font: 800 clamp(27px, 8vw, 40px)/1.04 var(--font-display); letter-spacing: -.025em; text-shadow: 0 2px 20px rgba(0,0,0,.45); text-wrap: balance; }
+.sgx-hero .o { font-size: 13.5px; opacity: .78; font-style: italic; }
+.sgx-main { padding: 0 18px; }
+.sgx-sum { margin: 0 auto 18px; font-size: 15.5px; line-height: 1.62; color: #E3E8E4; max-width: 60ch; }
+.sgx-sum::first-letter { font: 800 2.6em/0.9 var(--font-display); float: left; margin: 4px 8px 0 0; color: color-mix(in srgb, var(--c) 65%, #fff); }
+.sgx-card { border-radius: 18px; padding: 14px; background: linear-gradient(150deg, color-mix(in srgb, var(--c) 18%, #161b19), #121614); border: 1px solid color-mix(in srgb, var(--c) 28%, #2a3230); box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+.sgx-prog { display: grid; grid-template-columns: 62px 1fr; gap: 14px; align-items: center; }
+.sgx-ring { width: 62px; height: 62px; position: relative; }
+.sgx-ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.sgx-ring circle { fill: none; stroke-width: 6; }
+.sgx-ring .bg { stroke: rgba(255,255,255,.1); }
+.sgx-ring .fg { stroke: var(--c); stroke-linecap: round; transition: stroke-dashoffset .8s cubic-bezier(.2,.8,.2,1); filter: drop-shadow(0 0 4px color-mix(in srgb, var(--c) 60%, transparent)); }
+.sgx-ring b { position: absolute; inset: 0; display: grid; place-items: center; font: 800 15px var(--font-display); }
+.sgx-prog .k { font: 700 15px/1.3 var(--font-display); }
+.sgx-prog .s { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+.sgx-seq { margin-top: 14px; }
+.sgx-segs { display: flex; gap: 3px; align-items: flex-end; height: 22px; }
+.sgx-segs button { flex: 1 1 0; min-width: 4px; height: 10px; padding: 0; border: 0; border-radius: 3px; background: rgba(255,255,255,.2); transition: height .2s; }
+.sgx-segs button.m { flex-grow: 2; }
+.sgx-segs button.lido { background: var(--c); }
+.sgx-segs button.lendo { background: linear-gradient(90deg, var(--c) 50%, rgba(255,255,255,.2) 50%); }
+.sgx-segs button.falta { background: transparent; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.28); }
+.sgx-segs button.cur { height: 20px; box-shadow: 0 0 10px color-mix(in srgb, var(--c) 80%, transparent); background: color-mix(in srgb, var(--c) 70%, #fff); }
+.sgx-seq .lg { display: grid; gap: 2px; margin-top: 8px; font-size: 12px; color: var(--muted); }
+.sgx-seq .lg span:last-child:not(:first-child) { color: var(--ink); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sgx-seq .lg b { color: var(--ink); font-weight: 600; }
+.sgdlg .sgd-filt { padding: 18px 0 0; }
+.sgdlg .sgd-legend { width: 100%; }
+.sgdlg .sgd-tl { padding: 16px 0 6px; }
+.sgdlg .sgd-tl::before { display: none; }
+.sgdlg .sgd-tl li { margin-bottom: 12px; }
+.sgdlg .sgd-tl li::after { content: ""; position: absolute; left: 19px; top: 48px; bottom: -14px; width: 2px; border-radius: 2px; background: rgba(255,255,255,.12); }
+.sgdlg .sgd-tl li.sd::after { left: 19px; top: 40px; }
+.sgdlg .sgd-tl li.lido::after { background: var(--c); box-shadow: 0 0 6px color-mix(in srgb, var(--c) 60%, transparent); }
+.sgdlg .sgd-tl li:last-child::after { display: none; }
+.sgdlg .sgd-tl .dotn { background: #101413; }
+.sgdlg .sgd-tl li.lido .dotn { background: var(--c); box-shadow: 0 0 12px color-mix(in srgb, var(--c) 55%, transparent); }
+.sgdlg .sgd-tl li.cur .dotn { background: var(--c); color: #fff; animation: sgxPulse 2s ease-in-out infinite; }
+@keyframes sgxPulse { 50% { box-shadow: 0 0 0 7px color-mix(in srgb, var(--c) 25%, transparent); } }
+.sgdlg .sgd-st { border-radius: 16px; padding: 11px 12px; background: linear-gradient(135deg, var(--raised), var(--surface)); }
+.sgdlg .sgd-st .th { width: 54px; }
+.sgdlg .sgd-tl li.hp .sgd-st > svg.i { display: none; }
+.sgdlg .sgd-tl li.sd .sgd-st { padding: 9px 11px; }
+.sgdlg .sgd-tl li.sd .sgd-st .th { width: 40px; }
+.sgdlg .sgd-tl li.cur .sgd-st { background: linear-gradient(135deg, color-mix(in srgb, var(--c) 26%, #1a201e), var(--surface)); border-color: var(--c); box-shadow: 0 8px 26px color-mix(in srgb, var(--c) 25%, transparent); }
+.sgdlg .sgd-tl li.lido .sgd-st b { color: color-mix(in srgb, var(--ink) 78%, transparent); }
+.sgdlg .sgd-tl li.cur .sgd-st { position: relative; }
+.sgx-here { position: absolute; top: -10px; right: 14px; box-shadow: 0 4px 12px color-mix(in srgb, var(--c) 45%, transparent); font-size: 10.5px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; padding: 2px 7px; border-radius: 6px; background: var(--c); color: #fff; }
+.sgdlg .sgd-tl li.rv { opacity: 0; transform: translateY(14px); transition: opacity .4s ease, transform .4s cubic-bezier(.2,.8,.2,1); }
+.sgdlg .sgd-tl li.rv.in { opacity: 1; transform: none; }
+.sgdlg .sgd-sec { padding: 6px 0 16px; }
+.sgdlg .sgd-miss { margin-top: 6px; padding: 14px 16px; border-radius: 16px; border: 1px dashed rgba(255,255,255,.2); }
+.sgdlg .sgd-miss.ok { border-style: solid; border-color: color-mix(in srgb, var(--c) 50%, transparent); }
+.sgdlg .sgd-rel { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -18px; padding: 2px 18px 6px; scroll-snap-type: x proximity; scroll-padding-inline: 18px; }
+.sgdlg .sgd-rel::-webkit-scrollbar { display: none; }
+.sgdlg .sgd-rel button { flex: none; scroll-snap-align: start; max-width: 230px; padding: 10px 14px; border-radius: 14px; background: linear-gradient(135deg, color-mix(in srgb, var(--c) 22%, #161b19), #121614); border-color: color-mix(in srgb, var(--c) 35%, #2a3230); }
+.sgdlg .sgd-src { padding: 4px 0 18px; }
+.sgx-dock { position: sticky; bottom: 0; z-index: 5; display: flex; gap: 8px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px)); background: linear-gradient(180deg, transparent, rgba(10,13,12,.92) 30%); }
+.sgx-dock .go { flex: 1; min-width: 0; height: 52px; border-radius: 16px; border: 0; display: flex; align-items: center; gap: 10px; padding: 0 16px; background: var(--c); color: #fff; font: 700 15px var(--font-display); text-align: left; box-shadow: 0 10px 28px color-mix(in srgb, var(--c) 45%, transparent); }
+.sgx-dock .go span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sgx-dock .go small { display: block; font: 600 11px var(--font-body); opacity: .8; text-transform: uppercase; letter-spacing: .05em; }
+.sgx-dock .go svg { flex: none; width: 22px; height: 22px; }
+.sgx-dock .ls { flex: none; width: 52px; height: 52px; border-radius: 16px; border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.1); color: #fff; display: grid; place-items: center; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.sgx-dock .go:active, .sgx-dock .ls:active { transform: scale(.97); }
+@media (prefers-reduced-motion: reduce) { .sgdlg .sgd-tl li.rv { opacity: 1; transform: none; transition: none; } .sgx-poster img, .sgdlg .sgd-tl li.cur .dotn { animation: none; } }
 .sgfx { position: absolute; inset: 0; z-index: 30; pointer-events: none; overflow: hidden; animation: sgfxOut .45s ease 1.35s forwards; }
 @keyframes sgfxOut { to { opacity: 0; visibility: hidden; } }
 .sgfx .dim { position: absolute; inset: 0; background: radial-gradient(circle at 50% 42%, color-mix(in srgb, var(--c) 35%, transparent), rgba(0,0,0,.55) 70%); animation: fxFade 1.8s ease both; }
@@ -946,7 +1033,7 @@ button.sgd-st:hover { border-color: var(--c); }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 27</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 28</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -3170,6 +3257,19 @@ function sgFx(s) {
   el.innerHTML = `<div class="dim"></div>${fx}${gl}`;
   d.appendChild(el); setTimeout(() => el.remove(), 1900);
 }
+// detalhe imersivo: barra que fica sólida ao rolar, fundo com parallax e partes que entram ao aparecer
+var sgxIO = null;
+function sgxWire(keep) {
+  const b = $('#sgdBody'), bar = b.querySelector('.sgx-bar'), bg = b.querySelector('.sgx-bg'), hero = b.querySelector('.sgx-hero');
+  let tk = 0;
+  b.onscroll = () => { if (tk) return; tk = requestAnimationFrame(() => { tk = 0; const y = b.scrollTop, h = hero ? hero.offsetHeight : 300; bar && bar.classList.toggle('solid', y > h - 90); if (bg && y < h) bg.style.transform = `translateY(${(y * .45).toFixed(1)}px) scale(1.15)`; }); };
+  b.onscroll();
+  if (sgxIO) sgxIO.disconnect();
+  const li = [...b.querySelectorAll('.sgd-tl li.rv')]; if (!li.length) return;
+  if (!('IntersectionObserver' in window)) { li.forEach(x => x.classList.add('in')); return; }
+  sgxIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); sgxIO.unobserve(e.target); } }), { root: b, rootMargin: '0px 0px -6% 0px' });
+  li.forEach(x => sgxIO.observe(x));
+}
 function openSaga(id, keepScroll) {
   const ix = sgIndex(); const s = ix && ix.byId.get(id); if (!s) return;
   sgOpen = id;
@@ -3180,27 +3280,38 @@ function openSaga(id, keepScroll) {
   const nextB = st.next;
   const rel = (k, t) => (s[k] || []).map(x => ix.byId.get(x)).filter(Boolean).length ? `<h5>${t}</h5><div class="sgd-rel">${s[k].map(x => ix.byId.get(x)).filter(Boolean).map(o => `<button data-saga="${esc(o.id)}" style="--c:${o.c}"><i></i><span>${esc(o.nome)} <small>${o.ano}</small></span></button>`).join('')}</div>` : '';
   const par = s.steps.filter(x => x.tipo === 'par' && x.l.length);
-  $('#sgdBody').innerHTML = `<div class="sgd-head">${cv[0] ? `<div class="blur" style="background-image:url('${cv[0]}')"></div>` : ''}
-    <div class="sgd-bar"><button class="btn icon" data-close aria-label="Fechar"><svg class="i"><use href="#i-back"/></svg></button><span>${esc(s.ln.nome || '')}</span><span></span></div>
-    <div class="sgd-top"><div class="fan">${cv.length ? cv.map(u => `<img src="${u}" alt="">`).join('') : `<span class="ph">${sgInit(s.nome)}</span>`}</div><div><h2>${esc(s.nome)}</h2>${s.orig && s.orig !== s.nome ? `<div class="o">${esc(s.orig)} · ${s.ano}</div>` : `<div class="o">${s.ano}</div>`}</div></div>
-    <p class="r">${esc(s.resumo || '')}</p>
-    <div class="sgd-stat"><span><b>${st.total}</b> partes</span><span><b>${st.own}</b> no acervo</span>${st.total - st.own ? `<span><b>${st.total - st.own}</b> faltam</span>` : ''}${st.books ? `<span><b>${st.rd}</b> de ${st.books} edições lidas</span>` : ''}</div>
-    <div class="sgd-acts">${nextB ? `<button class="btn go" data-sgread="${nextB.id}"><svg class="i"><use href="#i-play"/></svg>${st.started ? 'Continuar' : 'Começar'}: ${esc(nice(nextB))}</button>` : ''}${st.books ? `<button class="btn ghost2" data-sglist="all">Ver tudo na ordem (${st.books})</button>` : ''}</div>
+  const pct = st.books ? Math.round(st.rd / st.books * 100) : 0, ci = st.curStep ? st.curStep.i : -1, cv3 = sgCovers(s, 3);
+  $('#sgdBody').innerHTML = `<div class="sgx-bar"><button class="btn icon" data-close aria-label="Fechar"><svg class="i"><use href="#i-back"/></svg></button><span class="tt">${esc(s.nome)}</span><span></span></div>
+  <div class="sgx-hero">${cv3[0] ? `<div class="sgx-bg" style="background-image:url('${cv3[0]}')"></div>` : ''}
+    <div class="sgx-poster">${cv3.length ? cv3.map(u => `<img src="${u}" alt="">`).join('') : `<span class="ph">${sgInit(s.nome)}</span>`}</div>
+    <span class="sgx-eye"><i></i>${esc(s.ln.nome || '')} · ${s.ano}</span>
+    <h2>${esc(s.nome)}</h2>${s.orig && s.orig !== s.nome ? `<div class="o">${esc(s.orig)}</div>` : ''}
+  </div>
+  <div class="sgx-main">
+  ${s.resumo ? `<p class="sgx-sum">${esc(s.resumo)}</p>` : ''}
+  <div class="sgx-card">
+    <div class="sgx-prog"><div class="sgx-ring"><svg viewBox="0 0 62 62"><circle class="bg" cx="31" cy="31" r="26"/><circle class="fg" cx="31" cy="31" r="26" stroke-dasharray="163.4" stroke-dashoffset="${(163.4 * (1 - pct / 100)).toFixed(1)}"/></svg><b>${pct}%</b></div>
+      <div><div class="k">${st.done ? 'Saga concluída' : st.started ? 'Em andamento' : 'Ainda não começou'}</div><div class="s">${st.books ? `${st.rd} de ${st.books} ${st.books > 1 ? 'edições lidas' : 'edição lida'} · ` : ''}${st.own} de ${st.total} partes no acervo${st.total - st.own ? ` · ${st.total - st.own} faltam` : ''}</div></div></div>
+    <div class="sgx-seq"><div class="sgx-segs" role="list" aria-label="Sequência da saga">${s.steps.map(x => `<button role="listitem" class="${sgStepState(x)}${x.tipo === 'main' ? ' m' : ''}${x.i === ci ? ' cur' : ''}" data-sgjump="${x.i}" aria-label="Parte ${x.i + 1}: ${esc(x.t)}"></button>`).join('')}</div>
+      <div class="lg">${ci >= 0 ? `<span>Você está na <b>parte ${ci + 1}</b> de ${st.total}</span><span>${esc(st.curStep.t)}</span>` : `<span>${st.total} partes em ordem de leitura</span>`}</div></div>
   </div>
   <div class="sgd-filt"><div class="seg" id="sgdOnly"><button data-v="0" aria-pressed="${!only}">Todas as partes</button><button data-v="1" aria-pressed="${only}">Só o que tenho</button></div><span class="sgd-legend">Toque no número para marcar a parte como lida · ▶ abre a próxima edição · tracejado = falta no acervo</span></div>
   <ol class="sgd-tl">${steps.map(x => {
     const ss = sgStepState(x), rd = x.l.filter(b => b.finished).length, cur = st.curStep === x;
     const side = x.tipo === 'par' || x.tipo === 'tie';
     const ow = x.l.length ? `${x.falta ? `<span class="nt fl">Faltam ${esc(x.falta)}</span>` : ''}<span class="ow"><span class="ok">${x.l.length} ${x.l.length > 1 ? 'edições' : 'edição'}</span>${rd ? `<span class="bar"><i style="width:${rd / x.l.length * 100}%"></i></span><span>${rd === x.l.length ? 'lida' + (x.l.length > 1 ? 's' : '') : rd + ' lida' + (rd > 1 ? 's' : '')}</span>` : ''}</span>` : `<span class="ow">Não está no acervo</span>`;
-    const inner = `${sgThumb(x)}<span class="tx"><span class="tg ${x.tipo}">${SG_TIPO[x.tipo] || ''}</span><b>${esc(x.t)}</b>${x.nota ? `<span class="nt">${esc(x.nota)}</span>` : ''}${ow}</span>${x.l.length ? '<svg class="i"><use href="#i-next"/></svg>' : ''}`;
+    const inner = `${sgThumb(x)}<span class="tx"><span class="tg ${x.tipo}">${SG_TIPO[x.tipo] || ''}</span>${cur ? '<span class="sgx-here">Você está aqui</span>' : ''}<b>${esc(x.t)}</b>${x.nota ? `<span class="nt">${esc(x.nota)}</span>` : ''}${ow}</span>${x.l.length ? '<svg class="i"><use href="#i-next"/></svg>' : ''}`;
     const nx = x.l.find(b => !b.finished);
     const dot = x.l.length ? `<button class="dotn" data-sgmark="${x.i}" aria-label="${ss === 'lido' ? 'Desmarcar' : 'Marcar'} como lida: ${esc(x.t)}">${ss === 'lido' ? '✓' : x.i + 1}</button>` : `<span class="dotn">${x.i + 1}</span>`;
     const play = nx ? `<button class="sgd-play" data-sgread="${nx.id}" aria-label="Ler ${esc(nice(nx))}"><svg class="i"><use href="#i-play"/></svg></button>` : '';
-    return `<li class="${ss}${cur ? ' cur' : ''}${side ? ' sd' : ''}${play ? ' hp' : ''}">${dot}${x.l.length ? `<button class="sgd-st" data-sgstep="${x.i}">${inner}</button>` : `<div class="sgd-st">${inner}</div>`}${play}</li>`;
+    return `<li data-i="${x.i}" class="${ss}${cur ? ' cur' : ''}${side ? ' sd' : ''}${play ? ' hp' : ''}${keepScroll ? '' : ' rv'}">${dot}${x.l.length ? `<button class="sgd-st" data-sgstep="${x.i}">${inner}</button>` : `<div class="sgd-st">${inner}</div>`}${play}</li>`;
   }).join('')}</ol>
   ${(() => { const ms = s.steps.filter(x => !x.l.length || x.falta); return ms.length ? `<div class="sgd-sec sgd-miss"><h5>Para completar (${ms.length} ${ms.length > 1 ? 'partes' : 'parte'})</h5><ul>${ms.map(x => `<li><b>${esc(x.t)}</b>${x.l.length ? ` · faltam ${esc(x.falta)}` : x.nota ? ` · ${esc(x.nota)}` : ''}</li>`).join('')}</ul></div>` : `<div class="sgd-sec sgd-miss ok"><h5>Saga completa no acervo</h5></div>`; })()}
   <div class="sgd-sec">${par.length ? `<h5>Acontece ao mesmo tempo</h5><div class="sgd-rel">${par.map(x => `<button data-sgstep="${x.i}" style="--c:${s.c}"><i></i><span>${esc(x.t)}</span></button>`).join('')}</div>` : ''}${rel('junto', 'Sagas paralelas')}${rel('antes', 'Leia antes')}${rel('depois', 'Continua em')}</div>
-  <p class="sgd-src">Ordem montada a partir de guias de leitura (Comic Book Club, Popverse, Marvel.com, DC.com e wikis). Partes marcadas como "não está no acervo" são as que faltam baixar.</p>`;
+  <p class="sgd-src">Ordem montada a partir de guias de leitura (Comic Book Club, Popverse, Marvel.com, DC.com e wikis). Partes marcadas como "não está no acervo" são as que faltam baixar.</p>
+  </div>
+  ${nextB || st.books ? `<div class="sgx-dock">${nextB ? `<button class="go" data-sgread="${nextB.id}"><svg class="i"><use href="#i-play"/></svg><span><small>${st.started ? 'Continuar' : 'Começar'}</small>${esc(nice(nextB))}</span></button>` : ''}${st.books ? `<button class="ls" data-sglist="all" aria-label="Ver tudo na ordem (${st.books} edições)"><svg class="i"><use href="#i-list"/></svg></button>` : ''}</div>` : ''}`;
+  sgxWire(keepScroll);
   $$('dialog[open]').forEach(x => x !== d && x.close());
   if (!d.open) d.showModal();
   if (!keepScroll) {
@@ -3214,6 +3325,8 @@ function openSaga(id, keepScroll) {
 $('#sagaDlg').addEventListener('close', () => { sgOpen = ''; });
 $('#sgdBody').addEventListener('click', e => {
   const o = e.target.closest('#sgdOnly button'); if (o) { SGF.only = o.dataset.v === '1'; openSaga(sgOpen, true); return; }
+  const j = e.target.closest('[data-sgjump]');
+  if (j) { const b = $('#sgdBody'), t = b.querySelector(`.sgd-tl li[data-i="${j.dataset.sgjump}"]`); if (!t) { toast('Essa parte está oculta pelo filtro “Só o que tenho”.', 2200); return; } t.classList.add('in'); b.scrollTo({ top: t.getBoundingClientRect().top - b.getBoundingClientRect().top + b.scrollTop - b.clientHeight / 3, behavior: 'smooth' }); t.querySelector('.sgd-st').animate([{ transform: 'scale(1)' }, { transform: 'scale(1.03)' }, { transform: 'scale(1)' }], { duration: 450 }); return; }
   const r = e.target.closest('[data-sgread]'); if (r) { $('#sagaDlg').close(); openReader(r.dataset.sgread); return; }
   const s = sgMemo && sgMemo.byId.get(sgOpen); if (!s) return;
   const mk = e.target.closest('[data-sgmark]');
