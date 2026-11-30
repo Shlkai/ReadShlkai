@@ -1126,6 +1126,30 @@ html.phone h2.sec { font-size: 28px; letter-spacing: -.025em; margin-top: 14px; 
 html.phone .perbar { margin-inline: -16px; padding-inline: 16px; }
 html.phone .hqseg { display: flex; width: 100%; }
 html.phone .hqseg button { flex: 1; justify-content: center; }
+
+/* bnav v2 (26.11·31): barra flutuante, indicador que desliza, sem desfoque pesado */
+html.phone .bnav { left: 12px; right: 12px; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); padding: 7px 6px; border-radius: 28px;
+  background: color-mix(in srgb, var(--raised) 94%, transparent); -webkit-backdrop-filter: none; backdrop-filter: none;
+  border: 1px solid color-mix(in srgb, var(--ink) 9%, transparent); box-shadow: 0 10px 30px rgba(0,0,0,.45), 0 2px 6px rgba(0,0,0,.25), inset 0 1px 0 rgba(255,255,255,.04); contain: layout paint; }
+html.tablet .bnav { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--surface); contain: layout paint; }
+.bnav { isolation: isolate; }
+.bnav .bind { position: absolute; left: 0; top: 0; z-index: -1; border-radius: 999px; pointer-events: none; opacity: 0; will-change: transform;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--seal) 92%, #fff 8%), color-mix(in srgb, var(--seal) 80%, #000 20%));
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--seal) 45%, transparent);
+  transition: transform .42s cubic-bezier(.3,1.35,.45,1), width .3s ease, opacity .2s; }
+.bnav button { position: relative; transition: color .25s ease; }
+.bnav .bp { background: none !important; transition: transform .35s cubic-bezier(.3,1.6,.5,1), color .25s ease; }
+.bnav button[aria-current="page"] .bp { color: #fff !important; }
+.bnav button[aria-current="page"] svg.i { stroke-width: 2.2; }
+.bnav button[aria-current="page"] { color: var(--ink); font-weight: 700; }
+.bnav button.pop .bp { animation: bpop .42s cubic-bezier(.3,1.6,.5,1); }
+@keyframes bpop { 0% { transform: scale(.82); } 55% { transform: scale(1.12) translateY(-1px); } 100% { transform: none; } }
+.bnav button:active .bp { transform: scale(.86); }
+html.phone main { padding-bottom: calc(110px + env(safe-area-inset-bottom, 0px)); }
+html.phone .toast { bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
+main.vin { animation: vin .32s cubic-bezier(.2,.8,.2,1); }
+@keyframes vin { from { opacity: 0; transform: translate3d(0, 10px, 0); } }
+@media (prefers-reduced-motion: reduce) { .bnav .bind { transition: none; } .bnav button.pop .bp, main.vin { animation: none; } }
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -1273,7 +1297,7 @@ html.phone .hqseg button { flex: 1; justify-content: center; }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 30</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 31</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -1460,7 +1484,8 @@ const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const uid = () => (crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).slice(2));
-const natural = (a, b) => a.localeCompare(b, 'pt-BR', { numeric: true, sensitivity: 'base' });
+const naturalColl = new Intl.Collator('pt-BR', { numeric: true, sensitivity: 'base' }); // um só, reaproveitado (localeCompare com opções cria um novo a cada comparação e deixava a troca de aba lenta)
+const natural = (a, b) => naturalColl.compare(a, b);
 const fmtSize = b => b > 1e9 ? (b / 1e9).toFixed(1).replace('.', ',') + ' GB' : (b / 1e6).toFixed(b > 1e8 ? 0 : 1).replace('.', ',') + ' MB';
 
 /* ---------------- configurações (local) ---------------- */
@@ -3118,7 +3143,7 @@ function navPop() {
 }
 function setView(v) {
   if (v !== view || query || Object.values(SEL).some(x => x.size)) navPush();
-  if (document.startViewTransition && v !== view && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  if (document.startViewTransition && v !== view && !document.documentElement.classList.contains('touch') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.documentElement.classList.add('vt');
     const t = document.startViewTransition(() => setViewNow(v));
     t.finished.finally(() => document.documentElement.classList.remove('vt'));
@@ -4859,11 +4884,29 @@ if ('serviceWorker' in navigator && document.querySelector('link[rel="manifest"]
   const bnav = $('#bnav');
   const bnavSync = () => $$('#bnav button').forEach(b => b.setAttribute('aria-current', !query && b.dataset.view === view ? 'page' : 'false'));
   { const base = render; render = function () { const r = base.apply(this, arguments); bnavSync(); return r; }; }
+  // bnav v2: indicador que desliza; a aba anima primeiro e a estante carrega logo depois (sem engasgo)
+  const ind = document.createElement('i'); ind.className = 'bind'; ind.setAttribute('aria-hidden', 'true'); bnav.prepend(ind);
+  const bnavInd = () => {
+    const a = bnav.querySelector('[aria-current="page"] .bp'); if (!a) { ind.style.opacity = 0; return; }
+    const r = a.getBoundingClientRect(), n = bnav.getBoundingClientRect(); if (!r.width) return;
+    ind.style.opacity = 1; ind.style.width = r.width + 'px'; ind.style.height = r.height + 'px';
+    ind.style.transform = `translate3d(${(r.left - n.left - bnav.clientLeft).toFixed(1)}px, ${(r.top - n.top - bnav.clientTop).toFixed(1)}px, 0)`;
+  };
+  { const base = render; render = function () { const r = base.apply(this, arguments); requestAnimationFrame(bnavInd); return r; }; }
+  addEventListener('resize', () => requestAnimationFrame(bnavInd));
+  let navT = 0;
   bnav.addEventListener('click', e => {
-    const b = e.target.closest('[data-view]'); if (!b) return; haptic(8);
+    const b = e.target.closest('[data-view]'); if (!b) return; e.stopPropagation(); haptic(8); // o clique geral de [data-view] não roda junto
     if (b.dataset.view === view && !query) { scrollTo({ top: 0, behavior: 'smooth' }); return; } // tocar na aba atual sobe para o topo
-    setView(b.dataset.view);
+    $$('#bnav button').forEach(x => x.setAttribute('aria-current', x === b ? 'page' : 'false'));
+    bnavInd(); b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
+    clearTimeout(navT);
+    navT = setTimeout(() => requestAnimationFrame(() => requestAnimationFrame(() => {
+      setView(b.dataset.view);
+      const m = $('main'); m.classList.remove('vin'); void m.offsetWidth; m.classList.add('vin');
+    })), 40);
   });
+  requestAnimationFrame(bnavInd);
   bnavSync();
 
   // topo some ao rolar para baixo e volta ao rolar para cima
