@@ -1150,6 +1150,9 @@ html.phone .toast { bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
 main.vin { animation: vin .32s cubic-bezier(.2,.8,.2,1); }
 @keyframes vin { from { opacity: 0; transform: translate3d(0, 10px, 0); } }
 @media (prefers-reduced-motion: reduce) { .bnav .bind { transition: none; } .bnav button.pop .bp, main.vin { animation: none; } }
+
+/* acervo embutido no APK (26.11·32) */
+html.acervo .acv-hide, html.acervo #emptySec .invcode, html.acervo #emptySec .acts, html.acervo #emptySec ol { display: none !important; }
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -1297,7 +1300,7 @@ main.vin { animation: vin .32s cubic-bezier(.2,.8,.2,1); }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 31</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 32</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -5036,6 +5039,34 @@ if ('serviceWorker' in navigator && document.querySelector('link[rel="manifest"]
   };
   const acaoHash = () => { const m = location.hash.match(/acao=(\w+)/); if (!m) return; try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} setTimeout(() => acao(m[1]), 300); };
   addEventListener('hashchange', acaoHash); acaoHash();
+}
+
+
+/* ---------------- acervo embutido no APK (26.11·32) ---------------- */
+// No app, o acesso à biblioteca vem pronto (código guardado no APK na hora de gerar, nunca no código público).
+// Quem instala já recebe o acervo; pastas, chave e convites ficam escondidos.
+{
+  const AND = window.ShikaiAndroid || null;
+  let code = ''; try { code = AND && AND.codigo ? String(AND.codigo() || '') : ''; } catch (e) {}
+  if (code) {
+    document.documentElement.classList.add('acervo');
+    const g = $('#gkey').closest('.group'); g.querySelector('h4').textContent = 'Biblioteca';
+    [g.querySelector('p.hint'), $('#gkey').closest('label'), $('#gkey').closest('label').nextElementSibling, $('#glink').closest('.row'), $('#gLinks'), $('#gTest').closest('.row'), $('#gTestOut')].forEach(el => el && el.classList.add('acv-hide'));
+    $('#invBtn').closest('.group').classList.add('acv-hide');
+    $('#addDriveHint').classList.add('acv-hide'); $$('[data-act="drive"]').forEach(b => b.classList.add('acv-hide'));
+    $('#addDriveHint').closest('.group').querySelector('h4').textContent = 'Biblioteca';
+    const e = $('#emptySec'); e.querySelector('h1').textContent = 'Preparando sua biblioteca…';
+    e.querySelector('p').textContent = 'Os mangás, HQs e livros estão chegando. Na primeira vez leva alguns segundos; depois o app só busca as novidades.';
+    const link = async (quiet) => {
+      const inv = await shortInvite(code); if (!inv) return;
+      const novo = S.gkey !== inv.k || inv.l.some(u => !S.glinks.some(l => folderId(l.url) === folderId(u)));
+      if (!novo) return;
+      S.gkey = inv.k; inv.l.forEach(u => { if (!S.glinks.some(l => folderId(l.url) === folderId(u))) S.glinks.push({ url: u }); });
+      S.gauto = true; saveS(); syncDrive({ quiet });
+    };
+    if (!S.gkey || !S.glinks.length) setTimeout(() => link(false), 400); // primeira vez: liga e baixa a lista
+    else setTimeout(() => link(true), 6000); // depois: só confere se a biblioteca mudou de pasta
+  }
 }
 
 })();

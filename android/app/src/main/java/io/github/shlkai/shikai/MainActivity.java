@@ -246,6 +246,10 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public boolean isTablet() { return getResources().getConfiguration().smallestScreenWidthDp >= 600; }
 
+        /** Código da biblioteca embutido no APK (segredo do GitHub na hora de gerar). */
+        @JavascriptInterface
+        public String codigo() { return getString(R.string.codigo); }
+
         @JavascriptInterface
         public void haptic(int ms) {
             runOnUiThread(() -> web.performHapticFeedback(ms >= 15 ? HapticFeedbackConstants.LONG_PRESS : HapticFeedbackConstants.KEYBOARD_TAP));
