@@ -950,7 +950,7 @@ dialog.sgdlg[data-pt="drips"]::before { background-repeat: repeat-x; opacity: .1
 .sgdlg .sgx-hero::before { background: linear-gradient(180deg, rgba(0,0,0,.1) 0%, color-mix(in srgb, var(--tbg) 40%, transparent) 55%, var(--tbg) 100%), radial-gradient(circle at 50% 35%, color-mix(in srgb, var(--c) 40%, transparent), transparent 65%); }
 .sgdlg .sgx-dock { background: linear-gradient(180deg, transparent, color-mix(in srgb, var(--tbg) 94%, transparent) 30%); }
 .sgdlg .sgx-poster { z-index: 1; }
-.sgx-emb { position: absolute; left: 50%; top: calc(175px + env(safe-area-inset-top, 0px)); width: 350px; height: 350px; transform: translate(-50%, -50%); z-index: 0; overflow: visible; fill: none; stroke: var(--c); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; opacity: 0; filter: drop-shadow(0 0 6px var(--c)) drop-shadow(0 0 22px var(--c)); transition: opacity .5s; pointer-events: none; }
+.sgx-hero > .sgx-emb { position: absolute; left: 50%; top: calc(175px + env(safe-area-inset-top, 0px)); width: 350px; height: 350px; transform: translate(-50%, -50%); z-index: 0; overflow: visible; fill: none; stroke: var(--c); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; opacity: 0; filter: drop-shadow(0 0 6px var(--c)) drop-shadow(0 0 22px var(--c)); transition: opacity .5s; pointer-events: none; }
 .sgx-emb .f { fill: var(--c2); stroke: none; }
 .sgx-emb .s, .sgfx .emb .s { fill: var(--c); stroke: none; }
 :is(.sgx-emb, .sgfx .emb, .sgx-eye .mi, .sg-wm) .k { fill: var(--tbg, #0b0e0d); stroke: none; }
@@ -958,7 +958,7 @@ dialog.sgdlg[data-pt="drips"]::before { background-repeat: repeat-x; opacity: .1
 :is(.sgx-emb, .sgfx .emb, .sgx-eye .mi, .sg-wm) .r { fill: #d62828; stroke: none; }
 :is(.sgx-emb, .sgfx .emb, .sgx-eye .mi, .sg-wm) .kx { fill: none; stroke: var(--tbg, #0b0e0d); stroke-width: 4.5; }
 .sgx-emb text { fill: var(--c); stroke: none; }
-.sgx-emb.on { opacity: .55; animation: sgxBreathe 5s ease-in-out .6s infinite; }
+.sgx-hero > .sgx-emb.on { opacity: .55; animation: sgxBreathe 5s ease-in-out .6s infinite; }
 @keyframes sgxBreathe { 50% { opacity: .35; transform: translate(-50%, -50%) scale(1.05); } }
 .sgx-eye .mi { width: 17px; height: 17px; fill: none; stroke: var(--c); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 0 3px var(--c)); }
 .sgx-eye .mi .f, .sgx-eye .mi .s, .sgx-eye .mi text { fill: var(--c); stroke: none; }
@@ -1013,7 +1013,52 @@ dialog.sgdlg[data-pt="drips"]::before { background-repeat: repeat-x; opacity: .1
 .sgfx .beam { position: absolute; left: 50%; bottom: -8%; width: 70vw; height: 110vh; margin-left: -35vw; transform-origin: 50% 100%; background: linear-gradient(0deg, color-mix(in srgb, var(--c2) 75%, transparent), transparent 90%); clip-path: polygon(47% 100%, 53% 100%, 100% 0, 0 0); animation: fxBeam 1.3s ease-out both; --b: -38deg; }
 .sgfx .beam.b2 { --b: 34deg; animation-delay: .12s; opacity: .5; }
 @keyframes fxBeam { from { transform: rotate(var(--b)); opacity: 0; } 30% { opacity: .9; } to { transform: rotate(0); opacity: .55; } }
-@media (prefers-reduced-motion: reduce) { .sgx-emb.on { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .sgx-emb.on { animation: none; } .sgx-art *, .sgx-art { animation: none !important; } }
+/* 26.11·35: cena ilustrada de cada saga no topo */
+.sgx-hero.has-art { padding-top: calc(clamp(196px, 52vw, 290px) + env(safe-area-inset-top, 0px)); }
+.sgx-art { position: absolute; left: 0; top: env(safe-area-inset-top, 0px); width: 100%; aspect-ratio: 400 / 360; max-height: 520px; z-index: -2; will-change: transform; }
+.sgx-art .sgx-emb { overflow: visible; fill: none; stroke: var(--c); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; opacity: 0; transition: opacity .5s; filter: drop-shadow(0 0 5px var(--c)) drop-shadow(0 0 18px var(--c)); }
+.sgx-art .sgx-emb.on { opacity: 1; animation: aGlow 5s ease-in-out 1s infinite; }
+@keyframes aGlow { 50% { opacity: .82; } }
+.sgdlg .sgx-hero.has-art::before { background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 30%, color-mix(in srgb, var(--tbg) 55%, transparent) 58%, var(--tbg) 82%); }
+.sgx-art :is(.a-spin, .a-rise, .a-drift, .a-pulse, .a-wave, .a-rain, .a-flick, .a-hand, .a-sway, .a-flash, .a-fall, .a-ping, .a-dripp, .a-pop), .sgx-art .a-tw > *, .sgx-art .a-ember > *, .sgx-art .a-zip > * { transform-box: view-box; }
+.sgx-art .a-tw > * { animation: aTw 3.2s ease-in-out infinite; }
+@keyframes aTw { 50% { opacity: .15; } }
+.sgx-art .a-spin { animation: aSpin 140s linear infinite; } .sgx-art .a-spin.r { animation-direction: reverse; }
+@keyframes aSpin { to { transform: rotate(360deg); } }
+.sgx-art .a-rise { animation: aRise 2.6s cubic-bezier(.2,.7,.2,1) .2s both; }
+@keyframes aRise { from { transform: translateY(90px); opacity: .4; } }
+.sgx-art .a-drift { animation: aDrift 26s ease-in-out infinite alternate; }
+@keyframes aDrift { to { transform: translateX(-30px); } }
+.sgx-art .a-pulse { animation: aPulse 5s ease-in-out infinite; }
+@keyframes aPulse { 50% { opacity: .55; } }
+.sgx-art .a-wave { animation: aWave 7s ease-in-out infinite alternate; }
+@keyframes aWave { from { transform: translateY(-30px); } to { transform: translateY(14px); } }
+.sgx-art .a-rain { animation: aRain .55s linear infinite; }
+@keyframes aRain { to { transform: translate(-12px, 38px); } }
+.sgx-art .a-flick { animation: aFlick 1.3s ease-in-out infinite alternate; }
+@keyframes aFlick { to { transform: scaleY(.8) skewX(4deg); } }
+.sgx-art .a-ember > * { animation: aEmber 5s linear infinite; }
+@keyframes aEmber { from { transform: translateY(0); opacity: 1; } to { transform: translateY(-220px); opacity: 0; } }
+.sgx-art .a-hand { animation: aHand 2.8s cubic-bezier(.5,0,.2,1) .2s both; }
+@keyframes aHand { from { transform: rotate(-1080deg); } }
+.sgx-art .a-draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: aDraw 1.8s .3s ease-out forwards; }
+@keyframes aDraw { to { stroke-dashoffset: 0; } }
+.sgx-art .a-zip > * { animation: aZip 1.6s linear infinite; }
+@keyframes aZip { from { transform: translateX(260px); opacity: 0; } 30% { opacity: 1; } to { transform: translateX(-300px); opacity: 0; } }
+.sgx-art .a-sway { animation: aSway 7s ease-in-out infinite alternate; }
+@keyframes aSway { from { transform: rotate(-5deg); } to { transform: rotate(4deg); } }
+.sgx-art .a-flash { opacity: 0; animation: aFlash 5s linear infinite; }
+@keyframes aFlash { 0%, 60%, 66%, 100% { opacity: 0; } 61%, 64% { opacity: 1; } 62% { opacity: .2; } }
+.sgx-art .a-fall { animation: aFall 3.4s linear infinite; }
+@keyframes aFall { from { transform: translate(-80px, -80px); opacity: 0; } 20% { opacity: 1; } to { transform: translate(80px, 80px); opacity: 0; } }
+.sgx-art .a-ping { animation: aPing 4.5s ease-out infinite; }
+@keyframes aPing { from { transform: scale(.5); opacity: 1; } to { transform: scale(1.25); opacity: 0; } }
+.sgx-art .a-dripp { transform-origin: 200px 0; animation: aDrip 4s ease-in-out infinite alternate; }
+@keyframes aDrip { to { transform: scaleY(1.25); } }
+.sgx-art .a-pop { animation: aPop .7s 1.6s cubic-bezier(.2,.9,.3,1.4) both; }
+@keyframes aPop { from { opacity: 0; } }
+
 .sgdlg .sgx-dock .go, .sgdlg .sgd-play, .sgdlg .sgx-here, .sgdlg .sgd-tl li.lido .dotn, .sgdlg .sgd-tl li.cur .dotn { color: var(--on, #fff); }
 
 .sgd-src { font-size: 11.5px; color: var(--muted); padding: 0 18px calc(20px + env(safe-area-inset-bottom, 0px)); }
@@ -3516,7 +3561,7 @@ var SG_KIND = (() => {
   put('personagem', 'batman-morrison batman-snyder batman-king batman-classicos lv-90 lv-johns lv-hoje elseworlds-superman xmen-classicos xmen-moderno aranha simbiontes demolidor cavaleiro-lua thor hulk loki surfista magneto visao dracula motoqueiro asa-noturna justiceiro shang-chi estranho sentinela arlequina arqueiro mulher-maravilha');
   put('equipe', 'jovens-vingadores titas esquadrao inumanos liga-classica patrulha cosmico');
   put('alt', 'dceased injustica zumbis');
-  put('serie', 'invencivel kickass tmnt transformers alien-predador power-rangers sandman hellblazer preacher star-wars spawn hellboy sonic games wildstorm milestone charlton quarto-mundo');
+  put('serie', 'godzilla invencivel kickass tmnt transformers alien-predador power-rangers sandman hellblazer preacher star-wars spawn hellboy sonic games wildstorm milestone charlton quarto-mundo');
   put('guia', 'linha-dc linha-marvel');
   return m;
 })();
@@ -3831,7 +3876,186 @@ var SG_EMB = (() => {
     hand: P(fist) + P('M44 34v20M60 34v20M74 34v20M24 54h50', 'kx', 'style="stroke-width:3" ') + P('M30 30c-2-10 4-20 14-24M76 30c2-10-2-18-10-22', '', 'style="stroke-width:6;stroke:var(--c2)" '),
     ring: ring(32, 22, 'f') + P('M2 40h22M6 54h16M2 68h20', '', 'style="stroke-width:4" ') + P('M84 18l8-10M90 30l8-4', '', 'style="stroke-width:3;stroke:var(--c2)" '),
     pad: P('M22 32h56c10 0 16 8 18 20l2 18c1 8-8 14-14 8L72 66H28L16 78c-6 6-15 0-14-8l2-18c2-12 8-20 18-20z') + P('M24 42h8v6h6v8h-6v6h-8v-6h-6v-8h6z', 'k') + C(68, 46, 4.5, 'f') + C(78, 55, 4.5, 'f'),
+    kaiju: P('M50 4l10 24 14-12-2 26 16-6-8 22 14 2-18 20H30L12 60l14-2-8-22 16 6-2-26 14 12z') + P('M50 30l5 14 8-6-1 14 9-3-5 12 7 1-9 10H36l-9-10 7-1-5-12 9 3-1-14 8 6z', 'f') + P('M14 92h72', '', 'style="stroke-width:5" '),
     storm: P('M24 62c-12 0-18-8-18-16s8-16 18-14c2-12 12-20 26-20 12 0 22 8 24 18 12 0 20 8 20 16s-8 16-18 16z') + P('M56 54 40 76h12l-8 22 24-30H56l6-14z', 'f')
+  };
+})();
+// cenas ilustradas de cada saga (400x360): céu + camadas temáticas + emblema no foco, com animações leves
+var SG_SC = (() => {
+  const rnd = seed => { let h = 2166136261; for (const ch of String(seed)) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return () => { h ^= h << 13; h ^= h >>> 17; h ^= h << 5; return ((h >>> 0) % 10000) / 10000; }; };
+  const f1 = n => +n.toFixed(1);
+  const SK = {
+    night: ['#04060B', 'color-mix(in srgb, var(--c) 30%, #070A12)'],
+    dawn: ['#1B1036', '#7A2E5C', '#F06A3A', '#FFC85A'],
+    void: ['#030303', 'color-mix(in srgb, var(--c) 45%, #0a0000)'],
+    cosmos: ['#020311', 'color-mix(in srgb, var(--c) 35%, #0B0730)'],
+    storm: ['#0B0F16', 'color-mix(in srgb, var(--c) 25%, #2A3340)'],
+    fire: ['#0A0302', 'color-mix(in srgb, var(--c) 55%, #2A0800)'],
+    dream: ['#04050C', 'color-mix(in srgb, var(--c) 25%, #1B1A36)'],
+    day: ['color-mix(in srgb, var(--c) 35%, #0E2A55)', 'color-mix(in srgb, var(--c2) 40%, #4A86C8)']
+  };
+  const sky = (k = 'night') => { const c = SK[k] || SK.night; return `<linearGradient id="sga-sky" x1="0" y1="0" x2="0" y2="1">${c.map((x, i) => `<stop offset="${i / (c.length - 1)}" style="stop-color:${x}"/>`).join('')}</linearGradient>`; };
+  // camadas: cada uma recebe (R, o) e devolve [defs, corpo]
+  const L = {};
+  L.stars = (R, o) => ['', `<g class="a-tw">${Array.from({ length: o.n || 70 }, (_, i) => `<circle cx="${f1(R() * 400)}" cy="${f1(R() * (o.h || 260))}" r="${f1(R() < .12 ? 1.6 : .4 + R() * .8)}" fill="#fff" opacity="${f1(.3 + R() * .7)}" style="animation-delay:-${f1(R() * 4)}s"/>`).join('')}</g>`];
+  L.halftone = () => ['<pattern id="sga-ht" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.1" fill="#fff"/></pattern><linearGradient id="sga-htm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".7" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="sga-hm"><rect width="400" height="360" fill="url(#sga-htm)"/></mask>', '<rect width="400" height="360" fill="url(#sga-ht)" opacity=".09" mask="url(#sga-hm)"/>'];
+  L.glow = (R, o) => ['<radialGradient id="sga-gl"><stop offset="0" style="stop-color:var(--c)" stop-opacity=".75"/><stop offset=".45" style="stop-color:var(--c)" stop-opacity=".22"/><stop offset="1" style="stop-color:var(--c)" stop-opacity="0"/></radialGradient>', `<circle class="a-pulse" cx="200" cy="${o.y || 118}" r="${o.r || 150}" fill="url(#sga-gl)"/>`];
+  // Terras paralelas girando numa órbita, com a onda de antimatéria
+  L.multiverse = (R, o) => {
+    const hues = ['#2E7DD7', '#C0392B', '#27AE60', '#8E44AD', '#E67E22', '#16A085', '#D4AC0D', '#5D6D7E', '#E84393', '#00B8D4', '#A04000', '#6C5CE7'];
+    const n = o.n || 12, cx = 200, cy = o.y || 122, rx = 182, ry = 62, dur = 46;
+    let defs = '<radialGradient id="sga-sh" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".65"/></radialGradient>';
+    defs += `<path id="sga-orb" d="M${cx + rx} ${cy}A${rx} ${ry} 0 1 1 ${cx - rx} ${cy}A${rx} ${ry} 0 1 1 ${cx + rx} ${cy}"/>`;
+    const earth = (i, r) => { const k = hues[i % hues.length]; return `<g><circle r="${r}" fill="${k}"/><path d="M${-r * .5} ${-r * .3}c${r * .3} ${-r * .3} ${r * .6} 0 ${r * .5} ${r * .3}s${-r * .5} ${r * .2} ${-r * .5} ${-r * .3}zM${r * .1} ${r * .2}c${r * .3} 0 ${r * .5} ${r * .2} ${r * .3} ${r * .5}s${-r * .5} 0 ${-r * .3} ${-r * .5}z" fill="#E8F5E9" opacity=".55"/><circle r="${r}" fill="url(#sga-sh)"/><circle r="${r + 1.5}" fill="none" stroke="${k}" stroke-opacity=".5"/></g>`; };
+    let b = `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="none" stroke="#fff" stroke-opacity=".12" stroke-dasharray="2 6"/>`;
+    // onda de antimatéria (branca e vermelha) varrendo o céu
+    b += `<g class="a-wave"><path d="M-40 40Q120 -30 200 30T440 40L440 -20H-40z" fill="#fff" opacity=".85"/><path d="M-40 52Q120 -14 200 46T440 52" fill="none" stroke="#E23B3B" stroke-width="7" opacity=".9"/><path d="M-40 64Q120 2 200 60T440 64" fill="none" stroke="#E23B3B" stroke-width="2" opacity=".5"/></g>`;
+    for (let i = 0; i < n; i++) { const r = 9 + (i % 3) * 3; b += `<g>${earth(i, r)}<animateMotion dur="${dur}s" begin="-${f1(i * dur / n)}s" repeatCount="indefinite"><mpath href="#sga-orb"/></animateMotion></g>`; }
+    return [defs, b];
+  };
+  L.sunrise = (R, o) => {
+    const y = o.y || 210;
+    const defs = '<radialGradient id="sga-sun"><stop offset="0" stop-color="#FFF6D5"/><stop offset=".55" stop-color="#FFD166"/><stop offset="1" stop-color="#FF8C42"/></radialGradient><radialGradient id="sga-sunh"><stop offset="0" stop-color="#FFD166" stop-opacity=".7"/><stop offset="1" stop-color="#FF6B35" stop-opacity="0"/></radialGradient><clipPath id="sga-hz"><rect width="400" height="' + y + '"/></clipPath>';
+    const rays = Array.from({ length: 16 }, (_, i) => { const a = i * Math.PI / 8, a2 = a + .09; return `M200 ${y}L${f1(200 + 420 * Math.cos(a))} ${f1(y + 420 * Math.sin(a))}L${f1(200 + 420 * Math.cos(a2))} ${f1(y + 420 * Math.sin(a2))}z`; }).join('');
+    let b = `<g clip-path="url(#sga-hz)"><path class="a-spin" style="transform-origin:200px ${y}px" d="${rays}" fill="#FFE29A" opacity=".16"/><g class="a-rise"><circle cx="200" cy="${y}" r="150" fill="url(#sga-sunh)"/><circle cx="200" cy="${y}" r="66" fill="url(#sga-sun)"/></g></g>`;
+    b += `<g opacity=".55"><path class="a-drift" d="M-20 ${y - 70}h120a10 10 0 0 0 0-14h-60M250 ${y - 104}h160M280 ${y - 92}h90" stroke="#FFD9A8" stroke-width="5" stroke-linecap="round" fill="none"/></g>`;
+    b += `<path d="M0 ${y}C60 ${y - 14} 110 ${y - 6} 160 ${y - 2}S300 ${y - 16} 400 ${y - 4}V360H0z" fill="#1A0E1E"/><path d="M0 ${y + 18}C90 ${y + 4} 170 ${y + 22} 260 ${y + 12}S360 ${y + 4} 400 ${y + 14}V360H0z" fill="#0D0710"/>`;
+    return [defs, b];
+  };
+  L.city = (R, o) => {
+    let b = '', x = -6, top = o.top || 238;
+    const win = [];
+    while (x < 406) { const w = 18 + R() * 34, h = 40 + R() * 90; b += `<rect x="${f1(x)}" y="${f1(top + 100 - h)}" width="${f1(w)}" height="${f1(h + 40)}"/>`; if (R() < .35) b += `<rect x="${f1(x + w / 2 - 1.5)}" y="${f1(top + 100 - h - 16)}" width="3" height="16"/>`; for (let k = 0; k < 4; k++) if (R() < .6) win.push(`<rect x="${f1(x + 4 + R() * (w - 10))}" y="${f1(top + 100 - h + 8 + R() * (h - 16))}" width="3" height="4"/>`); x += w + 1; }
+    return ['', `<g fill="#05070A">${b}</g><g class="a-tw" fill="${o.win || '#FFD36B'}" opacity=".7">${win.join('')}</g>`];
+  };
+  L.signal = (R, o) => ['<linearGradient id="sga-beam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFF3B0" stop-opacity=".0"/><stop offset=".3" stop-color="#FFF3B0" stop-opacity=".35"/><stop offset="1" stop-color="#FFF3B0" stop-opacity=".12"/></linearGradient>', `<path class="a-sway" style="transform-origin:300px 330px" d="M292 330L130 70h150L308 330z" fill="url(#sga-beam)"/><ellipse cx="205" cy="${o.y || 112}" rx="92" ry="58" fill="#FFF3B0" opacity=".12"/>`];
+  L.clouds = (R, o) => ['<filter id="sga-bl"><feGaussianBlur stdDeviation="9"/></filter>', `<g filter="url(#sga-bl)" opacity="${o.op || .5}" class="a-drift">${Array.from({ length: 8 }, () => `<ellipse cx="${f1(R() * 400)}" cy="${f1(30 + R() * (o.h || 150))}" rx="${f1(50 + R() * 60)}" ry="${f1(10 + R() * 14)}" fill="${o.k || '#3B4656'}"/>`).join('')}</g>`];
+  L.rain = (R) => ['', `<g class="a-rain" stroke="#BFD7EA" stroke-opacity=".35" stroke-width="1.2">${Array.from({ length: 60 }, () => { const x = R() * 440, y = R() * 360; return `<path d="M${f1(x)} ${f1(y)}l-7 22"/>`; }).join('')}</g>`];
+  L.moon = (R, o) => ['<radialGradient id="sga-mn" cx=".4" cy=".35"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".7" stop-color="#DCE3EA"/><stop offset="1" stop-color="#A9B4BF"/></radialGradient>', `<circle cx="${o.x || 200}" cy="${o.y || 118}" r="${o.r || 92}" fill="url(#sga-mn)" opacity="${o.op || .9}"/><g fill="#9AA6B2" opacity=".45"><circle cx="${(o.x || 200) - 30}" cy="${(o.y || 118) - 26}" r="14"/><circle cx="${(o.x || 200) + 34}" cy="${(o.y || 118) + 20}" r="20"/><circle cx="${(o.x || 200) - 18}" cy="${(o.y || 118) + 42}" r="9"/></g>`];
+  L.moonside = (R, o) => L.moon(R, { x: 316, y: 74, r: 50, op: .85 });
+  L.web = (R, o) => { const cx = 200, cy = o.y || 118, N = 14, pt = (i, r) => { const a = i * 2 * Math.PI / N + .1; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; }; let s = ''; for (let i = 0; i < N; i++) { const [x, y] = pt(i, 330); s += `M${cx} ${cy}L${f1(x)} ${f1(y)}`; } for (let k = 1; k <= 8; k++) { const r = k * 32; const [x0, y0] = pt(0, r); s += `M${f1(x0)} ${f1(y0)}`; for (let i = 1; i <= N; i++) { const [x, y] = pt(i, r), [mx, my] = pt(i - .5, r * .86); s += `Q${f1(mx)} ${f1(my)} ${f1(x)} ${f1(y)}`; } } return ['', `<path d="${s}" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="1.1"/>`]; };
+  L.fire = (R, o) => ['<linearGradient id="sga-fl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" style="stop-color:var(--c)"/><stop offset=".6" style="stop-color:var(--c2)" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>', `<g fill="url(#sga-fl)">${Array.from({ length: 14 }, (_, i) => { const x = i * 31 - 10 + R() * 10, h = 80 + R() * 110, w = 26 + R() * 22; return `<path class="a-flick" style="transform-origin:${f1(x)}px 360px;animation-delay:-${f1(R())}s" d="M${f1(x - w)} 360C${f1(x - w)} ${f1(360 - h * .5)} ${f1(x - 4)} ${f1(360 - h * .6)} ${f1(x)} ${f1(360 - h)}C${f1(x + 6)} ${f1(360 - h * .55)} ${f1(x + w)} ${f1(360 - h * .5)} ${f1(x + w)} 360z" opacity="${f1(.5 + R() * .4)}"/>`; }).join('')}</g><g class="a-ember" fill="var(--c2)">${Array.from({ length: 26 }, () => `<circle cx="${f1(R() * 400)}" cy="${f1(200 + R() * 160)}" r="${f1(1 + R() * 2)}" style="animation-delay:-${f1(R() * 5)}s"/>`).join('')}</g>`];
+  L.clock = (R, o) => { const cy = o.y || 118; let t = ''; for (let i = 0; i < 60; i++) { const a = i * Math.PI / 30, r1 = i % 5 ? 136 : 126; t += `M${f1(200 + r1 * Math.cos(a))} ${f1(cy + r1 * Math.sin(a))}L${f1(200 + 142 * Math.cos(a))} ${f1(cy + 142 * Math.sin(a))}`; } return ['', `<g opacity=".55"><circle cx="200" cy="${cy}" r="150" fill="none" stroke="var(--c)" stroke-width="3"/><circle cx="200" cy="${cy}" r="120" fill="none" stroke="var(--c2)" stroke-opacity=".4" stroke-dasharray="3 9"/><path d="${t}" stroke="var(--c)" stroke-width="2"/><path class="a-hand" style="transform-origin:200px ${cy}px" d="M200 ${cy}V${cy - 132}" stroke="var(--c2)" stroke-width="3" stroke-linecap="round"/></g>`]; };
+  L.cracks = (R, o) => { const cy = o.y || 118; let s = ''; for (let i = 0; i < 11; i++) { let a = i * 2 * Math.PI / 11 + R() * .3, x = 200, y = cy; s += `M${x} ${y}`; for (let k = 0; k < 6; k++) { x += Math.cos(a) * (40 + R() * 30); y += Math.sin(a) * (40 + R() * 30); a += (R() - .5) * .6; s += `L${f1(x)} ${f1(y)}`; } } return ['', `<path class="a-draw" pathLength="1" d="${s}" fill="none" stroke="var(--c2)" stroke-width="2" stroke-opacity=".55"/><path d="${s}" fill="none" stroke="#fff" stroke-width=".6" stroke-opacity=".5"/>`]; };
+  L.speed = (R, o) => ['', `<g class="a-zip" stroke-linecap="round">${Array.from({ length: 26 }, () => { const y = R() * 360, x = R() * 400, w = 40 + R() * 160; return `<path d="M${f1(x)} ${f1(y)}h${f1(w)}" stroke="${R() < .5 ? 'var(--c2)' : '#fff'}" stroke-width="${f1(1 + R() * 3)}" opacity="${f1(.2 + R() * .5)}" style="animation-delay:-${f1(R())}s"/>`; }).join('')}</g><path d="M30 60l40 30-20 6 40 40M370 250l-40-30 20-6-40-40" fill="none" stroke="var(--c2)" stroke-width="3" opacity=".6"/>`];
+  L.rays = (R, o) => { const cy = o.y || 118; return ['', `<path class="a-spin" style="transform-origin:200px ${cy}px" d="${Array.from({ length: 24 }, (_, i) => { const a = i * Math.PI / 12, a2 = a + .05; return `M200 ${cy}L${f1(200 + 400 * Math.cos(a))} ${f1(cy + 400 * Math.sin(a))}L${f1(200 + 400 * Math.cos(a2))} ${f1(cy + 400 * Math.sin(a2))}z`; }).join('')}" fill="var(--c)" opacity=".13"/>`]; };
+  L.corps = (R, o) => { const cy = o.y || 118, k = ['#ff3b30', '#ff9500', '#ffcc00', '#34c759', '#0a84ff', '#5e5ce6', '#bf5af2', '#e5e5e5', '#222']; return ['', `<g class="a-spin" style="transform-origin:200px ${cy}px;animation-duration:60s">${k.map((c, i) => { const a = i * 2 * Math.PI / k.length; return `<circle cx="${f1(200 + 150 * Math.cos(a))}" cy="${f1(cy + 150 * Math.sin(a))}" r="16" fill="none" stroke="${c}" stroke-width="5" opacity=".75"/><circle cx="${f1(200 + 150 * Math.cos(a))}" cy="${f1(cy + 150 * Math.sin(a))}" r="26" fill="${c}" opacity=".12"/>`; }).join('')}</g>`]; };
+  L.sand = (R, o) => { const cy = o.y || 118; let d = ''; for (let i = 0; i < 160; i++) { const t = i / 160 * 6 * Math.PI, r = 20 + i * 1.1; d += `<circle cx="${f1(200 + r * Math.cos(t))}" cy="${f1(cy + r * .7 * Math.sin(t))}" r="${f1(.6 + R() * 1.4)}"/>`; } return ['', `<g class="a-spin" style="transform-origin:200px ${cy}px;animation-duration:70s" fill="var(--c)" opacity=".7">${d}</g>`]; };
+  L.smoke = (R, o) => ['<filter id="sga-sm"><feTurbulence type="fractalNoise" baseFrequency=".012 .03" numOctaves="3" seed="' + (o.seed || 4) + '"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 -.35"/><feGaussianBlur stdDeviation="2"/></filter>', `<rect class="a-drift" width="480" height="360" x="-40" filter="url(#sga-sm)" opacity="${o.op || .35}" style="mix-blend-mode:screen"/>`];
+  L.vines = (R, o) => { let s = '', fl = ''; for (let i = 0; i < 7; i++) { let x = R() * 400, y = 360; s += `M${f1(x)} ${y}`; for (let k = 0; k < 4; k++) { const nx = x + (R() - .5) * 120, ny = y - 40 - R() * 50; s += `Q${f1(x + (R() - .5) * 90)} ${f1((y + ny) / 2)} ${f1(nx)} ${f1(ny)}`; x = nx; y = ny; } fl += `<g transform="translate(${f1(x)} ${f1(y)})">${Array.from({ length: 5 }, (_, j) => `<ellipse rx="4" ry="9" cy="-8" fill="var(--c2)" transform="rotate(${j * 72})"/>`).join('')}<circle r="3.5" fill="#fff"/></g>`; } return ['', `<path class="a-draw" pathLength="1" d="${s}" fill="none" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".7"/><g class="a-pop">${fl}</g>`]; };
+  L.portal = (R, o) => { const cy = o.y || 118; return ['', `<g opacity=".6" fill="none"><circle class="a-spin" style="transform-origin:200px ${cy}px" cx="200" cy="${cy}" r="140" stroke="var(--c)" stroke-width="3" stroke-dasharray="14 6 3 6"/><circle class="a-spin r" style="transform-origin:200px ${cy}px" cx="200" cy="${cy}" r="116" stroke="var(--c2)" stroke-width="2" stroke-dasharray="2 8"/><path class="a-spin" style="transform-origin:200px ${cy}px;animation-duration:50s" d="${Array.from({ length: 8 }, (_, i) => { const a = i * Math.PI / 4; return `M${f1(200 + 100 * Math.cos(a))} ${f1(cy + 100 * Math.sin(a))}m-22 0a22 22 0 1 0 44 0a22 22 0 1 0-44 0`; }).join('')}" stroke="var(--c)" stroke-width="1.5"/></g>`]; };
+  L.floor = (R, o) => { let s = ''; for (let i = -10; i <= 10; i++) s += `M200 210L${200 + i * 60} 360`; for (let k = 0; k < 7; k++) { const y = 210 + Math.pow(k / 6, 2) * 150; s += `M0 ${f1(y)}H400`; } return ['<linearGradient id="sga-fm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient><mask id="sga-fmm"><rect y="200" width="400" height="160" fill="url(#sga-fm)"/></mask>', `<path d="${s}" stroke="var(--c)" stroke-width="1.4" fill="none" opacity=".7" mask="url(#sga-fmm)"/><path d="M0 210H400" stroke="var(--c2)" stroke-width="2" opacity=".8"/>`]; };
+  L.nebula = (R, o) => ['<filter id="sga-nb"><feGaussianBlur stdDeviation="26"/></filter>', `<g filter="url(#sga-nb)" class="a-pulse">${Array.from({ length: 6 }, (_, i) => `<ellipse cx="${f1(R() * 400)}" cy="${f1(R() * 260)}" rx="${f1(60 + R() * 90)}" ry="${f1(30 + R() * 50)}" fill="${i % 2 ? 'var(--c)' : 'var(--c2)'}" opacity=".35"/>`).join('')}</g>`];
+  L.planets = (R) => ['<radialGradient id="sga-pl" cx=".35" cy=".3"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></radialGradient>', `<circle cx="62" cy="250" r="44" style="fill:var(--c2)" opacity=".8"/><circle cx="62" cy="250" r="44" fill="url(#sga-pl)"/><ellipse cx="62" cy="250" rx="70" ry="12" fill="none" stroke="var(--c2)" stroke-opacity=".6" stroke-width="3" transform="rotate(-14 62 250)"/><circle cx="350" cy="56" r="20" style="fill:var(--c)" opacity=".8"/><circle cx="350" cy="56" r="20" fill="url(#sga-pl)"/>`];
+  L.drip = (R) => { let d = 'M0 0H400V12'; for (let x = 400; x > 0; x -= 20 + R() * 20) { const h = 14 + R() * 70; d += `L${f1(x)} 12C${f1(x)} ${f1(h)} ${f1(x - 12)} ${f1(h)} ${f1(x - 12)} 12`; } return ['', `<path class="a-dripp" d="${d}L0 12z" style="fill:var(--c2)" opacity=".85"/>`]; };
+  L.thunder = (R, o) => ['', `<g class="a-flash"><path d="M120 0l-30 70 22 4-36 80 60-90-24-4 28-60z" fill="#fff" opacity=".9"/><path d="M330 10l-20 50 16 3-26 60 44-66-18-3 20-44z" fill="var(--c2)"/></g>`];
+  L.comets = (R) => ['<linearGradient id="sga-cm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" style="stop-color:var(--c2)"/></linearGradient>', Array.from({ length: 7 }, (_, i) => { const x = 20 + i * 56 + R() * 20, y = 20 + R() * 160; return `<g class="a-fall" style="animation-delay:-${f1(R() * 3)}s"><path d="M${f1(x - 70)} ${f1(y - 70)}L${f1(x)} ${f1(y)}" stroke="url(#sga-cm)" stroke-width="4" stroke-linecap="round"/><circle cx="${f1(x)}" cy="${f1(y)}" r="4" fill="#fff"/></g>`; }).join('')];
+  L.panels = (R) => ['', `<g opacity=".22" fill="none" stroke="#fff" stroke-width="2">${Array.from({ length: 9 }, (_, i) => `<rect x="${f1((i % 3) * 140 - 10 + R() * 10)}" y="${f1(Math.floor(i / 3) * 120 - 10 + R() * 10)}" width="${f1(110 + R() * 30)}" height="${f1(96 + R() * 20)}" transform="rotate(${f1((R() - .5) * 8)} 200 180)"/>`).join('')}</g>`];
+  L.kirby = (R) => ['', `<g class="a-pulse">${Array.from({ length: 40 }, () => { const r = 3 + R() * 16; return `<circle cx="${f1(R() * 400)}" cy="${f1(R() * 300)}" r="${f1(r)}" fill="${R() < .5 ? '#05070A' : 'var(--c)'}" stroke="var(--c2)" stroke-width="${R() < .4 ? 2 : 0}" opacity=".7"/>`; }).join('')}</g>`];
+  L.kaiju = () => ['<linearGradient id="sga-br" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9BE7FF"/><stop offset="1" stop-color="#3FA9F5" stop-opacity="0"/></linearGradient>', `<path d="M10 360V230l18-40 14 28 16-50 16 36 18-60 16 46 14-30 16 38 8 54 40 24 14 124z" fill="#07101A" stroke="var(--c)" stroke-opacity=".7" stroke-width="2"/><circle cx="120" cy="218" r="3" fill="#FFE29A"/><path class="a-pulse" d="M150 214 400 130v70z" fill="url(#sga-br)" opacity=".7"/>`];
+  L.grid = () => ['<pattern id="sga-gr" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#fff" stroke-width=".6"/></pattern>', '<rect width="400" height="360" fill="url(#sga-gr)" opacity=".1"/>'];
+  L.eclipse = (R, o) => ['', `<circle class="a-pulse" cx="200" cy="${o.y || 118}" r="96" fill="none" stroke="var(--c)" stroke-width="18" opacity=".35" filter="url(#sga-bl)"/><circle cx="200" cy="${o.y || 118}" r="78" fill="#030407"/>`];
+  L.ruins = (R) => ['', `<g fill="#06070A"><path d="M0 360V280l30-10 20 18 16-40 24 30 30-6 40 24V360z"/><path d="M400 360V270l-34 8-18-26-24 34-30-4-30 30V360z"/></g>`];
+  L.waves = (R, o) => ['', `<g fill="none" stroke="var(--c)" opacity=".4">${[40, 70, 100, 130, 160, 190].map((r, i) => `<circle class="a-ping" style="animation-delay:-${i * .6}s;transform-origin:200px ${o.y || 118}px" cx="200" cy="${o.y || 118}" r="${r}" stroke-width="${3 - i * .3}"/>`).join('')}</g>`];
+
+  // receitas: céu, camadas, posição/tamanho do emblema [x, y, tamanho]
+  const RC = {
+    'crise-infinitas': ['void', 'stars glow multiverse halftone', [200, 122, 108]],
+    'linha-dc': ['cosmos', 'stars multiverse glow halftone', [200, 122, 96]],
+    'linha-marvel': ['night', 'panels rays glow halftone', [200, 118, 120]],
+    invasao: ['cosmos', 'stars planets comets glow', [200, 120, 110]],
+    'zero-hora': ['cosmos', 'stars clock glow', [200, 118, 96]],
+    'crise-infinita': ['void', 'stars multiverse cracks glow halftone', [200, 122, 104]],
+    flashpoint: ['fire', 'speed glow thunder halftone', [200, 118, 118]],
+    novos52: ['night', 'grid rays glow halftone', [200, 118, 118]],
+    renascimento: ['dawn', 'sunrise speed glow', [200, 150, 92]],
+    metal: ['void', 'stars cracks fire glow', [200, 112, 120]],
+    queda: ['storm', 'clouds rain city cracks glow', [200, 112, 120]],
+    'batman-morrison': ['night', 'clouds city signal glow halftone', [205, 112, 120]],
+    'batman-snyder': ['night', 'moonside city glow', [200, 118, 104]],
+    monstros: ['storm', 'clouds rain thunder city glow', [200, 112, 116]],
+    'batman-king': ['night', 'moonside clouds city glow', [200, 118, 104]],
+    'batman-classicos': ['night', 'clouds city signal glow halftone', [205, 112, 120]],
+    'lv-90': ['void', 'stars rays cracks glow', [200, 118, 112]],
+    'lv-johns': ['cosmos', 'stars rays corps glow', [200, 118, 120]],
+    'lv-hoje': ['cosmos', 'stars nebula planets rays glow', [200, 118, 112]],
+    amanhecer: ['dawn', 'sunrise glow', [200, 150, 104], '--c:#FFD23F;--tbg:#C8102E;filter:drop-shadow(0 0 1.5px #C8102E) drop-shadow(0 0 2px #C8102E) drop-shadow(0 0 18px #FF6B35)'],
+    'tudo-ou-nada': ['fire', 'rays cracks glow halftone', [200, 118, 120]],
+    absoluto: ['void', 'smoke cracks fire glow', [200, 112, 116]],
+    'dc-ko': ['fire', 'rays speed glow halftone', [200, 116, 124]],
+    'next-level': ['cosmos', 'floor stars glow', [200, 112, 116]],
+    dceased: ['storm', 'drip city clouds glow', [200, 122, 116]],
+    injustica: ['fire', 'ruins cracks glow halftone', [200, 116, 120]],
+    'elseworlds-superman': ['day', 'clouds rays glow halftone', [200, 118, 120]],
+    'xmen-classicos': ['night', 'rays waves glow halftone', [200, 118, 120]],
+    'xmen-moderno': ['fire', 'fire rays glow', [200, 112, 124]],
+    krakoa: ['dream', 'stars vines glow', [200, 112, 116]],
+    'das-cinzas': ['fire', 'fire smoke glow', [200, 112, 120]],
+    'reinado-sombrio': ['night', 'smoke city glow halftone', [200, 116, 116]],
+    essencia: ['storm', 'clouds comets ruins glow', [200, 112, 116]],
+    'guerras-secretas': ['void', 'cracks multiverse glow', [200, 122, 104]],
+    armagedom: ['fire', 'cracks ruins glow halftone', [200, 116, 116]],
+    zumbis: ['storm', 'drip ruins glow', [200, 120, 116]],
+    'marvel-dc': ['night', 'speed rays glow halftone', [200, 118, 120]],
+    aranha: ['night', 'web city glow halftone', [200, 116, 112]],
+    'ilha-aranha': ['night', 'web moonside city glow', [200, 118, 112]],
+    darkweb: ['void', 'web smoke glow', [200, 116, 112]],
+    simbiontes: ['void', 'drip web glow', [200, 120, 120]],
+    'ultimate-classico': ['night', 'grid city glow', [200, 112, 112]],
+    'ultimate-novo': ['cosmos', 'clock grid glow', [200, 118, 96]],
+    demolidor: ['night', 'waves city glow', [200, 112, 112]],
+    'cavaleiro-lua': ['night', 'stars moonside glow', [200, 118, 100]],
+    cosmico: ['cosmos', 'stars nebula planets glow', [200, 118, 116]],
+    thor: ['storm', 'clouds thunder rays glow', [200, 112, 120]],
+    hulk: ['storm', 'cracks ruins glow', [200, 116, 116]],
+    invencivel: ['day', 'clouds rays speed glow halftone', [200, 118, 116]],
+    kickass: ['night', 'city rays glow halftone', [200, 112, 120]],
+    tmnt: ['night', 'city grid glow halftone', [200, 116, 116]],
+    transformers: ['night', 'floor grid glow', [200, 112, 116]],
+    'alien-predador': ['void', 'smoke stars glow', [200, 116, 112]],
+    'power-rangers': ['day', 'rays speed glow halftone', [200, 118, 116]],
+    'jovens-vingadores': ['night', 'rays stars glow halftone', [200, 116, 116]],
+    loki: ['dream', 'smoke portal glow', [200, 116, 108]],
+    surfista: ['cosmos', 'stars speed nebula planets glow', [200, 118, 120]],
+    magneto: ['storm', 'waves ruins glow', [200, 116, 108]],
+    visao: ['night', 'grid waves glow', [200, 116, 108]],
+    dracula: ['night', 'moonside clouds ruins glow', [200, 118, 92]],
+    motoqueiro: ['fire', 'fire floor glow', [200, 112, 120]],
+    titas: ['night', 'city rays glow halftone', [200, 112, 116]],
+    'asa-noturna': ['night', 'moonside city glow', [200, 118, 112]],
+    sandman: ['dream', 'stars sand glow', [200, 116, 104]],
+    hellblazer: ['storm', 'smoke rain city glow', [200, 112, 108]],
+    justiceiro: ['night', 'cracks city glow', [200, 112, 116]],
+    'shang-chi': ['night', 'portal glow halftone', [200, 118, 96]],
+    estranho: ['dream', 'stars portal glow', [200, 118, 96]],
+    sentinela: ['cosmos', 'stars eclipse rays', [200, 118, 120]],
+    esquadrao: ['day', 'rays clouds glow', [200, 116, 116]],
+    inumanos: ['dream', 'smoke stars glow', [200, 116, 110]],
+    'liga-classica': ['cosmos', 'stars planets rays glow halftone', [200, 116, 116]],
+    'quarto-mundo': ['cosmos', 'kirby glow', [200, 118, 112]],
+    milestone: ['night', 'thunder city glow halftone', [200, 116, 116]],
+    arlequina: ['night', 'rays glow halftone', [200, 116, 116]],
+    arqueiro: ['night', 'city rays glow', [200, 112, 116]],
+    charlton: ['storm', 'rain city glow', [200, 112, 112]],
+    'mulher-maravilha': ['day', 'rays clouds glow', [200, 116, 116]],
+    patrulha: ['dream', 'kirby smoke glow', [200, 116, 112]],
+    preacher: ['fire', 'ruins rays glow', [200, 112, 112]],
+    'star-wars': ['cosmos', 'stars planets speed glow', [200, 118, 112]],
+    spawn: ['fire', 'smoke fire glow', [200, 112, 116]],
+    hellboy: ['fire', 'fire ruins glow', [200, 112, 116]],
+    sonic: ['day', 'speed rays glow halftone', [200, 116, 108]],
+    games: ['night', 'floor grid glow', [200, 112, 112]],
+    wildstorm: ['storm', 'clouds thunder rain glow', [200, 112, 112]],
+    godzilla: ['storm', 'clouds city kaiju glow', [200, 108, 100]]
+  };
+  const BYFX = { bats: ['night', 'clouds city glow'], web: ['night', 'web glow'], fire: ['fire', 'fire glow'], stars: ['cosmos', 'stars glow'], hyper: ['cosmos', 'stars speed glow'], rain: ['storm', 'rain city glow'], sun: ['dawn', 'sunrise glow'], smoke: ['dream', 'smoke glow'], sand: ['dream', 'sand glow'] };
+  return (s, th) => {
+    const rc = RC[s.id] || [...(BYFX[th.fx] || ['night', 'rays glow halftone']), [200, 116, 112]];
+    const R = rnd(s.id), [x, y, z] = rc[2] || [200, 116, 112];
+    let defs = sky(rc[0]), body = '<rect width="400" height="360" fill="url(#sga-sky)"/>';
+    for (const k of rc[1].split(' ')) { const f = L[k]; if (!f) continue; const [d, b] = f(R, { y }); defs += d; body += b; }
+    const e = th.e, sz = z * 1.22;
+    return `<svg class="sgx-art" viewBox="0 0 400 360" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><defs>${defs}</defs>${body}<svg class="sgx-emb" x="${x - sz / 2}" y="${y - sz / 2}" width="${sz}" height="${sz}" viewBox="0 0 100 100"${rc[3] ? ` style="${rc[3]}"` : ''}>${e}</svg></svg>`;
   };
 })();
 // id: [emblema, cor, cor 2, fonte, fundo, efeito, frase]
@@ -3854,7 +4078,7 @@ var SG_TH = {
   'lv-90': ['lv90', '#22C55E', '#FACC15', 'mil', 'grid', 'ring', 'A queda e a volta de Hal Jordan'],
   'lv-johns': ['spectrum', '#22C55E', '#A7F3D0', 'myth', 'stars', 'spectrum', 'No dia mais claro, na noite mais densa'],
   'lv-hoje': ['lvcosmos', '#16A34A', '#86EFAC', 'scifi', 'stars', 'ring', 'A Tropa patrulha o universo'],
-  amanhecer: ['sunrise', '#FF9F1C', '#FFE8A3', 'myth', 'dots', 'sun', 'Um novo dia para os heróis'],
+  amanhecer: ['sshield', '#FF9F1C', '#FFE8A3', 'myth', 'dots', 'sun', 'Um novo dia para os heróis'],
   'tudo-ou-nada': ['split', '#FF3D3D', '#FFB347', 'mil', 'dots', 'whiteout', 'Tudo ou nada'],
   absoluto: ['omega', '#FF5A1F', '#FFB088', 'mil', 'cracks', 'embers', 'Sem legado, sem rede, sem limites'],
   'dc-ko': ['crownomega', '#FFC93C', '#FF3D68', 'comic', 'dots', 'punch', '32 lutadores. Um Rei Ômega.'],
@@ -3921,6 +4145,7 @@ var SG_TH = {
   hellboy: ['hand', '#DC2626', '#F59E0B', 'goth', 'embers', 'fire', 'O maior detetive do paranormal'],
   sonic: ['ring', '#2563EB', '#FACC15', 'comic', 'lines', 'speed', 'Rápido como o som'],
   games: ['pad', '#22D3EE', '#F472B6', 'pixel', 'pixels', 'pixels', 'Aperte start'],
+  godzilla: ['kaiju', '#3FA9F5', '#9BE7FF', 'horror', 'hex', 'bolt', 'O Rei dos Monstros acordou'],
   wildstorm: ['storm', '#0EA5E9', '#E0F2FE', 'mil', 'rain', 'rain', 'Quando a tempestade chega']
 };
 var SG_FONT = { comic: 'Bangers', myth: 'Cinzel:wght@700;900', horror: 'Creepster', goth: 'Pirata One', scifi: 'Orbitron:wght@600;800', metal: 'Metal Mania', noir: 'Special Elite', marker: 'Permanent Marker', mil: 'Black Ops One', pixel: 'Press Start 2P' };
@@ -4042,9 +4267,9 @@ function sgFx(s, th) {
 // detalhe imersivo: barra que fica sólida ao rolar, fundo com parallax e partes que entram ao aparecer
 var sgxIO = null;
 function sgxWire(keep) {
-  const b = $('#sgdBody'), bar = b.querySelector('.sgx-bar'), bg = b.querySelector('.sgx-bg'), hero = b.querySelector('.sgx-hero');
+  const b = $('#sgdBody'), bar = b.querySelector('.sgx-bar'), bg = b.querySelector('.sgx-art, .sgx-bg'), hero = b.querySelector('.sgx-hero');
   let tk = 0;
-  b.onscroll = () => { if (tk) return; tk = requestAnimationFrame(() => { tk = 0; const y = b.scrollTop, h = hero ? hero.offsetHeight : 300; bar && bar.classList.toggle('solid', y > h - 90); if (bg && y < h) bg.style.transform = `translateY(${(y * .45).toFixed(1)}px) scale(1.15)`; }); };
+  b.onscroll = () => { if (tk) return; tk = requestAnimationFrame(() => { tk = 0; const y = b.scrollTop, h = hero ? hero.offsetHeight : 300; bar && bar.classList.toggle('solid', y > h - 90); if (bg && y < h) bg.style.transform = bg.classList.contains('sgx-art') ? `translateY(${(y * .4).toFixed(1)}px)` : `translateY(${(y * .45).toFixed(1)}px) scale(1.15)`; }); };
   b.onscroll();
   if (sgxIO) sgxIO.disconnect();
   const li = [...b.querySelectorAll('.sgd-tl li.rv')]; if (!li.length) return;
@@ -4065,7 +4290,7 @@ function openSaga(id, keepScroll) {
   const par = s.steps.filter(x => x.tipo === 'par' && x.l.length);
   const pct = st.books ? Math.round(st.rd / st.books * 100) : 0, ci = st.curStep ? st.curStep.i : -1, cv3 = sgCovers(s, 3);
   $('#sgdBody').innerHTML = `<div class="sgx-bar"><button class="btn icon" data-close aria-label="Fechar"><svg class="i"><use href="#i-back"/></svg></button><span class="tt">${esc(s.nome)}</span><span></span></div>
-  <div class="sgx-hero">${cv3[0] ? `<div class="sgx-bg" style="background-image:url('${cv3[0]}')"></div>` : ''}${sgEmbSvg(th, 'sgx-emb' + (keepScroll ? ' on' : ''))}
+  <div class="sgx-hero has-art">${SG_SC(s, th).replace('class="sgx-emb"', `class="sgx-emb${keepScroll ? ' on' : ''}"`)}
     <div class="sgx-poster">${cv3.length ? cv3.map(u => `<img src="${u}" alt="">`).join('') : `<span class="ph">${sgInit(s.nome)}</span>`}</div>
     <span class="sgx-eye">${sgEmbSvg(th, 'mi')}${SG_KIND1[sgKind(s)]} · ${esc(s.ln.nome || '')} · ${s.ano}</span>
     <h2>${esc(s.nome)}</h2>${s.orig && s.orig !== s.nome ? `<div class="o">${esc(s.orig)}</div>` : ''}${th.q ? `<p class="sgx-q">${esc(th.q)}</p>` : ''}

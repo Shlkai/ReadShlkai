@@ -470,6 +470,7 @@ saga('das-cinzas', 'mv-xmen', 'Das Cinzas → Era da Revelação → Sombras do 
       ('tie', 'Binário, Laura Kinney: Dentes-de-Sabre, Vampira Tempestade e outras', '20 minisséries de 3 edições', None),
       ('main', 'Era da Revelação: Final', 'dez. 2025', None),
       ('pos', 'X-Men (2024) #23 em diante', 'Sombras do Amanhã · 2026', r(MV + 'X-Men (2024)', 23, 99)),
+      ('pos', 'X-Men Unidos (2026)', 'Sombras do Amanhã · a série central da fase', r(MV + 'X-Men Unidos (2026)')),
       ('pos', 'Ciclope (2026)', 'Sombras do Amanhã', r(MV + 'Ciclope (2026)')),
       ('pos', 'Geração X-23 (2026)', 'Sombras do Amanhã', r(MV + 'Geração X-23 (2026)')),
       ('pos', 'Vampira (2026)', '', r(MV + 'Vampira (2026)')),
@@ -1056,6 +1057,14 @@ saga('sonic', 'outros', 'Sonic', 'Sonic the Hedgehog', 1993,
      [('main', 'Sonic (1993)', 'Archie Comics', r('Archie Comics/Sonic (1993) Em andamento')),
       ('main', 'Mega Man X Sonic: Mundos Colidem', '2013 · 12 partes entre Mega Man, Sonic e Sonic Universe', r('Archie Comics/Megaman X Sonic')),
       ('par', 'DC x Sonic', '2025 · #1-5', r(DC + 'DC X Sonic'))])
+
+saga('godzilla', 'outros', 'Godzilla nos quadrinhos', 'Godzilla comics', 2023,
+     'O Rei dos Monstros na trilogia "Aqui Há..." da IDW (Frank Tieri e Inaki Miranda), monstros em mapas antigos e invasões, e depois esmagando o Universo Marvel.',
+     [('main', 'Godzilla: Aqui Há Dragões', '2023 · #1-5 · IDW', r('IDW/Godzilla - Aqui Há Dragões (2023)')),
+      ('main', 'Godzilla: Aqui Há Dragões II: Filhos de Gigantes', '2024 · #1-5', None),
+      ('main', 'Godzilla: Aqui Há Alienígenas', '#1-5 · fecha a trilogia', r('IDW/Godzilla - Aqui Há Alienígenas (2024)')),
+      ('par', 'Godzilla vs. Universo Marvel', '2025 · especiais contra Quarteto, Hulk, Aranha, X-Men, Vingadores e Thor', None),
+      ('main', 'Godzilla Destrói o Universo Marvel', '2025 · #1-5', r(MV + 'Godzilla Destrói o Universo Marvel (2025)'))])
 
 saga('games', 'outros', 'Games em quadrinhos', 'Video game comics', 1998,
      'HQs baseadas em jogos, agrupadas por franquia e em ordem de publicação dentro de cada uma.',
