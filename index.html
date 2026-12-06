@@ -1394,7 +1394,7 @@ html.tablet .reader .ropts { border-radius: 26px; }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 34</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 36</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -1546,7 +1546,7 @@ html.tablet .reader .ropts { border-radius: 26px; }
     <div class="cOpt bubOpt" id="oBubMore"><div class="lb">Detecção do balão</div><div class="seg" id="oBubSens"><button data-v="baixa">Só balões claros</button><button data-v="normal">Normal</button><button data-v="alta">Mais solta</button></div></div>
     <div class="cOpt bubOpt" id="oBubMore2"><div class="lb">Tamanho do balão ampliado</div><div class="seg" id="oBubZoom"><button data-v="2">Médio</button><button data-v="2.8">Grande</button><button data-v="4">Máximo</button></div></div>
     <div class="osec cOpt">Imagem</div>
-    <div class="cOpt"><div class="lb">Realce de qualidade (HD)</div><div class="seg" id="oEnh"><button data-v="off">Original</button><button data-v="auto">Nítido</button><button data-v="max">Máximo</button></div><p class="hint sm">Aumenta a resolução e a nitidez de páginas pequenas ou borradas, sem mudar nada do desenho. "Máximo" deixa ainda mais definido e prepara para o zoom, mas pesa um pouco mais.</p></div>
+    <div class="cOpt"><div class="lb">Realce de qualidade</div><div class="seg" id="oEnh"><button data-v="off">Original</button><button data-v="auto">Realçado</button><button data-v="max">Máximo</button></div><p class="hint sm">Deixa as páginas mais nítidas, com pretos mais firmes, brancos mais limpos e cores mais vivas, sem mudar nada do desenho. Páginas pequenas ganham mais resolução. "Máximo" é o efeito mais forte e prepara para o zoom, mas pesa um pouco mais. Toque no botão Realce, embaixo, para comparar com o original.</p></div>
     <div class="cOpt"><div class="lb">Fundo</div><div class="seg" id="oBg"><button data-v="preto">Preto</button><button data-v="grafite">Grafite</button><button data-v="papel">Papel</button></div></div>
     <div class="bOpt"><div class="lb">Tamanho da letra</div><div class="sz"><button class="rbtn" id="bkMinus" aria-label="Diminuir letra">A−</button><span id="bkSizeTxt">19</span><button class="rbtn" id="bkPlus" aria-label="Aumentar letra">A+</button></div></div>
     <div class="bOpt"><div class="lb">Fonte</div><div class="seg" id="bkFont"><button data-v="serif">Clássica</button><button data-v="sans">Moderna</button></div></div>
@@ -1566,7 +1566,7 @@ html.tablet .reader .ropts { border-radius: 26px; }
     <div class="rdock">
       <button class="qchip" id="qMode" type="button"><svg class="i"><use href="#i-pages"/></svg><span>Páginas</span></button>
       <button class="qchip" id="qTurn" type="button"><svg class="i"><use href="#i-curl"/></svg><span>Folha</span></button>
-      <button class="qchip" id="qHD" type="button" aria-pressed="false"><svg class="i"><use href="#i-hd"/></svg><span>HD</span></button>
+      <button class="qchip" id="qHD" type="button" aria-pressed="false"><svg class="i"><use href="#i-hd"/></svg><span>Realce</span></button>
       <span class="zoombox cOpt" aria-label="Zoom"><button class="rbtn" id="zOut" aria-label="Diminuir zoom">−</button><button id="zTxt" title="Voltar ao tamanho normal (0)">100%</button><button class="rbtn" id="zIn" aria-label="Aumentar zoom">+</button></span>
     </div>
   </div>
@@ -4147,8 +4147,8 @@ function syncDock() {
   const qm = $('#qMode'); qm.querySelector('use').setAttribute('href', scroll ? '#i-vscroll' : '#i-pages'); qm.querySelector('span').textContent = scroll ? 'Rolagem' : 'Páginas';
   qm.setAttribute('aria-label', scroll ? 'Modo: rolar para baixo (toque para virar páginas)' : 'Modo: virar páginas (toque para rolar para baixo)');
   const qt = $('#qTurn'); qt.hidden = scroll; qt.querySelector('span').textContent = TURN_TXT[S.turn] || 'Folha'; qt.setAttribute('aria-label', 'Animação ao virar: ' + (TURN_TXT[S.turn] || ''));
-  const qh = $('#qHD'); qh.setAttribute('aria-pressed', String(S.enh !== 'off')); qh.querySelector('span').textContent = S.enh === 'max' ? 'HD+' : 'HD';
-  qh.setAttribute('aria-label', S.enh === 'off' ? 'Realce HD desligado' : 'Realce HD ligado');
+  const qh = $('#qHD'); qh.setAttribute('aria-pressed', String(S.enh !== 'off')); qh.querySelector('span').textContent = S.enh === 'max' ? 'Realce+' : 'Realce';
+  qh.setAttribute('aria-label', S.enh === 'off' ? 'Realce de qualidade desligado' : 'Realce de qualidade ligado');
 }
 segBind($('#oMode'), v => setMode(v));
 segBind($('#oLayout'), v => setPref('layout', v));
@@ -4160,7 +4160,7 @@ segBind($('#oGap'), v => { S.vgap = v === '1'; saveS(); applyPrefs(false); });
 segBind($('#oEnh'), v => setEnh(v));
 $('#qMode').onclick = () => { const s = prefs().layout === 'rolagem'; setMode(s ? 'paginas' : 'rolagem'); chip(s ? 'Virar páginas' : 'Rolar para baixo'); };
 $('#qTurn').onclick = () => { const o = ['curl', 'slide', 'none']; S.turn = o[(o.indexOf(S.turn) + 1) % 3]; saveS(); applyPrefs(false); chip({ curl: 'Folha virando', slide: 'Deslizar', none: 'Sem animação' }[S.turn]); };
-$('#qHD').onclick = () => { setEnh(S.enh === 'off' ? (S.enhLast || 'auto') : 'off'); chip(S.enh === 'off' ? 'Imagem original' : S.enh === 'max' ? 'Realce máximo' : 'Realce HD ligado'); };
+$('#qHD').onclick = () => { setEnh(S.enh === 'off' ? (S.enhLast || 'auto') : 'off'); chip(S.enh === 'off' ? 'Imagem original' : S.enh === 'max' ? 'Realce máximo' : 'Realce de qualidade ligado'); };
 function setEnh(v) {
   if (v !== 'off') S.enhLast = v;
   S.enh = v; saveS(); segSet($('#oEnh'), v); syncDock();
@@ -4178,7 +4178,7 @@ segBind($('#oSwipe'), v => { S.swipe = v; saveS(); toast(v === 'lados' ? 'Desliz
 segBind($('#oBubSens'), v => { S.bubSens = v; saveS(); });
 segBind($('#oBubZoom'), v => { S.bubZoom = v; saveS(); });
 
-/* ---- qualidade: realce das páginas (resolução e nitidez), feito num worker para não travar ---- */
+/* ---- realce de qualidade das páginas (nitidez, tons, cores, resolução), feito num worker para não travar ---- */
 function viewBox() {
   const d = Math.min(devicePixelRatio || 1, 3), p = R.book ? prefs() : { layout: 'unica', fit: 'tela' };
   let w = innerWidth, h = innerHeight;
@@ -4226,35 +4226,77 @@ function calm(d, w, h) {
     }
   }
 }
+// pretos mais pretos e brancos mais limpos: estica o tom da página (scans costumam vir lavados/amarelados)
+function levels(d, k) {
+  const hist = new Uint32Array(256); let n = 0;
+  for (let i = 0; i < d.length; i += 16) { hist[(d[i] * 77 + d[i + 1] * 150 + d[i + 2] * 29) >> 8]++; n++; }
+  let lo = 0, hi = 255, acc = 0;
+  for (; lo < 255; lo++) { acc += hist[lo]; if (acc > n * .004) break; }
+  acc = 0; for (; hi > 0; hi--) { acc += hist[hi]; if (acc > n * .004) break; }
+  lo = Math.min(lo, 52); hi = Math.max(hi, 196);
+  if (hi - lo < 80 || (lo < 4 && hi > 250)) return;
+  const lut = new Uint8ClampedArray(256), sc = 255 / (hi - lo);
+  for (let v = 0; v < 256; v++) lut[v] = v + ((v - lo) * sc - v) * k;
+  for (let i = 0; i < d.length; i += 4) { d[i] = lut[d[i]]; d[i + 1] = lut[d[i + 1]]; d[i + 2] = lut[d[i + 2]]; }
+}
+// cores um pouco mais vivas, sem mexer no que já é forte nem no preto e branco
+function vibrance(d, amt) {
+  for (let i = 0; i < d.length; i += 4) {
+    const r = d[i], g = d[i + 1], b = d[i + 2];
+    const mx = r > g ? (r > b ? r : b) : (g > b ? g : b), mn = r < g ? (r < b ? r : b) : (g < b ? g : b);
+    if (mx - mn < 6) continue;
+    const f = 1 + amt * (1 - (mx - mn) / 255), y = r * .299 + g * .587 + b * .114;
+    d[i] = y + (r - y) * f; d[i + 1] = y + (g - y) * f; d[i + 2] = y + (b - y) * f;
+  }
+}
+// desfoque rápido (caixa 3x3 duas vezes ≈ gaussiano) para a máscara de nitidez
+function blur(src, w, h) {
+  const a = new Uint8ClampedArray(src), t = new Uint8ClampedArray(src.length), n = w * 4;
+  for (let pass = 0; pass < 2; pass++) {
+    for (let y = 0; y < h; y++) { let o = y * n; for (let x = 0; x < w; x++, o += 4) { const l = x ? o - 4 : o, r = x < w - 1 ? o + 4 : o; for (let c = 0; c < 3; c++) t[o + c] = (a[l + c] + a[o + c] + a[r + c]) / 3; } }
+    for (let y = 0; y < h; y++) { const u = y ? -n : 0, dn = y < h - 1 ? n : 0; let o = y * n; for (let x = 0; x < w; x++, o += 4) for (let c = 0; c < 3; c++) a[o + c] = (t[o + u + c] + t[o + c] + t[o + dn + c]) / 3; }
+  }
+  return a;
+}
+// máscara de nitidez: firma os traços e as letras na resolução em que a página aparece na tela
+function usm(d, w, h, amt) {
+  const b = blur(d, w, h);
+  for (let i = 0; i < d.length; i += 4) for (let c = 0; c < 3; c++) { const k = i + c, df = d[k] - b[k]; if (df > 3 || df < -3) d[k] = d[k] + df * amt; }
+}
 onmessage = async e => {
   const { id, blob, box, level, force } = e.data;
   try {
     const bmp = await createImageBitmap(blob);
-    const w = bmp.width, h = bmp.height;
-    let s = box.fit === 'largura' ? box.w / w : box.fit === 'altura' ? box.h / h : Math.min(box.w / w, box.h / h);
-    if (level === 'max') s *= 1.5;
-    s = Math.min(s, 3, 4096 / Math.max(w, h), Math.sqrt(8e6 / (w * h)));
-    const up = s > 1.08;
-    if (!up && level !== 'max' && !force) { bmp.close(); postMessage({ id, same: true }); return; }
-    if (!up) s = 1;
-    const tw = Math.round(w * s), th = Math.round(h * s);
+    const w = bmp.width, h = bmp.height, max = level === 'max';
+    const s = box.fit === 'largura' ? box.w / w : box.fit === 'altura' ? box.h / h : Math.min(box.w / w, box.h / h);
+    // trabalha no tamanho em que a página aparece (um pouco maior, para o zoom), não no tamanho do arquivo:
+    // senão o celular reduz a imagem e a nitidez some
+    let t = force ? 1 : s * (max ? 1.6 : 1.2);
+    t = Math.min(t, 3, 4096 / Math.max(w, h), Math.sqrt(9e6 / (w * h)));
+    if (t > .94 && t < 1.06) t = 1;
+    const up = t > 1, tw = Math.max(1, Math.round(w * t)), th = Math.max(1, Math.round(h * t));
     let src = bmp;
     if (up) { // primeiro firma as bordas no tamanho original (onde o borrão tem 1-2 pixels), depois amplia
       const o = new OffscreenCanvas(w, h), ox = o.getContext('2d', { willReadFrequently: true });
       ox.drawImage(bmp, 0, 0); const od = ox.getImageData(0, 0, w, h);
-      calm(od.data, w, h); cas(od.data, w, h, level === 'max' ? .9 : .75); ox.putImageData(od, 0, 0); src = o;
+      calm(od.data, w, h); cas(od.data, w, h, max ? .9 : .75); ox.putImageData(od, 0, 0); src = o;
+    }
+    // reduzir/ampliar em etapas de no máximo 2x fica mais limpo que um salto grande
+    let cw = src.width, ch = src.height;
+    while (cw / tw > 2.05 || tw / cw > 2.05) {
+      const nw = Math.round(cw > tw ? cw / 2 : cw * 2), nh = Math.round(ch > th ? ch / 2 : ch * 2);
+      const m = new OffscreenCanvas(nw, nh), mx = m.getContext('2d'); mx.imageSmoothingQuality = 'high'; mx.drawImage(src, 0, 0, nw, nh); src = m; cw = nw; ch = nh;
     }
     const c = new OffscreenCanvas(tw, th), x = c.getContext('2d', { willReadFrequently: true });
     x.imageSmoothingEnabled = true; x.imageSmoothingQuality = 'high';
-    if (s >= 2.2) { // em duas etapas fica mais suave que um salto grande
-      const m = new OffscreenCanvas(Math.round(w * s / 2), Math.round(h * s / 2)), mx = m.getContext('2d');
-      mx.imageSmoothingQuality = 'high'; mx.drawImage(src, 0, 0, m.width, m.height); x.drawImage(m, 0, 0, tw, th);
-    } else x.drawImage(src, 0, 0, tw, th);
+    x.drawImage(src, 0, 0, tw, th);
     bmp.close();
-    const im = x.getImageData(0, 0, tw, th);
-    cas(im.data, tw, th, level === 'max' ? .8 : up ? .55 : .45);
+    const im = x.getImageData(0, 0, tw, th), d = im.data;
+    levels(d, max ? 1 : .75); vibrance(d, max ? .22 : .14);
+    usm(d, tw, th, max ? .75 : .5);
+    cas(d, tw, th, max ? .8 : .6);
     x.putImageData(im, 0, 0);
-    const out = await c.convertToBlob({ type: 'image/jpeg', quality: .95 });
+    const out = await c.convertToBlob({ type: 'image/jpeg', quality: .93 });
     postMessage({ id, blob: out });
   } catch (err) { postMessage({ id, same: true, err: String(err) }); }
 };`;
