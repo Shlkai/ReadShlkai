@@ -576,6 +576,7 @@ button.tag:hover { color: var(--ink); border-color: var(--muted); }
 .reader:not(.calm) .bk-foot { opacity: 0; }
 .bk-foot { transition: opacity .2s; }
 @media (max-width: 600px) { .bk-content { text-align: left; } }
+.reader .rchrome .rquick .rbtn, html.touch .reader .rchrome .rquick .rbtn { width: auto; height: 40px; padding: 0 14px; background: rgba(255,255,255,.08); }
 #rFav[aria-pressed="true"] svg { fill: var(--mark); stroke: var(--mark); }
 
 /* ---------- balão ampliado ---------- */
@@ -1153,6 +1154,95 @@ main.vin { animation: vin .32s cubic-bezier(.2,.8,.2,1); }
 
 /* acervo embutido no APK (26.11·32) */
 html.acervo .acv-hide, html.acervo #emptySec .invcode, html.acervo #emptySec .acts, html.acervo #emptySec ol { display: none !important; }
+
+/* ===== leitor 26.11·34: visual novo, folha virando, rolagem e realce HD ===== */
+.reader { --ra: #E5484D; --glass: rgba(14,15,17,.66); --gline: rgba(255,255,255,.09); }
+.reader[data-bg="papel"] { --glass: rgba(24,24,26,.74); }
+.stage.ghost { visibility: hidden; pointer-events: none; z-index: -1; }
+.turnfx { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
+.reader .spread img { transition: none; }
+.reader .rchrome { transition: opacity .28s ease, transform .38s cubic-bezier(.2,.9,.25,1); }
+/* barra de cima flutuante, de vidro */
+.reader .rtop, html.touch .reader .rtop { inset: calc(env(safe-area-inset-top, 0px) + 10px) max(10px, env(safe-area-inset-right, 0px)) auto max(10px, env(safe-area-inset-left, 0px)); padding: 6px; gap: 4px; border-radius: 20px; background: var(--glass); -webkit-backdrop-filter: blur(18px) saturate(1.5); backdrop-filter: blur(18px) saturate(1.5); border: 1px solid var(--gline); box-shadow: 0 12px 34px rgba(0,0,0,.38); }
+.reader .rtop .tt { padding: 0 6px; }
+.reader .rtop .tt b { font: 700 15.5px/1.2 var(--font-display); letter-spacing: -.01em; }
+.reader .rtop .tt small { display: block; color: #a7aeab; font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px; }
+.reader .rchrome .rbtn, html.touch .reader .rchrome .rbtn { width: 42px; height: 42px; background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; color: #eef0ee; transition: background .18s, transform .12s, color .18s; }
+.reader .rchrome .rbtn:hover { background: rgba(255,255,255,.1); }
+.reader .rchrome .rbtn:active { transform: scale(.9); }
+.reader .rchrome .rbtn[aria-pressed="true"] { background: #fff; color: #111; }
+#rFav[aria-pressed="true"] { background: var(--ra) !important; color: #fff !important; }
+.reader.calm .rtop { transform: translateY(calc(-100% - 24px)); }
+/* doca de baixo */
+.reader .rbot, html.touch .reader .rbot { inset: auto max(10px, env(safe-area-inset-right, 0px)) calc(env(safe-area-inset-bottom, 0px) + 10px) max(10px, env(safe-area-inset-left, 0px)); display: grid; gap: 6px; padding: 8px 10px 10px; border-radius: 24px; background: var(--glass); -webkit-backdrop-filter: blur(18px) saturate(1.5); backdrop-filter: blur(18px) saturate(1.5); border: 1px solid var(--gline); box-shadow: 0 14px 40px rgba(0,0,0,.42); max-width: 720px; margin-inline: auto; }
+.reader.calm .rbot { transform: translateY(calc(100% + 24px)); }
+.rbar { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.rscrub { flex: 1; min-width: 0; display: flex; align-items: center; }
+.reader .rbot input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 30px; background: transparent; margin: 0; cursor: pointer; }
+.reader .rbot input[type=range]::-webkit-slider-runnable-track { height: 5px; border-radius: 5px; background: linear-gradient(to right, var(--ra) var(--pct, 0%), rgba(255,255,255,.17) var(--pct, 0%)); }
+.reader[data-dir="rtl"] .rbot input[type=range]::-webkit-slider-runnable-track { background: linear-gradient(to left, var(--ra) var(--pct, 0%), rgba(255,255,255,.17) var(--pct, 0%)); }
+.reader .rbot input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; margin-top: -7.5px; border-radius: 50%; background: #fff; border: 0; box-shadow: 0 0 0 5px rgba(229,72,77,.32), 0 2px 8px rgba(0,0,0,.5); transition: transform .15s; }
+.reader .rbot input[type=range]:active::-webkit-slider-thumb { transform: scale(1.25); }
+.reader .rbot input[type=range]::-moz-range-track { height: 5px; border-radius: 5px; background: rgba(255,255,255,.17); }
+.reader .rbot input[type=range]::-moz-range-progress { height: 5px; border-radius: 5px; background: var(--ra); }
+.reader .rbot input[type=range]::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; background: #fff; border: 0; box-shadow: 0 0 0 5px rgba(229,72,77,.32); }
+.reader .rbot .pn, html.touch .reader .rbot .pn { min-width: 0; padding: 6px 11px; border-radius: 999px; background: rgba(255,255,255,.08); font: 650 12.5px/1 var(--font-body); font-variant-numeric: tabular-nums; color: #eef0ee; white-space: nowrap; }
+.rdock { display: flex; align-items: center; justify-content: center; gap: 6px; overflow-x: auto; scrollbar-width: none; }
+.rdock::-webkit-scrollbar { display: none; }
+.qchip { flex: none; display: inline-flex; align-items: center; gap: 7px; height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.08); background: rgba(255,255,255,.06); color: #e7ebe8; font: 600 13px var(--font-body); cursor: pointer; transition: background .18s, color .18s, transform .12s, box-shadow .2s; }
+.qchip svg.i { width: 17px; height: 17px; }
+.qchip:hover { background: rgba(255,255,255,.12); }
+.qchip:active { transform: scale(.94); }
+.qchip[hidden] { display: none; }
+#qHD[aria-pressed="true"] { background: linear-gradient(135deg, #E5484D, #B3261E); color: #fff; border-color: transparent; box-shadow: 0 4px 16px rgba(229,72,77,.35); }
+.reader[data-mode="epub"] .rdock .qchip { display: none; }
+.reader .rdock .zoombox { margin-left: 4px; }
+html.touch .reader .rdock .zoombox { display: none; }
+/* linha de progresso discreta quando o menu some */
+.rline { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; z-index: 2; pointer-events: none; opacity: 0; transition: opacity .4s; }
+.rline i { display: block; height: 100%; width: var(--pct, 0%); background: linear-gradient(90deg, rgba(229,72,77,.6), var(--ra)); border-radius: 0 3px 3px 0; transition: width .35s cubic-bezier(.2,.8,.2,1); }
+.reader[data-dir="rtl"] .rline i { margin-left: auto; border-radius: 3px 0 0 3px; }
+.reader.calm .rline { opacity: .85; }
+.reader[data-mode="epub"] .rline { display: none; }
+.rchip { position: absolute; z-index: 6; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 128px); transform: translate(-50%, 8px) scale(.96); padding: 9px 16px; border-radius: 999px; background: rgba(14,15,17,.86); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border: 1px solid var(--gline); color: #fff; font: 650 13.5px var(--font-body); white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity .22s, transform .3s cubic-bezier(.2,.9,.25,1); }
+.reader .rpeek { bottom: calc(env(safe-area-inset-bottom, 0px) + 136px); }
+.rchip.on { opacity: 1; transform: translate(-50%, 0) scale(1); }
+.reader.calm .rchip { bottom: calc(env(safe-area-inset-bottom, 0px) + 28px); }
+/* painel de opções */
+.reader .ropts { z-index: 7; top: calc(env(safe-area-inset-top, 0px) + 78px); background: rgba(16,17,19,.9); -webkit-backdrop-filter: blur(22px) saturate(1.4); backdrop-filter: blur(22px) saturate(1.4); border: 1px solid var(--gline); border-radius: 22px; box-shadow: 0 24px 60px rgba(0,0,0,.55); }
+html.touch .reader .ropts { top: auto; background: rgba(16,17,19,.94); border-radius: 28px 28px 0 0; }
+html.tablet .reader .ropts { border-radius: 26px; }
+.ropts .osec { font: 700 11.5px var(--font-body); letter-spacing: .14em; text-transform: uppercase; color: var(--ra); margin: 6px 0 -6px; display: flex; align-items: center; gap: 10px; }
+.ropts .osec::after { content: ""; flex: 1; height: 1px; background: rgba(255,255,255,.08); }
+.ropts .osec[hidden] { display: none; }
+.ropts .seg button[aria-pressed="true"] { background: #fff; color: #111; box-shadow: 0 2px 10px rgba(0,0,0,.3); }
+.ropts .seg button { transition: background .18s, color .18s; }
+.ropts .seg.big, html.touch .ropts .seg.big { display: grid; grid-template-columns: 1fr 1fr; width: 100%; gap: 6px; padding: 4px; border-radius: 18px; overflow: visible; }
+.ropts .seg.big button, html.touch .ropts .seg.big button { height: auto; padding: 12px 8px; border-radius: 14px; display: grid; justify-items: center; gap: 6px; font-weight: 650; font-size: 13.5px; }
+.ropts .seg.big svg.i { width: 24px; height: 24px; }
+.ropts .hint.sm { font-size: 12px; line-height: 1.45; margin: 8px 2px 0; color: #8d9692; }
+/* carregando */
+.reader .loading { position: relative; overflow: hidden; border-radius: 6px; background: rgba(255,255,255,.04); display: grid; place-items: center; gap: 12px; align-content: center; }
+.reader .loading::before { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgba(255,255,255,.06) 50%, transparent 70%); animation: shim 1.3s linear infinite; }
+.reader .loading i { width: 30px; height: 30px; border-radius: 50%; border: 3px solid rgba(255,255,255,.15); border-top-color: var(--ra); animation: ptrSpin .8s linear infinite; }
+.reader .loading.err::before { display: none; }
+@keyframes shim { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+/* rolagem vertical */
+.vscroll { scroll-behavior: auto; -webkit-overflow-scrolling: touch; }
+.vscroll .pg { background: rgba(255,255,255,.03); }
+.vscroll .pg .num { font: 700 22px var(--font-display); color: rgba(255,255,255,.18); }
+.reader[data-gap="1"] .vscroll .pg + .pg { margin-top: 12px; }
+.vscroll .pg.in img { animation: pgIn .35s ease; }
+@keyframes pgIn { from { opacity: 0; } }
+/* setas laterais no computador */
+.reader .rbtn.side { background: var(--glass); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border: 1px solid var(--gline); border-radius: 16px; }
+/* fim do volume */
+.reader .endcard { background: rgba(0,0,0,.55); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); animation: fadeIn .3s ease; }
+.reader .endcard > div { background: rgba(18,19,21,.92); border: 1px solid var(--gline); border-radius: 26px; padding: 26px 22px 22px; max-width: 440px; box-shadow: 0 30px 70px rgba(0,0,0,.6); animation: popIn .38s cubic-bezier(.2,.9,.25,1.15); }
+.reader .endcard .btn.primary { background: var(--ra); color: #fff; }
+@keyframes fadeIn { from { opacity: 0; } }
+@keyframes popIn { from { opacity: 0; transform: translateY(14px) scale(.96); } }
+@media (prefers-reduced-motion: reduce) { .reader .rchrome, .rchip, .rline i { transition: none; } .reader .endcard > div, .vscroll .pg.in img { animation: none; } }
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -1163,6 +1253,10 @@ html.acervo .acv-hide, html.acervo #emptySec .invcode, html.acervo #emptySec .ac
   <symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 4v11m-4.5-4.5L12 15l4.5-4.5M5 19.5h14"/></symbol>
   <symbol id="i-saved" viewBox="0 0 24 24"><path d="M12 4v8.5m-3.5-3.5L12 12.5 15.5 9"/><path d="M5 15.5v1A3.5 3.5 0 0 0 8.5 20h7a3.5 3.5 0 0 0 3.5-3.5v-1"/></symbol>
   <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.5 1.5A4 4 0 0 1 17.5 18z"/><path d="M12 11v5m-2.2-2.2L12 16l2.2-2.2"/></symbol>
+  <symbol id="i-vscroll" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="7" rx="1.5"/><rect x="6" y="14" width="12" height="7" rx="1.5"/></symbol>
+  <symbol id="i-pages" viewBox="0 0 24 24"><rect x="3" y="5" width="8" height="14" rx="1.5"/><rect x="13" y="5" width="8" height="14" rx="1.5"/></symbol>
+  <symbol id="i-curl" viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5z"/><path d="M19 13c-3.5 0-6 2.5-6 7"/><path d="M13 20c0-2.5 2.5-4 6-4"/></symbol>
+  <symbol id="i-hd" viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></symbol>
   <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
   <symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
@@ -1300,7 +1394,7 @@ html.acervo .acv-hide, html.acervo #emptySec .invcode, html.acervo #emptySec .ac
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 33</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 34</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -1420,6 +1514,10 @@ html.acervo .acv-hide, html.acervo #emptySec .invcode, html.acervo #emptySec .ac
 <!-- Leitor -->
 <div class="reader" id="reader" hidden data-bg="preto" data-fit="tela" data-layout="unica" data-dir="ltr">
   <div class="stage" id="stage"><div class="spread" id="spread"></div></div>
+  <div class="stage ghost" id="ghost" aria-hidden="true"><div class="spread" id="gspread"></div></div>
+  <canvas class="turnfx" id="turnFx" hidden></canvas>
+  <div class="rline" id="rLine"><i></i></div>
+  <div class="rchip" id="rChip"></div>
   <div class="vscroll" id="vscroll" hidden></div>
   <div class="bkview" id="bkview" hidden><div class="bk-frame" id="bkFrame"><div class="bk-content" id="bkContent"></div></div><div class="bk-foot" id="bkFoot"></div></div>
   <div class="bub" id="bub" hidden><div class="bub-tip">Toque para voltar</div></div>
@@ -1435,13 +1533,20 @@ html.acervo .acv-hide, html.acervo #emptySec .invcode, html.acervo #emptySec .ac
   </div>
   <div class="ropts rchrome" id="rOpts" hidden>
     <div class="cOpt" id="chWrap" hidden><div class="lb">Capítulos deste volume</div><div class="toc" id="chList"></div></div>
-    <div class="cOpt"><div class="lb">Páginas</div><div class="seg" id="oLayout"><button data-v="unica">Uma</button><button data-v="dupla">Duas</button><button data-v="rolagem">Rolagem contínua</button></div></div>
+    <div class="osec cOpt">Leitura</div>
+    <div class="cOpt"><div class="lb">Modo de leitura</div><div class="seg big" id="oMode"><button data-v="paginas"><svg class="i"><use href="#i-pages"/></svg>Virar páginas</button><button data-v="rolagem"><svg class="i"><use href="#i-vscroll"/></svg>Rolar para baixo</button></div></div>
+    <div class="cOpt" id="oLayoutWrap"><div class="lb">Páginas na tela</div><div class="seg" id="oLayout"><button data-v="unica">Uma</button><button data-v="dupla">Duas (livro aberto)</button></div></div>
+    <div class="cOpt" id="oTurnWrap"><div class="lb">Animação ao virar</div><div class="seg" id="oTurn"><button data-v="curl">Folha virando</button><button data-v="slide">Deslizar</button><button data-v="none">Sem animação</button></div></div>
+    <div class="cOpt" id="oGapWrap" hidden><div class="lb">Entre as páginas</div><div class="seg" id="oGap"><button data-v="0">Coladas</button><button data-v="1">Com espaço</button></div></div>
     <div class="cOpt"><div class="lb">Sentido</div><div class="seg" id="oDir"><button data-v="rtl">Mangá (← direita)</button><button data-v="ltr">HQ (esquerda →)</button></div></div>
     <div class="cOpt" id="oFitWrap"><div class="lb">Tamanho</div><div class="seg" id="oFit"><button data-v="tela">Caber na tela</button><button data-v="largura">Largura</button><button data-v="altura">Altura</button></div></div>
-    <div><div class="lb">Deslizar o dedo para virar</div><div class="seg" id="oSwipe"><button data-v="lados">Para os lados</button><button data-v="vertical">Para cima e baixo</button><button data-v="ambos">Os dois</button></div></div>
+    <div id="oSwipeWrap"><div class="lb">Deslizar o dedo para virar</div><div class="seg" id="oSwipe"><button data-v="lados">Para os lados</button><button data-v="vertical">Para cima e baixo</button><button data-v="ambos">Os dois</button></div></div>
+    <div class="osec cOpt bubOpt">Balões</div>
     <div class="cOpt bubOpt"><div class="lb">Ampliar balões</div><div class="seg" id="oBub"><button data-v="on">Ligado</button><button data-v="off">Desligado</button></div></div>
     <div class="cOpt bubOpt" id="oBubMore"><div class="lb">Detecção do balão</div><div class="seg" id="oBubSens"><button data-v="baixa">Só balões claros</button><button data-v="normal">Normal</button><button data-v="alta">Mais solta</button></div></div>
     <div class="cOpt bubOpt" id="oBubMore2"><div class="lb">Tamanho do balão ampliado</div><div class="seg" id="oBubZoom"><button data-v="2">Médio</button><button data-v="2.8">Grande</button><button data-v="4">Máximo</button></div></div>
+    <div class="osec cOpt">Imagem</div>
+    <div class="cOpt"><div class="lb">Realce de qualidade (HD)</div><div class="seg" id="oEnh"><button data-v="off">Original</button><button data-v="auto">Nítido</button><button data-v="max">Máximo</button></div><p class="hint sm">Aumenta a resolução e a nitidez de páginas pequenas ou borradas, sem mudar nada do desenho. "Máximo" deixa ainda mais definido e prepara para o zoom, mas pesa um pouco mais.</p></div>
     <div class="cOpt"><div class="lb">Fundo</div><div class="seg" id="oBg"><button data-v="preto">Preto</button><button data-v="grafite">Grafite</button><button data-v="papel">Papel</button></div></div>
     <div class="bOpt"><div class="lb">Tamanho da letra</div><div class="sz"><button class="rbtn" id="bkMinus" aria-label="Diminuir letra">A−</button><span id="bkSizeTxt">19</span><button class="rbtn" id="bkPlus" aria-label="Aumentar letra">A+</button></div></div>
     <div class="bOpt"><div class="lb">Fonte</div><div class="seg" id="bkFont"><button data-v="serif">Clássica</button><button data-v="sans">Moderna</button></div></div>
@@ -1452,11 +1557,18 @@ html.acervo .acv-hide, html.acervo #emptySec .invcode, html.acervo #emptySec .ac
     <p class="hint">No computador: setas, espaço ou a rodinha do mouse viram a página; Ctrl + rodinha, + e − dão zoom (0 volta ao normal); duplo clique amplia onde você clicou e, com zoom, é só arrastar a página. F para tela cheia, Esc para sair. No celular, toque nas bordas ou deslize.</p>
   </div>
   <div class="rbot rchrome">
-    <button class="rbtn" id="rPrevBtn" aria-label="Página anterior"><svg class="i"><use href="#i-back"/></svg></button>
-    <input type="range" id="rRange" min="1" max="1" value="1" aria-label="Ir para a página">
-    <span class="pn" id="rPn">1 / 1</span>
-    <button class="rbtn" id="rNextBtn" aria-label="Próxima página"><svg class="i"><use href="#i-next"/></svg></button>
-    <span class="zoombox cOpt" aria-label="Zoom"><button class="rbtn" id="zOut" aria-label="Diminuir zoom">−</button><button id="zTxt" title="Voltar ao tamanho normal (0)">100%</button><button class="rbtn" id="zIn" aria-label="Aumentar zoom">+</button></span>
+    <div class="rbar">
+      <button class="rbtn" id="rPrevBtn" aria-label="Página anterior"><svg class="i"><use href="#i-back"/></svg></button>
+      <div class="rscrub"><input type="range" id="rRange" min="1" max="1" value="1" aria-label="Ir para a página"></div>
+      <span class="pn" id="rPn">1 / 1</span>
+      <button class="rbtn" id="rNextBtn" aria-label="Próxima página"><svg class="i"><use href="#i-next"/></svg></button>
+    </div>
+    <div class="rdock">
+      <button class="qchip" id="qMode" type="button"><svg class="i"><use href="#i-pages"/></svg><span>Páginas</span></button>
+      <button class="qchip" id="qTurn" type="button"><svg class="i"><use href="#i-curl"/></svg><span>Folha</span></button>
+      <button class="qchip" id="qHD" type="button" aria-pressed="false"><svg class="i"><use href="#i-hd"/></svg><span>HD</span></button>
+      <span class="zoombox cOpt" aria-label="Zoom"><button class="rbtn" id="zOut" aria-label="Diminuir zoom">−</button><button id="zTxt" title="Voltar ao tamanho normal (0)">100%</button><button class="rbtn" id="zIn" aria-label="Aumentar zoom">+</button></span>
+    </div>
   </div>
   <button class="rbtn side l rchrome" id="sideL" aria-label="Virar para a esquerda"><svg class="i"><use href="#i-back"/></svg></button>
   <button class="rbtn side r rchrome" id="sideR" aria-label="Virar para a direita"><svg class="i"><use href="#i-next"/></svg></button>
@@ -1492,7 +1604,7 @@ const natural = (a, b) => naturalColl.compare(a, b);
 const fmtSize = b => b > 1e9 ? (b / 1e9).toFixed(1).replace('.', ',') + ' GB' : (b / 1e6).toFixed(b > 1e8 ? 0 : 1).replace('.', ',') + ' MB';
 
 /* ---------------- configurações (local) ---------------- */
-const DEFAULTS = { v: 2, theme: 'dark', mangaDir: 'rtl', hqDir: 'ltr', kind: 'auto', gkey: '', glinks: [], gauto: false, glast: 0, sort: 'added', bg: 'preto', fit: 'tela', layout: 'unica', seenTapHint: false, swipe: 'ambos', bubble: true, bubSens: 'normal', bubZoom: '2.8', awake: true, autoCalm: true, nextPrompt: true, maxGB: 4, skip: [], bk: { size: 19, font: 'serif', lh: '1.65', theme: 'papel', cols: 'auto' } };
+const DEFAULTS = { v: 2, theme: 'dark', mangaDir: 'rtl', hqDir: 'ltr', kind: 'auto', gkey: '', glinks: [], gauto: false, glast: 0, sort: 'added', bg: 'preto', fit: 'tela', layout: 'unica', seenTapHint: false, swipe: 'ambos', bubble: true, bubSens: 'normal', bubZoom: '2.8', awake: true, autoCalm: true, nextPrompt: true, maxGB: 4, turn: 'curl', enh: 'auto', vgap: false, skip: [], bk: { size: 19, font: 'serif', lh: '1.65', theme: 'papel', cols: 'auto' } };
 let S = { ...DEFAULTS };
 try { S = { ...DEFAULTS, ...JSON.parse(localStorage.getItem('shikai.settings') || '{}') }; } catch (e) {}
 if (S.v !== 2) { S.v = 2; S.theme = 'dark'; }
@@ -1779,7 +1891,7 @@ async function openDoc(format, blob) {
 }
 function pdfWrap(pdf, stream) {
     return {
-      count: pdf.numPages, stream: !!stream, chapters: () => pdfChapters(pdf),
+      count: pdf.numPages, stream: !!stream, isPdf: true, chapters: () => pdfChapters(pdf),
       async ratio(i) { const p = await pdf.getPage(i + 1); const v = p.getViewport({ scale: 1 }); return v.height / v.width; },
       async image(i, targetW) {
         const p = await pdf.getPage(i + 1);
@@ -4004,97 +4116,441 @@ function setPref(k, v) {
   if (k === 'bg') { S.bg = v; saveS(); }
   else {
     R.book.prefs = { ...(R.book.prefs || {}), [k]: v };
-    if (k === 'layout' || k === 'fit') { S[k] = v; if (k === 'layout') S.layoutSet = true; saveS(); }
+    if (k === 'layout' || k === 'fit') { S[k] = v; if (k === 'layout') { S.layoutSet = true; if (v !== 'rolagem') S.lastPaged = v; } saveS(); }
     saveBook(R.book);
   }
   applyPrefs(true);
 }
+// troca entre virar páginas e rolar para baixo, lembrando se a pessoa usava uma ou duas páginas
+function setMode(m) {
+  if (m === 'rolagem') { setPref('layout', 'rolagem'); return; }
+  if (S.lastPaged) { setPref('layout', S.lastPaged); return; }
+  const p = { ...(R.book.prefs || {}) }; delete p.layout; R.book.prefs = p; S.layout = 'unica'; S.layoutSet = false; saveS(); saveBook(R.book); applyPrefs(true);
+}
 function applyPrefs(rerender) {
-  const p = prefs();
-  Object.assign(rd.dataset, { layout: p.layout, dir: p.dir, fit: p.fit, bg: p.bg });
-  segSet($('#oLayout'), p.layout); segSet($('#oDir'), p.dir); segSet($('#oFit'), p.fit); segSet($('#oBg'), p.bg); syncBubOpts();
-  $('#oFitWrap').hidden = p.layout === 'rolagem';
+  const p = prefs(), scroll = p.layout === 'rolagem';
+  Object.assign(rd.dataset, { layout: p.layout, dir: p.dir, fit: p.fit, bg: p.bg, turn: S.turn, gap: S.vgap ? '1' : '0' });
+  segSet($('#oMode'), scroll ? 'rolagem' : 'paginas'); segSet($('#oLayout'), p.layout); segSet($('#oDir'), p.dir); segSet($('#oFit'), p.fit); segSet($('#oBg'), p.bg); segSet($('#oTurn'), S.turn); segSet($('#oEnh'), S.enh); segSet($('#oGap'), S.vgap ? '1' : '0'); syncBubOpts();
+  $('#oFitWrap').hidden = $('#oLayoutWrap').hidden = $('#oTurnWrap').hidden = scroll; $('#oGapWrap').hidden = !scroll;
+  syncDock();
   const rtl = p.dir === 'rtl';
   $('#tzL').textContent = rtl ? 'Próxima' : 'Anterior'; $('#tzR').textContent = rtl ? 'Anterior' : 'Próxima';
   $('#rPrevBtn').innerHTML = `<svg class="i"><use href="#i-back"/></svg>`; $('#rNextBtn').innerHTML = `<svg class="i"><use href="#i-next"/></svg>`;
   $('#rPrevBtn').setAttribute('aria-label', rtl ? 'Próxima página' : 'Página anterior');
   $('#rNextBtn').setAttribute('aria-label', rtl ? 'Página anterior' : 'Próxima página');
-  if (rerender) { if (p.layout === 'rolagem') buildScroll(); else { $('#vscroll').hidden = true; $('#stage').hidden = false; showPage(R.page); } }
+  if (rerender) { turnAbort(); if (scroll) buildScroll(); else { R.io && R.io.disconnect(); $('#vscroll').hidden = true; $('#vscroll').innerHTML = ''; $('#stage').hidden = false; showPage(R.page); } }
 }
+const TURN_TXT = { curl: 'Folha', slide: 'Deslizar', none: 'Direto' };
+function syncDock() {
+  if (!R.book) return;
+  const scroll = prefs().layout === 'rolagem';
+  const qm = $('#qMode'); qm.querySelector('use').setAttribute('href', scroll ? '#i-vscroll' : '#i-pages'); qm.querySelector('span').textContent = scroll ? 'Rolagem' : 'Páginas';
+  qm.setAttribute('aria-label', scroll ? 'Modo: rolar para baixo (toque para virar páginas)' : 'Modo: virar páginas (toque para rolar para baixo)');
+  const qt = $('#qTurn'); qt.hidden = scroll; qt.querySelector('span').textContent = TURN_TXT[S.turn] || 'Folha'; qt.setAttribute('aria-label', 'Animação ao virar: ' + (TURN_TXT[S.turn] || ''));
+  const qh = $('#qHD'); qh.setAttribute('aria-pressed', String(S.enh !== 'off')); qh.querySelector('span').textContent = S.enh === 'max' ? 'HD+' : 'HD';
+  qh.setAttribute('aria-label', S.enh === 'off' ? 'Realce HD desligado' : 'Realce HD ligado');
+}
+segBind($('#oMode'), v => setMode(v));
 segBind($('#oLayout'), v => setPref('layout', v));
 segBind($('#oDir'), v => setPref('dir', v));
 segBind($('#oFit'), v => setPref('fit', v));
 segBind($('#oBg'), v => setPref('bg', v));
+segBind($('#oTurn'), v => { S.turn = v; saveS(); applyPrefs(false); });
+segBind($('#oGap'), v => { S.vgap = v === '1'; saveS(); applyPrefs(false); });
+segBind($('#oEnh'), v => setEnh(v));
+$('#qMode').onclick = () => { const s = prefs().layout === 'rolagem'; setMode(s ? 'paginas' : 'rolagem'); chip(s ? 'Virar páginas' : 'Rolar para baixo'); };
+$('#qTurn').onclick = () => { const o = ['curl', 'slide', 'none']; S.turn = o[(o.indexOf(S.turn) + 1) % 3]; saveS(); applyPrefs(false); chip({ curl: 'Folha virando', slide: 'Deslizar', none: 'Sem animação' }[S.turn]); };
+$('#qHD').onclick = () => { setEnh(S.enh === 'off' ? (S.enhLast || 'auto') : 'off'); chip(S.enh === 'off' ? 'Imagem original' : S.enh === 'max' ? 'Realce máximo' : 'Realce HD ligado'); };
+function setEnh(v) {
+  if (v !== 'off') S.enhLast = v;
+  S.enh = v; saveS(); segSet($('#oEnh'), v); syncDock();
+  if (!R.doc) return;
+  // refaz as páginas com o novo realce, mantendo onde a pessoa está
+  for (const pr of R.cache.values()) pr.then(u => u && setTimeout(() => URL.revokeObjectURL(u), 4000));
+  R.cache.clear(); applyPrefs(true);
+}
+// aviso curtinho no meio de baixo (página, modo…)
+let chipT = 0;
+function chip(txt, ms = 1100) { const c = $('#rChip'); c.textContent = txt; c.classList.add('on'); clearTimeout(chipT); chipT = setTimeout(() => c.classList.remove('on'), ms); }
 function syncBubOpts() { segSet($('#oSwipe'), S.swipe || 'ambos'); const isBook = R.book && R.book.kind === 'livro'; $$('.bubOpt').forEach(x => x.hidden = isBook); segSet($('#oBub'), S.bubble ? 'on' : 'off'); segSet($('#oBubSens'), S.bubSens); segSet($('#oBubZoom'), S.bubZoom); if (!isBook) $('#oBubMore').hidden = $('#oBubMore2').hidden = !S.bubble; }
 segBind($('#oBub'), v => { S.bubble = v === 'on'; saveS(); syncBubOpts(); toast(S.bubble ? 'Toque num balão para ampliar.' : 'Ampliar balões desligado.', 1800); });
 segBind($('#oSwipe'), v => { S.swipe = v; saveS(); toast(v === 'lados' ? 'Deslize para os lados para virar.' : v === 'vertical' ? 'Deslize para cima para avançar e para baixo para voltar.' : 'Deslize para os lados ou para cima e baixo.', 2200); });
 segBind($('#oBubSens'), v => { S.bubSens = v; saveS(); });
 segBind($('#oBubZoom'), v => { S.bubZoom = v; saveS(); });
 
-function targetW() { const d = Math.min(devicePixelRatio || 1, 2.5); return Math.min(2400, Math.round(Math.max(innerWidth, innerHeight * .72) * d)); }
+/* ---- qualidade: realce das páginas (resolução e nitidez), feito num worker para não travar ---- */
+function viewBox() {
+  const d = Math.min(devicePixelRatio || 1, 3), p = R.book ? prefs() : { layout: 'unica', fit: 'tela' };
+  let w = innerWidth, h = innerHeight;
+  if (p.layout === 'rolagem') w = Math.min(w, 900);
+  else if (p.layout === 'dupla') w = w / 2;
+  return { w: Math.round(w * d), h: Math.round(h * d), fit: p.layout === 'rolagem' ? 'largura' : p.fit };
+}
+function targetW() {
+  const v = viewBox(), k = S.enh === 'max' ? 1.6 : S.enh === 'auto' ? 1.15 : 1;
+  return Math.min(S.enh === 'max' ? 3600 : 2800, Math.round(Math.max(v.w, v.h * .72) * k));
+}
+const ENH_SRC = `
+const clamp = (v, a, b) => v < a ? a : v > b ? b : v;
+// nitidez adaptativa ao contraste (estilo CAS): realça bordas sem criar halos e sem mexer em áreas lisas
+function cas(d, w, h, sharp) {
+  const peak = -1 / (8 - 3 * sharp), n = w * 4, src = new Uint8ClampedArray(d);
+  for (let y = 1; y < h - 1; y++) {
+    let o = y * n + 4;
+    for (let x = 1; x < w - 1; x++, o += 4) {
+      const g = src[o + 1], ga = src[o + 1 - n], gb = src[o - 3], gd = src[o + 5], ge = src[o + 1 + n];
+      let mn = g, mx = g;
+      if (ga < mn) mn = ga; if (ga > mx) mx = ga; if (gb < mn) mn = gb; if (gb > mx) mx = gb;
+      if (gd < mn) mn = gd; if (gd > mx) mx = gd; if (ge < mn) mn = ge; if (ge > mx) mx = ge;
+      if (mx - mn < 6) continue;
+      const amp = Math.sqrt(clamp(Math.min(mn, 255 - mx) / (mx || 1), 0, 1)), wt = amp * peak, den = 1 / (1 + 4 * wt);
+      for (let c = 0; c < 3; c++) {
+        const k = o + c;
+        d[k] = (src[k] + (src[k - n] + src[k - 4] + src[k + 4] + src[k + n]) * wt) * den;
+      }
+    }
+  }
+}
+// tira o "chuvisco" de compressão JPEG em áreas quase lisas, sem tocar nas linhas do desenho
+function calm(d, w, h) {
+  const n = w * 4, src = new Uint8ClampedArray(d);
+  for (let y = 1; y < h - 1; y++) {
+    let o = y * n + 4;
+    for (let x = 1; x < w - 1; x++, o += 4) {
+      for (let c = 0; c < 3; c++) {
+        const k = o + c, v = src[k];
+        const s = src[k - n] + src[k + n] + src[k - 4] + src[k + 4];
+        const m = s / 4;
+        if (Math.abs(m - v) < 7 && Math.abs(src[k - n] - src[k + n]) < 9 && Math.abs(src[k - 4] - src[k + 4]) < 9) d[k] = (v * 2 + m * 2) / 4;
+      }
+    }
+  }
+}
+onmessage = async e => {
+  const { id, blob, box, level, force } = e.data;
+  try {
+    const bmp = await createImageBitmap(blob);
+    const w = bmp.width, h = bmp.height;
+    let s = box.fit === 'largura' ? box.w / w : box.fit === 'altura' ? box.h / h : Math.min(box.w / w, box.h / h);
+    if (level === 'max') s *= 1.5;
+    s = Math.min(s, 3, 4096 / Math.max(w, h), Math.sqrt(8e6 / (w * h)));
+    const up = s > 1.08;
+    if (!up && level !== 'max' && !force) { bmp.close(); postMessage({ id, same: true }); return; }
+    if (!up) s = 1;
+    const tw = Math.round(w * s), th = Math.round(h * s);
+    let src = bmp;
+    if (up) { // primeiro firma as bordas no tamanho original (onde o borrão tem 1-2 pixels), depois amplia
+      const o = new OffscreenCanvas(w, h), ox = o.getContext('2d', { willReadFrequently: true });
+      ox.drawImage(bmp, 0, 0); const od = ox.getImageData(0, 0, w, h);
+      calm(od.data, w, h); cas(od.data, w, h, level === 'max' ? .9 : .75); ox.putImageData(od, 0, 0); src = o;
+    }
+    const c = new OffscreenCanvas(tw, th), x = c.getContext('2d', { willReadFrequently: true });
+    x.imageSmoothingEnabled = true; x.imageSmoothingQuality = 'high';
+    if (s >= 2.2) { // em duas etapas fica mais suave que um salto grande
+      const m = new OffscreenCanvas(Math.round(w * s / 2), Math.round(h * s / 2)), mx = m.getContext('2d');
+      mx.imageSmoothingQuality = 'high'; mx.drawImage(src, 0, 0, m.width, m.height); x.drawImage(m, 0, 0, tw, th);
+    } else x.drawImage(src, 0, 0, tw, th);
+    bmp.close();
+    const im = x.getImageData(0, 0, tw, th);
+    cas(im.data, tw, th, level === 'max' ? .8 : up ? .55 : .45);
+    x.putImageData(im, 0, 0);
+    const out = await c.convertToBlob({ type: 'image/jpeg', quality: .95 });
+    postMessage({ id, blob: out });
+  } catch (err) { postMessage({ id, same: true, err: String(err) }); }
+};`;
+const ENH = { pool: [], jobs: new Map(), q: [], seq: 0, ok: typeof OffscreenCanvas !== 'undefined' && typeof createImageBitmap === 'function' && typeof Worker === 'function' };
+function enhWorker() {
+  if (ENH.pool.length) return;
+  try {
+    const url = URL.createObjectURL(new Blob([ENH_SRC], { type: 'text/javascript' }));
+    const n = (navigator.hardwareConcurrency || 4) >= 6 ? 2 : 1;
+    for (let k = 0; k < n; k++) {
+      const w = new Worker(url); w.busy = false;
+      w.onmessage = e => { const j = ENH.jobs.get(e.data.id); ENH.jobs.delete(e.data.id); w.busy = false; if (j) j.res(e.data.blob || j.blob); enhPump(); };
+      w.onerror = () => { w.busy = false; ENH.ok = false; for (const j of ENH.jobs.values()) j.res(j.blob); ENH.jobs.clear(); ENH.q.forEach(j => j.res(j.blob)); ENH.q = []; };
+      ENH.pool.push(w);
+    }
+  } catch (e) { ENH.ok = false; }
+}
+function enhPump() {
+  for (const w of ENH.pool) {
+    if (w.busy) continue;
+    let j; while ((j = ENH.q.shift()) && j.dead && j.dead()) j.res(null);
+    if (!j) return;
+    w.busy = true; ENH.jobs.set(j.id, j);
+    w.postMessage({ id: j.id, blob: j.blob, box: j.box, level: j.level, force: j.force });
+  }
+}
+function enhance(blob, dead, force) {
+  if (S.enh === 'off' || !ENH.ok || !blob || !/^image\/(jpeg|png|webp|bmp|avif)/.test(blob.type)) return Promise.resolve(blob);
+  enhWorker(); if (!ENH.ok) return Promise.resolve(blob);
+  return new Promise(res => { ENH.q.push({ id: ++ENH.seq, blob, box: viewBox(), level: S.enh, res, dead, force }); enhPump(); });
+}
 function pageURL(i) {
   if (i < 0 || i >= R.doc.count) return Promise.resolve(null);
   if (!R.cache.has(i)) {
     const doc = R.doc;
-    const pr = doc.image(i, targetW()).then(b => (R.doc === doc ? URL.createObjectURL(b) : null)).catch(e => { console.warn(e); R.cache.delete(i); return null; });
+    let pr;
+    const dead = () => R.doc !== doc || R.cache.get(i) !== pr;
+    pr = doc.image(i, targetW()).then(b => (dead() ? null : enhance(b, dead, doc.isPdf))).then(b => (b && !dead() ? URL.createObjectURL(b) : null)).catch(e => { console.warn(e); R.cache.delete(i); return null; });
     R.cache.set(i, pr);
   }
   return R.cache.get(i);
 }
 function trimCache(center, keep = 8) {
-  for (const [i, pr] of R.cache) if (Math.abs(i - center) > keep) { R.cache.delete(i); pr.then(u => u && URL.revokeObjectURL(u)); }
+  for (const [i, pr] of R.cache) if (Math.abs(i - center) > keep) { R.cache.delete(i); pr.then(u => u && setTimeout(() => URL.revokeObjectURL(u), 1500)); }
 }
 function spreadOf(i) {
   if (prefs().layout !== 'dupla' || i === 0) return [i];
   const a = i % 2 === 1 ? i : i - 1; // capa sozinha, depois pares (1-2, 3-4…)
   return a + 1 < R.doc.count ? [a, a + 1] : [a];
 }
-let showToken = 0;
-async function showPage(i, from) {
-  const n = R.doc.count; i = Math.max(0, Math.min(n - 1, i));
-  const pages = spreadOf(i); R.page = pages[0];
-  const tok = ++showToken;
-  const sp = $('#spread');
-  if (zoom !== 1) setZoom(1);
-  if (!R.cache.has(pages[0])) sp.innerHTML = '<div class="loading">Carregando página…</div>';
+
+/* ---- páginas: monta fora da tela, espera decodificar e só então troca (sem piscar) ---- */
+async function loadSpread(i) {
+  const pages = spreadOf(i);
   const urls = await Promise.all(pages.map(pageURL));
-  if (tok !== showToken) return;
-  sp.style.transform = ''; sp.innerHTML = urls.map((u, k) => u ? `<img src="${u}" alt="Página ${pages[k] + 1}" draggable="false">` : `<div class="loading">Não consegui abrir a página ${pages[k] + 1}</div>`).join('');
+  const els = urls.map((u, k) => {
+    if (!u) { const d = document.createElement('div'); d.className = 'loading err'; d.textContent = `Não consegui abrir a página ${pages[k] + 1}`; return d; }
+    const im = new Image(); im.alt = 'Página ' + (pages[k] + 1); im.draggable = false; im.decoding = 'async'; im.src = u; return im;
+  });
+  await Promise.all(els.map(im => im.decode ? im.decode().catch(() => {}) : null));
+  return { i, pages, els };
+}
+function mountSpread(s) {
+  const sp = $('#spread'); sp.style.transform = ''; sp.replaceChildren(...s.els); sp.style.visibility = '';
   const stg = $('#stage'); stg.scrollTop = 0; stg.scrollLeft = 0;
-  if (lastDir && sp.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const vis = (prefs().dir === 'rtl' ? -1 : 1) * lastDir;
-    sp.animate([{ opacity: .35, transform: `translateX(${vis * 28}px)` }, { opacity: 1, transform: 'none' }], { duration: 210, easing: 'cubic-bezier(.2,.8,.2,1)' });
-  }
-  lastDir = 0;
+}
+let showToken = 0;
+async function showPage(i, anim) {
+  const n = R.doc.count; i = Math.max(0, Math.min(n - 1, i));
+  const pages = spreadOf(i);
+  const tok = ++showToken;
+  turnAbort();
+  if (zoom !== 1) setZoom(1);
+  const sp = $('#spread');
+  let ldT = 0;
+  if (!R.cache.has(pages[0]) || !sp.children.length) ldT = setTimeout(() => { if (tok === showToken) sp.innerHTML = '<div class="loading"><i></i><span>Carregando página…</span></div>'; }, sp.children.length ? 160 : 0);
+  const s = await loadSpread(i);
+  clearTimeout(ldT);
+  if (tok !== showToken || !R.doc) return;
+  R.page = pages[0];
+  const fx = anim && sp.querySelector('img') && !sp.querySelector('.loading') ? anim : 0;
+  if (fx) await turnRun(fx, s, tok); else mountSpread(s);
+  if (tok !== showToken) return;
+  afterShow(pages);
+}
+function afterShow(pages) {
+  const n = R.doc.count;
   updateBar();
-  // pré-carrega vizinhas
   const last = pages[pages.length - 1];
-  [last + 1, last + 2, last + 3, pages[0] - 1, pages[0] - 2].forEach(k => k >= 0 && k < n && pageURL(k));
+  [last + 1, last + 2, pages[0] - 1, last + 3, pages[0] - 2, last + 4].forEach(k => k >= 0 && k < n && pageURL(k));
   trimCache(R.page);
   saveProgress();
 }
 function updateBar() {
   markChapter();
   const n = R.doc.count, pages = prefs().layout === 'rolagem' ? [R.page] : spreadOf(R.page);
-  $('#rRange').max = n; $('#rRange').value = R.page + 1;
+  const rr = $('#rRange'); rr.min = 1; rr.max = n; rr.value = R.page + 1;
+  const pct = n > 1 ? (pages[pages.length - 1]) / (n - 1) : 1;
+  rd.style.setProperty('--pct', (pct * 100).toFixed(2) + '%');
   $('#rPn').textContent = pages.length > 1 ? `${pages[0] + 1}–${pages[1] + 1} / ${n}` : `${R.page + 1} / ${n}`;
 }
 let lastDir = 0;
-function step(dir) {
+// side: de que lado a folha é levantada ('right' = folha vai para a esquerda)
+function step(dir, side) {
   lastDir = dir;
   if (R.mode === 'epub') { bkStep(dir); return; }
   const p = prefs();
   if (p.layout === 'rolagem') { const v = $('#vscroll'); v.scrollBy({ top: dir * v.clientHeight * .85, behavior: 'smooth' }); return; }
-  const pages = spreadOf(R.page);
+  if (!side) side = (p.dir === 'rtl' ? -dir : dir) > 0 ? 'right' : 'left';
+  const cur = spreadOf(R.page);
   if (dir > 0) {
-    const nx = pages[pages.length - 1] + 1;
-    if (nx >= R.doc.count) { showEnd(); return; }
-    showPage(nx);
+    const nx = cur[cur.length - 1] + 1;
+    if (nx >= R.doc.count) { turnFinishNow(); showEnd(); return; }
+    turnFinishNow(); showPage(nx, side);
   } else {
-    if (R.page === 0) return;
-    const pv = spreadOf(R.page - 1); showPage(pv[0]);
+    if (cur[0] === 0) { turnFinishNow(); chip('Primeira página'); return; }
+    const pv = spreadOf(cur[0] - 1); turnFinishNow(); showPage(pv[0], side);
   }
 }
+/* ---- virar a página: folha que dobra de verdade (canvas), deslizar ou direto ---- */
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+function turnMode() { return reduceMotion.matches ? 'none' : (S.turn || 'curl'); }
+let TT = null; // virada em andamento
+function turnBusy() { return !!TT; }
+function turnFinishNow() { if (TT) TT.finish(); }
+function turnAbort() { turnFinishNow(); if (DR) dragDrop(); }
+const ccx = { cv: null, ctx: null, dpr: 1, W: 0, H: 0 };
+function sceneCanvas() {
+  const cv = $('#turnFx'), r = rd.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio || 1);
+  ccx.cv = cv; ccx.dpr = dpr; ccx.W = r.width; ccx.H = r.height; ccx.ox = r.left; ccx.oy = r.top;
+  if (cv.width !== Math.round(r.width * dpr) || cv.height !== Math.round(r.height * dpr)) { cv.width = Math.round(r.width * dpr); cv.height = Math.round(r.height * dpr); }
+  ccx.ctx = cv.getContext('2d');
+  return ccx;
+}
+const boxOf = el => { const r = el.getBoundingClientRect(); return { el, x: r.left - ccx.ox, y: r.top - ccx.oy, w: r.width, h: r.height }; };
+function buildScene(side, s, mode, cornerTop) {
+  const sp = $('#spread');
+  const olds = [...sp.children];
+  if (!olds.length || olds.some(e => e.tagName !== 'IMG') || s.els.some(e => e.tagName !== 'IMG')) return null;
+  sceneCanvas();
+  $('#gspread').replaceChildren(...s.els);
+  const O = olds.map(boxOf).sort((a, b) => a.x - b.x), N = s.els.map(boxOf).sort((a, b) => a.x - b.x);
+  const R1 = side === 'right';
+  const leaf = R1 ? O[O.length - 1] : O[0];
+  if (mode === 'curl' && (leaf.h > ccx.H + 4 || leaf.y < -4 || leaf.w > ccx.W + 4)) mode = 'slide'; // página maior que a tela (largura/zoom): desliza
+  const sc = { mode, side, s, O, N, leaf, t: 0, fy: 0 };
+  if (mode === 'curl') {
+    const oldOpp = O.length > 1 ? (R1 ? O[0] : O[O.length - 1]) : null;
+    const newLift = R1 ? N[N.length - 1] : N[0], newOpp = N.length > 1 ? (R1 ? N[0] : N[N.length - 1]) : null;
+    sc.under = [newLift, oldOpp].filter(Boolean);
+    if (N.length === 1 && O.length > 1) sc.under = [oldOpp, newLift];
+    sc.back = O.length > 1 || N.length > 1 ? newOpp : null;
+    sc.spine = R1 ? leaf.x : leaf.x + leaf.w;
+    sc.cornerTop = !!cornerTop;
+    sc.C = [R1 ? leaf.x + leaf.w : leaf.x, cornerTop ? leaf.y : leaf.y + leaf.h];
+    sc.far = [2 * sc.spine - sc.C[0], sc.C[1]];
+  }
+  sp.style.visibility = 'hidden';
+  ccx.cv.hidden = false;
+  renderScene(sc);
+  return sc;
+}
+function drawBox(ctx, b) { try { ctx.drawImage(b.el, b.x, b.y, b.w, b.h); } catch (e) {} }
+function polyPath(ctx, pts) { ctx.beginPath(); pts.forEach((p, k) => k ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1])); ctx.closePath(); }
+function clipHalf(pts, M, n, sign) {
+  const out = [], f = p => sign * ((p[0] - M[0]) * n[0] + (p[1] - M[1]) * n[1]);
+  for (let k = 0; k < pts.length; k++) {
+    const a = pts[k], b = pts[(k + 1) % pts.length], fa = f(a), fb = f(b);
+    if (fa >= 0) out.push(a);
+    if ((fa >= 0) !== (fb >= 0)) { const t = fa / (fa - fb); out.push([a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]); }
+  }
+  return out;
+}
+function renderScene(sc) {
+  const { ctx, dpr, W, H } = ccx, t = sc.t;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+  ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
+  if (sc.mode === 'slide') {
+    const sg = sc.side === 'right' ? -1 : 1, off = sg * t * W;
+    sc.O.forEach(b => { ctx.save(); ctx.globalAlpha = 1 - t * .35; drawBox(ctx, { ...b, x: b.x + off * .6 }); ctx.restore(); });
+    ctx.save(); ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 30 * dpr;
+    sc.N.forEach(b => drawBox(ctx, { ...b, x: b.x + off - sg * W })); ctx.restore();
+    return;
+  }
+  const { leaf, C, far, spine } = sc;
+  sc.under.forEach(b => drawBox(ctx, b));
+  let P = [C[0] + (far[0] - C[0]) * t, C[1] + (sc.cornerTop ? 1 : -1) * leaf.h * .16 * Math.sin(Math.PI * Math.min(1, t)) + sc.fy];
+  const lim = (S0, r) => { const dx = P[0] - S0[0], dy = P[1] - S0[1], d = Math.hypot(dx, dy); if (d > r) P = [S0[0] + dx * r / d, S0[1] + dy * r / d]; };
+  const yS = sc.cornerTop ? leaf.y : leaf.y + leaf.h, yO = sc.cornerTop ? leaf.y + leaf.h : leaf.y;
+  lim([spine, yS], leaf.w); lim([spine, yO], Math.hypot(leaf.w, leaf.h));
+  const dx = C[0] - P[0], dy = C[1] - P[1], d = Math.hypot(dx, dy);
+  if (d < .5) { drawBox(ctx, leaf); return; }
+  const n = [dx / d, dy / d], M = [(C[0] + P[0]) / 2, (C[1] + P[1]) / 2], L = leaf.w;
+  const rect = [[leaf.x, leaf.y], [leaf.x + leaf.w, leaf.y], [leaf.x + leaf.w, leaf.y + leaf.h], [leaf.x, leaf.y + leaf.h]];
+  const front = clipHalf(rect, M, n, -1), fold = clipHalf(rect, M, n, 1);
+  const refl = p => { const k = 2 * ((p[0] - M[0]) * n[0] + (p[1] - M[1]) * n[1]); return [p[0] - k * n[0], p[1] - k * n[1]]; };
+  const flap = fold.map(refl);
+  const tip = refl(C);
+  // sombra da folha sobre a página de baixo
+  if (fold.length > 2) {
+    ctx.save(); polyPath(ctx, fold); ctx.clip();
+    const g = ctx.createLinearGradient(M[0], M[1], M[0] + n[0] * L * .25, M[1] + n[1] * L * .25);
+    g.addColorStop(0, 'rgba(0,0,0,.45)'); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore();
+  }
+  // frente da folha (o que ainda não dobrou)
+  if (front.length > 2) {
+    ctx.save(); polyPath(ctx, front); ctx.clip(); drawBox(ctx, leaf);
+    const g = ctx.createLinearGradient(M[0], M[1], M[0] - n[0] * L * .12, M[1] - n[1] * L * .12);
+    g.addColorStop(0, 'rgba(0,0,0,.24)'); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore();
+  }
+  // verso da folha (a parte dobrada)
+  if (flap.length > 2) {
+    ctx.save(); ctx.shadowColor = 'rgba(0,0,0,.5)'; ctx.shadowBlur = 22 * dpr; polyPath(ctx, flap); ctx.fillStyle = '#f2eee5'; ctx.fill(); ctx.restore();
+    ctx.save(); polyPath(ctx, flap); ctx.clip();
+    const a = 1 - 2 * n[0] * n[0], b = -2 * n[0] * n[1], dd = 1 - 2 * n[1] * n[1], md = 2 * (M[0] * n[0] + M[1] * n[1]);
+    ctx.transform(a, b, b, dd, md * n[0], md * n[1]);
+    if (sc.back) { ctx.transform(-1, 0, 0, 1, 2 * spine, 0); drawBox(ctx, sc.back); }
+    else { drawBox(ctx, leaf); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.fillStyle = 'rgba(242,238,229,.87)'; ctx.fillRect(0, 0, W, H); }
+    ctx.restore();
+    ctx.save(); polyPath(ctx, flap); ctx.clip();
+    const g = ctx.createLinearGradient(M[0], M[1], tip[0], tip[1]);
+    g.addColorStop(0, 'rgba(0,0,0,.30)'); g.addColorStop(.18, 'rgba(255,255,255,.14)'); g.addColorStop(.55, 'rgba(0,0,0,.03)'); g.addColorStop(1, 'rgba(0,0,0,.14)');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore();
+  }
+}
+function endScene() {
+  const cv = $('#turnFx'); cv.hidden = true;
+  if (ccx.ctx) { ccx.ctx.setTransform(1, 0, 0, 1, 0, 0); ccx.ctx.clearRect(0, 0, cv.width, cv.height); }
+  $('#spread').style.visibility = ''; $('#gspread').replaceChildren();
+}
+const easeIO = k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2, easeOut = k => 1 - Math.pow(1 - k, 3);
+function animScene(sc, to, dur, ease, done) {
+  const from = sc.t, fy0 = sc.fy, t0 = performance.now();
+  cancelAnimationFrame(sc.raf);
+  const tick = now => {
+    const k = Math.min(1, (now - t0) / dur), e = ease(k);
+    sc.t = from + (to - from) * e; sc.fy = fy0 * (1 - e); renderScene(sc);
+    if (k < 1) sc.raf = requestAnimationFrame(tick); else { sc.raf = 0; done(); }
+  };
+  sc.raf = requestAnimationFrame(tick);
+}
+function turnRun(side, s) {
+  const mode = turnMode();
+  if (mode === 'none') { mountSpread(s); return Promise.resolve(); }
+  const sc = buildScene(side, s, mode, false);
+  if (!sc) { mountSpread(s); return Promise.resolve(); }
+  return new Promise(res => {
+    const tt = { sc, finish() { if (TT !== tt) return; cancelAnimationFrame(sc.raf); TT = null; mountSpread(s); endScene(); res(); } };
+    TT = tt;
+    animScene(sc, 1, sc.mode === 'curl' ? 640 : 300, sc.mode === 'curl' ? easeIO : easeOut, () => tt.finish());
+  });
+}
+/* arrastar com o dedo: a folha acompanha o dedo; soltando passa ou volta */
+let DR = null;
+function dragTarget(side) {
+  const p = prefs(), dir = (p.dir === 'rtl' ? -1 : 1) * (side === 'right' ? 1 : -1), cur = spreadOf(R.page);
+  if (dir > 0) { const nx = cur[cur.length - 1] + 1; return nx < R.doc.count ? { dir, i: nx } : { dir, i: -1 }; }
+  return cur[0] > 0 ? { dir, i: spreadOf(cur[0] - 1)[0] } : { dir, i: -1 };
+}
+function dragBegin(side, y0) {
+  if (turnMode() === 'none' || prefs().layout === 'rolagem' || zoom > 1 || R.mode === 'epub') return false;
+  turnFinishNow();
+  const tg = dragTarget(side); if (tg.i < 0) return false;
+  const d = DR = { side, ...tg, t: 0, fy: 0, sc: null, tok: ++showToken, top: false, gone: false };
+  const leafEl = $('#spread').lastElementChild; if (leafEl) { const r = leafEl.getBoundingClientRect(); d.top = y0 < r.top + r.height * .4; }
+  loadSpread(tg.i).then(s => {
+    if (DR !== d || d.gone) return;
+    d.s = s; d.sc = buildScene(side, s, turnMode(), d.top);
+    if (!d.sc) { DR = null; return; }
+    d.sc.t = d.t; d.sc.fy = d.fy; renderScene(d.sc);
+    if (d.release) dragRelease(d.release.v);
+  });
+  return true;
+}
+function dragMove(dx, dy) {
+  const d = DR; if (!d) return;
+  const w = ccx.W || innerWidth, sgn = d.side === 'right' ? -1 : 1;
+  d.t = Math.max(0, Math.min(1, sgn * dx / (w * .95)));
+  d.fy = dy * .5;
+  if (d.sc) { d.sc.t = d.t; d.sc.fy = d.fy; cancelAnimationFrame(d.raf); d.raf = requestAnimationFrame(() => renderScene(d.sc)); }
+}
+function dragRelease(v) {
+  const d = DR; if (!d) return;
+  if (!d.sc) { d.release = { v }; if (d.t > .2 || v > .35) { DR = null; d.gone = true; showPage(d.i, d.side); } else { DR = null; d.gone = true; } return; }
+  const go = d.t > .3 || (v > .35 && d.t > .04);
+  const sc = d.sc;
+  const done = () => {
+    if (DR !== d) return; DR = null;
+    if (go) { R.page = d.s.pages[0]; mountSpread(d.s); endScene(); afterShow(d.s.pages); }
+    else endScene();
+  };
+  d.finish = done;
+  const rest = go ? 1 - sc.t : sc.t;
+  animScene(sc, go ? 1 : 0, Math.max(140, (sc.mode === 'curl' ? 520 : 280) * rest), easeOut, done);
+}
+function dragDrop() { const d = DR; if (!d) return; if (d.sc) { cancelAnimationFrame(d.sc.raf); if (d.finish) d.finish(); else { DR = null; endScene(); } } else { DR = null; d.gone = true; } }
 function saveProgress() {
   clearTimeout(R.saveT);
   R.saveT = setTimeout(() => {
@@ -4131,7 +4587,7 @@ function buildScroll() {
   v.innerHTML = Array.from({ length: R.doc.count }, (_, i) => `<div class="pg" data-i="${i}" style="aspect-ratio:${1 / (R.ratios[i] || 1.45)}"><div class="num">${i + 1}</div></div>`).join('');
   const load = el => {
     const i = +el.dataset.i; if (el.dataset.ld) return; el.dataset.ld = 1;
-    pageURL(i).then(u => { if (!u) return; const im = new Image(); im.alt = 'Página ' + (i + 1); im.onload = () => { el.style.aspectRatio = 'auto'; el.innerHTML = ''; el.appendChild(im); }; im.src = u; });
+    pageURL(i).then(u => { if (!u || !el.dataset.ld) return; const im = new Image(); im.alt = 'Página ' + (i + 1); im.draggable = false; im.src = u; (im.decode ? im.decode() : Promise.resolve()).catch(() => {}).then(() => { if (!el.dataset.ld) return; el.style.aspectRatio = 'auto'; el.innerHTML = ''; el.appendChild(im); el.classList.add('in'); }); });
   };
   R.io = new IntersectionObserver(es => {
     es.forEach(e => { if (e.isIntersecting) load(e.target); });
@@ -4314,6 +4770,7 @@ $('#rCh').onclick = () => {
   markChapter(); o.scrollTop = 0; ($('#chList .cur') || $('#chList button'))?.scrollIntoView({ block: 'nearest' });
 };
 function closeDoc() {
+  try { turnAbort(); } catch (e) {}
   chTok++; R.chapters = []; $('#chWrap').hidden = true; $('#rCh').hidden = true;
   R.io && R.io.disconnect();
   for (const pr of R.cache.values()) pr.then(u => u && URL.revokeObjectURL(u));
@@ -4334,10 +4791,10 @@ function closeReader() {
 $('#rClose').onclick = closeReader;
 $('#rOptBtn').onclick = () => { const o = $('#rOpts'); o.hidden = !o.hidden; $('#rOptBtn').setAttribute('aria-pressed', String(!o.hidden)); rd.classList.remove('calm'); clearTimeout(R.calmT); };
 $('#rFull').onclick = () => { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); else rd.requestFullscreen?.().catch(() => toast('Tela cheia não está disponível aqui.')); };
-const visualStep = side => { const rtl = R.mode !== 'epub' && prefs().dir === 'rtl'; step(side === 'left' ? (rtl ? 1 : -1) : (rtl ? -1 : 1)); };
+const visualStep = side => { const rtl = R.mode !== 'epub' && prefs().dir === 'rtl'; step(side === 'left' ? (rtl ? 1 : -1) : (rtl ? -1 : 1), R.mode === 'epub' ? undefined : side); };
 $('#rPrevBtn').onclick = () => visualStep('left');
 $('#rNextBtn').onclick = () => visualStep('right');
-$('#rRange').addEventListener('input', e => { if (R.mode === 'epub') { $('#rPn').textContent = Math.round(e.target.value / 10) + '%'; return; } const i = +e.target.value - 1; $('#rPn').textContent = `${i + 1} / ${R.doc.count}`; });
+$('#rRange').addEventListener('input', e => { if (R.mode !== 'epub') rd.style.setProperty('--pct', ((+e.target.value - 1) / Math.max(1, +e.target.max - 1) * 100).toFixed(2) + '%'); if (R.mode === 'epub') { $('#rPn').textContent = Math.round(e.target.value / 10) + '%'; return; } const i = +e.target.value - 1; $('#rPn').textContent = `${i + 1} / ${R.doc.count}`; });
 $('#rRange').addEventListener('change', e => {
   if (R.mode === 'epub') { bkJump(+e.target.value / 1000); return; }
   const i = +e.target.value - 1;
@@ -4411,26 +4868,35 @@ function bindGestures(el) {
     el.addEventListener('touchend', e => { if (e.touches.length < 2 && pz) { pz = null; el._pinchEnd = Date.now(); } });
   }
   el.addEventListener('touchstart', e => {
-    if (e.touches.length > 1) { if (st) dragFx(el, 0, 0, true); st = null; return; }
+    if (e.touches.length > 1) { if (st) { if (st.drag) dragDrop(); else dragFx(el, 0, 0, true); } st = null; return; }
     if (el._pinchEnd && Date.now() - el._pinchEnd < 350) return;
     el._cs = { x: canScroll(el, 'x'), y: canScroll(el, 'y') }; const t = e.touches[0]; st = { x: t.clientX, y: t.clientY, t: Date.now(), sx: el.scrollLeft, sy: el.scrollTop, target: e.target, moved: false };
   }, { passive: true });
   el.addEventListener('touchmove', e => {
     if (!st) return;
-    if (e.touches.length > 1) { dragFx(el, 0, 0, true); st = null; return; }
+    if (e.touches.length > 1) { if (st.drag) dragDrop(); else dragFx(el, 0, 0, true); st = null; return; }
     const t = e.touches[0], dx = t.clientX - st.x, dy = t.clientY - st.y;
-    if (Math.abs(dx) + Math.abs(dy) > 8) { st.moved = true; if (Math.abs(el.scrollLeft - st.sx) + Math.abs(el.scrollTop - st.sy) < 2) dragFx(el, dx, dy); }
+    if (st.drag) { dragMove(dx, dy); return; }
+    if (Math.abs(dx) + Math.abs(dy) > 8) {
+      st.moved = true;
+      if (Math.abs(el.scrollLeft - st.sx) + Math.abs(el.scrollTop - st.sy) < 2) {
+        // na página: a folha (ou a página deslizando) acompanha o dedo
+        if (el.id === 'stage' && !st.noDrag && swipeAxis(el, dx, dy) === 'x') { st.drag = dragBegin(dx < 0 ? 'right' : 'left', st.y); st.noDrag = !st.drag; if (st.drag) { dragMove(dx, dy); return; } }
+        dragFx(el, dx, dy);
+      }
+    }
   }, { passive: true });
   el.addEventListener('touchend', e => {
     if (!st) return;
     const t = e.changedTouches[0], s0 = st; st = null;
+    if (s0.drag) { const dt = Math.max(1, Date.now() - s0.t), dx = t.clientX - s0.x; dragRelease((DR && DR.side === 'right' ? -dx : dx) / dt); el._cs = null; if (e.cancelable) e.preventDefault(); return; }
     const scrolled = Math.abs(el.scrollLeft - s0.sx) + Math.abs(el.scrollTop - s0.sy) > 4;
     if (s0.moved) dragFx(el, 0, 0, true);
     const handled = gestureEnd(el, t.clientX, t.clientY, t.clientX - s0.x, t.clientY - s0.y, Date.now() - s0.t, s0.target, scrolled);
     el._cs = null;
     if (handled && e.cancelable) e.preventDefault(); // evita o "clique fantasma" que fecharia o balão ampliado
   }, { passive: false });
-  el.addEventListener('touchcancel', () => { if (st && st.moved) dragFx(el, 0, 0, true); st = null; });
+  el.addEventListener('touchcancel', () => { if (st && st.drag) dragRelease(0); else if (st && st.moved) dragFx(el, 0, 0, true); st = null; });
   // mouse
   let md = null;
   el.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' || e.button !== 0) return; md = { x: e.clientX, y: e.clientY, t: Date.now(), sx: el.scrollLeft, sy: el.scrollTop }; el._cs = { x: canScroll(el, 'x'), y: canScroll(el, 'y') }; });
@@ -4810,7 +5276,7 @@ function bkGo(pg, anim = true) {
   const n = BK.ep.spine.length, p = (BK.ch + (BK.pages > 1 ? pg / BK.pages : 0)) / n;
   const cur = [...BK.ep.toc].reverse().find(t => t.idx <= BK.ch);
   $('#bkFoot').textContent = `${cur ? cur.label + ' · ' : ''}página ${pg + 1} de ${BK.pages} neste capítulo · ${Math.round(p * 100)}%`;
-  $('#rRange').max = 1000; $('#rRange').min = 0; $('#rRange').value = Math.round(p * 1000);
+  $('#rRange').max = 1000; $('#rRange').min = 0; $('#rRange').value = Math.round(p * 1000); rd.style.setProperty('--pct', (p * 100).toFixed(2) + '%');
   $('#rPn').textContent = `Cap. ${BK.ch + 1}/${n}`;
   clearTimeout(BK.saveT);
   BK.saveT = setTimeout(() => { const b = R.book; if (!b) return; b.page = BK.ch; b.pos = BK.pages > 1 ? BK.pg / BK.pages : 0; b.lastReadAt = Date.now(); saveBook(b); }, 300);
