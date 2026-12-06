@@ -644,6 +644,52 @@ button.tag:hover { color: var(--ink); border-color: var(--muted); }
 .sg-body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 3px; flex: 1; }
 .sg-body b { font: 700 15.5px/1.25 var(--font-display); }
 .sg-body .o { color: var(--muted); font-size: 12px; font-style: italic; }
+/* 26.11·34: tipos de saga, linha do tempo por eras e emblemas nos cartões */
+.sg-wm { position: absolute; pointer-events: none; overflow: visible; fill: none; stroke: var(--tc, var(--c)); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.sg-wm .s, .sg-wm text { fill: var(--tc, var(--c)); stroke: none; }
+.sg-wm .f { fill: var(--c2, #fff); stroke: none; }
+.sg-wm .k, .sg-wm .kx { --tbg: #0b0e0d; }
+.sg-art .sg-wm { right: -14px; bottom: -22px; width: 128px; height: 128px; opacity: .55; transform: rotate(-8deg); filter: drop-shadow(0 0 10px color-mix(in srgb, var(--tc) 55%, transparent)); }
+.sg-kind { position: absolute; left: 12px; top: 12px; z-index: 2; font-size: 10.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 3px 8px; border-radius: 6px; background: rgba(0,0,0,.42); color: #fff; backdrop-filter: blur(4px); }
+.sg-view { display: flex; margin: 2px 0 6px; }
+.sg-view .seg { width: 100%; flex-wrap: nowrap; }
+.sg-view .seg button { flex: 1; padding: 0 8px; white-space: nowrap; }
+.sg-kinds { padding-top: 6px; }
+.sg-kinds .kd { display: inline-block; }
+.sg-kinds .kd, .sge-it .tg b::before { width: 8px; height: 8px; border-radius: 2px; transform: rotate(45deg); background: var(--kc); flex: none; }
+.k-evento { --kc: #F0504A; } .k-era { --kc: #E9B949; } .k-personagem { --kc: #3FBFA6; } .k-equipe { --kc: #4C8DF0; } .k-alt { --kc: #A879F0; } .k-serie { --kc: #7CC35A; } .k-guia { --kc: #9AA4AE; }
+.sge { position: relative; margin-top: 8px; }
+.sge-era { margin: 6px 0 26px; }
+.sge-h { position: relative; padding: 16px 16px 14px 18px; border-radius: 16px; background: linear-gradient(110deg, color-mix(in srgb, var(--accent) 16%, var(--surface)), var(--surface) 70%); border: 1px solid var(--line); overflow: hidden; }
+.sge-h::after { content: ""; position: absolute; inset: 0; background-image: radial-gradient(var(--tone, rgba(255,255,255,.08)) 1.1px, transparent 1.2px); background-size: 7px 7px; mask-image: linear-gradient(100deg, transparent 40%, #000); -webkit-mask-image: linear-gradient(100deg, transparent 40%, #000); pointer-events: none; }
+.sge-h .yy { display: block; font: 800 12px var(--font-display); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.sge-h h4 { margin: 2px 0 3px; font: 800 clamp(21px, 5.6vw, 27px)/1.1 var(--font-display); letter-spacing: -.02em; }
+.sge-h p { margin: 0; color: var(--muted); font-size: 13.5px; max-width: 52ch; }
+.sge-h .ct { display: inline-block; margin-top: 8px; font-size: 11.5px; font-weight: 700; color: var(--muted); }
+.sge ol { list-style: none; margin: 0; padding: 10px 0 0; position: relative; }
+.sge ol::before { content: ""; position: absolute; left: 57px; top: 0; bottom: 18px; width: 2px; border-radius: 2px; background: linear-gradient(var(--line), color-mix(in srgb, var(--accent) 50%, var(--line)), var(--line)); }
+.sge-it { display: grid; grid-template-columns: 42px 32px 1fr; gap: 0 0; align-items: start; margin: 0 0 10px; }
+.sge-y { padding-top: 22px; font: 800 14px var(--font-display); color: var(--muted); text-align: right; padding-right: 2px; letter-spacing: -.02em; }
+.sge-node { position: relative; z-index: 1; width: 26px; height: 26px; margin: 18px 0 0 4px; border-radius: 50%; display: grid; place-items: center; background: color-mix(in srgb, var(--c) 18%, #0b0e0d); box-shadow: 0 0 0 2px var(--c), 0 0 12px color-mix(in srgb, var(--c) 60%, transparent); }
+.sge-node .mi { width: 17px; height: 17px; overflow: visible; fill: none; stroke: var(--c); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+.sge-node .mi .s, .sge-node .mi .f, .sge-node .mi text { fill: var(--c); stroke: none; }
+.sge-node .mi :is(.k, .kx) { --tbg: color-mix(in srgb, var(--c) 18%, #0b0e0d); }
+.sge-card { position: relative; overflow: hidden; isolation: isolate; width: 100%; display: grid; grid-template-columns: 52px 1fr auto; gap: 12px; align-items: center; text-align: left; padding: 10px 12px 10px 10px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--c) 30%, var(--line)); background: linear-gradient(115deg, color-mix(in srgb, var(--c) 20%, var(--surface)) 0%, var(--surface) 62%); color: var(--ink); transition: transform .15s, box-shadow .15s; }
+.sge-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.sge-card:active { transform: scale(.985); }
+.sge-card .sg-wm { right: -18px; top: 50%; width: 118px; height: 118px; margin-top: -59px; z-index: -1; opacity: .2; transform: rotate(-10deg); }
+.sge-card .cv { width: 52px; aspect-ratio: 2/3; object-fit: cover; border-radius: 3px 6px 6px 3px; box-shadow: 0 6px 14px rgba(0,0,0,.35); background: var(--raised); }
+.sge-card .cv.ph { display: grid; place-items: center; font: 800 20px var(--font-display); color: #fff; background: color-mix(in srgb, var(--c) 55%, #111); }
+.sge-card .tx { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.sge-card .tg { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--muted); font-weight: 600; }
+.sge-card .tg b { display: inline-flex; align-items: center; gap: 5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); }
+.sge-card .tg b::before { content: ""; }
+.sge-card .tg em { font-style: normal; color: var(--accent); font-weight: 800; }
+.sge-card .nm { font: 700 15.5px/1.25 var(--font-display); }
+.sge-card .mt { font-size: 12px; color: var(--muted); }
+.sge-card .sg-meter { margin-top: 4px; }
+.sge-card .pc { font: 800 15px var(--font-display); color: var(--c); }
+@media (min-width: 900px) { .sge ol { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; } .sge ol::before { display: none; } }
 .sg-meter { position: relative; height: 6px; border-radius: 6px; background: color-mix(in srgb, var(--ink) 10%, transparent); overflow: hidden; margin-top: auto; }
 .sg-meter i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 6px; }
 .sg-meter .own { background: color-mix(in srgb, var(--c) 45%, transparent); }
@@ -905,11 +951,16 @@ dialog.sgdlg[data-pt="drips"]::before { background-repeat: repeat-x; opacity: .1
 .sgdlg .sgx-poster { z-index: 1; }
 .sgx-emb { position: absolute; left: 50%; top: calc(175px + env(safe-area-inset-top, 0px)); width: 350px; height: 350px; transform: translate(-50%, -50%); z-index: 0; overflow: visible; fill: none; stroke: var(--c); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; opacity: 0; filter: drop-shadow(0 0 6px var(--c)) drop-shadow(0 0 22px var(--c)); transition: opacity .5s; pointer-events: none; }
 .sgx-emb .f { fill: var(--c2); stroke: none; }
+.sgx-emb .s, .sgfx .emb .s { fill: var(--c); stroke: none; }
+:is(.sgx-emb, .sgfx .emb, .sgx-eye .mi, .sg-wm) .k { fill: var(--tbg, #0b0e0d); stroke: none; }
+:is(.sgx-emb, .sgfx .emb, .sgx-eye .mi, .sg-wm) .w { fill: #f4f1ea; stroke: none; }
+:is(.sgx-emb, .sgfx .emb, .sgx-eye .mi, .sg-wm) .r { fill: #d62828; stroke: none; }
+:is(.sgx-emb, .sgfx .emb, .sgx-eye .mi, .sg-wm) .kx { fill: none; stroke: var(--tbg, #0b0e0d); stroke-width: 4.5; }
 .sgx-emb text { fill: var(--c); stroke: none; }
 .sgx-emb.on { opacity: .55; animation: sgxBreathe 5s ease-in-out .6s infinite; }
 @keyframes sgxBreathe { 50% { opacity: .35; transform: translate(-50%, -50%) scale(1.05); } }
 .sgx-eye .mi { width: 17px; height: 17px; fill: none; stroke: var(--c); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 0 3px var(--c)); }
-.sgx-eye .mi .f, .sgx-eye .mi text { fill: var(--c); stroke: none; }
+.sgx-eye .mi .f, .sgx-eye .mi .s, .sgx-eye .mi text { fill: var(--c); stroke: none; }
 .sgx-q { margin: 12px auto 0; max-width: 30ch; font: 600 17px/1.35 var(--tf, var(--font-display)); color: color-mix(in srgb, var(--c2) 85%, #fff); text-shadow: 0 0 18px color-mix(in srgb, var(--c) 70%, transparent); letter-spacing: .02em; }
 .sgdlg:not([data-f=""]) .sgx-hero h2, .sgdlg:not([data-f=""]) .sgx-bar .tt, .sgdlg:not([data-f=""]) .sgd-sec h5, .sgdlg:not([data-f=""]) .sgx-prog .k, .sgdlg:not([data-f=""]) .sgx-dock small { font-family: var(--tf); font-weight: 400; letter-spacing: .02em; }
 .sgdlg[data-f="myth"] .sgx-hero h2, .sgdlg[data-f="scifi"] .sgx-hero h2, .sgdlg[data-f="myth"] .sgx-prog .k, .sgdlg[data-f="scifi"] .sgx-prog .k { font-weight: 800; }
@@ -932,7 +983,9 @@ dialog.sgdlg[data-pt="drips"]::before { background-repeat: repeat-x; opacity: .1
 .sgfx .emw { position: absolute; left: 50%; top: 40%; width: min(58vw, 240px); aspect-ratio: 1; margin: calc(min(58vw, 240px) / -2) 0 0 calc(min(58vw, 240px) / -2); z-index: 2; animation: emPop .55s cubic-bezier(.2,.9,.3,1.2) .1s both; }
 @keyframes emPop { from { opacity: 0; transform: scale(.55) rotate(-8deg); } }
 .sgfx .emb { width: 100%; height: 100%; overflow: visible; fill: none; stroke: var(--c); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 0 4px var(--c)) drop-shadow(0 0 18px var(--c)); }
-.sgfx .emb > * { stroke-dasharray: 1; stroke-dashoffset: 1; animation: embDraw .95s cubic-bezier(.6,.1,.3,1) .15s forwards; }
+.sgfx .emb :is(path, circle, ellipse, rect, polygon, line) { stroke-dasharray: 1; stroke-dashoffset: 1; animation: embDraw .95s cubic-bezier(.6,.1,.3,1) .15s forwards; }
+.sgfx .emb :is(.s, .w, .r, .k) { fill-opacity: 0; stroke: currentColor; stroke-width: 2; animation: embDraw .9s .15s forwards, embFill .35s .95s forwards; }
+.sgfx .emb .s { color: var(--c); } .sgfx .emb .w { color: #f4f1ea; } .sgfx .emb .r { color: #d62828; } .sgfx .emb .k { color: var(--c); }
 .sgfx .emb .f { fill: var(--c2); fill-opacity: 0; stroke: var(--c2); animation: embDraw .9s .15s forwards, embFill .35s 1s forwards; }
 .sgfx .emb text { fill: var(--c); fill-opacity: 0; stroke-dasharray: none; stroke-dashoffset: 0; animation: embFill .5s .5s forwards; }
 @keyframes embDraw { to { stroke-dashoffset: 0; } }
@@ -1300,7 +1353,7 @@ html.acervo .acv-hide, html.acervo #emptySec .invcode, html.acervo #emptySec .ac
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 33</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 34</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -3340,7 +3393,31 @@ $('#invCodeForm').addEventListener('submit', e => { e.preventDefault(); const v 
 var SAGA = null; try { SAGA = JSON.parse(localStorage.getItem('shikai.sagas') || 'null'); } catch (e) {}
 fetch('sagas.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => { if (!j || !j.sagas) return; SAGA = j; sgMemo = null; try { localStorage.setItem('shikai.sagas', JSON.stringify(j)); } catch (e) {} if (typeof scheduleRender === 'function') scheduleRender(); }).catch(() => {});
 var hqMode = "estante", LIST = null, sgMemo = null, sgMemoKey = "", sgOpen = "";
-var SGF = { pub: '', q: '', own: false, only: false, miss: false };
+var SGF = { pub: '', q: '', own: false, only: false, miss: false, kind: '', mode: 'all', view: (() => { try { return localStorage.getItem('sgView') || 'eras'; } catch (e) { return 'eras'; } })() };
+// tipo de cada saga (como os guias separam): evento, era/reinício, fase de personagem, equipe, outro mundo, universo próprio, guia geral
+var SG_KINDS = { evento: 'Eventos e crossovers', era: 'Eras e reinícios', personagem: 'Fases de personagem', equipe: 'Equipes', alt: 'Outros mundos', serie: 'Universos próprios', guia: 'Guias gerais' };
+var SG_KIND1 = { evento: 'Evento', era: 'Era', personagem: 'Fase', equipe: 'Equipe', alt: 'Outro mundo', serie: 'Universo', guia: 'Guia' };
+var SG_KIND = (() => {
+  const m = {}, put = (k, l) => l.split(' ').forEach(id => m[id] = k);
+  put('evento', 'crise-infinitas invasao zero-hora crise-infinita flashpoint metal queda monstros dc-ko tudo-ou-nada reinado-sombrio essencia guerras-secretas armagedom ilha-aranha darkweb marvel-dc');
+  put('era', 'novos52 renascimento amanhecer absoluto next-level krakoa das-cinzas ultimate-classico ultimate-novo');
+  put('personagem', 'batman-morrison batman-snyder batman-king batman-classicos lv-90 lv-johns lv-hoje elseworlds-superman xmen-classicos xmen-moderno aranha simbiontes demolidor cavaleiro-lua thor hulk loki surfista magneto visao dracula motoqueiro asa-noturna justiceiro shang-chi estranho sentinela arlequina arqueiro mulher-maravilha');
+  put('equipe', 'jovens-vingadores titas esquadrao inumanos liga-classica patrulha cosmico');
+  put('alt', 'dceased injustica zumbis');
+  put('serie', 'invencivel kickass tmnt transformers alien-predador power-rangers sandman hellblazer preacher star-wars spawn hellboy sonic games wildstorm milestone charlton quarto-mundo');
+  put('guia', 'linha-dc linha-marvel');
+  return m;
+})();
+const sgKind = s => SG_KIND[s.id] || (/^linha-/.test(s.id) ? 'guia' : s.steps.some(x => x.tipo === 'tie') ? 'evento' : 'personagem');
+var SG_ERAS = [
+  { to: 1969, n: 'Era de Ouro e de Prata', y: '1938–1969', d: 'As origens: os heróis nascem e os primeiros times se formam.' },
+  { to: 1985, n: 'Era de Bronze', y: '1970–1985', d: 'Histórias mais adultas, até a primeira grande Crise.' },
+  { to: 1999, n: 'Era Moderna', y: '1986–1999', d: 'Reinícios, anti-heróis e os crossovers dos anos 90.' },
+  { to: 2010, n: 'A década dos eventos', y: '2000–2010', d: 'Um evento gigante por ano: crises, invasões e guerras.' },
+  { to: 2015, n: 'Novos 52 e Marvel NOW!', y: '2011–2015', d: 'O grande reinício da DC e a Marvel renovada.' },
+  { to: 2022, n: 'Renascimento e Krakoa', y: '2016–2022', d: 'O legado volta na DC; os mutantes ganham uma nação.' },
+  { to: 9999, n: 'Hoje', y: '2023 em diante', d: 'Universo Absoluto, novo Ultimate e o que está saindo agora.' }
+];
 var SG_TIPO = { pre: 'Prelúdio', main: 'Principal', tie: 'Tie-in', par: 'Paralela', pos: 'Depois' };
 var sgRe = new Map();
 function sgHit(b, m, bp) {
@@ -3427,19 +3504,43 @@ function sgCard(s) {
   const st = sgStats(s), cv = sgCovers(s);
   const fan = cv.length ? cv.map(u => `<img src="${u}" alt="" loading="lazy">`).join('') : `<span class="ph">${sgInit(s.nome)}</span>`;
   const m = st.books ? `${st.own} de ${st.total} partes no acervo${st.rd ? ` · ${st.rd} lida${st.rd > 1 ? 's' : ''}` : ''}` : 'Nenhuma parte no acervo ainda';
-  return `<button class="sg-card" data-saga="${esc(s.id)}" style="--c:${s.c}">
-    <div class="sg-art">${cv[0] ? `<div class="blur" style="background-image:url('${cv[0]}')"></div>` : ''}<div class="fan">${fan}</div><span class="sg-year">${s.ano}</span>${st.done ? '<span class="sg-flag done">Completa</span>' : st.started ? '<span class="sg-flag">Lendo</span>' : ''}</div>
+  const th = sgTheme(s);
+  return `<button class="sg-card" data-saga="${esc(s.id)}" style="--c:${s.c};--tc:${th.c};--c2:${th.c2}">
+    <div class="sg-art">${cv[0] ? `<div class="blur" style="background-image:url('${cv[0]}')"></div>` : ''}${sgEmbSvg(th, 'sg-wm')}<span class="sg-kind">${SG_KIND1[sgKind(s)]}</span><div class="fan">${fan}</div><span class="sg-year">${s.ano}</span>${st.done ? '<span class="sg-flag done">Completa</span>' : st.started ? '<span class="sg-flag">Lendo</span>' : ''}</div>
     <div class="sg-body"><b>${esc(s.nome)}</b>${s.orig && s.orig !== s.nome ? `<span class="o">${esc(s.orig)}</span>` : ''}
       <div class="m">${m}</div>
       <div class="sg-meter"><i class="own" style="width:${st.own / st.total * 100}%"></i><i class="rd" style="width:${st.books ? st.rd / st.books * st.own / st.total * 100 : 0}%"></i></div>
     </div></button>`;
+}
+var SG_KDESC = { evento: 'Crossovers com começo, meio e fim: a história principal e os tie-ins.', era: 'Quando o universo recomeça ou muda de fase. Bons pontos de partida.', personagem: 'As fases de cada herói, roteirista por roteirista.', equipe: 'Times e grupos, da formação aos dias de hoje.', alt: 'Fora da cronologia: mundos onde tudo deu errado.', serie: 'Universos fechados de outras editoras e selos.', guia: 'O mapa geral de cada editora, de ponta a ponta.' };
+// linha do tempo por eras: cada saga vira um marco com o emblema dela
+function sgEraRow(s) {
+  const st = sgStats(s), th = sgTheme(s), k = sgKind(s), cv = sgCovers(s, 1)[0];
+  const ess = s.steps.filter(x => x.tipo === 'main' || x.tipo === 'pre').length, side = s.steps.length - ess;
+  const pr = st.books ? Math.round(st.rd / st.books * 100) : 0;
+  return `<li class="sge-it k-${k}" style="--c:${th.c};--c2:${th.c2}"><span class="sge-y">${s.ano}</span><span class="sge-node">${sgEmbSvg(th, 'mi')}</span>
+    <button class="sge-card" data-saga="${esc(s.id)}">${sgEmbSvg(th, 'sg-wm')}${cv ? `<img class="cv" src="${cv}" alt="" loading="lazy">` : `<span class="cv ph">${sgInit(s.nome)}</span>`}
+      <span class="tx"><span class="tg"><b>${SG_KIND1[k]}</b>${esc(s.pub || '')}${st.done ? ' · <em>Completa</em>' : st.started ? ' · <em>Lendo</em>' : ''}</span><b class="nm">${esc(s.nome)}</b>
+        <span class="mt">${ess} essencia${ess > 1 ? 'is' : 'l'}${side ? ` + ${side} extra${side > 1 ? 's' : ''}` : ''} · ${st.own}/${st.total} no acervo</span>
+        <span class="sg-meter"><i class="own" style="width:${st.own / st.total * 100}%"></i><i class="rd" style="width:${st.books ? st.rd / st.books * st.own / st.total * 100 : 0}%"></i></span></span>
+      ${pr ? `<span class="pc">${pr}%</span>` : ''}</button></li>`;
+}
+function sgEras(list) {
+  let h = '<div class="sge">', lo = 0;
+  for (const e of SG_ERAS) {
+    const l = list.filter(s => s.ano > lo && s.ano <= e.to); lo = e.to;
+    if (!l.length) continue;
+    const pubs = [...new Set(l.map(s => s.pub))].filter(Boolean);
+    h += `<section class="sge-era"><header class="sge-h"><span class="yy">${e.y}</span><h4>${e.n}</h4><p>${e.d}</p><span class="ct">${l.length} saga${l.length > 1 ? 's' : ''}${pubs.length ? ' · ' + pubs.join(', ') : ''}</span></header><ol>${l.map(sgEraRow).join('')}</ol></section>`;
+  }
+  return h + '</div>';
 }
 function renderSagas() {
   const box = $('#sagaSec'), ix = sgIndex();
   $('#libTitle').textContent = 'HQs'; $('#libCount').textContent = '';
   if (!ix) { box.innerHTML = '<p class="sg-none">Carregando as sagas…</p>'; return; }
   const q = kNorm(SGF.q);
-  const pass = s => (!SGF.pub || s.pub === SGF.pub) && (!SGF.own || s.steps.some(x => x.l.length)) && (!q || kNorm([s.nome, s.orig, s.resumo, s.ln.nome, ...s.steps.map(x => x.t + ' ' + (x.nota || ''))].join(' ')).includes(q));
+  const pass = s => (!SGF.pub || s.pub === SGF.pub) && (!SGF.kind || sgKind(s) === SGF.kind) && (!SGF.own || s.steps.some(x => x.l.length)) && (!q || kNorm([s.nome, s.orig, s.resumo, s.ln.nome, ...s.steps.map(x => x.t + ' ' + (x.nota || ''))].join(' ')).includes(q));
   const shown = ix.sagas.filter(pass);
   const placed = new Set(); ix.sagas.forEach(s => s.steps.forEach(x => x.l.forEach(b => placed.add(b.id))));
   const ownSteps = ix.sagas.reduce((a, s) => a + s.steps.filter(x => x.l.length).length, 0), allSteps = ix.sagas.reduce((a, s) => a + s.steps.length, 0);
@@ -3448,7 +3549,9 @@ function renderSagas() {
   let h = `<div class="sg-intro"><h3>Sagas e ordem de leitura</h3><p>Os grandes eventos, fases e crossovers das HQs, em ordem. Toque numa saga para ver o que ler primeiro, o que acontece ao mesmo tempo e o que falta no acervo.</p>
     <div class="sg-stats"><span><b>${ix.sagas.length}</b> sagas</span><span><b>${placed.size.toLocaleString('pt-BR')}</b> HQs suas com lugar na ordem</span><span><b>${ownSteps}</b> de ${allSteps} partes no acervo</span></div></div>
     <div class="sg-tools"><label class="fsearch"><svg class="i"><use href="#i-search"/></svg><input id="sgQ" type="search" placeholder="Procurar saga, herói ou evento…" value="${esc(SGF.q)}" autocomplete="off"></label></div>
-    <div class="sg-chips" id="sgChips"><button data-sgpub="" aria-pressed="${!SGF.pub}">Todas</button>${pubs.map(p => `<button data-sgpub="${esc(p)}" aria-pressed="${SGF.pub === p}">${esc(p)}</button>`).join('')}<button class="tog" data-sgown aria-pressed="${SGF.own}">Só com HQs que tenho</button><button class="tog" data-sgmiss aria-pressed="${SGF.miss}">O que falta no acervo</button></div>`;
+    <div class="sg-chips" id="sgChips"><button data-sgpub="" aria-pressed="${!SGF.pub}">Todas</button>${pubs.map(p => `<button data-sgpub="${esc(p)}" aria-pressed="${SGF.pub === p}">${esc(p)}</button>`).join('')}<button class="tog" data-sgown aria-pressed="${SGF.own}">Só com HQs que tenho</button><button class="tog" data-sgmiss aria-pressed="${SGF.miss}">O que falta no acervo</button></div>
+    <div class="sg-view"><div class="seg" role="tablist" aria-label="Organizar sagas">${[['eras', 'Linha do tempo'], ['tipo', 'Por tipo'], ['linhas', 'Coleções']].map(([v, t]) => `<button data-sgview="${v}" aria-pressed="${SGF.view === v}">${t}</button>`).join('')}</div></div>
+    <div class="sg-chips sg-kinds"><button data-sgkind="" aria-pressed="${!SGF.kind}">Tudo</button>${Object.entries(SG_KINDS).filter(([k]) => ix.sagas.some(s => sgKind(s) === k)).map(([k, t]) => `<button data-sgkind="${k}" aria-pressed="${SGF.kind === k}"><i class="kd k-${k}"></i>${t}</button>`).join('')}</div>`;
   if (SGF.miss) { // lista para procurar: cada saga com as partes que não estão no acervo
     const ms = shown.map(s => ({ s, l: s.steps.filter(x => !x.l.length || x.falta) })).filter(x => x.l.length);
     const tot = ms.reduce((a, x) => a + x.l.length, 0);
@@ -3457,8 +3560,14 @@ function renderSagas() {
     return;
   }
   if (going.length && !q && !SGF.pub) h += `<section class="sg-line" style="--c:var(--mark)"><header><i></i><div><h4>Continuar sagas</h4><p>Onde você já começou a ler.</p></div></header><div class="sg-rail">${going.map(sgCard).join('')}</div></section>`;
-  for (const ln of ix.lines) {
-    const l = shown.filter(s => s.linha === ln.id).sort((a, b) => a.ano - b.ano || natural(a.nome, b.nome));
+  const byYear = (a, b) => a.ano - b.ano || natural(a.nome, b.nome);
+  if (SGF.view === 'eras') h += sgEras(shown.slice().sort(byYear));
+  else if (SGF.view === 'tipo') for (const [k, t] of Object.entries(SG_KINDS)) {
+    const l = shown.filter(s => sgKind(s) === k).sort(byYear);
+    if (l.length) h += `<section class="sg-line" style="--c:var(--accent)"><header><i></i><div><h4>${t}</h4><p>${SG_KDESC[k]}</p></div></header><div class="sg-rail">${l.map(sgCard).join('')}</div></section>`;
+  }
+  else for (const ln of ix.lines) {
+    const l = shown.filter(s => s.linha === ln.id).sort(byYear);
     if (!l.length) continue;
     h += `<section class="sg-line" style="--c:${ln.cor}"><header><i></i><div><h4>${esc(ln.nome)}</h4><p>${esc(ln.desc || '')}</p></div></header><div class="sg-rail">${l.map(sgCard).join('')}</div></section>`;
   }
@@ -3470,6 +3579,8 @@ function renderSagas() {
 $('#sagaSec').addEventListener('input', e => { if (e.target.id === 'sgQ') { SGF.q = e.target.value; clearTimeout(SGF.t); SGF.t = setTimeout(renderSagas, 120); } });
 $('#sagaSec').addEventListener('click', e => {
   const p = e.target.closest('[data-sgpub]'); if (p) { SGF.pub = p.dataset.sgpub; renderSagas(); return; }
+  const kd = e.target.closest('[data-sgkind]'); if (kd) { SGF.kind = kd.dataset.sgkind; renderSagas(); return; }
+  const vw = e.target.closest('[data-sgview]'); if (vw) { SGF.view = vw.dataset.sgview; try { localStorage.setItem('sgView', SGF.view); } catch (er) {} renderSagas(); return; }
   if (e.target.closest('[data-sgown]')) { SGF.own = !SGF.own; renderSagas(); return; }
   if (e.target.closest('[data-sgmiss]')) { SGF.miss = !SGF.miss; renderSagas(); return; }
   if (e.target.closest('[data-sgcopy]')) {
@@ -3487,98 +3598,128 @@ function sgThumb(st) { const b = st.l.find(x => cover(x)); return b ? `<span cla
 // tema de cada saga: emblema, cores, fonte, fundo, efeito de abertura e frase.
 // A abertura desenha o emblema no centro, mostra capas de relance e o emblema "pousa" no topo da saga, onde fica.
 var SG_EMB = (() => {
-  const bat = '<path d="M50 66c-4-6-9-10-15-11-6-1-11 1-15 4 1-7-3-13-12-17 9-1 17 1 22 5 1-5 5-8 10-8-1 3 0 7 4 9 2-4 3-7 3-11l3 5 3-5c0 4 1 7 3 11 4-2 5-6 4-9 5 0 9 3 10 8 5-4 13-6 22-5-9 4-13 10-12 17-4-3-9-5-15-4-6 1-11 5-15 11z"/>';
-  const lant = '<circle cx="50" cy="50" r="20"/><circle cx="50" cy="50" r="11"/><path d="M16 22h68M16 78h68M26 22v9M74 22v9M26 78v-9M74 78v-9"/>';
-  const ticks = (r1, r2) => Array.from({ length: 12 }, (_, i) => { const a = i * Math.PI / 6; return `M${(50 + r1 * Math.cos(a)).toFixed(1)} ${(50 + r1 * Math.sin(a)).toFixed(1)}L${(50 + r2 * Math.cos(a)).toFixed(1)} ${(50 + r2 * Math.sin(a)).toFixed(1)}`; }).join('');
-  const web = (() => { let s = ''; for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; s += `M50 50L${(50 + 46 * Math.cos(a)).toFixed(1)} ${(50 + 46 * Math.sin(a)).toFixed(1)}`; } for (let k = 1; k <= 4; k++) { const r = k * 11; s += 'M' + Array.from({ length: 9 }, (_, i) => { const a = i * Math.PI / 4; return `${(50 + r * Math.cos(a)).toFixed(1)} ${(50 + r * Math.sin(a)).toFixed(1)}`; }).join('L'); } return `<path d="${s}"/>`; })();
-  const star = (x, y, r) => { let s = ''; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * .45 : r; s += (i ? 'L' : 'M') + (x + rr * Math.cos(a)).toFixed(1) + ' ' + (y + rr * Math.sin(a)).toFixed(1); } return `<path d="${s}z"/>`; };
-  const spider = '<ellipse cx="50" cy="40" rx="7" ry="9"/><ellipse cx="50" cy="61" rx="10" ry="14"/><path d="M44 36 31 22 26 8M56 36l13-14 5-14M43 45 24 40 10 46M57 45l19-5 14 6M43 56 22 60 12 76M57 56l21 4 10 16M45 70 34 83l-2 13M55 70l11 13 2 13"/>';
-  const sshield = '<path d="M50 90 8 40l14-22h56l14 22z"/><path d="M66 30H40c-8 0-10 12 0 14h20c10 2 8 16-2 16H34"/>';
-  const skull = '<path d="M50 10c-20 0-34 14-34 34 0 12 6 20 14 24v14h40V68c8-4 14-12 14-24 0-20-14-34-34-34z"/><circle class="f" cx="36" cy="46" r="8"/><circle class="f" cx="64" cy="46" r="8"/><path d="M50 56l-4 8h8zM40 82v-8M50 82v-8M60 82v-8"/>';
+  // Emblemas 100x100 desenhados como silhuetas: .s = cor da saga, .f = cor 2, .k = recorte escuro, .w = branco,
+  // .r = vermelho, .kx = traço escuro; sem classe = contorno na cor da saga.
+  // sym(): desenha a metade direita (de x=50 no topo até x=50 embaixo) e espelha, para silhuetas simétricas.
+  const sym = d => {
+    const t = d.match(/[MLQC]|-?\d*\.?\d+/g), segs = []; let i = 0, cmd = '', st = null;
+    while (i < t.length) {
+      if (/[MLQC]/.test(t[i])) cmd = t[i++];
+      const n = { M: 2, L: 2, Q: 4, C: 6 }[cmd], v = t.slice(i, i + n).map(Number); i += n;
+      if (cmd === 'M') st = v; else segs.push([cmd, v]);
+    }
+    const m = (x, y) => `${+(100 - x).toFixed(2)} ${y}`, pts = [st, ...segs.map(s => s[1].slice(-2))];
+    let o = `M${st[0]} ${st[1]}` + segs.map(([c, v]) => c + v.join(' ')).join('');
+    for (let k = segs.length - 1; k >= 0; k--) {
+      const [c, v] = segs[k], p = pts[k];
+      o += c === 'L' ? 'L' + m(p[0], p[1]) : c === 'Q' ? `Q${m(v[0], v[1])} ${m(p[0], p[1])}` : `C${m(v[2], v[3])} ${m(v[0], v[1])} ${m(p[0], p[1])}`;
+    }
+    return o + 'z';
+  };
+  const P = (d, c = 's', ex = '') => `<path class="${c}" ${ex}d="${d}"/>`;
+  const S = (d, c = 's', ex = '') => P(sym(d), c, ex);
+  const ring = (r1, r2, c = 's', cx = 50, cy = 50) => `<path class="${c}" fill-rule="evenodd" d="M${cx - r1} ${cy}a${r1} ${r1} 0 1 0 ${2 * r1} 0a${r1} ${r1} 0 1 0 ${-2 * r1} 0zM${cx - r2} ${cy}a${r2} ${r2} 0 1 0 ${2 * r2} 0a${r2} ${r2} 0 1 0 ${-2 * r2} 0z"/>`;
+  const C = (cx, cy, r, c = 's') => `<circle class="${c}" cx="${cx}" cy="${cy}" r="${r}"/>`;
+  const tr = (s, t) => `<g transform="${t}">${s}</g>`;
+  const star = (x, y, r, c = 'f', k = .42) => { let s = ''; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * k : r; s += (i ? 'L' : 'M') + (x + rr * Math.cos(a)).toFixed(1) + ' ' + (y + rr * Math.sin(a)).toFixed(1); } return P(s + 'z', c); };
+  const ticks = (r1, r2, n = 12) => Array.from({ length: n }, (_, i) => { const a = i * 2 * Math.PI / n; return `M${(50 + r1 * Math.cos(a)).toFixed(1)} ${(50 + r1 * Math.sin(a)).toFixed(1)}L${(50 + r2 * Math.cos(a)).toFixed(1)} ${(50 + r2 * Math.sin(a)).toFixed(1)}`; }).join('');
+  const bolt = (c = 'f') => P('M58 6 30 54h17l-9 40 32-52H53z', c);
+
+  // morcego clássico
+  const batD = 'M50 37L53 37L55.5 27L58 39Q64 43 70 35Q80 25 98 30Q87 38 89 52Q81 45 73 51Q68 45 61 53Q55 57 50 72';
+  const bat = (c = 's', t = '') => t ? tr(S(batD, c), t) : S(batD, c);
+  // lanterna verde: anel grosso + barras em cima e embaixo
+  const lant = (c = 's') => ring(27, 17, c) + P('M14 13h72v8H14zM14 79h72v8H14z', c);
+  const lantS = c => tr(lant(c), 'translate(20 20) scale(.6)');
+  const cat = 'M50 40L60 40L70 26L72 46C76 54 74 66 66 72C61 76 55 78 50 78';
+  const skullD = 'M50 12C70 12 84 26 84 44C84 56 78 64 70 68L70 82L62 82L62 76L56 76L56 84L50 84';
+  const spider = (c = 's', lw = 4) => '<ellipse class="' + c + '" cx="50" cy="38" rx="8" ry="10"/><ellipse class="' + c + '" cx="50" cy="62" rx="12" ry="17"/>' + P('M44 34 32 20l-4-14M56 34l12-14 4-14M43 44 26 38 12 44M57 44l17-6 14 6M42 56 24 62l-10 16M58 56l18 6 10 16M44 72l-10 14-2 12M56 72l10 14 2 12', '', `style="stroke:var(--${c === 'f' ? 'c2' : 'c'});stroke-width:${lw}" `);
+  const fist = 'M24 34h50a10 10 0 0 1 10 10v24c0 12-10 22-22 22H38c-8 0-14-6-14-14z';
+
   return {
-    timeline: '<circle cx="50" cy="50" r="15"/><circle cx="22" cy="50" r="9"/><circle cx="78" cy="50" r="9"/><circle cx="6" cy="50" r="4"/><circle cx="94" cy="50" r="4"/><path d="M6 76h88M80 70l14 6-14 6"/>',
-    crisis: '<circle cx="50" cy="56" r="15"/><circle cx="22" cy="56" r="9"/><circle cx="78" cy="56" r="9"/><circle cx="6" cy="56" r="4"/><circle cx="94" cy="56" r="4"/><path d="M4 30q46-34 92 0M14 36q36-24 72 0"/>',
-    invasion: '<circle cx="50" cy="58" r="24"/><path d="M30 52q20 10 40 0M28 64q22 8 44 0M50 34v48"/><path d="M10 8l16 16M90 8 74 24M50 2v18M20 24h8v-8M80 24h-8v-8"/>',
-    clocklantern: `<circle cx="50" cy="50" r="44"/><path d="${ticks(36, 42)}"/>${lant.replace('r="20"', 'r="16"').replace(/M16 22h68M16 78h68M26 22v9M74 22v9M26 78v-9M74 78v-9/, 'M30 28h40M30 72h40')}<path d="M50 50V16"/>`,
-    trinity: '<path d="M50 14 86 78H14z"/><circle cx="50" cy="14" r="9"/><circle cx="86" cy="78" r="9"/><circle cx="14" cy="78" r="9"/><path d="M50 36l-4 14 8 4-4 12"/>',
-    bolt: '<circle cx="50" cy="50" r="42"/><path d="M58 10 34 52h16l-8 38 26-46H52z"/>',
+    timeline: P('M6 74h80v-6l12 10-12 10v-6H6z') + C(16, 46, 6) + C(38, 46, 9) + C(64, 46, 13, 'f') + P('M16 52v22M38 55v19M64 59v15', '', 'style="stroke-width:3" '),
+    crisis: C(50, 60, 20) + C(20, 64, 11, 's" opacity=".7') + C(80, 64, 11, 's" opacity=".7') + C(4, 66, 5, 's" opacity=".4') + C(96, 66, 5, 's" opacity=".4') + P('M2 34Q50-6 98 34Q50 10 2 34z', 'f') + P('M14 40Q50 16 86 40', '', 'style="stroke-width:3" '),
+    invasion: C(50, 62, 26) + P('M26 54q24 10 48 0M25 68q25 8 50 0M50 36v52', 'kx') + P('M50 2l8 16H42zM12 12l18 6-10 10zM88 12l-8 16-10-10z', 'f'),
+    clocklantern: ring(46, 40) + P(ticks(30, 37), '', 'style="stroke-width:4" ') + tr(lant('f'), 'translate(29 29) scale(.42)') + P('M50 50V14', '', 'style="stroke-width:5" ') + C(50, 50, 4, 's'),
+    trinity: [[50, 36, 'var(--c)'], [35, 62, 'var(--c2)'], [65, 62, '#f4f1ea']].map(([x, y, k]) => `<circle cx="${x}" cy="${y}" r="24" style="stroke:${k};stroke-width:7"/>`).join('') + P('M50 2v8M50 90v8M6 80l7-4M94 80l-7-4', '', 'style="stroke-width:3" '),
+    bolt: ring(44, 37) + bolt('s'),
     n52: '<rect x="8" y="14" width="84" height="72" rx="6"/><text x="50" y="69" text-anchor="middle" font-size="52" font-weight="900" font-family="Bricolage Grotesque, sans-serif">52</text>',
-    rebirth: '<circle cx="50" cy="50" r="40"/><circle class="f" cx="38" cy="40" r="4"/><circle class="f" cx="62" cy="40" r="4"/><path d="M30 56q20 20 40 0"/><path d="M58 12c-4 8 4 14 0 22s2 12 0 18"/>',
-    metalbat: bat.replace('<path ', '<path transform="translate(0 10)" ') + '<path d="M30 34 24 6l12 20M50 28V2M70 34l6-28-12 20M40 30l-6-18M60 30l6-18"/>',
-    brokenbat: bat + '<path d="M50 14l-6 16 8 6-6 14 6 10-4 22"/>',
-    batoval: '<ellipse cx="50" cy="50" rx="47" ry="31"/>' + bat.replace('<path ', '<path transform="translate(0 -4)" '),
-    owl: '<path d="M26 36 18 14l18 12M74 36l8-22-18 12"/><path d="M26 34c-6 22 2 50 24 56 22-6 30-34 24-56-14-8-34-8-48 0z"/><circle cx="38" cy="46" r="10"/><circle cx="62" cy="46" r="10"/><circle class="f" cx="38" cy="46" r="3.5"/><circle class="f" cx="62" cy="46" r="3.5"/><path d="M46 58l4 8 4-8M36 74q14 8 28 0M40 82q10 5 20 0"/>',
-    claws: '<path d="M20 12c16 18 24 42 22 78M42 8c12 22 18 46 14 84M64 12c10 18 14 40 10 70M84 20c6 14 8 30 4 50"/>',
-    batcat: bat.replace('<path ', '<path transform="translate(0 -8)" ') + '<circle cx="50" cy="80" r="10"/><path d="M44 72l6-10 6 10"/>',
-    lv90: lant + '<path d="M50 4l-6 18 10 8-8 16 10 10-6 18 4 22"/>',
-    spectrum: lant + ['#ff3b30', '#ff9500', '#ffcc00', '#34c759', '#0a84ff', '#5e5ce6', '#bf5af2'].map((k, i) => { const a = -Math.PI / 2 + (i - 3) * .42; return `<path style="stroke:${k}" d="M${(50 + 30 * Math.cos(a)).toFixed(1)} ${(50 + 30 * Math.sin(a)).toFixed(1)}L${(50 + 46 * Math.cos(a)).toFixed(1)} ${(50 + 46 * Math.sin(a)).toFixed(1)}"/>`; }).join(''),
-    lvcosmos: lant + star(12, 12, 6) + star(88, 14, 5) + star(86, 90, 6) + star(12, 88, 4),
-    sunrise: '<path d="M4 72h92M14 82h72"/><path d="M22 72a28 28 0 0 1 56 0"/><path d="M50 32V12M24 46 12 34M76 46l12-12M14 62H2M86 62h12"/>',
-    split: '<path d="M45 8a42 42 0 0 0 0 84z"/><path d="M55 8a42 42 0 0 1 0 84z"/><path d="M50 0v100"/>',
-    omega: '<path d="M18 86h22v-9C26 71 16 59 16 44a34 34 0 0 1 68 0c0 15-10 27-24 33v9h22"/>',
-    crownomega: '<path d="M12 42l15 14 23-32 23 32 15-14-6 44H18z"/><path d="M38 76h6v-3c-5-2-8-6-8-11a14 14 0 0 1 28 0c0 5-3 9-8 11v3h6"/>',
-    levelup: '<path d="M18 62 50 30l32 32M18 84l32-32 32 32M18 40 50 8l32 32"/>',
-    skull,
-    sshield, sshieldcrack: sshield + '<path style="stroke:#ff3b30" d="M52 18l-6 16 8 6-6 12 6 10-4 18"/>',
-    xcircle: '<circle cx="50" cy="50" r="42"/><path d="M24 24l52 52M76 24 24 76"/>',
-    phoenix: '<path d="M50 90V54"/><path d="M50 54C40 40 22 36 6 40c10 4 16 10 18 18 8-4 18-4 26-4zM50 54c10-14 28-18 44-14-10 4-16 10-18 18-8-4-18-4-26-4z"/><path d="M50 54c-6-10-6-26 0-42 6 16 6 32 0 42z"/><path d="M40 90q10-10 20 0"/>',
-    flower: Array.from({ length: 6 }, (_, i) => `<ellipse cx="50" cy="28" rx="9" ry="18" transform="rotate(${i * 60} 50 50)"/>`).join('') + '<circle cx="50" cy="50" r="10"/><circle class="f" cx="50" cy="50" r="5"/>',
-    embersx: '<path d="M26 12l48 48M74 12 26 60"/><path d="M18 92c6-10 2-16 8-22 2 8 8 10 6 22M44 94c6-12 0-18 6-26 4 10 10 12 8 26M70 92c6-10 2-16 8-22 2 8 8 10 6 22"/>',
-    panels: '<rect x="8" y="10" width="40" height="36" rx="3"/><rect x="52" y="10" width="40" height="36" rx="3"/><rect x="8" y="54" width="26" height="36" rx="3"/><rect x="38" y="54" width="54" height="36" rx="3"/>',
-    skrull: '<path d="M50 10c-18 0-30 14-30 32 0 6 2 12 6 16l6 22c4 8 12 12 18 12s14-4 18-12l6-22c4-4 6-10 6-16 0-18-12-32-30-32z"/><path d="M20 40 4 32M80 40l16-8M34 46l12 4M66 46l-12 4M40 72h20M43 80h14"/>',
-    runehammer: '<rect x="20" y="12" width="60" height="32" rx="4"/><path d="M50 44v48M42 92h16M32 20v16M32 28l7-8M58 20l8 8-8 8M70 20v16"/>',
-    doom: '<path d="M22 20q28-14 56 0v40q0 26-28 34Q22 86 22 60z"/><path d="M30 42h14M56 42h14M38 62h24M40 70h20M42 78h16M50 18v14"/>',
-    avengersA: '<circle cx="50" cy="50" r="42"/><path d="M26 86 50 14l24 72M36 62h28M70 28l18-18"/>',
-    zhand: '<path d="M34 94V56l-6-24c0-4 6-4 8 0l4 16V20c0-4 6-4 6 0v26-30c0-4 6-4 6 0v30-26c0-4 6-4 6 0v32l6-12c2-4 8-2 6 2l-8 24v32"/><path d="M40 72v8M58 66v12M48 82v8"/>',
-    clash: '<circle cx="28" cy="50" r="24"/><circle cx="72" cy="50" r="24"/><path d="M54 8 42 50h16L46 92"/>',
-    spiderweb: web + spider.replace(/<ellipse /g, '<ellipse class="f" '),
-    island: '<path d="M8 74c10-8 20-6 30-12s18-20 30-16 20 14 24 28c-26 8-60 10-84 0z"/><path d="M50 8v26"/><circle class="f" cx="50" cy="40" r="5"/><path d="M45 37l-9-5M55 37l9-5M45 43l-9 5M55 43l9 5M8 86h84"/>',
-    symbiote: '<path d="M50 10c18 0 30 12 30 28 0 10-4 16-10 20 6 8 4 22-6 30-4-10-8-12-14-12s-10 2-14 12c-10-8-12-22-6-30-6-4-10-10-10-20 0-16 12-28 30-28z"/><path class="f" d="M26 36q12 12 20 6-6-10-20-6zM74 36q-12 12-20 6 6-10 20-6z"/><path d="M34 60q16 10 32 0M40 60v6M46 62v6M54 62v6M60 60v6"/>',
-    U: '<rect x="10" y="10" width="80" height="80" rx="4"/><path d="M30 26v30a20 20 0 0 0 40 0V26"/>',
-    Uclock: `<circle cx="50" cy="50" r="45"/><path d="${ticks(38, 44)}"/><path d="M32 28v24a18 18 0 0 0 36 0V28"/>`,
-    dd: '<path d="M12 26h14a24 24 0 0 1 0 48H12zM34 26h14a24 24 0 0 1 0 48H34z"/><path d="M80 32a26 26 0 0 1 0 36M88 24a38 38 0 0 1 0 52M96 16a50 50 0 0 1 0 68"/>',
-    moonknight: '<path d="M64 8a42 42 0 1 0 0 84 34 34 0 1 1 0-84z"/><path d="M60 46c-8-6-8-18 0-18s8 12 0 18zM60 46v32M50 54h20"/>',
-    planet: '<circle cx="50" cy="52" r="22"/><ellipse cx="50" cy="52" rx="46" ry="12" transform="rotate(-18 50 52)"/>' + star(82, 14, 7) + star(16, 20, 4),
-    mjolnir: '<rect x="18" y="10" width="64" height="32" rx="5"/><path d="M44 42h12v42H44zM50 84v12M12 64l12-8-4 10 12-8M88 64l-12-8 4 10-12-8"/>',
-    gamma: '<path d="M50 12 90 82H10z"/><circle cx="50" cy="60" r="7"/><path d="M50 30v22M34 74l10-9M66 74l-10-9"/>',
-    I: '<path d="M30 16h40M30 84h40M50 16v68"/><path d="M14 50H2M98 50H86M18 18 8 8M82 18l10-10M18 82 8 92M82 82l10 10"/>',
-    mask: '<path d="M6 40c10-10 32-10 44 2 12-12 34-12 44-2 0 18-10 28-24 28-10 0-14-8-20-8s-10 8-20 8C16 68 6 58 6 40z"/><ellipse class="f" cx="29" cy="48" rx="9" ry="6"/><ellipse class="f" cx="71" cy="48" rx="9" ry="6"/>',
-    shell: '<ellipse cx="50" cy="52" rx="40" ry="34"/><path d="M50 30l12 7v14l-12 7-12-7V37zM50 58v18M62 51l16 6M38 51l-16 6M62 37l12-12M38 37 26 25"/>',
-    visor: '<path d="M50 6 74 16l8 30-10 32-22 14-22-14-10-32 8-30z"/><path class="f" d="M28 44h44l-5 9H33z"/><path d="M50 6v22M40 66h20M42 74h16"/>',
-    tridot: '<circle cx="50" cy="50" r="42"/><path d="M50 26 30 62h40z"/><circle class="f" cx="50" cy="26" r="6"/><circle class="f" cx="30" cy="62" r="6"/><circle class="f" cx="70" cy="62" r="6"/>',
-    coin: '<circle cx="50" cy="50" r="44"/><circle cx="50" cy="50" r="33"/><path d="M56 20 37 52h13l-6 28 19-34H50z"/>',
-    Astar: '<path d="M22 88 50 14l28 74M32 64h36"/>' + star(14, 24, 8) + star(86, 24, 8),
-    horns: '<path d="M30 62C26 42 20 28 8 14c4 18 6 32 14 46M70 62c4-20 10-34 22-48-4 18-6 32-14 46"/><path d="M30 62c0-14 10-22 20-22s20 8 20 22v22H30zM40 62h20"/>',
-    board: '<path d="M16 88C12 66 48 22 84 12c4 24-34 68-68 76z"/><path d="M24 78 76 22M6 30h18M12 44h12M70 76h22M76 88h16"/>',
-    magnet: '<path d="M24 18v36a26 26 0 0 0 52 0V18H62v36a12 12 0 0 1-24 0V18z"/><path d="M24 30h14M62 30h14M10 12q-10 42 16 74M90 12q10 42-16 74"/>',
-    gem: '<circle cx="50" cy="50" r="42"/><path d="M50 20 72 44 50 82 28 44zM28 44h44M42 44l8-24 8 24-8 38"/><path class="f" d="M50 20 58 44H42z"/>',
-    coffin: '<path d="M38 6h24l14 26-10 62H34L24 32z"/><path d="M50 28v36M40 40h20"/>',
-    skullfire: '<path d="M50 32c-14 0-24 10-24 24 0 8 4 14 10 17v11h28V73c6-3 10-9 10-17 0-14-10-24-24-24z"/><circle class="f" cx="40" cy="56" r="6"/><circle class="f" cx="60" cy="56" r="6"/><path d="M30 38c-6-10 0-18-2-30 8 6 10 14 12 22M50 32c-4-10 2-18 0-28 8 8 8 16 6 26M70 38c6-10 0-18 2-30-8 6-10 14-12 22M44 84v-6M50 84v-6M56 84v-6"/>',
-    T: '<circle cx="50" cy="50" r="42"/><path d="M24 30h52M50 30v52"/>',
-    birdV: '<path d="M2 32c18 4 34 14 48 42 14-28 30-38 48-42-12 10-22 16-30 18L50 82 32 50C24 48 14 42 2 32z"/>',
-    helm: '<path d="M50 6c-20 0-30 16-30 36 0 12 4 22 10 28h40c6-6 10-16 10-28 0-20-10-36-30-36z"/><circle cx="38" cy="42" r="8"/><circle cx="62" cy="42" r="8"/><path d="M50 54v42M43 70h14M43 78h14M43 86h14"/>',
-    smoke: '<circle cx="64" cy="34" r="22"/><path d="M64 12v44M42 34h44M50 20l28 28M78 20 50 48"/><path d="M8 84h46M54 80v8M22 76c-4-10 6-14 2-22s6-12 2-20"/>',
-    punisher: '<path d="M50 8c-20 0-34 14-34 32 0 10 4 18 10 22v30l8-6 8 6 8-6 8 6 8-6 8 6V62c6-4 10-12 10-22 0-18-14-32-34-32z"/><path class="f" d="M28 40q8-6 16 2-8 6-16-2zM72 40q-8-6-16 2 8 6 16-2z"/><path d="M50 48l-4 10h8z"/>',
-    tenrings: '<circle cx="50" cy="50" r="44"/>' + Array.from({ length: 10 }, (_, i) => { const a = i * Math.PI / 5; return `<circle cx="${(50 + 30 * Math.cos(a)).toFixed(1)}" cy="${(50 + 30 * Math.sin(a)).toFixed(1)}" r="7"/>`; }).join('') + '<circle class="f" cx="50" cy="50" r="8"/>',
-    agamotto: '<circle cx="50" cy="50" r="44"/><path d="M12 50q38-34 76 0-38 34-76 0z"/><circle cx="50" cy="50" r="12"/><circle class="f" cx="50" cy="50" r="5"/><path d="M50 6v16M50 78v16M6 50h6M88 50h6"/>',
-    sunvoid: '<circle cx="50" cy="50" r="22"/><path class="f" d="M50 28a22 22 0 0 1 0 44z"/><path d="M50 4v14M50 82v14M4 50h14M82 50h14M18 18l10 10M72 72l10 10M82 18 72 28M28 72 18 82"/>',
-    starcluster: star(50, 30, 18) + star(24, 64, 13) + star(76, 64, 13) + star(50, 86, 9),
-    fork: '<path d="M50 96V52M50 52C50 32 34 24 24 8M50 52c0-20 16-28 26-44M50 52V6"/><circle cx="50" cy="58" r="8"/>',
-    jl: '<path d="M10 18h80l-8 46-32 28-32-28z"/><path d="M36 32v24c0 7-8 9-13 4M50 32v28h16"/>',
-    kirby: '<path d="M44 50a6 6 0 1 1 12 0 14 14 0 1 1-28 0 22 22 0 1 1 44 0 30 30 0 1 1-60 0 38 38 0 1 1 76 0"/><circle class="f" cx="90" cy="20" r="4"/><circle class="f" cx="10" cy="84" r="5"/><circle class="f" cx="84" cy="88" r="3"/><circle class="f" cx="14" cy="14" r="3"/>',
-    static: '<path d="M44 4 16 52h18l-8 44 34-54H42z"/><path d="M80 18 66 44h10l-4 22 16-28H78z"/>',
-    harley: '<path d="M30 28 50 6l20 22-20 22zM30 72l20-22 20 22-20 22zM30 28 8 50l22 22M70 28l22 22-22 22"/><path class="f" d="M30 28 50 6l20 22-20 22z"/><path class="f" d="M30 72l20-22 20 22-20 22z"/>',
-    arrow: '<circle cx="62" cy="38" r="30"/><circle cx="62" cy="38" r="18"/><circle class="f" cx="62" cy="38" r="6"/><path d="M6 94 62 38M6 94h16M6 94V78M16 84h12M16 84V72"/>',
-    question: '<circle cx="50" cy="50" r="42"/><path d="M36 38c0-10 6-16 14-16s14 6 14 14c0 12-14 12-14 24v4"/><circle class="f" cx="50" cy="76" r="3.5"/>',
-    ww: '<path d="M6 28l12 42 12-28 12 28 8-20 8 20 12-28 12 28 12-42"/><path d="M10 86q40 14 80 0"/>' + star(50, 14, 9).replace('<path ', '<path class="f" '),
-    eyes: '<circle cx="50" cy="50" r="44"/><path d="M18 40q12-12 24 0-12 12-24 0zM58 40q12-12 24 0-12 12-24 0zM36 68q14-14 28 0-14 14-28 0z"/><circle class="f" cx="30" cy="40" r="3"/><circle class="f" cx="70" cy="40" r="3"/><circle class="f" cx="50" cy="68" r="4"/>',
-    cross: '<path d="M42 10h16v24h22v16H58v42H42V50H20V34h22z"/><ellipse cx="50" cy="14" rx="26" ry="6"/>',
-    saber: '<path style="stroke-width:7" d="M24 84 82 12"/><path d="M12 96l16-16M16 72l12 12M8 80l12 12"/>',
-    chains: '<path d="M50 12C24 22 14 52 20 92M50 12c26 10 36 40 30 80M36 30l14 10 14-10"/><rect x="18" y="42" width="14" height="22" rx="7" transform="rotate(-20 25 53)"/><rect x="68" y="42" width="14" height="22" rx="7" transform="rotate(20 75 53)"/><rect x="43" y="56" width="14" height="22" rx="7"/>',
-    hand: '<path d="M24 92V52c0-6 4-10 10-10h32c6 0 10 4 10 10v40"/><path d="M24 54h52M24 66h52M24 78h52M40 42V26c0-4 6-6 7-2M54 42V22c0-4 6-6 7-2M66 44V30c0-4 6-6 7-2M24 58c-8-4-16 0-18 8"/>',
-    ring: '<circle cx="50" cy="50" r="32"/><circle cx="50" cy="50" r="23"/><path d="M80 18l6-10M88 30l10-4M16 82l-8 8"/>',
-    pad: '<path d="M22 32h56c10 0 16 8 18 20l2 18c1 8-8 14-14 8L72 66H28L16 78c-6 6-15 0-14-8l2-18c2-12 8-20 18-20z"/><path d="M28 44v14M21 51h14"/><circle class="f" cx="68" cy="46" r="3.5"/><circle class="f" cx="77" cy="55" r="3.5"/>',
-    storm: '<path d="M46 50a4 4 0 1 1 8 0 10 10 0 1 1-20 0 18 18 0 1 1 36 0 26 26 0 1 1-52 0 34 34 0 1 1 68 0"/><path d="M64 4 52 28h12l-8 22"/>'
+    rebirth: C(50, 52, 38) + C(36, 42, 5, 'k') + C(64, 42, 5, 'k') + P('M30 58q20 22 40 0', 'kx') + P('M56 14c6 6 18 10 14 18-2 6-10 6-12 12-2-8-8-8-6-16 1-5 4-8 4-14z', 'r') + C(76, 30, 3, 'r') + C(62, 50, 2.5, 'r'),
+    metalbat: bat('s', 'translate(0 8)') + P('M30 40 22 6l16 26zM42 36 40 2l10 30zM58 36l2-34 0 0-10 32zM70 40l8-34-16 26z', 'f'),
+    brokenbat: bat('s') + P('M54 20l-6 14 8 6-7 12 7 8-5 14 3 12', 'kx', 'style="stroke-width:5" '),
+    batoval: '<ellipse class="f" cx="50" cy="50" rx="48" ry="31"/>' + bat('k', 'translate(5 1) scale(.9)'),
+    owl: S('M50 24L60 22L76 6L74 30C80 40 80 58 72 70C66 80 58 88 50 92') + C(37, 46, 11, 'k') + C(63, 46, 11, 'k') + C(37, 46, 4, 'f') + C(63, 46, 4, 'f') + P('M50 54l-5 6 5 10 5-10z', 'f') + P('M30 74q20 8 40 0M34 82q16 6 32 0', 'kx'),
+    claws: [16, 38, 60].map((x, i) => P(`M${x} ${6 + i * 3}C${x + 22} ${30} ${x + 26} ${60} ${x + 18} ${94 - i * 2}C${x + 18} ${62} ${x + 10} ${34} ${x} ${6 + i * 3}z`, i === 1 ? 'f' : 's')).join(''),
+    batcat: S('M50 26C56 10 76 4 88 14C100 26 92 48 76 62L50 90', 'f') + bat('k', 'translate(13 8) scale(.74)'),
+    lv90: lant('s') + P('M60 2 50 24l10 6-12 22 10 8-8 20 6 20', 'kx', 'style="stroke-width:5" '),
+    spectrum: lantS('s') + ['#ff3b30', '#ff9500', '#ffcc00', '#34c759', '#0a84ff', '#5e5ce6', '#bf5af2', '#e5e5e5', '#111'].map((k, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / 9; return `<circle style="fill:${k};stroke:${i === 8 ? '#666' : 'none'};stroke-width:1.5" cx="${(50 + 42 * Math.cos(a)).toFixed(1)}" cy="${(50 + 42 * Math.sin(a)).toFixed(1)}" r="6.5"/>`; }).join(''),
+    lvcosmos: lantS('s') + star(12, 12, 7) + star(88, 16, 6) + star(86, 88, 7) + star(14, 86, 5) + P('M2 50h12M86 50h12M50 2v12M50 86v12', '', 'style="stroke-width:2" '),
+    sunrise: P('M18 74a32 32 0 0 1 64 0z') + P('M4 82h92M16 92h68', '', 'style="stroke-width:4" ') + P('M50 32V14M27 42 16 31M73 42l11-11M12 60H2M88 60h10', 'f" style="stroke:var(--c2);stroke-width:4'),
+    split: P('M46 8a42 42 0 0 0 0 84z') + P('M54 8a42 42 0 0 1 0 84z', 'f') + P('M50 0v100', '', 'style="stroke-width:2" '),
+    omega: P('M16 88h26V76C28 70 18 58 18 44a32 32 0 0 1 64 0c0 14-10 26-24 32v12h26', '', 'style="stroke-width:9" ') + '',
+    crownomega: P('M10 40l17 16 23-34 23 34 17-16-6 46H16z', 'f') + P('M36 78h8v-4c-5-2-8-7-8-12a14 14 0 0 1 28 0c0 5-3 10-8 12v4h8', 'kx'),
+    levelup: P('M18 62 50 30l32 32M18 84l32-32 32 32M18 40 50 8l32 32', '', 'style="stroke-width:6" '),
+    skull: S(skullD, 'w') + C(36, 46, 9, 'k') + C(64, 46, 9, 'k') + P('M50 54l-5 10h10z', 'k') + P('M44 76v8M56 76v8', 'kx') + P('M8 92c10-10 20-6 26-14M92 92c-10-10-20-6-26-14', '', 'style="stroke-width:3" '),
+    sshield: S('M50 8L78 8L94 34L50 92') + P('M68 22H38c-9 0-11 16 0 16h22c11 0 9 18-2 18H32', 'kx', 'style="stroke-width:7" '),
+    sshieldcrack: S('M50 8L78 8L94 34L50 92') + P('M68 22H38c-9 0-11 16 0 16h22c11 0 9 18-2 18H32', 'kx', 'style="stroke-width:7" ') + P('M56 2l-8 18 10 8-9 14 8 10-6 20 3 20', '', 'style="stroke:var(--c2);stroke-width:3" '),
+    xcircle: ring(44, 36) + P('M24 18h14l12 18 12-18h14L58 50l18 32H62L50 64 38 82H24l18-32z', 's'),
+    phoenix: S('M50 8L56 30C66 22 82 18 98 22C86 28 78 36 74 46C82 46 88 50 90 56C78 56 66 58 60 66L56 92L50 82') + P('M50 30l-4 12h8z', 'k'),
+    flower: Array.from({ length: 6 }, (_, i) => `<ellipse class="${i % 2 ? 'f' : 's'}" cx="50" cy="26" rx="10" ry="20" transform="rotate(${i * 60} 50 50)"/>`).join('') + C(50, 50, 11, 'k') + C(50, 50, 6, 'f'),
+    embersx: P('M14 8h18l18 26 18-26h18L60 44l26 40H68L50 56 32 84H14l26-40z') + P('M22 96c4-8 0-12 6-18 2 6 6 8 4 18zM46 98c4-10-2-14 4-22 4 8 8 10 6 22zM72 96c4-8 0-12 6-18 2 6 6 8 4 18z', 'f'),
+    panels: '<rect class="s" x="8" y="10" width="40" height="36" rx="3"/><rect x="52" y="10" width="40" height="36" rx="3"/><rect x="8" y="54" width="26" height="36" rx="3"/><rect class="f" x="38" y="54" width="54" height="36" rx="3"/>',
+    skrull: S('M50 10C68 10 82 24 82 42C84 44 90 42 96 36C94 46 88 52 80 56L70 82C66 88 58 92 50 92') + P('M28 42q10 2 16 10-12 2-16-10zM72 42q-10 2-16 10 12 2 16-10z', 'k') + P('M40 66h20M42 72h16M44 78h12', 'kx'),
+    runehammer: P('M14 10h72l-6 34H20z') + P('M45 44h10v46H45z', 'f') + P('M40 88h20v8H40z', 's') + P('M34 18v18M34 24l7-6M34 30l7-6M56 18l10 9-10 9M68 18v18', 'kx', 'style="stroke-width:3.5" '),
+    doom: S('M50 4L70 8L86 24L90 60L84 92L50 96', 'f') + S('M50 18L66 22L72 34L70 66L60 84L50 86') + P('M34 42h12l-1 5H35zM54 42h12l-1 5H55z', 'k') + P('M40 64h20M40 70h20M42 76h16', 'kx'),
+    avengersA: ring(44, 37) + P('M24 86 46 14h12l22 72H66l-5-16H43l-5 16zM46 58h12l-6-22z', 's', 'fill-rule="evenodd" ') + P('M66 30 88 8', '', 'style="stroke-width:5" '),
+    zhand: P('M32 92V62L22 40c-2-5 4-8 7-4l8 14V20c0-5 7-5 7 0v26-32c0-5 7-5 7 0v32-28c0-5 7-5 7 0v30-20c0-5 7-5 7 0v38l-6 30z') + P('M6 92c14-6 28-2 44-4s30-6 44 0v8H6z', 'f') + P('M40 70l6 4M56 60l4 6M44 82l6-2', 'kx'),
+    clash: P('M50 6A44 44 0 0 0 50 94L42 70 54 56 44 40 56 24z') + P('M54 6A44 44 0 0 1 54 94L46 70 58 56 48 40 60 24z', 'f'),
+    spiderweb: (() => { let s = ''; for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; s += `M50 50L${(50 + 47 * Math.cos(a)).toFixed(1)} ${(50 + 47 * Math.sin(a)).toFixed(1)}`; } for (let k = 1; k <= 4; k++) { const r = k * 11.5; s += 'M' + Array.from({ length: 9 }, (_, i) => { const a = i * Math.PI / 4; return `${(50 + r * Math.cos(a)).toFixed(1)} ${(50 + r * Math.sin(a)).toFixed(1)}`; }).join('L'); } return P(s, '', 'style="stroke-width:1.6" '); })() + spider('s'),
+    island: P('M4 96V64h10v-8h8v14h8V44h10v20h6V34h8v34h6V52h10v22h8V58h8v8h6v30z') + tr(spider('f', 5), 'translate(28 -4) scale(.44)'),
+    symbiote: S('M50 6C72 6 88 22 88 44C88 58 82 70 72 78C68 86 60 94 50 94') + P('M22 30c10 2 22 12 24 26-12-2-22-12-24-26zM78 30c-10 2-22 12-24 26 12-2 22-12 24-26z', 'w') + P('M30 66q20 16 40 0q-20 22-40 0z', 'w') + P('M36 68l4 8M44 72v8M50 72v9M56 72v8M64 68l-4 8', 'kx'),
+    U: '<rect class="s" x="10" y="10" width="80" height="80" rx="6"/>' + P('M30 24v32a20 20 0 0 0 40 0V24', 'kx', 'style="stroke-width:10" '),
+    Uclock: ring(46, 40) + P(ticks(31, 37), '', 'style="stroke-width:3.5" ') + P('M34 26v24a16 16 0 0 0 32 0V26', '', 'style="stroke-width:8;stroke:var(--c2)" '),
+    dd: P('M10 24h18a26 26 0 0 1 0 52H10zM20 34v32h8a16 16 0 0 0 0-32z', 's', 'fill-rule="evenodd" ') + P('M36 24h18a26 26 0 0 1 0 52H36zM46 34v32h8a16 16 0 0 0 0-32z', 'f', 'fill-rule="evenodd" ') + P('M84 34a22 22 0 0 1 0 32M92 26a34 34 0 0 1 0 48', '', 'style="stroke-width:3" '),
+    moonknight: P('M53.7 8.2A42 42 0 1 0 85.7 72.1A36 36 0 0 1 53.7 8.2z') + P('M36 30c-6 0-6 12 0 14-6 2-6 0-6 5h12c0-5 0-3-6-5 6-2 6-14 0-14zM34 49h4v26h-4zM26 56h20v4H26z', 'k'),
+    planet: C(50, 52, 22) + '<ellipse cx="50" cy="52" rx="46" ry="12" transform="rotate(-18 50 52)" style="stroke:var(--c2);stroke-width:4.5"/>' + star(82, 14, 7) + star(16, 20, 4),
+    mjolnir: P('M14 10h72a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z') + P('M44 46h12v40H44z', 'f') + P('M47 86c-6 4-6 10 3 10s9-6 3-10', 'f') + P('M6 60l12-8-4 10 12-8M94 60l-12-8 4 10-12-8', '', 'style="stroke-width:3;stroke:var(--c2)" ') + P('M30 22v12M70 22v12', 'kx'),
+    gamma: P(fist) + P('M44 34v20M60 34v20M74 34v20M24 54h50', 'kx', 'style="stroke-width:3" ') + P('M2 40l14 6-10 6 14 6M98 30l-12 8 10 4-12 8', '', 'style="stroke-width:3;stroke:var(--c2)" '),
+    I: C(50, 50, 44) + P('M30 22h40v12H56v32h14v12H30V66h14V34H30z', 'k'),
+    mask: P('M4 40c10-12 34-12 46 2 12-14 36-14 46-2 0 20-10 30-26 30-10 0-14-8-20-8s-10 8-20 8C14 70 4 60 4 40z') + '<ellipse class="w" cx="28" cy="48" rx="10" ry="6"/><ellipse class="w" cx="72" cy="48" rx="10" ry="6"/>',
+    shell: '<ellipse class="s" cx="50" cy="52" rx="42" ry="36"/>' + P('M50 28l13 8v15l-13 8-13-8V36zM50 59v27M63 51l20 7M37 51l-20 7M63 36l14-12M37 36 23 24', 'kx', 'style="stroke-width:3" '),
+    visor: S('M50 6L74 16L84 46L72 80L50 94') + P('M26 42h48l-6 10H32z', 'f') + P('M50 6v24M38 66h24M40 74h20', 'kx'),
+    tridot: ring(44, 38) + P('M50 22 24 68h52z', '', 'style="stroke:#ff2020;stroke-width:2.5" ') + C(50, 22, 7, 'r') + C(24, 68, 7, 'r') + C(76, 68, 7, 'r'),
+    coin: C(50, 50, 44) + ring(34, 30, 'k') + bolt('k'),
+    Astar: P('M18 92 44 8h12l26 84H66l-6-20H40l-6 20zM44 60h12l-6-22z', 's', 'fill-rule="evenodd" ') + star(78, 20, 14),
+    horns: S('M50 34L58 34C62 22 70 12 84 4C78 16 74 28 76 44C76 54 72 62 66 66L66 90L50 90') + P('M38 52h24v6H38z', 'k') + P('M40 68h20v22H40z', 'f'),
+    board: '<ellipse class="s" cx="50" cy="50" rx="46" ry="12" transform="rotate(-35 50 50)"/>' + P('M22 74 78 26', 'kx', 'style="stroke-width:3" ') + P('M4 30h20M8 40h14M76 70h20M80 80h14', '', 'style="stroke-width:3;stroke:var(--c2)" '),
+    magnet: S('M50 6C70 6 86 20 88 40L92 62L80 62L76 92L64 92L64 44C62 34 56 30 50 30') + P('M36 44h28v30c0 8-6 14-14 14s-14-6-14-14z', 'k') + P('M40 52h8M52 52h8', 'f" style="stroke:var(--c2);stroke-width:4'),
+    coffin: S('M50 4L64 4L78 30L66 96L50 96') + P('M50 24v42M38 38h24', 'kx', 'style="stroke-width:6" ') + bat('f', 'translate(30 66) scale(.4)'),
+    skullfire: S('M50 4C54 16 64 12 66 2C72 12 74 20 70 28C78 22 82 16 82 8C92 24 88 40 80 50L50 50', 's') + S('M50 34C64 34 74 44 74 56C74 64 70 70 64 72L64 86L50 86', 'w') + C(40, 56, 7, 'k') + C(60, 56, 7, 'k') + P('M50 64l-4 8h8z', 'k') + P('M44 78v8M50 78v8M56 78v8', 'kx'),
+    T: C(50, 50, 44) + P('M22 24h56v14H57v44H43V38H22z', 'k'),
+    birdV: S('M50 20L56 32C68 20 82 16 98 20C88 26 78 34 72 44C68 56 60 70 50 86'),
+    helm: S('M50 6C70 6 82 20 82 42C82 54 78 62 70 68L60 70L56 98L50 98') + C(37, 44, 10, 'k') + C(63, 44, 10, 'k') + C(37, 44, 6, 'f') + C(63, 44, 6, 'f') + P('M44 76h12M44 84h12M44 92h12', 'kx'),
+    smoke: ring(44, 39) + P(Array.from({ length: 5 }, (_, i) => { const a = -Math.PI / 2 + i * 4 * Math.PI / 5; return `${i ? 'L' : 'M'}${(50 + 39 * Math.cos(a)).toFixed(1)} ${(50 + 39 * Math.sin(a)).toFixed(1)}`; }).join('') + 'z', '', 'style="stroke-width:3" ') + P('M8 88h40v6H8z', 'w') + P('M48 88h6v6h-6z', 'r') + P('M50 84c-6-8 6-10 0-18s6-12 0-20', '', 'style="stroke:var(--c2);stroke-width:3" '),
+    punisher: S('M50 6C72 6 86 20 86 42C86 54 80 62 74 66L72 94L62 88L56 96L50 90') + P('M24 40c6-4 16-2 22 8-8 6-18 4-22-8zM76 40c-6-4-16-2-22 8 8 6 18 4 22-8z', 'k') + P('M50 56l-5 10h10z', 'k') + P('M38 72v18M50 72v18M62 72v18', 'kx', 'style="stroke-width:3" '),
+    tenrings: ring(46, 41) + Array.from({ length: 10 }, (_, i) => { const a = i * Math.PI / 5; return ring(8, 4.5, i % 2 ? 'f' : 's', +(50 + 29 * Math.cos(a)).toFixed(1), +(50 + 29 * Math.sin(a)).toFixed(1)); }).join('') + C(50, 50, 9, 'f'),
+    agamotto: ring(46, 41) + P('M10 50q40-36 80 0-40 36-80 0z') + C(50, 50, 14, 'k') + C(50, 50, 7, 'f') + P('M50 4v12M50 84v12', '', 'style="stroke-width:3" '),
+    sunvoid: C(50, 50, 24) + P('M50 26a24 24 0 0 1 0 48z', 'k') + P('M50 2v16M50 82v16M2 50h16M82 50h16M16 16l11 11M73 73l11 11M84 16 73 27M27 73 16 84', '', 'style="stroke-width:4" '),
+    starcluster: star(50, 30, 20, 's') + star(22, 66, 14, 'f') + star(78, 66, 14, 'f') + star(50, 88, 10, 's'),
+    fork: S('M50 30L54 30L54 14L60 8L60 30C60 40 70 44 74 40L78 22L84 22L82 44C80 54 70 58 60 58L56 60L56 94L50 94') + C(50, 70, 3, 'k'),
+    jl: S('M50 16L90 16L82 62L50 92') + P('M36 30v24c0 7-8 9-13 4M50 30v28h16', 'kx', 'style="stroke-width:6" '),
+    kirby: [[24, 28, 14], [50, 18, 8], [74, 30, 12], [18, 62, 9], [44, 52, 18], [80, 64, 15], [34, 84, 10], [62, 86, 8], [90, 40, 5], [8, 40, 5]].map(([x, y, r], i) => C(x, y, r, i % 3 === 0 ? 'f' : i % 3 === 1 ? 's' : 'k" style="stroke:var(--c);stroke-width:3')).join(''),
+    static: P('M46 2 14 54h20l-8 44 38-58H44z') + P('M82 16 66 44h12l-4 24 18-30H80z', 'f'),
+    harley: P('M30 28 50 6l20 22-20 22zM30 72l20-22 20 22-20 22z', 's') + P('M30 28 8 50l22 22 20-22zM70 28l22 22-22 22-20-22z', 'f'),
+    arrow: ring(32, 24, 's', 62, 38) + ring(16, 9, 's', 62, 38) + P('M8 92 60 40', 'kx" style="stroke:var(--c2);stroke-width:4') + P('M62 38 48 44l8 2 2 8z', 'f') + P('M8 92l2-14 6 6zM8 92l14-2-6-6z', 'f'),
+    question: C(50, 50, 44) + P('M34 38c0-12 8-18 16-18s16 6 16 16c0 12-16 12-16 24v4', 'kx', 'style="stroke-width:8" ') + C(50, 78, 5, 'k'),
+    ww: S('M50 34L54 34L62 54L76 14L98 14L72 80L64 80L50 50') + star(50, 14, 10) ,
+    eyes: S('M50 8C70 8 82 22 82 42C82 62 70 84 50 92') + P('M22 30h56M20 44h60M22 60h56M28 74h44', 'kx', 'style="stroke-width:3" ') + P('M30 50q8-8 16 0-8 6-16 0zM54 50q8-8 16 0-8 6-16 0z', 'f'),
+    cross: P('M42 12h16v24h24v16H58v42H42V52H18V36h24z') + '<ellipse cx="50" cy="8" rx="20" ry="5" style="stroke:var(--c2);stroke-width:3"/>' + P('M42 44C30 38 14 44 4 34c6 16 20 22 38 20zM58 44c12-6 28 0 38-10-6 16-20 22-38 20z', 'f'),
+    saber: P('M26 80 80 12', '', 'style="stroke-width:9;stroke:var(--c);filter:drop-shadow(0 0 4px var(--c))" ') + P('M26 80 80 12', 'kx" style="stroke:#fff;stroke-width:3') + P('M8 98l20-20 8 8-20 20zM20 72l16 16', 'f'),
+    chains: S('M50 6C70 6 84 22 84 44C84 62 72 80 50 92') + P('M24 40c8-2 18 2 22 12-10 2-20-2-22-12zM76 40c-8-2-18 2-22 12 10 2 20-2 22-12z', 'w') + P('M50 18l-6 18h12z', 'k') + P('M4 70q16 20 40 22M96 70q-16 20-40 22', 'f" style="stroke:var(--c2);stroke-width:4;stroke-dasharray:6 3;fill:none'),
+    hand: P(fist) + P('M44 34v20M60 34v20M74 34v20M24 54h50', 'kx', 'style="stroke-width:3" ') + P('M30 30c-2-10 4-20 14-24M76 30c2-10-2-18-10-22', '', 'style="stroke-width:6;stroke:var(--c2)" '),
+    ring: ring(32, 22, 'f') + P('M2 40h22M6 54h16M2 68h20', '', 'style="stroke-width:4" ') + P('M84 18l8-10M90 30l8-4', '', 'style="stroke-width:3;stroke:var(--c2)" '),
+    pad: P('M22 32h56c10 0 16 8 18 20l2 18c1 8-8 14-14 8L72 66H28L16 78c-6 6-15 0-14-8l2-18c2-12 8-20 18-20z') + P('M24 42h8v6h6v8h-6v6h-8v-6h-6v-8h6z', 'k') + C(68, 46, 4.5, 'f') + C(78, 55, 4.5, 'f'),
+    storm: P('M24 62c-12 0-18-8-18-16s8-16 18-14c2-12 12-20 26-20 12 0 22 8 24 18 12 0 20 8 20 16s-8 16-18 16z') + P('M56 54 40 76h12l-8 22 24-30H56l6-14z', 'f')
   };
 })();
 // id: [emblema, cor, cor 2, fonte, fundo, efeito, frase]
@@ -3770,7 +3911,7 @@ function sgFx(s, th) {
   const el = document.createElement('div'); el.className = `sgfx t-${t}`; el.setAttribute('aria-hidden', 'true');
   el.innerHTML = `<div class="bgk"></div>${fx}${gl}<div class="emw">${sgEmbSvg(th, 'emb')}</div>${words ? `<p class="qt">${words}</p>` : ''}<span class="skip">toque para pular</span>`;
   d.appendChild(el);
-  el.querySelectorAll('.emb > *').forEach(x => { if (x.tagName !== 'text') x.setAttribute('pathLength', '1'); });
+  el.querySelectorAll('.emb :is(path, circle, ellipse, rect, polygon, line)').forEach(x => x.setAttribute('pathLength', '1'));
   let done = false, tm = [];
   const land = () => {
     if (done) return; done = true; tm.forEach(clearTimeout);
@@ -3804,8 +3945,9 @@ function openSaga(id, keepScroll) {
   sgOpen = id;
   const st = sgStats(s), cv = sgCovers(s, 2), d = $('#sagaDlg');
   const th = sgTheme(s); sgApplyTheme(d, th);
-  const only = SGF.only;
-  const steps = s.steps.filter(x => !only || x.l.length);
+  const md = SGF.mode, only = md === 'own';
+  const steps = s.steps.filter(x => md === 'own' ? x.l.length : md === 'ess' ? x.tipo === 'main' || x.tipo === 'pre' : true);
+  const nEss = s.steps.filter(x => x.tipo === 'main' || x.tipo === 'pre').length;
   const nextB = st.next;
   const rel = (k, t) => (s[k] || []).map(x => ix.byId.get(x)).filter(Boolean).length ? `<h5>${t}</h5><div class="sgd-rel">${s[k].map(x => ix.byId.get(x)).filter(Boolean).map(o => `<button data-saga="${esc(o.id)}" style="--c:${o.c}"><i></i><span>${esc(o.nome)} <small>${o.ano}</small></span></button>`).join('')}</div>` : '';
   const par = s.steps.filter(x => x.tipo === 'par' && x.l.length);
@@ -3813,7 +3955,7 @@ function openSaga(id, keepScroll) {
   $('#sgdBody').innerHTML = `<div class="sgx-bar"><button class="btn icon" data-close aria-label="Fechar"><svg class="i"><use href="#i-back"/></svg></button><span class="tt">${esc(s.nome)}</span><span></span></div>
   <div class="sgx-hero">${cv3[0] ? `<div class="sgx-bg" style="background-image:url('${cv3[0]}')"></div>` : ''}${sgEmbSvg(th, 'sgx-emb' + (keepScroll ? ' on' : ''))}
     <div class="sgx-poster">${cv3.length ? cv3.map(u => `<img src="${u}" alt="">`).join('') : `<span class="ph">${sgInit(s.nome)}</span>`}</div>
-    <span class="sgx-eye">${sgEmbSvg(th, 'mi')}${esc(s.ln.nome || '')} · ${s.ano}</span>
+    <span class="sgx-eye">${sgEmbSvg(th, 'mi')}${SG_KIND1[sgKind(s)]} · ${esc(s.ln.nome || '')} · ${s.ano}</span>
     <h2>${esc(s.nome)}</h2>${s.orig && s.orig !== s.nome ? `<div class="o">${esc(s.orig)}</div>` : ''}${th.q ? `<p class="sgx-q">${esc(th.q)}</p>` : ''}
   </div>
   <div class="sgx-main">
@@ -3824,7 +3966,7 @@ function openSaga(id, keepScroll) {
     <div class="sgx-seq"><div class="sgx-segs" role="list" aria-label="Sequência da saga">${s.steps.map(x => `<button role="listitem" class="${sgStepState(x)}${x.tipo === 'main' ? ' m' : ''}${x.i === ci ? ' cur' : ''}" data-sgjump="${x.i}" aria-label="Parte ${x.i + 1}: ${esc(x.t)}"></button>`).join('')}</div>
       <div class="lg">${ci >= 0 ? `<span>Você está na <b>parte ${ci + 1}</b> de ${st.total}</span><span>${esc(st.curStep.t)}</span>` : `<span>${st.total} partes em ordem de leitura</span>`}</div></div>
   </div>
-  <div class="sgd-filt"><div class="seg" id="sgdOnly"><button data-v="0" aria-pressed="${!only}">Todas as partes</button><button data-v="1" aria-pressed="${only}">Só o que tenho</button></div><span class="sgd-legend">Toque no número para marcar a parte como lida · ▶ abre a próxima edição · tracejado = falta no acervo</span></div>
+  <div class="sgd-filt"><div class="seg" id="sgdOnly"><button data-v="all" aria-pressed="${md === 'all'}">Completa · ${s.steps.length}</button><button data-v="ess" aria-pressed="${md === 'ess'}">Essencial · ${nEss}</button><button data-v="own" aria-pressed="${only}">Só o que tenho</button></div><span class="sgd-legend">Toque no número para marcar a parte como lida · ▶ abre a próxima edição · tracejado = falta no acervo</span></div>
   <ol class="sgd-tl">${steps.map(x => {
     const ss = sgStepState(x), rd = x.l.filter(b => b.finished).length, cur = st.curStep === x;
     const side = x.tipo === 'par' || x.tipo === 'tie';
@@ -3853,9 +3995,9 @@ function openSaga(id, keepScroll) {
 }
 $('#sagaDlg').addEventListener('close', () => { sgOpen = ''; });
 $('#sgdBody').addEventListener('click', e => {
-  const o = e.target.closest('#sgdOnly button'); if (o) { SGF.only = o.dataset.v === '1'; openSaga(sgOpen, true); return; }
+  const o = e.target.closest('#sgdOnly button'); if (o) { SGF.mode = o.dataset.v; openSaga(sgOpen, true); return; }
   const j = e.target.closest('[data-sgjump]');
-  if (j) { const b = $('#sgdBody'), t = b.querySelector(`.sgd-tl li[data-i="${j.dataset.sgjump}"]`); if (!t) { toast('Essa parte está oculta pelo filtro “Só o que tenho”.', 2200); return; } t.classList.add('in'); b.scrollTo({ top: t.getBoundingClientRect().top - b.getBoundingClientRect().top + b.scrollTop - b.clientHeight / 3, behavior: 'smooth' }); t.querySelector('.sgd-st').animate([{ transform: 'scale(1)' }, { transform: 'scale(1.03)' }, { transform: 'scale(1)' }], { duration: 450 }); return; }
+  if (j) { const b = $('#sgdBody'), t = b.querySelector(`.sgd-tl li[data-i="${j.dataset.sgjump}"]`); if (!t) { toast(SGF.mode === 'ess' ? 'Essa parte é extra (tie-in ou paralela). Toque em “Completa” para vê-la.' : 'Essa parte está oculta pelo filtro “Só o que tenho”.', 2200); return; } t.classList.add('in'); b.scrollTo({ top: t.getBoundingClientRect().top - b.getBoundingClientRect().top + b.scrollTop - b.clientHeight / 3, behavior: 'smooth' }); t.querySelector('.sgd-st').animate([{ transform: 'scale(1)' }, { transform: 'scale(1.03)' }, { transform: 'scale(1)' }], { duration: 450 }); return; }
   const r = e.target.closest('[data-sgread]'); if (r) { $('#sagaDlg').close(); openReader(r.dataset.sgread); return; }
   const s = sgMemo && sgMemo.byId.get(sgOpen); if (!s) return;
   const mk = e.target.closest('[data-sgmark]');
