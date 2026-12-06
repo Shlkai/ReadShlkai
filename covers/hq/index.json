@@ -6196,9 +6196,18 @@
 "1HIPvfNPQfU_QABY_zXg-Ngm6De6wKNYr": "covers/hq/1HIPvfNPQfU_QABY_zXg-Ngm6De6wKNYr.jpg",
 "1s7KWQoqQ3eR5D9FqiKmcV4-RL1A-cNbd": "covers/hq/1s7KWQoqQ3eR5D9FqiKmcV4-RL1A-cNbd.jpg",
 "1KsmIxXQLBCJkKXwAzSO-hPx0VYwOpCJs": "covers/hq/1KsmIxXQLBCJkKXwAzSO-hPx0VYwOpCJs.jpg",
-"1cv8B-por-8wKTU0oIt01tPTeeGbqixxh": "covers/hq/1cv8B-por-8wKTU0oIt01tPTeeGbqixxh.jpg"
+"1cv8B-por-8wKTU0oIt01tPTeeGbqixxh": "covers/hq/1cv8B-por-8wKTU0oIt01tPTeeGbqixxh.jpg",
+"1R12095IQZwfJNuQ5WfPEEIlZD320AWbT": "covers/hq/1R12095IQZwfJNuQ5WfPEEIlZD320AWbT.jpg",
+"154YPjvMjqodWJ2IzOnFDeNTTiU4zgoRX": "covers/hq/154YPjvMjqodWJ2IzOnFDeNTTiU4zgoRX.jpg",
+"1pjRxAdrgnHDKyEY2lN8KglsTxxfnJJIr": "covers/hq/1pjRxAdrgnHDKyEY2lN8KglsTxxfnJJIr.jpg"
 },
-"fail": {},
+"fail": {
+"1NenGJ6b-EwWGmxwBy0hrOp5dykFhRLKQ": {
+"n": 1,
+"err": "sem imagens na lista (15375980 bytes, b'Rar!\\x1a\\x07\\x00\\xcf')",
+"name": "Dark Horse Comics/Sin City (1992)/04 - Sin City A Grande Matança.cbr"
+}
+},
 "pick": {
 "1-I6Dsoij4U_2CR6hJfsSJR-TG_rkVYM4": "covers/hq/alt/1-I6Dsoij4U_2CR6hJfsSJR-TG_rkVYM4_3.jpg",
 "107-REFCsJ7p0xAT_FkUQ-h6A3Ecot5Er": "covers/hq/alt/107-REFCsJ7p0xAT_FkUQ-h6A3Ecot5Er_2.jpg",
