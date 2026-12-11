@@ -6199,11 +6199,17 @@
 "1cv8B-por-8wKTU0oIt01tPTeeGbqixxh": "covers/hq/1cv8B-por-8wKTU0oIt01tPTeeGbqixxh.jpg",
 "1R12095IQZwfJNuQ5WfPEEIlZD320AWbT": "covers/hq/1R12095IQZwfJNuQ5WfPEEIlZD320AWbT.jpg",
 "154YPjvMjqodWJ2IzOnFDeNTTiU4zgoRX": "covers/hq/154YPjvMjqodWJ2IzOnFDeNTTiU4zgoRX.jpg",
-"1pjRxAdrgnHDKyEY2lN8KglsTxxfnJJIr": "covers/hq/1pjRxAdrgnHDKyEY2lN8KglsTxxfnJJIr.jpg"
+"1pjRxAdrgnHDKyEY2lN8KglsTxxfnJJIr": "covers/hq/1pjRxAdrgnHDKyEY2lN8KglsTxxfnJJIr.jpg",
+"1MSM07VNn8q4S_0lz8yFMbJJ8_bHf9V-2": "covers/hq/1MSM07VNn8q4S_0lz8yFMbJJ8_bHf9V-2.jpg",
+"1BF7449qz9G83WVaGXu40hdTv_hzL0Ka9": "covers/hq/1BF7449qz9G83WVaGXu40hdTv_hzL0Ka9.jpg",
+"1X6zFEw0fXDXuIKtJd_ekSzYJ3AaXoEKS": "covers/hq/1X6zFEw0fXDXuIKtJd_ekSzYJ3AaXoEKS.jpg",
+"1GuIdMVwtcUgh576L4WBPb-Gw4wseo-dp": "covers/hq/1GuIdMVwtcUgh576L4WBPb-Gw4wseo-dp.jpg",
+"1iXqB-lHA_wBVeBavZiUSTGvNL7lX1fnc": "covers/hq/1iXqB-lHA_wBVeBavZiUSTGvNL7lX1fnc.jpg",
+"1k_i0X-d17M-4dxsPv29Xt8FTpYMI1Vl5": "covers/hq/1k_i0X-d17M-4dxsPv29Xt8FTpYMI1Vl5.jpg"
 },
 "fail": {
 "1NenGJ6b-EwWGmxwBy0hrOp5dykFhRLKQ": {
-"n": 1,
+"n": 2,
 "err": "sem imagens na lista (15375980 bytes, b'Rar!\\x1a\\x07\\x00\\xcf')",
 "name": "Dark Horse Comics/Sin City (1992)/04 - Sin City A Grande Matança.cbr"
 }
@@ -6552,7 +6558,8 @@
 "14Rg-T6mcUxqCQNmdhqsA2ebZzvtmRG_Q": "covers/hq/web/14Rg-T6mcUxqCQNmdhqsA2ebZzvtmRG_Q.jpg",
 "1iv6MO2QwDZ6jOZOWga0Y1d2sFkLRxVq3": "covers/hq/web/1iv6MO2QwDZ6jOZOWga0Y1d2sFkLRxVq3.jpg",
 "1DzY1kIRziZH7nABUNp2rmOhTYZ4HhXvN": "covers/hq/web/1DzY1kIRziZH7nABUNp2rmOhTYZ4HhXvN.jpg",
-"1NenGJ6b-EwWGmxwBy0hrOp5dykFhRLKQ": "covers/hq/web/1NenGJ6b-EwWGmxwBy0hrOp5dykFhRLKQ.jpg"
+"1NenGJ6b-EwWGmxwBy0hrOp5dykFhRLKQ": "covers/hq/web/1NenGJ6b-EwWGmxwBy0hrOp5dykFhRLKQ.jpg",
+"1BF7449qz9G83WVaGXu40hdTv_hzL0Ka9": "covers/hq/web/1BF7449qz9G83WVaGXu40hdTv_hzL0Ka9.jpg"
 },
 "bad": [
 "1-yg4YhtKltCwVLqMGMHxdQrZUBfS9GT9",
