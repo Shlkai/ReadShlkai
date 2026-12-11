@@ -738,7 +738,7 @@ saga('hulk', 'mv-herois', 'Hulk moderno', 'Immortal Hulk and after', 2018,
      [('pre', 'Hulk: Cinza', '2003 · Loeb e Sale, o começo do Hulk', r(MV + 'Hulk: Cinza (2003)')),
       ('main', 'Imortal Hulk', '2018-21 · Al Ewing', r(MV + 'Imortal Hulk')),
       ('main', 'Infernal Hulk', '2025 · Phillip Kennedy Johnson', r(MV + 'Infernal Hulk (2025)')),
-      ('par', 'Infernal Hulk vs. Wolverine', '', r(MV + 'Infernal Hulk - Guerra Hulk (2025)'))])
+      ('par', 'Marcha para a Guerra Hulk', '2026 · vs. Wolverine, Homem-Aranha e Quarteto Fantástico; depois de Infernal Hulk #10', r(MV + 'Infernal Hulk - Guerra Hulk (2025)'))])
 
 # ───────────────────────── outras editoras ─────────────────────────
 saga('invencivel', 'outros', 'Invencível', 'Invincible', 2003,

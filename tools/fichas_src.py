@@ -293,6 +293,8 @@ F('Hulk e Wolverine: Seis Horas', o='Hulk/Wolverine: 6 Hours', a='2003', n=4, t=
 F('Hulk: Cinza (2003)', o='Hulk: Gray', a='2003–2004', n=6, t=MS, r='Jeph Loeb', d='Tim Sale', s='Banner relembra as primeiras noites do Hulk cinza.')
 F('Imortal Hulk', o='Immortal Hulk', a='2018–2021', n=50, t=SM, r='Al Ewing', d='Joe Bennett', s='O Hulk como terror: Banner não consegue morrer e algo do além o espera.')
 F('Infernal Hulk (2025)', o='Infernal Hulk', a='2025–', t=SM, r='Phillip Kennedy Johnson', d='Nic Klein')
+F('Infernal Hulk - Guerra Hulk (2025)', o='Infernal Hulk vs. (one-shots)', a='2026', t=ES, w='web',
+  s='A Marcha para a Guerra Hulk: em especiais avulsos o Hulk Infernal enfrenta Wolverine, Homem-Aranha e o Quarteto Fantástico. Ler depois de Infernal Hulk #10.')
 F('Inumanos (1998)', o='Inhumans (vol. 2)', a='1998–1999', n=12, t=MS, r='Paul Jenkins', d='Jae Lee', s='Attilan sob ataque, vista por cada membro da família real. Ganhou o Eisner.')
 F('Justiceiro (1986)', o='The Punisher (1986)', a='1986', n=5, t=MS, r='Steven Grant', d='Mike Zeck', s='A primeira série solo do Justiceiro.')
 F('Justiceiro (2000)', o='The Punisher (Marvel Knights)', a='2000–2001', n=12, t=MS, r='Garth Ennis', d='Steve Dillon', s='"Bem-vindo de volta, Frank": o Justiceiro de Ennis em sua melhor forma.')
