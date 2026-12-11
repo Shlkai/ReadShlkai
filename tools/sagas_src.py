@@ -39,6 +39,7 @@ B16 = DC + 'Batman/Séries Mensais Completas (1940 - 2026)/Batman (2016-2025)'
 BN52 = DC + 'Batman/Séries Mensais Completas (1940 - 2026)/Os Novos 52 - Batman'
 SUP23 = DC + 'Superman/Séries Mensais Completas (1938 - 2026)/Superman (2023-Atual)'
 N52 = DC + 'Os Novos 52/'
+MT = DC + 'Crises/Noites de Trevas: Metal (ordem de leitura)'
 
 
 def r(p, de=None, ate=None, **k):
@@ -85,7 +86,7 @@ saga('linha-dc', 'dc-crises', 'Linha do tempo do Universo DC', 'DC Universe time
       ('main', 'Convergência', '2015', None),
       ('main', 'DC Renascimento', '2016', r(DC + 'DC Renascimento')),
       ('main', 'Heróis em Crise', '2018-19', r(DC + 'Crises/Heróis em Crise (2018)')),
-      ('main', 'Noites de Trevas: Metal', '2017-18', None),
+      ('main', 'Noites de Trevas: Metal', '2017-18', r(MT)),
       ('main', 'Death Metal', '2020-21', None),
       ('main', 'Fronteira Infinita', '2021', r(DC + 'Supergirl/Supergirl: Mulher do Amanhã')),
       ('main', 'Amanhecer DC', '2023', r(SUP23, 1, 12)),
@@ -172,8 +173,20 @@ saga('renascimento', 'dc-crises', 'DC Renascimento', 'DC Rebirth', 2016,
 
 saga('metal', 'dc-crises', 'Multiverso Sombrio: Metal ao Fronteira Infinita', 'Dark Nights: Metal · Death Metal · Infinite Frontier', 2017,
      'Batman descobre o Multiverso das Trevas e solta o Batman que Ri. Os "Batmen" infectados continuam em Batman/Superman, até o Death Metal refazer tudo na Fronteira Infinita.',
-     [('main', 'Noites de Trevas: Metal', '2017-18', None),
-      ('main', 'O Batman que Ri', '2019', None),
+     [('pre', 'Dias de Trevas: A Forja e A Fundição', '2017 · os prelúdios', r(MT, 1, 2)),
+      ('main', 'Noites de Trevas: Metal #1', 'Scott Snyder e Greg Capullo', r(MT, 3, 3)),
+      ('tie', 'Resistência de Gotham', 'Novos Titãs #12, Asa Noturna #29, Esquadrão Suicida #26 e Arqueiro Verde #32', [r(MT, 4, 7), r(DC + 'Asa Noturna/Asa Noturna (2016 - Atualmente)', 29, 29)]),
+      ('main', 'Noites de Trevas: Metal #2', '', r(MT, 8, 8)),
+      ('tie', 'Os Cavaleiros das Trevas', 'A Morte Rubra, A Máquina da Morte, O Crepúsculo, O Afogado, O Impiedoso e O Devastador', r(MT, 9, 14)),
+      ('tie', 'Noites de Trevas: O Batman Que Ri', 'especial · a origem do vilão', r(MT, 15, 15)),
+      ('main', 'Noites de Trevas: Metal #3', '', r(MT, 16, 16)),
+      ('tie', 'Batman Perdido e Gavião Negro Encontrado', '', r(MT, 17, 18)),
+      ('main', 'Noites de Trevas: Metal #4', '', r(MT, 19, 19)),
+      ('tie', 'Morcegos Fora do Inferno', 'The Flash #33, Hal Jordan e a Tropa #32 e Liga da Justiça #32-33', [r(DC + 'Flash/Flash (2016)', 33, 33), r(DC + 'Lanterna Verde/Hal Jordan e a Tropa dos Lanternas Verdes (2016)', 32, 32), r(MT, 22, 23)]),
+      ('main', 'Noites de Trevas: Metal #5', '', r(MT, 24, 24)),
+      ('tie', 'A Ascensão dos Cavaleiros das Trevas: Caçada Selvagem', '', r(MT, 25, 25)),
+      ('main', 'Noites de Trevas: Metal #6', 'o final', r(MT, 26, 26)),
+      ('main', 'O Batman que Ri (minissérie)', '2018-19 · Scott Snyder e Jock, fora do acervo', None),
       ('tie', 'Batman/Superman (2019)', '#1-6 · Quem são os Batmen infectados?', r(DC + 'Batman-Superman V2 (2019-2020)', 1, 6)),
       ('par', 'Batman/Superman (2019)', '#7-9', r(DC + 'Batman-Superman V2 (2019-2020)', 7, 9)),
       ('main', 'Death Metal', '2020-21', None),

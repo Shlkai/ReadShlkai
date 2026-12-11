@@ -633,6 +633,8 @@ F('Superchoque: Sombras de Dakota (2023)', o='Static: Shadows of Dakota', e='DC/
 F('Novos Titãs (2003)', o='Teen Titans (vol. 3)', a='2003–2011', n=100, t=SM, r='Geoff Johns e outros', d='Mike McKone e outros')
 F('Scooby Apocalipse (2016)', o='Scooby Apocalypse', a='2016–2019', n=36, t=SM, r='Keith Giffen, J.M. DeMatteis', d='Howard Porter',
   s='Scooby e a turma num mundo tomado por monstros criados por nanotecnologia.')
+F('Noites de Trevas: Metal (ordem de leitura)', o='Dark Nights: Metal', a='2017–2018', n=6, t=EV, r='Scott Snyder', d='Greg Capullo',
+  s='Batman descobre o Multiverso das Trevas e Barbatos solta os Cavaleiros das Trevas, versões malignas do Batman liderados pelo Batman Que Ri. Prelúdios, minissérie e tie-ins na ordem de leitura.')
 F('Batman: Ano Um (1987)', o='Batman: Year One (Batman #404–407)', a='1987', n=4, t=MS, r='Frank Miller', d='David Mazzucchelli', s='O primeiro ano de Bruce Wayne como Batman e de Jim Gordon em Gotham.')
 F('Batman: O Longo Dia das Bruxas (1996)', o='Batman: The Long Halloween', a='1996–1997', n=13, t=MS, r='Jeph Loeb', d='Tim Sale', s='O assassino Feriado mata uma vítima por feriado; nasce o Duas-Caras.')
 F('Batman: Vitória Sombria (1999)', o='Batman: Dark Victory', a='1999–2000', n=14, t=MS, r='Jeph Loeb', d='Tim Sale', s='Continuação do Longo Dia das Bruxas; chega Dick Grayson.')
