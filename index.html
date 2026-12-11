@@ -1878,7 +1878,7 @@ html.touch .dsk-only { display: none !important; }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 49</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 50</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -2923,7 +2923,7 @@ async function syncDrive({ quiet = false } = {}) {
           // nome e número lidos de novo com as regras novas (não mexe no que o Vitor editou à mão)
           if (f.ser !== undefined && !old.metaSet && (old.series !== f.ser || String(old.volume || '') !== f.vol)) {
             const fold = f.folder && f.folder !== pubFromPath(f.path) ? f.folder : '';
-            if (old.series === fold || old.series === f.ser || !fold || (old.series && kNorm(nameKey(f.name)).endsWith(kNorm(old.series)))) { old.series = f.ser; old.volume = f.vol; ch = true; renamed++; }
+            if (old.series === fold || old.series === f.ser || !fold || (old.series && kNorm(nameKey(f.name)).endsWith(kNorm(old.series))) || (old.series && !(' ' + kNorm(f.path || '') + ' ').includes(' ' + kNorm(old.series) + ' '))) { /* a série antiga era de uma pasta que o arquivo deixou (pasta reorganizada): vai para a pilha nova */ old.series = f.ser; old.volume = f.vol; ch = true; renamed++; }
           }
           if (ch) await saveBook(old);
           continue;
