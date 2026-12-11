@@ -50,6 +50,36 @@
 @keyframes iOpenA { to { transform: translate(-14%, -62%); } }
 @keyframes iOpenB { to { transform: translate(14%, 62%); } }
 @media (prefers-reduced-motion: reduce) { #intro, #intro * { animation-duration: .01s !important; animation-delay: 0s !important; } }
+/* ---------- 26.11·47: conta e sincronização ---------- */
+.acctbtn { position: relative; }
+.acctbtn b { display: none; }
+.acctbtn.on svg { display: none; }
+.acctbtn.on b { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: #fff; font: 700 14px var(--font-display); }
+.acctbtn.busy::after { content: ""; position: absolute; inset: 3px; border-radius: 50%; border: 2px solid transparent; border-top-color: var(--accent); animation: acspin .8s linear infinite; }
+@keyframes acspin { to { transform: rotate(360deg); } }
+html.phone #acctBtn { background: transparent; border-color: transparent; }
+html:not(.touch) #acctBtn { display: none; }
+.acdlg { width: min(440px, calc(100vw - 24px)); }
+.acdlg .db { display: grid; gap: 14px; }
+.acseg { justify-self: stretch; display: flex; }
+.acseg button { flex: 1; }
+.acseg button.on { background: var(--raised); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.15); }
+.acform { display: grid; gap: 12px; }
+.acform .f input { width: 100%; }
+.acpw { display: flex; gap: 6px; align-items: center; }
+.acpw input { flex: 1; min-width: 0; }
+.acgo { height: 44px; font-size: 15px; justify-content: center; }
+.acerr { margin: 0; padding: 10px 12px; border-radius: 10px; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--ink); font-size: 13.5px; line-height: 1.45; }
+.acme { display: flex; gap: 14px; align-items: center; }
+.acme b { display: block; font: 700 18px var(--font-display); }
+.acme small { color: var(--muted); font-size: 13px; }
+.acav { flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--accent); color: #fff; font: 700 22px var(--font-display); }
+.acconf { display: grid; gap: 8px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; }
+.acmore summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+.acmore[open] { display: grid; gap: 8px; }
+.acforgot { margin-top: -6px; }
+.lnk { border: 0; background: none; padding: 0; color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; text-decoration: underline; }
+#dAcct .dtx { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 </style>
 <div id="intro" aria-hidden="true"><div class="ih a"></div><div class="ih b"></div><i class="ifl"></i><div class="ic"><svg class="imk" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="iG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#262020"/><stop offset="1" stop-color="#0A0808"/></linearGradient><clipPath id="iUp"><path d="M-10 -10H58V10.7L-10 41.3Z"/></clipPath><clipPath id="iDn"><path d="M-10 41.3L58 10.7V58H-10Z"/></clipPath><path id="iS" transform="translate(24 24.4) scale(1.62) translate(-19.85 -18.1)" d="M25.6 12.6c-1.2-1.3-2.9-1.9-4.8-1.9-3 0-5.2 1.6-5.2 4 0 2.3 1.8 3.2 4.6 3.8 2 .4 2.6.8 2.6 1.6 0 .9-.9 1.5-2.4 1.5-1.6 0-2.9-.6-3.9-1.7l-2.1 2.4c1.4 1.6 3.5 2.4 5.9 2.4 3.4 0 5.7-1.7 5.7-4.3 0-2.4-1.7-3.3-4.6-3.9-1.9-.4-2.6-.7-2.6-1.5 0-.7.8-1.2 2-1.2 1.2 0 2.3.4 3.2 1.2z"/></defs><rect class="mk-bg" x="2" y="2" width="44" height="44" rx="11"/><rect class="mk-rim" x="2.4" y="2.4" width="43.2" height="43.2" rx="10.6"/><g class="mk-dn" clip-path="url(#iDn)"><use class="mk-s" href="#iS"/></g><g class="mk-up"><g clip-path="url(#iUp)"><use class="mk-s" href="#iS"/></g></g><path class="mk-cut" d="M-2 37.7 L24 25.3 L50 14.3 L24 26.7 Z"/><path class="mk-gl" d="M9 32.6 L38 19.6"/></svg><div class="iwr"><div class="iwm"><span style="--i:0">s</span><span style="--i:1">h</span><span style="--i:2">i</span><span style="--i:3">k</span><span style="--i:4">a</span><span style="--i:5">i</span></div><span class="ihk">始解</span></div><div class="itg">leitor de quadrinhos</div></div><div class="isw"><i class="isl"></i></div></div>
 <script>(function(){var el=document.getElementById('intro'),s={};try{s=JSON.parse(localStorage.getItem('shikai.settings')||'{}')}catch(e){}
@@ -1734,6 +1764,8 @@ html.touch .dsk-only { display: none !important; }
   <symbol id="i-manga" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5v13"/></symbol>
   <symbol id="i-hq" viewBox="0 0 24 24"><path d="M4 5h16v10H10l-4 4v-4H4z"/><path d="M8 9h8M8 12h5"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path d="M6 4h11a1 1 0 0 1 1 1v15H7a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1zM5 18a2 2 0 0 1 2-2h11"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
   <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
 </svg>
@@ -1745,6 +1777,7 @@ html.touch .dsk-only { display: none !important; }
     <button class="btn icon ghost" id="qBtn" aria-label="Buscar"><svg class="i"><use href="#i-search"/></svg></button>
     <label class="search" for="q"><svg class="i"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Buscar série, personagem, autor, saga…" autocomplete="off" enterkeyhint="search"></label><div class="qsug" id="qSug" role="listbox" aria-label="Sugestões" hidden></div>
     <button class="btn primary" id="addBtn"><svg class="i"><use href="#i-plus"/></svg><span class="hide-sm">Adicionar</span></button>
+    <button class="btn icon acctbtn" id="acctBtn" aria-label="Entrar ou criar conta" hidden><svg class="i"><use href="#i-user"/></svg><b id="acctIni"></b></button>
     <button class="btn icon" id="setBtn" aria-label="Configurações"><svg class="i"><use href="#i-gear"/></svg></button>
   </div>
 </header>
@@ -1859,8 +1892,13 @@ html.touch .dsk-only { display: none !important; }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 45</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 47</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
+    <div class="group" id="acctGroup" hidden>
+      <h4>Sua conta</h4>
+      <p class="hint" id="acctTxt"></p>
+      <div class="row"><button class="btn primary" id="acctOpen" type="button">Entrar ou criar conta</button></div>
+    </div>
     <div class="group">
       <h4>Aparência</h4>
       <div class="srow">Tema <div class="seg" id="themeSeg"><button data-v="auto">Automático</button><button data-v="light">Claro</button><button data-v="dark">Escuro</button></div></div>
@@ -1931,6 +1969,12 @@ html.touch .dsk-only { display: none !important; }
       <div class="row" id="wipeConfirm" hidden><span class="hint">Isso apaga todos os volumes deste aparelho. Os arquivos originais e o Drive não são tocados.</span><button class="btn danger" id="wipeYes">Sim, apagar tudo</button><button class="btn" id="wipeNo">Cancelar</button></div>
     </div>
   </div>
+</dialog>
+
+<!-- Conta (26.11·47) -->
+<dialog id="acctDlg" class="acdlg">
+  <div class="dh"><h3 id="acTitle">Sua conta</h3><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="db" id="acBody"></div>
 </dialog>
 
 <!-- Convite recebido -->
@@ -2081,7 +2125,7 @@ try { S = { ...DEFAULTS, ...JSON.parse(localStorage.getItem('shikai.settings') |
 if (S.v !== 2) { S.v = 2; S.theme = 'dark'; }
 S.bk = { ...DEFAULTS.bk, ...(S.bk || {}) };
 const KL = { manga: 'Mangá', hq: 'HQ', livro: 'Livro' };
-const saveS = () => { try { localStorage.setItem('shikai.settings', JSON.stringify(S)); } catch (e) {} };
+const saveS = () => { try { localStorage.setItem('shikai.settings', JSON.stringify(S)); } catch (e) {} cloudDirty(); };
 
 function applyTheme() {
   const r = document.documentElement;
@@ -2175,7 +2219,7 @@ function phCover(b, name) {
   const pub = pubOf(b) || KL[b.kind] || '';
   return `<div class="ph pc" style="--pa:${pal[0]};--pb:${pal[1]};--pi:${pal[2]}" aria-hidden="true"><span class="pc-pub">${esc(pub)}</span><span class="pc-t${long}">${esc(title)}</span>${num ? `<span class="pc-n">${esc(num)}</span>` : ''}<i class="pc-dots"></i></div>`;
 }
-async function saveBook(b) { await dbPut('books', b); const i = books.findIndex(x => x.id === b.id); if (i >= 0) books[i] = b; else books.push(b); }
+async function saveBook(b) { await dbPut('books', b); const i = books.findIndex(x => x.id === b.id); if (i >= 0) books[i] = b; else books.push(b); cloudDirty(); }
 
 /* ---------------- avisos ---------------- */
 let toastT;
@@ -6374,7 +6418,7 @@ let DIA = { v: 1, since: Date.now(), d: {} };
 try { const j = JSON.parse(localStorage.getItem(DKEY) || 'null'); if (j && j.d) DIA = j; else localStorage.setItem(DKEY, JSON.stringify(DIA)); } catch (e) {}
 const dayKey = (t = Date.now()) => { const d = new Date(t); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
 let diaSaveT = 0, diaLastT = 0, diaLastB = '';
-function diaSave() { clearTimeout(diaSaveT); diaSaveT = setTimeout(() => { try { localStorage.setItem(DKEY, JSON.stringify(DIA)); } catch (e) {} }, 800); }
+function diaSave() { clearTimeout(diaSaveT); diaSaveT = setTimeout(() => { try { localStorage.setItem(DKEY, JSON.stringify(DIA)); } catch (e) {} cloudDirty(); }, 800); }
 function diaLog(b, from, to, fin) {
   if (!b) return;
   const now = Date.now(), d = DIA.d[dayKey(now)] || (DIA.d[dayKey(now)] = { p: 0, m: 0, f: 0 });
@@ -6389,7 +6433,7 @@ function diaLog(b, from, to, fin) {
 // dias com leitura: o diário + a data da última leitura de cada volume (vale para o que foi lido antes do diário existir)
 function diaDays() {
   const m = new Map();
-  for (const [k, v] of Object.entries(DIA.d)) m.set(k, { p: v.p || 0, f: v.f || 0, m: v.m || 0 });
+  for (const [k, v] of Object.entries(diaAllD())) m.set(k, { p: v.p || 0, f: v.f || 0, m: v.m || 0 });
   for (const b of books) if (b.lastReadAt) { const k = dayKey(b.lastReadAt); const e = m.get(k) || { p: 0, f: 0, m: 0, old: 1 }; if (e.old) { e.f += b.finished ? 1 : 0; e.t = (e.t || 0) + 1; } m.set(k, e); }
   return m;
 }
@@ -6498,14 +6542,14 @@ const ACH = [
 ];
 function pageDiario() {
   const sec = $('#pageSec'), days = diaDays(), st = diaStreak(days), done = PG_DONE();
-  const today = DIA.d[dayKey()] || { p: 0, m: 0 }, goal = S.goal || 20;
+  const DD = diaAllD(), today = DD[dayKey()] || { p: 0, m: 0 }, goal = S.goal || 20;
   const week = []; for (let i = 6; i >= 0; i--) { const t = Date.now() - i * 864e5, k = dayKey(t), e = days.get(k); week.push({ k, d: new Date(t), p: e ? (e.p || (e.f || 0) * 24 + (e.t && !e.f ? 8 : 0)) : 0, est: e && !e.p && (e.f || e.t) }); }
   const wmax = Math.max(goal, ...week.map(w => w.p)), wsum = week.reduce((a, w) => a + w.p, 0);
   const pagesRead = books.reduce((a, b) => a + (b.finished ? (b.pages || 0) : b.lastReadAt && b.format !== 'epub' ? (b.page || 0) + 1 : 0), 0);
-  const mins = Object.values(DIA.d).reduce((a, d) => a + (d.m || 0), 0) / 6e4;
+  const mins = Object.values(DD).reduce((a, d) => a + (d.m || 0), 0) / 6e4;
   const ser = bySeries(books.filter(b => b.series));
   const fullSeries = [...ser.values()].filter(l => l.length >= 3 && l.every(b => b.finished)).length;
-  const S2 = { done: done.length, best: st.best, maxDay: Math.max(0, ...Object.values(DIA.d).map(d => d.max || d.p || 0)), owl: Object.values(DIA.d).some(d => d.n) ? 1 : 0, manga: done.filter(b => b.kind === 'manga').length, pubs: new Set(done.map(pubOf).filter(Boolean)).size, fullSeries };
+  const S2 = { done: done.length, best: st.best, maxDay: Math.max(0, ...Object.values(DD).map(d => d.max || d.p || 0)), owl: Object.values(DD).some(d => d.n) ? 1 : 0, manga: done.filter(b => b.kind === 'manga').length, pubs: new Set(done.map(pubOf).filter(Boolean)).size, fullSeries };
   const got = new Set(S.ach || []), newly = [];
   const achs = ACH.map(([id, t, d, f, goalN, ic]) => { const v = Math.min(goalN, f(S2)), ok = v >= goalN; if (ok && !got.has(id)) { newly.push(id); got.add(id); } return { id, t, d, v, goalN, ok, ic }; });
   if (newly.length) { S.ach = [...got]; saveS(); }
@@ -6521,7 +6565,7 @@ function pageDiario() {
   const chips = (arr) => { const m = new Map(); done.forEach(b => arr(b).forEach(v => v && m.set(v, (m.get(v) || 0) + 1))); return [...m.entries()].sort((a, b) => b[1] - a[1]).slice(0, 6); };
   const pct = Math.min(1, today.p / goal), R0 = 34, C = 2 * Math.PI * R0;
   const dn = ['D', 'S', 'T', 'Q', 'Q', 'S', 'S'];
-  sec.innerHTML = `<div class="pg-head"><span class="pg-kick">Diário</span><h1>Sua leitura</h1><p>Tudo fica guardado só neste aparelho. Começou a contar páginas em ${new Date(DIA.since).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long' })}; antes disso vale a data de cada volume lido.</p></div>
+  sec.innerHTML = `<div class="pg-head"><span class="pg-kick">Diário</span><h1>Sua leitura</h1><p>${CL.on ? 'Fica guardado na sua conta e soma todos os seus aparelhos.' : 'Tudo fica guardado só neste aparelho.'} Começou a contar páginas em ${new Date(diaSince()).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long' })}; antes disso vale a data de cada volume lido.</p></div>
     <section class="dy-top">
       <div class="dy-streak${st.n ? ' on' : ''}"><svg class="i"><use href="#i-flame"/></svg><b>${st.n}</b><span>${st.n === 1 ? 'dia seguido' : 'dias seguidos'}</span><small>Recorde: ${st.best}</small></div>
       <button class="dy-goal" data-goal aria-label="Mudar a meta do dia"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="${R0}" class="bg"/><circle cx="40" cy="40" r="${R0}" class="fg" style="stroke-dasharray:${C};stroke-dashoffset:${C * (1 - pct)}"/></svg><span><b>${today.p}</b>/${goal}</span><small>páginas hoje · tocar muda a meta</small></button>
@@ -6542,6 +6586,308 @@ function pageDiario() {
 PAGES.descobrir = pageDescobrir; PAGES.diario = pageDiario;
 // Estante: Tudo · Favoritos · Livros num seletor só (no celular a barra de baixo tem só Estante)
 $('#estSeg').addEventListener('click', e => { const b = e.target.closest('[data-ev]'); if (b && b.dataset.ev !== view) setView(b.dataset.ev); });
+
+/* ---------------- 26.11·47: conta (usuário e senha) e histórico sincronizado entre aparelhos ---------------- */
+// Contas no Firebase (Authentication com e-mail/senha + Firestore), chamados pela API REST, sem biblioteca.
+// O usuário vira um e-mail interno (<usuario>@shlkai.github.io); ninguém precisa de e-mail nem de Google.
+// Na nuvem fica um documento por pessoa (users/<uid>): progresso, favoritos, categorias e ajustes de cada volume,
+// as preferências de leitura e o diário (um por aparelho, somados na tela). Sem conta, tudo continua só no aparelho.
+var FB = { apiKey: '', projectId: '' }; // preenchido com o projeto do Vitor (dados públicos por natureza)
+var CL = { on: false, busy: false, last: 0, err: '', t: 0, pullAt: 0, others: {}, pending: false };
+var CL_KEY = 'shikai.conta', CL_META = 'shikai.contaMeta', CL_CACHE = 'shikai.contaNuvem';
+function fbCfg() {
+  try { if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) { const d = JSON.parse(localStorage.getItem('shikai.fbDev') || 'null'); if (d && d.apiKey) return d; } } catch (e) {}
+  return FB.apiKey && FB.projectId ? FB : null;
+}
+function clSess() { try { return JSON.parse(localStorage.getItem(CL_KEY) || 'null'); } catch (e) { return null; } }
+function clSetSess(s) { try { if (s) localStorage.setItem(CL_KEY, JSON.stringify(s)); else localStorage.removeItem(CL_KEY); } catch (e) {} }
+function clDev() { let d = ''; try { d = localStorage.getItem('shikai.dev') || ''; if (!d) { d = uid().replace(/-/g, '').slice(0, 12); localStorage.setItem('shikai.dev', d); } } catch (e) { d = 'x'; } return d; }
+const CL_SET = ['theme', 'accent', 'intro', 'mangaDir', 'hqDir', 'kind', 'sort', 'bg', 'fit', 'swipe', 'bubble', 'bubSens', 'bubZoom', 'autoCalm', 'nextPrompt', 'turn', 'enh', 'vgap', 'skip', 'bk', 'goal', 'ach', 'wheel', 'lastPaged', 'volKeys'];
+const clHash = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); };
+const clNorm = u => String(u || '').trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+const clEmail = u => u.includes('@') ? u : `${u}@shlkai.github.io`;
+const clShow = e => String(e || '').replace(/@shlkai\.github\.io$/, '');
+// estado de leitura de um volume (o que viaja entre aparelhos)
+function clState(b) {
+  const o = {};
+  if (b.fav) o.f = 1; if (b.page) o.p = b.page; if (b.pos) o.o = b.pos; if (b.finished) o.d = 1; if (b.lastReadAt) o.l = b.lastReadAt;
+  if (b.prefs && Object.keys(b.prefs).length) o.r = b.prefs; if (b.tags && b.tags.length) o.g = b.tags;
+  return o;
+}
+function clApply(b, r) { b.fav = !!r.f; b.page = r.p || 0; b.pos = r.o || 0; b.finished = !!r.d; b.lastReadAt = r.l || 0; b.prefs = r.r || {}; b.tags = r.g || []; }
+function clSettings() { const o = {}; for (const k of CL_SET) if (S[k] !== undefined) o[k] = S[k]; return o; }
+
+/* --- rede --- */
+async function clFetch(url, opt = {}, ms = 20000) {
+  const ac = new AbortController(), tm = setTimeout(() => ac.abort(), ms);
+  try { const r = await fetch(url, { ...opt, signal: ac.signal }); let j = null; try { j = await r.json(); } catch (e) {} return { ok: r.ok, status: r.status, j }; }
+  finally { clearTimeout(tm); }
+}
+const clAuthURL = (c, p) => (c.auth ? c.auth + '/' : 'https://') + 'identitytoolkit.googleapis.com/v1/' + p + '?key=' + encodeURIComponent(c.apiKey);
+const clTokURL = c => (c.auth ? c.auth + '/' : 'https://') + 'securetoken.googleapis.com/v1/token?key=' + encodeURIComponent(c.apiKey);
+const clDocURL = (c, id) => (c.fs || 'https://firestore.googleapis.com') + `/v1/projects/${c.projectId}/databases/(default)/documents/users/${id}`;
+const CL_ERR = {
+  EMAIL_EXISTS: 'Esse nome de usuário já existe. Escolha outro ou entre com ele.',
+  INVALID_LOGIN_CREDENTIALS: 'Usuário ou senha errados.', EMAIL_NOT_FOUND: 'Usuário ou senha errados.', INVALID_PASSWORD: 'Usuário ou senha errados.',
+  WEAK_PASSWORD: 'A senha precisa ter pelo menos 6 caracteres.', INVALID_EMAIL: 'Esse nome de usuário não serve. Use letras, números, ponto, traço ou sublinhado.',
+  TOO_MANY_ATTEMPTS_TRY_LATER: 'Muitas tentativas. Espere alguns minutos e tente de novo.', USER_DISABLED: 'Essa conta foi desativada.',
+  OPERATION_NOT_ALLOWED: 'As contas ainda não foram ligadas no Firebase (E-mail/senha).', CONFIGURATION_NOT_FOUND: 'As contas ainda não foram ligadas no Firebase (E-mail/senha).',
+  CREDENTIAL_TOO_OLD_LOGIN_AGAIN: 'Por segurança, saia e entre de novo antes de trocar a senha.', TOKEN_EXPIRED: 'Sua sessão venceu. Entre de novo.', USER_NOT_FOUND: 'Essa conta não existe mais.'
+};
+const clErrMsg = j => { const m = String(j?.error?.message || '').split(/[ :]/)[0]; return CL_ERR[m] || (m ? 'Não deu certo (' + m + ').' : 'Sem resposta. Confira a internet.'); };
+async function clAuth(path, body) {
+  const c = fbCfg(); if (!c) throw new Error('As contas ainda não estão ligadas neste site.');
+  let r; try { r = await clFetch(clAuthURL(c, path), { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }); }
+  catch (e) { throw new Error('Sem internet agora. Tente de novo quando conectar.'); }
+  if (!r.ok) { const er = new Error(clErrMsg(r.j)); er.code = String(r.j?.error?.message || '').split(/[ :]/)[0]; throw er; }
+  return r.j;
+}
+function clKeep(j, u) { const s = { u: u || clSess()?.u, uid: j.localId || j.user_id, it: j.idToken || j.id_token, rt: j.refreshToken || j.refresh_token, exp: Date.now() + (+(j.expiresIn || j.expires_in || 3600) - 120) * 1000 }; clSetSess(s); return s; }
+async function clToken() {
+  const s = clSess(); if (!s) throw new Error('sem sessão');
+  if (s.it && Date.now() < s.exp) return s;
+  const c = fbCfg();
+  const r = await clFetch(clTokURL(c), { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'grant_type=refresh_token&refresh_token=' + encodeURIComponent(s.rt) });
+  if (!r.ok) { const m = String(r.j?.error?.message || ''); if (/TOKEN_EXPIRED|USER_NOT_FOUND|USER_DISABLED|INVALID_REFRESH_TOKEN/.test(m)) { clSetSess(null); CL.on = false; clUI(); toast('Sua sessão da conta venceu. Entre de novo para sincronizar.', 5000); } throw new Error('token'); }
+  return clKeep(r.j, s.u);
+}
+
+/* --- documento na nuvem (comprimido) --- */
+const clB64 = u8 => { let s = ''; for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000)); return btoa(s); };
+async function clPack(o) {
+  const txt = JSON.stringify(o);
+  if (typeof CompressionStream === 'function') { try { const buf = await new Response(new Blob([txt]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer(); return { z: clB64(new Uint8Array(buf)), c: 1 }; } catch (e) {} }
+  return { z: txt, c: 0 };
+}
+async function clUnpack(z, c) {
+  if (!c) return JSON.parse(z);
+  const u8 = Uint8Array.from(atob(z), ch => ch.charCodeAt(0));
+  return JSON.parse(await new Response(new Blob([u8]).stream().pipeThrough(new DecompressionStream('gzip'))).text());
+}
+async function clGet(s) {
+  const c = fbCfg();
+  const r = await clFetch(clDocURL(c, s.uid), { headers: { Authorization: 'Bearer ' + s.it } });
+  if (r.status === 404) return { data: null, ut: null };
+  if (!r.ok) throw new Error('get ' + r.status);
+  const f = r.j.fields || {};
+  return { data: f.z ? await clUnpack(f.z.stringValue, f.c?.integerValue === '1') : null, ut: r.j.updateTime };
+}
+async function clPut(s, data, ut) {
+  const c = fbCfg(), p = await clPack(data);
+  const q = ut ? 'currentDocument.updateTime=' + encodeURIComponent(ut) : 'currentDocument.exists=false';
+  const body = { fields: { z: { stringValue: p.z }, c: { integerValue: String(p.c) }, u: { stringValue: s.u || '' }, t: { integerValue: String(Date.now()) } } };
+  const r = await clFetch(clDocURL(c, s.uid) + '?' + q, { method: 'PATCH', headers: { Authorization: 'Bearer ' + s.it, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  if (r.status === 400 || r.status === 409 || r.status === 412) { const e = new Error('conflito'); e.conflict = true; throw e; }
+  if (!r.ok) throw new Error('put ' + r.status);
+}
+
+/* --- juntar o que está no aparelho com o que está na nuvem --- */
+// Cada volume tem a hora da última mudança; vale a mais nova. Volumes que não estão neste aparelho continuam na nuvem.
+function clMerge(R) {
+  R = R && R.v === 1 ? R : { v: 1, b: {}, s: null, dia: {} };
+  let M; try { M = JSON.parse(localStorage.getItem(CL_META) || 'null'); } catch (e) {} M = M || { b: {} };
+  const now = Date.now(), out = { v: 1, b: { ...(R.b || {}) }, s: R.s || null, dia: { ...(R.dia || {}) } };
+  let up = false; const changed = [];
+  const seen = new Set();
+  for (const b of books) {
+    const k = bookKey(b); if (!k || seen.has(k)) continue; seen.add(k);
+    const cur = clState(b), js = JSON.stringify(cur), h = clHash(js), m = M.b[k], empty = js === '{}';
+    const lt = m ? (m[0] === h ? m[1] : now) : (empty ? 0 : (b.lastReadAt || 1));
+    const r = R.b?.[k];
+    if (r && r.t > lt) {
+      const { t, ...rs } = r;
+      if (JSON.stringify(rs) !== js) { clApply(b, rs); changed.push(b); }
+      M.b[k] = [clHash(JSON.stringify(clState(b))), r.t];
+    } else if (!empty || r || m) {
+      if (!r || r.t !== lt) { out.b[k] = { ...cur, t: lt }; up = true; }
+      M.b[k] = [h, lt];
+    }
+  }
+  // preferências de leitura
+  const ss = clSettings(), sh = clHash(JSON.stringify(ss));
+  const slt = M.s ? (M.s[0] === sh ? M.s[1] : now) : 1;
+  let setChanged = false;
+  if (R.s && R.s.t > slt) { const { t, ...rs } = R.s; for (const k of CL_SET) if (k in rs) S[k] = rs[k]; S.bk = { ...DEFAULTS.bk, ...(S.bk || {}) }; M.s = [clHash(JSON.stringify(clSettings())), R.s.t]; setChanged = true; }
+  else { if (!R.s || R.s.t !== slt) { out.s = { ...ss, t: slt }; up = true; } M.s = [sh, slt]; }
+  // diário: um por aparelho; o deste aparelho só cresce (junta pelo maior número de cada dia)
+  const dev = clDev(), mine = out.dia[dev];
+  if (mine && mine.d) for (const [day, v] of Object.entries(mine.d)) { const l = DIA.d[day]; if (!l) DIA.d[day] = v; else for (const f of ['p', 'm', 'f', 'max', 'n']) if ((v[f] || 0) > (l[f] || 0)) l[f] = v[f]; }
+  if (mine && mine.since && mine.since < DIA.since) DIA.since = mine.since;
+  const dh = clHash(JSON.stringify(DIA));
+  if (!mine || M.d !== dh) { out.dia[dev] = { d: DIA.d, since: DIA.since, t: now }; up = true; }
+  M.d = dh;
+  CL.others = {}; for (const [k, v] of Object.entries(out.dia)) if (k !== dev && v && v.d) CL.others[k] = v;
+  return { out, M, up, changed, setChanged };
+}
+async function cloudSync(opt = {}) {
+  if (!clSess() || !fbCfg() || !db) return;
+  if (CL.busy) { CL.pending = true; return; }
+  if (!navigator.onLine) { CL.err = 'offline'; clUI(); return; }
+  CL.busy = true; CL.err = ''; clUI();
+  try {
+    for (let tries = 0; tries < 3; tries++) {
+      const s = await clToken();
+      const { data, ut } = await clGet(s);
+      const res = clMerge(data);
+      for (const b of res.changed) await dbPut('books', b).catch(() => {});
+      try { localStorage.setItem(DKEY, JSON.stringify(DIA)); } catch (e) {}
+      if (res.setChanged) { CL.mute = true; saveS(); CL.mute = false; applyTheme(); }
+      try { localStorage.setItem(CL_CACHE, JSON.stringify({ others: CL.others })); } catch (e) {}
+      if (res.up || !data) {
+        try { await clPut(s, res.out, ut); } catch (e) { if (e.conflict && tries < 2) continue; throw e; }
+      }
+      try { localStorage.setItem(CL_META, JSON.stringify(res.M)); } catch (e) {}
+      if (res.changed.length || res.setChanged) { scheduleRender(); if (opt.first && res.changed.length) toast(`Histórico da conta carregado: ${res.changed.length} volume${res.changed.length === 1 ? '' : 's'} atualizado${res.changed.length === 1 ? '' : 's'}.`, 4000); }
+      else if (view === 'diario' && Object.keys(CL.others).length) scheduleRender();
+      CL.last = Date.now(); CL.pullAt = CL.last;
+      break;
+    }
+  } catch (e) { if (e.message !== 'token') CL.err = 'falha'; console.warn('conta', e); }
+  finally { CL.busy = false; clUI(); if (CL.pending) { CL.pending = false; setTimeout(cloudSync, 1500); } }
+}
+// algo mudou (página lida, favorito, ajuste, diário): manda para a nuvem daqui a pouco
+function cloudDirty() {
+  try { if (CL.mute || !CL.on) return; clearTimeout(CL.t); CL.t = setTimeout(cloudSync, 15000); } catch (e) {}
+}
+// todos os dias do diário: os deste aparelho somados aos dos outros aparelhos da conta
+function diaAllD() {
+  if (!CL.on || !CL.others || !Object.keys(CL.others).length) return DIA.d;
+  const all = {};
+  const add = d => { for (const [k, v] of Object.entries(d || {})) { const a = all[k] || (all[k] = { p: 0, m: 0, f: 0 }); a.p += v.p || 0; a.m += v.m || 0; a.f += v.f || 0; if (v.n) a.n = 1; a.max = Math.max(a.max || 0, v.max || 0); } };
+  add(DIA.d); for (const o of Object.values(CL.others)) add(o.d);
+  return all;
+}
+function diaSince() { let s = DIA.since; if (CL.on) for (const o of Object.values(CL.others || {})) if (o.since && o.since < s) s = o.since; return s; }
+
+/* --- telas: entrar, criar conta, minha conta --- */
+function clAgo(t) { if (!t) return ''; const m = Math.round((Date.now() - t) / 6e4); return m < 1 ? 'agora há pouco' : m < 60 ? `há ${m} min` : `às ${new Date(t).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}`; }
+function clUI() {
+  const cfg = !!fbCfg(), s = clSess(); CL.on = cfg && !!s;
+  const btn = $('#acctBtn'); if (btn) { btn.hidden = !cfg; btn.classList.toggle('on', CL.on); btn.classList.toggle('busy', CL.busy); const ini = $('#acctIni'); if (ini) ini.textContent = CL.on ? clShow(s.u).slice(0, 1).toUpperCase() : ''; btn.setAttribute('aria-label', CL.on ? 'Sua conta: ' + clShow(s.u) : 'Entrar ou criar conta'); }
+  const d = $('#dAcct'); if (d) { d.hidden = !cfg; const sp = d.querySelector('.dtx'); if (sp) sp.textContent = CL.on ? clShow(s.u) : 'Entrar'; }
+  const g = $('#acctGroup'); if (g) { g.hidden = !cfg; $('#acctTxt').textContent = CL.on ? `Conectado como ${clShow(s.u)}. ${clStatus()}` : 'Crie uma conta com usuário e senha para continuar a leitura em qualquer aparelho: celular, tablet ou computador.'; $('#acctOpen').textContent = CL.on ? 'Ver minha conta' : 'Entrar ou criar conta'; }
+  if ($('#acctDlg')?.open && $('#acStatus')) $('#acStatus').textContent = clStatus();
+}
+function clStatus() { return CL.busy ? 'Sincronizando…' : CL.err === 'offline' ? 'Sem internet: guarda aqui e envia quando conectar.' : CL.err ? 'Não consegui sincronizar agora. Tento de novo sozinho.' : CL.last ? 'Sincronizado ' + clAgo(CL.last) + '.' : 'Pronto para sincronizar.'; }
+let acMode = 'in';
+function openAcct(mode) {
+  if (mode) acMode = mode;
+  const s = clSess(), body = $('#acBody');
+  if (s) {
+    $('#acTitle').textContent = 'Sua conta';
+    body.innerHTML = `<div class="acme"><span class="acav">${esc(clShow(s.u).slice(0, 1).toUpperCase())}</span><div><b>${esc(clShow(s.u))}</b><small id="acStatus">${esc(clStatus())}</small></div></div>
+      <p class="hint">Seu progresso, favoritos, categorias, diário e preferências de leitura ficam guardados nesta conta. Entre com o mesmo usuário no celular, no tablet ou no computador e continue de onde parou.</p>
+      <div class="row"><button class="btn primary" id="acSync" type="button"><svg class="i"><use href="#i-sync"/></svg>Sincronizar agora</button><button class="btn" id="acPassBtn" type="button">Trocar senha</button><button class="btn" id="acOut" type="button">Sair</button></div>
+      <form id="acPassF" hidden class="acform"><label class="f" for="acNewP">Senha nova<input id="acNewP" type="password" autocomplete="new-password" minlength="6" required></label><div class="row"><button class="btn primary" type="submit">Salvar senha nova</button></div></form>
+      <div id="acOutBox" hidden class="acconf"><p class="hint">Ao sair, o progresso some deste aparelho, mas continua guardado na sua conta. Entrando de novo, volta tudo. Bom para quando o aparelho é dividido.</p><div class="row"><button class="btn danger" id="acOutYes" type="button">Sair da conta</button><button class="btn" id="acOutNo" type="button">Cancelar</button></div></div>
+      <p class="acerr" id="acErr" hidden></p>
+      <details class="acmore"><summary>Apagar a conta</summary><p class="hint">Apaga o usuário e todo o histórico guardado na nuvem. O que está neste aparelho fica.</p><div class="row"><button class="btn danger" id="acDel" type="button">Apagar minha conta para sempre</button></div></details>`;
+  } else {
+    const up = acMode === 'up';
+    $('#acTitle').textContent = up ? 'Criar conta' : 'Entrar';
+    body.innerHTML = `<div class="seg acseg" role="tablist"><button type="button" data-acm="in" class="${up ? '' : 'on'}" aria-pressed="${!up}">Entrar</button><button type="button" data-acm="up" class="${up ? 'on' : ''}" aria-pressed="${up}">Criar conta</button></div>
+      <form id="acForm" class="acform" novalidate>
+        <label class="f" for="acUser">Usuário<input id="acUser" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="ex.: vitor" required></label>
+        <label class="f" for="acPass">Senha<span class="acpw"><input id="acPass" name="password" type="password" autocomplete="${up ? 'new-password' : 'current-password'}" required><button type="button" class="btn icon ghost" id="acEye" aria-label="Mostrar senha"><svg class="i"><use href="#i-eye"/></svg></button></span></label>
+        ${up ? '<label class="f" for="acPass2">Repita a senha<input id="acPass2" type="password" autocomplete="new-password" required></label>' : ''}
+        <p class="acerr" id="acErr" hidden></p>
+        <button class="btn primary acgo" type="submit">${up ? 'Criar conta e entrar' : 'Entrar'}</button>
+      </form>
+      <p class="hint">${up ? 'Sem e-mail e sem Google: só um nome de usuário e uma senha de pelo menos 6 letras ou números. O que você já leu neste aparelho entra na conta nova. Anote a senha: sem e-mail, ela não tem como ser recuperada.' : 'Ao entrar, o seu histórico chega a este aparelho e o que já foi lido aqui entra na sua conta.'}</p>
+      ${up ? '' : '<p class="hint acforgot"><button type="button" class="lnk" id="acForgot">Esqueci a senha</button></p>'}`;
+    setTimeout(() => { if (!isTouchUI()) $('#acUser')?.focus(); }, 60);
+  }
+  if (!$('#acctDlg').open) $('#acctDlg').showModal();
+}
+const isTouchUI = () => document.documentElement.classList.contains('touch');
+function acErr(m) { const e = $('#acErr'); if (!e) return toast(m, 5000); e.textContent = m; e.hidden = !m; }
+async function acSubmit(e) {
+  e.preventDefault();
+  const up = acMode === 'up', raw = clNorm($('#acUser').value), pw = $('#acPass').value;
+  if (!raw) return acErr('Escreva um nome de usuário.');
+  if (!raw.includes('@') && !/^[a-z0-9][a-z0-9._-]{2,29}$/.test(raw)) return acErr('O usuário precisa ter de 3 a 30 letras ou números (pode usar ponto, traço e sublinhado, sem espaço).');
+  if (pw.length < 6) return acErr('A senha precisa ter pelo menos 6 caracteres.');
+  if (up && pw !== $('#acPass2').value) return acErr('As duas senhas não são iguais.');
+  const go = $('.acgo'); go.disabled = true; go.textContent = up ? 'Criando…' : 'Entrando…'; acErr('');
+  try {
+    const j = await clAuth(up ? 'accounts:signUp' : 'accounts:signInWithPassword', { email: clEmail(raw), password: pw, returnSecureToken: true });
+    clKeep(j, clEmail(raw)); CL.on = true;
+    try { localStorage.removeItem(CL_META); } catch (er) {} // aparelho novo nesta conta: compara tudo
+    clUI(); openAcct(); await cloudSync({ first: true }); clUI();
+    toast(up ? `Conta criada. Bem-vindo, ${clShow(raw)}!` : `Oi, ${clShow(raw)}! Histórico sincronizado.`, 3500);
+    setTimeout(() => { if ($('#acctDlg').open) $('#acctDlg').close(); }, 900);
+  } catch (er) {
+    acErr(er.message);
+    if (go.isConnected) { go.disabled = false; go.textContent = up ? 'Criar conta e entrar' : 'Entrar'; }
+  }
+}
+// sair: envia o que falta e limpa o histórico deste aparelho (fica na conta)
+async function acLogout() {
+  if (CL.busy) await new Promise(r => setTimeout(r, 1500));
+  clearTimeout(CL.t);
+  if (navigator.onLine) await cloudSync();
+  if (CL.err && !confirmOk) { acErr('Não consegui enviar as últimas leituras. Conecte na internet e tente de novo, ou toque em Sair de novo para sair assim mesmo.'); confirmOk = true; return; }
+  confirmOk = false;
+  clSetSess(null); CL.on = false; CL.others = {}; CL.last = 0;
+  try { localStorage.removeItem(CL_META); localStorage.removeItem(CL_CACHE); } catch (e) {}
+  for (const b of books) { if (JSON.stringify(clState(b)) === '{}') continue; clApply(b, {}); await dbPut('books', b).catch(() => {}); }
+  DIA = { v: 1, since: Date.now(), d: {} }; try { localStorage.setItem(DKEY, JSON.stringify(DIA)); } catch (e) {}
+  clUI(); $('#acctDlg').close(); render(); toast('Você saiu da conta. O histórico continua guardado nela.', 4000);
+}
+let confirmOk = false;
+async function acDelete() {
+  const b = $('#acDel'); if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Toque de novo para confirmar'; return; }
+  b.disabled = true;
+  try {
+    const s = await clToken(), c = fbCfg();
+    await clFetch(clDocURL(c, s.uid), { method: 'DELETE', headers: { Authorization: 'Bearer ' + s.it } });
+    await clAuth('accounts:delete', { idToken: s.it });
+    clSetSess(null); CL.on = false; CL.others = {}; try { localStorage.removeItem(CL_META); localStorage.removeItem(CL_CACHE); } catch (e) {}
+    clUI(); $('#acctDlg').close(); render(); toast('Conta apagada.');
+  } catch (er) { b.disabled = false; acErr(er.message === 'token' ? 'Entre de novo e tente apagar.' : er.message); }
+}
+function cloudBoot() {
+  if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) window.__cl = { books: () => books, saveBook, cloudSync, CL, diaAllD, S: () => S, diaLog: (b, f, t) => diaLog(b, f, t) };
+  try { const c = JSON.parse(localStorage.getItem(CL_CACHE) || 'null'); if (c && c.others) CL.others = c.others; } catch (e) {}
+  // atalho no menu lateral do computador
+  const dSet = $('#dSet');
+  if (dSet && !$('#dAcct')) { const t = document.createElement('template'); t.innerHTML = '<button class="dsk-only" id="dAcct" hidden><span class="bp"><svg class="i"><use href="#i-user"/></svg></span><span class="dtx">Entrar</span></button>'; const el = t.content.firstElementChild; dSet.before(el); el.onclick = () => openAcct(); }
+  clUI();
+  if (CL.on) setTimeout(() => cloudSync(), 1200);
+  document.addEventListener('visibilitychange', () => {
+    if (!CL.on) return;
+    if (document.visibilityState === 'hidden') { clearTimeout(CL.t); cloudSync(); }
+    else if (Date.now() - CL.pullAt > 30000) cloudSync();
+  });
+  addEventListener('online', () => { if (CL.on) cloudSync(); });
+  setInterval(() => { if (CL.on && document.visibilityState === 'visible') { if (Date.now() - CL.pullAt > 5 * 6e4) cloudSync(); else clUI(); } }, 60000);
+}
+$('#acctBtn').onclick = () => openAcct();
+$('#acctOpen').onclick = () => { $('#setDlg').close(); openAcct(); };
+$('#acctDlg').addEventListener('click', e => {
+  const m = e.target.closest('[data-acm]'); if (m) { openAcct(m.dataset.acm); return; }
+  const id = e.target.closest('button')?.id;
+  if (id === 'acEye') { const p = $('#acPass'), on = p.type === 'password'; p.type = on ? 'text' : 'password'; if ($('#acPass2')) $('#acPass2').type = p.type; }
+  else if (id === 'acSync') cloudSync().then(() => { if (CL.err) acErr('Não consegui sincronizar agora. Confira a internet.'); else acErr(''); });
+  else if (id === 'acPassBtn') { $('#acPassF').hidden = !$('#acPassF').hidden; if (!$('#acPassF').hidden) $('#acNewP').focus(); }
+  else if (id === 'acOut') { $('#acOutBox').hidden = false; }
+  else if (id === 'acOutNo') { $('#acOutBox').hidden = true; confirmOk = false; acErr(''); }
+  else if (id === 'acOutYes') acLogout();
+  else if (id === 'acDel') acDelete();
+  else if (id === 'acForgot') {
+    const u = clNorm($('#acUser').value);
+    if (u.includes('@')) clAuth('accounts:sendOobCode', { requestType: 'PASSWORD_RESET', email: u }).then(() => acErr('Mandei um link para ' + u + ' criar uma senha nova.'), er => acErr(er.message));
+    else acErr('Como a conta não tem e-mail, a senha não tem como ser recuperada. Crie uma conta nova com outro nome; o que já foi lido neste aparelho entra nela. (Se você usou um e-mail como usuário, escreva-o no campo acima e toque aqui de novo.)');
+  }
+});
+$('#acctDlg').addEventListener('submit', async e => {
+  if (e.target.id === 'acForm') return acSubmit(e);
+  if (e.target.id === 'acPassF') {
+    e.preventDefault(); const pw = $('#acNewP').value; if (pw.length < 6) return acErr('A senha precisa ter pelo menos 6 caracteres.');
+    try { const s = await clToken(); const j = await clAuth('accounts:update', { idToken: s.it, password: pw, returnSecureToken: true }); clKeep(j, s.u); $('#acPassF').hidden = true; $('#acNewP').value = ''; acErr(''); toast('Senha trocada.'); }
+    catch (er) { acErr(er.message === 'token' ? 'Entre de novo para trocar a senha.' : er.message); }
+  }
+});
 
 /* ---------------- início ---------------- */
 (async () => {
@@ -6568,6 +6914,7 @@ $('#estSeg').addEventListener('click', e => { const b = e.target.closest('[data-
   }
   render();
   checkInvite();
+  cloudBoot();
   // busca automática no máximo a cada 3 horas (cada busca percorre todas as pastas; muitas seguidas fazem o Google bloquear por um tempo)
   // nomes e números novos (v2): relê o Drive uma vez para corrigir as séries já na estante
   const reName = S.nameV !== 3 && S.gkey && S.glinks.length;
