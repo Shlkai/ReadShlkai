@@ -193,9 +193,9 @@
   "key": "tokyo ghoul",
   "anilist": "Tokyo Ghoul",
   "mangadex": "Tokyo Ghoul",
-  "exact": true,
   "mode": "volumes",
-  "force": true
+  "force": true,
+  "exclude": ":\\s*re\\b|\\bre\\s*$|jack|zakki|days|void|pinto|joker|quest|kushu re"
  },
  {
   "key": "tokyo ghoul re",

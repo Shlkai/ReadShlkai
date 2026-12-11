@@ -85,6 +85,8 @@ for s in json.load(open('covers/series.json')):
             nt = lambda t: re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()
             ex = [x for x in data if any(nt(t) == nt(s['mangadex']) for t in (x['attributes'].get('title') or {}).values())]
             data = ex or data
+        if s.get('exclude'):  # tira continuações/spin-offs pelo título principal (ex.: ":re")
+            data = [x for x in data if not re.search(s['exclude'], ' | '.join((x['attributes'].get('title') or {}).values()), re.I)] or data
         rank = lambda l: {'ja': 0, 'en': 1, 'pt-br': 2}.get(l, 3)
         def covers_of(mid):
             best = {}
