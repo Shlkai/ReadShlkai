@@ -28,3 +28,12 @@ jujutsu kaisen: AniList 101517 Jujutsu Kaisen -> ok
 jujutsu kaisen modulo: AniList 198372 Jujutsu Kaisen Modulo -> ok
   MangaDex f3f59f12-351a-4de7-bd51-696d0764d64e {'ja-ro': 'Jujutsu Kaisen Modulo'} -> 3 volumes, 0 capitulos mapeados
   Drive -> 2 de 2 capas da 1a pagina
+tokyo ghoul: AniList 63327 Tokyo Ghoul -> ok
+  MangaDex 59f47645-66a9-443e-8228-788313c3ae3c {'ja-ro': 'Tokyo Ghoul:re'} -> 16 volumes, 0 capitulos mapeados
+tokyo ghoul re: AniList 85611 Tokyo Ghoul:re -> ok
+  MangaDex 59f47645-66a9-443e-8228-788313c3ae3c {'ja-ro': 'Tokyo Ghoul:re'} -> 16 volumes, 0 capitulos mapeados
+boku no hero academia: AniList 85486 Boku no Hero Academia -> ok
+  MangaDex 4f3bcae4-2d96-4c9d-932c-90181d9c873e {'ja-ro': 'Boku no Hero Academia'} -> 42 volumes, 0 capitulos mapeados
+  Wikipedia List of My Hero Academia chapters -> 406 capitulos mapeados, volumes 42
+attack on titan: AniList 53390 Shingeki no Kyojin -> ok
+  MangaDex 304ceac3-8cdb-4fe7-acf7-2b6ff7a60613 {'ja-ro': 'Shingeki no Kyojin'} -> 35 volumes, 0 capitulos mapeados
