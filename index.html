@@ -55,7 +55,7 @@
 <script>(function(){var el=document.getElementById('intro'),s={};try{s=JSON.parse(localStorage.getItem('shikai.settings')||'{}')}catch(e){}
 var last=0;try{last=+sessionStorage.getItem('shikai.introAt')||0}catch(e){}
 var force=/[#&]intro\b/.test(location.hash);
-if(!force&&(s.intro===false||Date.now()-last<6e5)){el.remove();return}
+if(!force&&(s.intro===false||Date.now()-last<2e4)){el.remove();return}
 try{sessionStorage.setItem('shikai.introAt',Date.now())}catch(e){}
 var done=false,t1,t2;function out(){if(done)return;done=true;clearTimeout(t1);el.classList.add('out');t2=setTimeout(function(){el.remove()},640)}
 t1=setTimeout(out,matchMedia('(prefers-reduced-motion: reduce)').matches?150:1650);
