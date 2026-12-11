@@ -5195,7 +5195,7 @@ function usm(d, w, h, amt) {
   const b = blur(d, w, h);
   for (let i = 0; i < d.length; i += 4) for (let c = 0; c < 3; c++) { const k = i + c, df = d[k] - b[k]; if (df > 3 || df < -3) d[k] = d[k] + df * amt; }
 }
-// 26.11·45: ampliação de verdade para traço e letra (algoritmo de "empurrar o gradiente", tipo Anime4K):
+// 26.11·46: ampliação de verdade para traço e letra (algoritmo de "empurrar o gradiente", tipo Anime4K):
 // depois de ampliar 2x, cada pixel de borda é puxado para o lado liso mais próximo, então a borda volta a ser
 // fina e firme em vez de borrada. Não mexe na cor: só decide de que lado da linha cada pixel fica.
 function lumOf(d, n) { const L = new Uint8Array(n); for (let i = 0, k = 0; k < n; i += 4, k++) L[k] = (d[i] * 77 + d[i + 1] * 150 + d[i + 2] * 29) >> 8; return L; }
@@ -5239,7 +5239,7 @@ function push(d, K, w, h, s, needMid) {
   }
 }
 function maxv(v, need) { return need ? v : -1; }
-// 26.11·45: super-resolução por rede neural (Anime4K CNN x2, MIT, feita para desenho/traço), rodando na placa de
+// 26.11·46: super-resolução por rede neural (Anime4K CNN x2, MIT, feita para desenho/traço), rodando na placa de
 // vídeo via WebGL2 dentro do worker. Amplia 2x de verdade: a rede reconstrói o detalhe (traço, letra, textura) e
 // soma ao original ampliado, então as cores ficam as mesmas. Se o aparelho não tiver WebGL2 com float, volta ao
 // caminho antigo.
@@ -6068,7 +6068,7 @@ function bindGestures(el) {
 // zoom no computador: Ctrl + rodinha, + e −, duplo clique; com zoom, arraste a página com o mouse
 let zoom = 1;
 function setZoom(z, cx, cy) {
-  // 26.11·45: o ponto da página que está sob o mouse continua sob o mouse (sem pulo), no mesmo quadro
+  // 26.11·46: o ponto da página que está sob o mouse continua sob o mouse (sem pulo), no mesmo quadro
   const st = $('#stage'), sp = $('#spread'), old = zoom;
   zoom = Math.max(1, Math.min(5, Math.round(z * 1000) / 1000));
   if (old === zoom) return;
@@ -6162,7 +6162,7 @@ let rsT; addEventListener('resize', () => { if (rd.hidden) return; clearTimeout(
   await showPage(R.page);
   if (z > 1) { setZoom(z); st.scrollLeft = fx * st.scrollWidth - st.clientWidth / 2; st.scrollTop = fy * st.scrollHeight - st.clientHeight / 2; }
 }, 200); });
-// 26.11·45: zoom fluido. Ctrl/Cmd + rodinha (ou pinça do touchpad) em qualquer lugar do leitor dá zoom só na
+// 26.11·46: zoom fluido. Ctrl/Cmd + rodinha (ou pinça do touchpad) em qualquer lugar do leitor dá zoom só na
 // página, nunca no navegador; a rodinha comum fica sem virar página um instante depois do zoom.
 let zoomQuiet = 0, zAnim = 0;
 function zoomTo(z, cx, cy) { // animado (botões, teclas, duplo clique)
