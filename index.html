@@ -1698,6 +1698,25 @@ html.touch .dsk-only { display: none !important; }
 .bub canvas.hd { animation: bubHD .5s ease; }
 @keyframes bubHD { from { filter: brightness(1.12) contrast(.94); } }
 @media (prefers-reduced-motion: reduce) { .ctxm, .bub canvas.hd { animation: none; } }
+/* 26.11·47: arquivo adicionado à mão encaixado sozinho */
+.acbox { display: grid; gap: 8px; padding: 11px 12px; margin: 2px 0 4px; border-radius: 12px; border: 1px solid var(--line); background: var(--raised); }
+.acbox .ac-h { display: flex; align-items: center; gap: 7px; font-size: 13.5px; }
+.acbox .ac-h .i { width: 16px; height: 16px; color: var(--accent); }
+.acbox .ac-c { margin-left: auto; font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: 3px 7px; border-radius: 99px; }
+.acbox .ac-c.ok { background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent); }
+.acbox .ac-c.mid { background: color-mix(in srgb, #E0A82F 22%, transparent); color: #E0A82F; }
+.acbox .ac-c.low { background: color-mix(in srgb, var(--muted) 18%, transparent); color: var(--muted); }
+.acbox p { margin: 0; font-size: 13px; }
+.acbox .ac-web, .acbox .ac-sub { color: var(--muted); font-size: 12px; }
+.acbox .ac-alts { display: grid; gap: 6px; }
+.acbox .ac-alts button { text-align: left; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font-size: 13px; display: grid; gap: 2px; }
+.acbox .ac-alts button small { color: var(--muted); font-size: 11.5px; }
+.acbox .ac-q { margin: 2px 0 0; }
+.acbox .btn.sm { justify-self: start; }
+.actag { color: #E0A82F; border-color: color-mix(in srgb, #E0A82F 55%, transparent); }
+.jobs li .acj { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
+.jobs li .acj span { flex: 1; min-width: 0; }
+.jobs li .acj button { flex: none; height: 26px; padding: 0 10px; border-radius: 99px; border: 1px solid #E0A82F; background: transparent; color: #E0A82F; font: 600 12px var(--font-body); }
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -1859,7 +1878,7 @@ html.touch .dsk-only { display: none !important; }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 45</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 47</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -1961,6 +1980,7 @@ html.touch .dsk-only { display: none !important; }
     <label class="f" for="eTags">Categorias <span style="font-weight:400">(separe por vírgula: ação, terror, romance)</span><input id="eTags" list="tagList"></label>
     <datalist id="tagList"></datalist>
     <div class="srow">Tipo <div class="seg" id="eKind"><button type="button" data-v="manga">Mangá</button><button type="button" data-v="hq">HQ</button><button type="button" data-v="livro">Livro</button></div></div>
+    <div class="acbox" id="eAuto" hidden></div>
     <p class="hint" id="eInfo"></p>
     <div class="esaga" id="eSaga" hidden></div>
     <div class="row">
@@ -2122,7 +2142,7 @@ function hqLoad(j) { HQC = j.files || {}; HQP = j.pick || {}; HQB = new Set(j.ba
 const hqMemo = new Map();
 try { hqLoad(JSON.parse(localStorage.getItem('shikai.hqc') || '{}') || {}); } catch (e) {}
 fetch('covers/hq/index.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => { if (!j || !j.files) return; const k = { files: j.files, pick: j.pick, bad: j.bad }; hqLoad(k); try { localStorage.setItem('shikai.hqc', JSON.stringify(k)); } catch (e) {} if (typeof scheduleRender === 'function') scheduleRender(); }).catch(() => {});
-function hqId(b) { return b && b.kind !== 'manga' && b.source?.type === 'drive' ? b.source.fileId : ''; }
+function hqId(b) { return b && b.kind !== 'manga' ? (b.source?.type === 'drive' ? b.source.fileId : b.cid || '') : ''; } // cid: a mesma edição no Drive, para um arquivo adicionado à mão usar a capa conferida
 // HQ cuja 1ª página não é capa (créditos do scan, página de dentro) e sem capa certa: usa a capa geral da série com o número por cima
 function hqBad(b) { const id = hqId(b); if (!id || HQP[id] || SCI.hqfix?.[id]) return false; return HQB.has(id) || (!HQC[id] && !b.cover && !b.thumb && !b.webCover); }
 function hqOwn(b) { const id = hqId(b); if (!id) return ''; return SCI.hqfix?.[id] || HQP[id] || (HQB.has(id) ? '' : b.cover ? '' : HQC[id] || ''); }
@@ -2438,9 +2458,9 @@ function renderJobs() {
     box.hidden = false;
     const done = jobs.filter(j => j.state === 'ok').length, bad = jobs.filter(j => j.state === 'err').length, run = jobs.length - done - bad;
     clearTimeout(jobsHideT);
-    if (!run && !bad) jobsHideT = setTimeout(() => { for (let i = jobs.length - 1; i >= 0; i--) if (jobs[i].state === 'ok') jobs.splice(i, 1); renderJobs(); }, 5000);
+    if (!run && !bad) jobsHideT = setTimeout(() => { for (let i = jobs.length - 1; i >= 0; i--) if (jobs[i].state === 'ok') jobs.splice(i, 1); renderJobs(); }, jobs.some(j => j.review) ? 20000 : jobs.some(j => j.ac) ? 9000 : 5000);
     $('#jobsTitle').textContent = run ? `Importando ${done + bad + 1} de ${jobs.length}` : `${done} adicionado${done === 1 ? '' : 's'}${bad ? ` · ${bad} com problema` : ''}`;
-    $('#jobList').innerHTML = jobs.slice().reverse().map(j => `<li class="${j.state}"><div class="nm"><span>${esc(j.name)}</span><span class="st">${esc(j.msg)}</span></div>${j.state === 'run' ? `<div class="meter"><i style="width:${Math.round(j.pct * 100)}%"></i></div>` : ''}</li>`).join('');
+    $('#jobList').innerHTML = jobs.slice().reverse().map(j => `<li class="${j.state}"><div class="nm"><span>${esc(j.name)}</span><span class="st">${esc(j.msg)}</span></div>${j.ac && j.state === 'ok' ? `<div class="acj"><span>${esc(j.ac)}</span>${j.review ? `<button data-acrev="${j.review}">Conferir</button>` : ''}</div>` : ''}${j.state === 'run' ? `<div class="meter"><i style="width:${Math.round(j.pct * 100)}%"></i></div>` : ''}</li>`).join('');
   });
 }
 // teste do Drive: diz o que o Google responde (para achar o motivo quando nada baixa)
@@ -2527,12 +2547,12 @@ async function importBlob(blob, name, meta = {}, j = job(name)) {
     if (fmt === 'rar') { blob = await rarToCbz(blob, j); fmt = 'cbz'; meta = { ...meta, orig: 'cbr' }; }
     if (fmt === '7z') throw new Error('Arquivo 7z não é suportado. Use CBZ ou PDF.');
     if (fmt === 'unknown') throw new Error('Esse arquivo não é PDF, EPUB, CBZ nem CBR.');
-    let coverBlob = null, count = 0, epMeta = null;
+    let coverBlob = null, count = 0, epMeta = null, coverGen = false;
     if (fmt === 'epub') {
       const ep = await parseEpub(blob);
       if (!ep.spine.length) throw new Error('Esse EPUB não tem capítulos que eu consiga ler.');
       if (ep.cover) { const f = ep.zip.file(ep.cover.href); if (f) coverBlob = await downscale(new Blob([await f.async('blob')], { type: ep.cover.type || 'image/jpeg' })).catch(() => null); }
-      if (!coverBlob) coverBlob = await textCover(ep.title || name.replace(/\.[^.]+$/, ''), ep.author).catch(() => null);
+      if (!coverBlob) { coverBlob = await textCover(ep.title || name.replace(/\.[^.]+$/, ''), ep.author).catch(() => null); coverGen = !!coverBlob; }
       count = ep.spine.length; epMeta = ep;
     } else {
       const doc = await openDoc(fmt, blob);
@@ -2557,10 +2577,12 @@ async function importBlob(blob, name, meta = {}, j = job(name)) {
       id: uid(), title: meta.title || p.title, series: meta.series ?? p.series, volume: p.volume,
       kind: meta.kind || (fmt === 'epub' ? 'livro' : guessKind(name, (meta.path || '') + ' ' + (meta.folder || ''))), author: epMeta?.author || '', tags: [], fav: false, pos: 0, format: fmt, size: blob.size, pages: count,
       cover: coverBlob, addedAt: Date.now(), lastReadAt: 0, page: 0, finished: false,
-      source: meta.source || { type: 'local', name }, path: meta.path || '', publisher: '', sample: !!meta.sample, orig: meta.orig || '', prefs: {}
+      source: meta.source || { type: 'local', name }, path: meta.path || '', publisher: '', sample: !!meta.sample, orig: meta.orig || '', prefs: {}, coverGen
     };
     await dbPut('files', { id: b.id, blob });
     await saveBook(b);
+    // 47: adicionado à mão se encaixa sozinho (série, edição, capa, saga e ficha)
+    if (!meta.sample && meta.series == null && b.source?.type !== 'drive') { upd(j, { msg: 'Reconhecendo…', pct: .97 }); await acAuto(b, meta.folder || '', j).catch(e => console.warn('encaixe automático', e)); }
     upd(j, { state: 'ok', msg: fmt === 'epub' ? `${count} capítulos` : `${count} páginas`, pct: 1 });
     scheduleRender();
     return b;
@@ -3337,7 +3359,7 @@ function bookCard(b) {
           <span class="ov"><i><svg class="i"><use href="#i-play"/></svg></i></span>
         </div>
         <div class="t">${esc(nice(b))}</div>
-        <div class="m">${saved(b) ? '<span class="offtag">Offline</span>' : b.remote ? '<svg class="i" aria-label="No Drive"><use href="#i-cloud"/></svg>' : ''}${esc(metaLine(b))}</div>
+        <div class="m">${saved(b) ? '<span class="offtag">Offline</span>' : b.remote ? '<svg class="i" aria-label="No Drive"><use href="#i-cloud"/></svg>' : ''}${acTag(b)}${esc(metaLine(b))}</div>
       </button>
       <button class="fav${b.fav ? ' on' : ''}" data-fav="${b.id}" aria-label="${b.fav ? 'Tirar dos favoritos' : 'Favoritar'}" aria-pressed="${!!b.fav}"><svg class="i"><use href="#i-heart"/></svg></button>
       <button class="off${saved(b) ? ' on' : ''}${fetching.has(b.id) ? ' busy' : ''}" data-off="${b.id}" aria-pressed="${saved(b)}" aria-label="${saved(b) ? 'Salvo para ler offline. Tocar para liberar' : 'Salvar para ler offline'}" title="${saved(b) ? 'Salvo para ler offline' : 'Salvar para ler offline'}"><svg class="i"><use href="#i-${saved(b) ? 'saved' : 'dl'}"/></svg></button>
@@ -3597,7 +3619,7 @@ function renderGrid() {
           ${s === 'novos' ? '<span class="badge">Novo</span>' : s === 'lidos' ? '<span class="badge done">Lido</span>' : `<div class="prog"><i style="width:${progress(b) * 100}%"></i></div>`}
         </div>
         <div class="t">${esc(nice(b))}</div>
-        <div class="m">${saved(b) ? '<span class="offtag">Offline</span>' : b.remote ? '<svg class="i" aria-label="No Drive"><use href="#i-cloud"/></svg>' : ''}${esc(metaLine(b))}</div>
+        <div class="m">${saved(b) ? '<span class="offtag">Offline</span>' : b.remote ? '<svg class="i" aria-label="No Drive"><use href="#i-cloud"/></svg>' : ''}${acTag(b)}${esc(metaLine(b))}</div>
       </button>
       <button class="off${saved(b) ? ' on' : ''}${fetching.has(b.id) ? ' busy' : ''}" data-off="${b.id}" aria-pressed="${saved(b)}" aria-label="${saved(b) ? 'Salvo para ler offline. Tocar para liberar' : 'Salvar para ler offline'}" title="${saved(b) ? 'Salvo para ler offline' : 'Salvar para ler offline'}"><svg class="i"><use href="#i-${saved(b) ? 'saved' : 'dl'}"/></svg></button>
       <button class="more" data-edit="${b.id}" aria-label="Detalhes de ${esc(b.title)}"><svg class="i"><use href="#i-dots"/></svg></button>
@@ -3783,12 +3805,13 @@ function openEdit(id) {
   $('#eToggleRead').textContent = editing.finished ? 'Marcar como não lido' : 'Marcar como lido';
   $('#eDelConfirm').hidden = true;
   { const h = sagaLinesFor(editing); $('#eSaga').hidden = !h; $('#eSaga').innerHTML = h; }
+  acEditBox(editing);
   $('#editDlg').showModal();
 }
 $('#editForm').onsubmit = async e => {
   e.preventDefault(); if (!editing) return;
   if ($('#eTitle').value.trim() && $('#eTitle').value.trim() !== nice(editing)) editing.titleSet = true;
-  if ($('#eSerie').value.trim() !== (editing.series || '') || $('#eVol').value.trim() !== String(editing.volume || '')) editing.metaSet = true;
+  if ($('#eSerie').value.trim() !== (editing.series || '') || $('#eVol').value.trim() !== String(editing.volume || '')) { editing.metaSet = true; if (editing.auto) editing.auto.ok = true; }
   Object.assign(editing, { title: $('#eTitle').value.trim() || editing.title, series: $('#eSerie').value.trim(), volume: $('#eVol').value.trim(), kind: segVal($('#eKind')) || editing.kind, author: $('#eAuthor').value.trim(), publisher: (v => v === pubFromPath(editing.path) ? '' : v)($('#ePub').value.trim()), tags: [...new Set($('#eTags').value.split(',').map(t => t.trim()).filter(Boolean).map(t => t[0].toUpperCase() + t.slice(1)))] });
   await saveBook(editing); $('#editDlg').close(); render(); toast('Salvo.');
 };
@@ -3938,13 +3961,15 @@ let FICHA = null; try { FICHA = JSON.parse(localStorage.getItem('shikai.fichas')
 const fichaMemo = new Map(), autMemo = new Map();
 fetch('fichas.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => { if (!j || !j.f) return; FICHA = j; fichaMemo.clear(); autMemo.clear(); try { localStorage.setItem('shikai.fichas', JSON.stringify(j)); } catch (e) {} if (typeof scheduleRender === 'function') scheduleRender(); }).catch(() => {});
 function fichaOf(b) {
-  if (!FICHA || !b || b.kind === 'livro') return null;
+  if (!b) return null;
+  if (!FICHA || b.kind === 'livro') return b.wf || null;
   const s = b.series || '', key = s + '|' + (b.path || '');
   if (fichaMemo.has(key)) return fichaMemo.get(key);
   const folder = String(b.path || '').split('/').filter(Boolean).pop() || '';
   // série exata; sem "(outra versão)"/"Anual"; a pasta do Drive; o nome limpo
   const cands = [s, s.replace(/\s*\(outra versão\)\s*$/i, ''), s.replace(/\s+Anual\b.*$/i, ''), folder, cleanTitle(serParts(s).name)];
   let f = null; for (const c of cands) { if (!c) continue; const i = FICHA.k[kNorm(c)]; if (i != null) { f = FICHA.f[i]; break; } }
+  if (!f) f = b.wf || (books.find(x => x.wf && x.series === s && s) || {}).wf || null; // ficha que veio da internet (arquivo adicionado à mão)
   fichaMemo.set(key, f); return f;
 }
 // "Frank Miller, Klaus Janson e outros" -> ['Frank Miller', 'Klaus Janson']
@@ -3965,7 +3990,7 @@ function fichaInner(f, list) {
   const nums = new Set(list.map(b => parseFloat(b.volume)).filter(x => !isNaN(x) && x >= 1 && x === Math.floor(x)));
   const have = Math.max(nums.size, 0) || list.length, tot = typeof f.n === 'number' && f.t !== 'Coleção' && f.n > 1 ? f.n : 0;
   const unit = list[0].kind === 'manga' ? 'volumes' : 'edições';
-  const chips = [f.e ? 'Original: ' + f.e : '', f.a, f.t, typeof f.n === 'number' ? `${f.n} ${f.n === 1 ? 'edição' : 'edições'}` : f.n].filter(Boolean);
+  const chips = [f.e ? 'Original: ' + f.e : '', f.a, f.t, typeof f.n === 'number' ? `${f.n} ${f.n === 1 ? 'edição' : 'edições'}` : f.n, f.fonte ? 'Da internet: ' + f.fonte : ''].filter(Boolean);
   const own = tot ? (have >= tot ? `<div class="fx-own ok"><b>Completa no acervo</b><span>${tot} de ${tot} ${unit}</span></div>` : `<div class="fx-own"><b>Você tem ${have} de ${tot} ${unit}</b><span class="fx-bar"><i style="width:${Math.min(100, have / tot * 100)}%"></i></span></div>`) : '';
   const same = f.r && f.d && splitNames(f.r).join() === splitNames(f.d).join();
   return `<div class="fx-chips">${chips.map(c => `<span>${esc(c)}</span>`).join('')}</div>
@@ -4066,7 +4091,7 @@ function sgHit(b, m, bp) {
   const np = m._np || (m._np = kNorm(m.p));
   if (bp) { if (!(bp === np || bp.endsWith(' ' + np) || (m.sub && (' ' + bp + ' ').includes(' ' + np + ' ')))) return false; }
   else if (kNorm(b.series) !== (m._last || (m._last = kNorm(m.p.split('/').pop())))) return false; // volume importado do aparelho: compara pela série
-  if (m.n) { let re = sgRe.get(m.n); if (!re) { try { re = new RegExp(m.n, 'i'); } catch (e) { re = /$^/; } sgRe.set(m.n, re); } if (!re.test(b.source?.name || b.title || '')) return false; }
+  if (m.n) { let re = sgRe.get(m.n); if (!re) { try { re = new RegExp(m.n, 'i'); } catch (e) { re = /$^/; } sgRe.set(m.n, re); } if (!re.test(b.dn || b.source?.name || b.title || '')) return false; }
   if (m.de != null || m.ate != null) { const v = parseFloat(b.volume); if (isNaN(v) || (m.de != null && v < m.de) || (m.ate != null && v > m.ate)) return false; }
   return true;
 }
@@ -6991,6 +7016,321 @@ document.addEventListener('contextmenu', e => {
   e.preventDefault(); e.stopImmediatePropagation();
   ctxOpen(e.clientX, e.clientY, items, dark);
 }, true);
+}
+
+/* ---------------- 26.11·47: arquivo adicionado à mão se encaixa sozinho (série, edição, capa, saga, ficha) ---------------- */
+// Compara o nome do arquivo com tudo que o acervo já conhece: as pastas do Drive (covers/hq/inventario.json, que a
+// Action das capas mantém em dia), os nomes de scan que já passaram por aqui ("Btmn", "Nts Trvs"), as pastas em ordem
+// de leitura ("Metal #10 - Batman A Máquina da Morte") e os títulos originais das fichas. O ano do arquivo separa as fases.
+const AC_STOP = new Set(['de', 'da', 'do', 'das', 'dos', 'e', 'a', 'o', 'as', 'os', 'the', 'of', 'em', 'no', 'na', 'um', 'uma', 'and']);
+const AC_GROUP = /\b(darkseid\s*club|archive\s*comics|so\s*quadrinhos|soquadrinhos|hq\s*online|universo\s*hq|comic\s*zone|marvel\s*br|scans?|digital|c2c|webrip|pt\s*-?\s*br)\b/gi;
+const acWords = t => kNorm(String(t || '').replace(/\([^)]*\)|\[[^\]]*\]/g, ' ')).split(' ').filter(Boolean);
+// o que o nome do arquivo diz: chave (o nome antes do número), edição, ano e o título que vem depois do número
+function acParse(name, folder = '') {
+  let base = String(name || '').replace(/\.(cbr|cbz|pdf|zip|rar|epub|7z)$/i, '').replace(/_/g, ' ').trim();
+  if (!/\s/.test(base) && /[-.]/.test(base)) base = base.replace(/[-.]+/g, ' '); // "Btmn-A-Mrt-Rbr-(DarkseiDClub)"
+  const ym = base.match(/\(\s*(?:[^)]*?\D)?(19[3-9]\d|20[0-4]\d)\b/) || base.match(/\b(19[4-9]\d|20[0-4]\d)\s*\)?\s*$/);
+  let year = ym ? +ym[1] : 0;
+  let x = base.replace(/\[[^\]]*\]?/g, ' ').replace(/\([^)]*\)?/g, ' ').replace(AC_GROUP, ' ').replace(/\s+/g, ' ').trim();
+  x = x.replace(/\s*[-–]\s*$/, '');
+  const vm = volFrom(x);
+  let key = x, tail = '', vol = vm.v || '';
+  if (vm.m && vm.i >= 0) {
+    key = x.slice(0, vm.i);
+    tail = x.slice(vm.i + vm.m[0].length - (vm.m[0].length - vm.m[0].trimStart().length)).replace(/^\s*(?:#?\s*\d+(?:[.,]\d+)?)?\s*(?:de\s*\d+)?\s*[-–:]?\s*/i, '');
+  }
+  key = key.replace(/\b(?:vol(?:ume)?|n[ºo°]|ed(?:i[cç][aã]o)?|cap[ií]tulo|cap)\.?\s*$/i, '').replace(/[-–—:,.(\[\s#]+$/, '').replace(/^[-–—:,.\s]+/, '').trim();
+  if (!key && tail) { key = tail; tail = ''; }
+  if (!key && folder) key = folder; // "#13.cbr" dentro da pasta "Lanternas Verdes (2016)"
+  if (!year && folder) year = 0;
+  return { base, key, kw: acWords(key), tail, tw: acWords(tail), vol, year };
+}
+// quanto a chave do arquivo parece um nome: 1 = igual; abreviação de scan ("Btmn Q Ri" = "Batman Que Ri") conta quase igual
+function acSim(kw, tw) {
+  if (!kw.length || !tw.length) return 0;
+  if (kw.join(' ') === tw.join(' ')) return 1;
+  let i = 0, full = 0, abbr = 0, skip = 0, lead = 0, kskip = 0;
+  for (const w of kw) {
+    let hit = 0;
+    for (let j = i; j < tw.length; j++) {
+      const t = tw[j];
+      const ok = t === w ? 2 : /^\d+$/.test(w) || /^\d+$/.test(t) ? 0
+        : w.length === 1 ? (AC_STOP.has(w) ? 0 : t[0] === w ? 1 : 0)
+        : t[0] === w[0] && w.length < t.length && isSubseq(w, t) ? 1 : 0;
+      if (ok) { for (let s = i; s < j; s++) if (!AC_STOP.has(tw[s])) { if (full + abbr) skip++; else lead++; } i = j + 1; hit = ok; break; }
+    }
+    if (hit === 2) full++; else if (hit === 1) abbr++;
+    else if (AC_STOP.has(w)) kskip++;
+    else return 0;
+  }
+  const n = kw.length - kskip; if (!n) return 0;
+  const rest = tw.slice(i).filter(t => !AC_STOP.has(t)).length;
+  let s = (full + abbr * 0.88) / n - skip * 0.2 - lead * 0.08 - rest * 0.1 - kskip * 0.05;
+  if (n === 1 && !full) s -= kw[0].length < 4 ? 0.3 : 0.12; // uma palavra só, abreviada: fraco
+  return Math.max(0, Math.min(0.99, s));
+}
+// nome da série inteiro no começo do nome do arquivo, com subtítulo depois ("Sin City - A Dama de Vermelho", "Lanterna Verde Vol 5")
+function acHead(kw, tw) {
+  const sig = tw.filter(t => !AC_STOP.has(t)); if (!sig.length || sig.join('').length < 4) return 0;
+  let i = 0, abbr = 0;
+  for (const t of tw) {
+    let hit = 0;
+    for (let j = i; j < kw.length && j < i + 2; j++) { if (kw[j] === t) hit = 2; if (hit) { i = j + 1; break; } }
+    if (!hit) { if (AC_STOP.has(t)) continue; return 0; }
+    if (hit === 1) abbr++;
+  }
+  const extra = kw.length - i;
+  return Math.max(0.6, 0.9 - extra * 0.04);
+}
+const acYears = t => (String(t).match(/\b(19[3-9]\d|20[0-4]\d)\b/g) || []).map(Number);
+// catálogo: séries (pasta + nome que o app dá) e partes de pastas em ordem de leitura
+function acBuild(inv, lib, ficha, driveHq) {
+  const byPath = new Map();
+  for (const f of inv || []) { if (f.folder || !f.path) continue; let a = byPath.get(f.path); if (!a) byPath.set(f.path, a = []); a.push({ name: f.name, id: f.id }); }
+  const groups = new Map(), parts = [];
+  const RO = /^(.+?)\s*#\s*(\d{1,3})\s*[-–]\s*(.*[a-zà-ú].*)$/i;
+  for (const [path, files] of byPath) {
+    const segs = path.split('/'), folder = segs[segs.length - 1], pub = pubFromPath(path);
+    nameFolder(files, segs.length > 1 && folder !== pub ? folder : '');
+    const ro = /ordem de leitura/i.test(folder) || files.length > 2 && files.filter(f => RO.test(f.name.replace(/\.\w+$/, ''))).length >= files.length * 0.7;
+    for (const f of files) {
+      const ser = f.ser || folder, k = path + '|' + ser;
+      let g = groups.get(k);
+      if (!g) groups.set(k, g = { path, ser, pub, ro, kind: 'hq', names: new Map(), vols: new Map(), ys: acYears(folder.replace(/atual(mente)?/i, '')), vmax: 0, n: 0 });
+      g.n++;
+      const yr = acYears(f.name.replace(/#\s*\d+/g, ''));
+      const v = f.vol || '';
+      if (v && !g.vols.has(v)) g.vols.set(v, { id: f.id, name: f.name, y: yr[yr.length - 1] || 0 });
+      if (+v > g.vmax && +v < 2000) g.vmax = +v;
+      if (yr.length) g.ys.push(yr[yr.length - 1]);
+      const rk = acWords(nameKey(f.name)).join(' ');
+      if (rk && /[a-z]/.test(rk)) g.names.set(rk, 1);
+      if (ro) {
+        const m = f.name.replace(/\.\w+$/, '').match(RO);
+        if (m) { const inner = m[3].replace(/\([^)]*\)/g, ' ').trim(), iv = volFrom(inner); const ik = iv.m ? inner.slice(0, iv.i) : inner; parts.push({ path, ser, vol: String(+m[2]), name: f.name, id: f.id, title: m[3].trim(), kw: acWords(ik), num: iv.v || '', pub }); }
+      }
+    }
+  }
+  for (const g of groups.values()) {
+    if (/novos 52/i.test(g.path)) g.ys.push(2011, 2015); // Os Novos 52: 2011-2016
+    if (!g.ro) for (const t of [g.ser, g.path.split('/').pop()]) { const w = acWords(t).join(' '); if (w) g.names.set(w, 2); }
+    // título original da ficha ("Dark Nights: Metal") também vale
+    if (ficha && ficha.k && !g.ro) { const i = ficha.k[kNorm(g.ser)] ?? ficha.k[kNorm(g.path.split('/').pop())]; const o = i != null && ficha.f[i] && ficha.f[i].o; if (o) { const w = acWords(o.replace(/#.*$/, '')).join(' '); if (w) g.names.set(w, 2); } }
+    const ys = g.ys.filter(y => y > 1930); g.ymin = ys.length ? Math.min(...ys) : 0; g.ymax = ys.length ? Math.max(...ys) : 0;
+    g.y0 = acYears(g.path.split('/').pop())[0] || 0;
+  }
+  // o que já está na estante (mangás do Drive, livros, séries arrumadas à mão)
+  for (const b of lib || []) {
+    if (!b.series || b.sample || (!driveHq && b.source?.type === 'drive' && b.kind === 'hq')) continue;
+    const k = (b.path || '') + '|' + b.series; let g = groups.get(k);
+    if (!g) groups.set(k, g = { path: b.path || '', ser: b.series, pub: pubOf(b), kind: b.kind, names: new Map(), vols: new Map(), ys: [], vmax: 0, n: 0, ymin: 0, ymax: 0, y0: 0, lib: true });
+    g.n++;
+    const w = acWords(b.series).join(' '); if (w) g.names.set(w, 2);
+    const rk = acWords(nameKey(b.source?.name || b.title)).join(' '); if (rk) g.names.set(rk, 1);
+    if (b.volume && !g.vols.has(String(b.volume))) g.vols.set(String(b.volume), { id: b.source?.type === 'drive' ? b.source.fileId : '', name: b.source?.name || '', y: 0 });
+    if (+b.volume > g.vmax && +b.volume < 2000) g.vmax = +b.volume;
+  }
+  return { groups: [...groups.values()], parts };
+}
+// candidatos em ordem; cada um com nota (0-140) e o motivo
+function acMatch(P, cat) {
+  const out = [];
+  const yearPts = (fy, g, e) => {
+    if (!P.year) return 0;
+    if (e && e.y === P.year) return 22;
+    if (g.y0 && P.year < g.y0 - 1) return -55; // a série começou depois do arquivo
+    if (e && e.y) return Math.abs(e.y - P.year) === 1 ? (g.y0 > P.year ? -12 : 8) : -55;
+    if (g.ymin && (P.year < g.ymin - 1 || P.year > g.ymax + 1)) return -35;
+    return g.ymin || g.y0 ? 6 : 0;
+  };
+  const keys = [P.kw]; if (P.tw.length) keys.push([...P.kw, ...P.tw]);
+  for (const g of cat.groups) {
+    let s = 0;
+    for (const [n, wgt] of g.names) { const nw = n.split(' '); for (const kw of keys) { const x = wgt === 2 ? Math.max(acSim(kw, nw), acHead(kw, nw)) : acSim(kw, nw) * 0.97; if (x > s) s = x; } }
+    if (s < 0.5) continue;
+    const e = P.vol ? g.vols.get(P.vol) : g.n === 1 ? [...g.vols.values()][0] : null;
+    let pts = s * 100 + yearPts(P.year, g, e);
+    if (e) pts += 18; else if (P.vol && g.vmax && +P.vol > g.vmax * 1.6 + 8) pts -= 15;
+    if (!P.vol && g.n > 1) pts -= 8;
+    out.push({ g, e, pts, ser: g.ser, path: g.path, vol: P.vol || (e && g.n === 1 ? [...g.vols.keys()][0] : '') || '', kind: g.kind, id: e?.id || '', dn: e?.name || '', why: e ? 'mesma edição no acervo' : 'mesma série' });
+  }
+  for (const p of cat.parts) {
+    const s = Math.max(acSim(P.kw, p.kw), P.tw.length ? acSim([...P.kw, ...P.tw], acWords(p.title)) : 0, acSim(P.kw, acWords(p.title)));
+    if (s < 0.5) continue;
+    const numOk = p.num ? +P.vol === +p.num : !P.vol || +P.vol === 1;
+    if (!numOk) continue;
+    out.push({ part: p, pts: s * 100 + 26, ser: p.ser, path: p.path, vol: p.vol, kind: 'hq', id: p.id, dn: p.name, title: p.title, why: 'parte da ordem de leitura' });
+  }
+  out.sort((a, b) => b.pts - a.pts);
+  const seen = new Set();
+  return out.filter(c => { const k = c.path + '|' + c.ser + '|' + c.vol; if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 6);
+}
+function acVerdict(c) {
+  if (!c.length) return 'baixa';
+  const a = c[0].pts, b = c[1] ? c[1].pts : 0;
+  if (a >= 108 && a - b >= 14) return 'alta';
+  if (a >= 80) return 'media';
+  return 'baixa';
+}
+
+// ---- no app: catálogo, aplicar, conferir e buscar na internet ----
+const AC = { inv: null, p: null, tries: 0 };
+async function acCat(selfId) {
+  if (!AC.inv && !AC.p && AC.tries < 3) {
+    AC.tries++;
+    AC.p = fetch('covers/hq/inventario.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null)
+      .then(j => { if (j) AC.inv = acBuild(j, null, FICHA); }).catch(() => {}).finally(() => { AC.p = null; });
+  }
+  if (AC.p) await AC.p;
+  const lib = acBuild(null, books.filter(x => x.id !== selfId && !(x.auto && !x.auto.ok && x.auto.c !== 'alta')), null, !AC.inv);
+  const inv = AC.inv || { groups: [], parts: [] };
+  return { groups: inv.groups.concat(lib.groups), parts: inv.parts };
+}
+const acSlim = x => ({ ser: x.ser, path: x.path || '', vol: x.vol || '', kind: x.kind || 'hq', id: x.id || '', dn: x.dn || '', why: x.why || '', pts: Math.round(x.pts || 0) });
+// "btmn q ri" sem casamento: pelo menos tira as marcas do scan e põe maiúsculas
+function acPretty(k) { let t = cleanTitle(String(k || '').replace(/[._]+/g, ' ')); if (t && t === t.toLowerCase()) t = t.replace(/(^|\s)(\p{L})/gu, (m, a, c) => a + c.toUpperCase()); return t; }
+function acApply(b, a) {
+  b.series = a.ser; if (a.vol) b.volume = a.vol; b.path = a.path || ''; if (a.kind) b.kind = a.kind;
+  b.cid = a.id || ''; b.dn = a.dn || ''; b.publisher = '';
+  b.title = a.dn ? parseName(a.dn).title : (b.auto && b.auto.t0) || b.title;
+  if (coverURL.has(b.id)) { URL.revokeObjectURL(coverURL.get(b.id)); coverURL.delete(b.id); }
+}
+const AC_KIND = { hq: 'HQ', manga: 'Mangá', livro: 'Livro' };
+// a saga mais específica primeiro: evento antes de fase, era e guia geral
+const AC_SGP = { evento: 0, personagem: 1, equipe: 2, alt: 3, serie: 4, era: 5, guia: 6 };
+function acSagaName(b) {
+  const ix = sgIndex(); const r = ix && ix.bookRefs.get(b.id); if (!r || !r.length) return '';
+  const k = s => AC_SGP[(typeof SG_KIND === 'object' && SG_KIND[s.id]) || ''] ?? (/^linha/.test(s.id) ? 7 : 3);
+  const l = r.map(x => ix.sagas[x.si]).sort((a, c) => k(a) - k(c)), best = k(l[0]);
+  return [...new Set(l.filter(s => k(s) < 6 || best >= 6).map(s => s.nome))].slice(0, 2).join(' e ');
+}
+function acSummary(b) {
+  const s = acSagaName(b), inner = b.dn && (b.dn.replace(/\.\w+$/, '').match(/#\s*\d+\s*[-–]\s*(.+)$/) || [])[1];
+  return `${AC_KIND[b.kind] || 'HQ'} · ${nice(b)}${inner ? ` (${inner})` : ''}${s ? ' · saga ' + s : ''}`;
+}
+async function acAuto(b, folder, j) {
+  const name = b.source?.name || b.title;
+  b.auto = { c: 'baixa', q: '', alts: [], t0: b.title, at: Date.now() };
+  if (b.kind === 'livro' || b.format === 'epub') {
+    b.auto.c = 'livro'; b.auto.q = b.title;
+  } else {
+    const cat = await acCat(b.id);
+    const P = acParse(name, folder);
+    let c = acMatch(P, cat);
+    // escolheu uma pasta inteira no aparelho: o nome da pasta também vale
+    if (folder && acVerdict(c) === 'baixa') { const c2 = acMatch(acParse(`${folder} #${P.vol || 1}${P.year ? ` (${P.year})` : ''}`), cat); if (c2.length && (!c.length || c2[0].pts > c[0].pts)) c = c2; }
+    const v = acVerdict(c);
+    Object.assign(b.auto, { c: v, q: P.key, alts: c.slice(0, 5).map(acSlim) });
+    if (v !== 'baixa') acApply(b, b.auto.alts[0]);
+    else if (!folder && P.key) { b.series = acPretty(P.key); if (P.vol) b.volume = P.vol; }
+  }
+  await saveBook(b); sgMemo = null; fichaMemo.clear();
+  if (j) { j.ac = acSummary(b); j.review = b.auto.c === 'media' || b.auto.c === 'baixa' ? b.id : ''; }
+  setTimeout(() => acWeb(b).catch(e => console.warn('ficha da internet', e)), 300);
+}
+// selo "Confira" no cartão enquanto a pessoa não confere um encaixe sem certeza
+function acTag(b) { return b.auto && !b.auto.ok && (b.auto.c === 'media' || b.auto.c === 'baixa') ? '<span class="offtag actag">Confira</span>' : ''; }
+
+// caixa no "Detalhes do volume": o que o app entendeu, as outras opções e uma busca no acervo
+let acRes = [];
+function acAltLine(a) { const f = a.path ? a.path.split('/').slice(-1)[0] : ''; return `<b>${esc(a.ser)}${a.vol ? ' #' + esc(a.vol) : ''}</b><small>${esc([f && f !== a.ser ? f : '', a.dn ? a.dn.replace(/\.\w+$/, '') : '', a.why].filter(Boolean).join(' · '))}</small>`; }
+function acEditBox(b) {
+  const el = $('#eAuto'); if (!el) return;
+  if (!b || !b.auto || b.source?.type === 'drive') { el.hidden = true; el.innerHTML = ''; return; }
+  const a = b.auto, cur = a.alts.find(x => x.ser === b.series && String(x.vol) === String(b.volume || '') && (x.path || '') === (b.path || ''));
+  const others = a.alts.filter(x => x !== cur).slice(0, 4);
+  const lbl = a.ok ? ['ok', 'Conferido'] : a.c === 'alta' ? ['ok', 'Certeza alta'] : a.c === 'livro' ? ['ok', 'Livro'] : a.c === 'media' ? ['mid', 'Confira'] : ['low', 'Não achei no acervo'];
+  const fonte = b.wf ? `<p class="ac-web">Ficha da internet: ${esc(b.wf.fonte || '')}${b.wf.o ? ' · ' + esc(b.wf.o) : ''}</p>` : '';
+  el.innerHTML = `<div class="ac-h"><svg class="i"><use href="#i-info"/></svg><b>Encaixado sozinho</b><span class="ac-c ${lbl[0]}">${lbl[1]}</span></div>
+    <p class="ac-now">${esc(acSummary(b))}</p>${fonte}
+    ${others.length && a.c !== 'livro' ? `<small class="ac-sub">${a.c === 'baixa' ? 'Pode ser uma destas:' : 'Não é isso? Toque na certa:'}</small><div class="ac-alts">${others.map(x => `<button type="button" data-acpick="${a.alts.indexOf(x)}">${acAltLine(x)}</button>`).join('')}</div>` : ''}
+    ${a.c !== 'livro' ? `<label class="f ac-q">Procurar no acervo<input id="acQ" placeholder="ex.: Batman Que Ri 1, Noites de Trevas Metal 3" autocomplete="off"></label><div class="ac-alts" id="acRes"></div>` : ''}
+    ${!a.ok && a.c !== 'alta' && a.c !== 'livro' ? '<button type="button" class="btn sm" data-acok>Está certo assim</button>' : ''}`;
+  el.hidden = false;
+}
+async function acPickApply(a) {
+  const b = editing; if (!b) return;
+  acApply(b, a); b.auto.ok = true; if (!b.auto.alts.some(x => x.ser === a.ser && x.vol === a.vol && x.path === a.path)) b.auto.alts.unshift(a);
+  await saveBook(b); sgMemo = null; fichaMemo.clear(); b.wf = null; b.webTry2 = 0;
+  $('#eTitle').value = nice(b); $('#eSerie').value = b.series || ''; $('#eVol').value = b.volume || ''; $('#ePub').value = pubOf(b); segSet($('#eKind'), b.kind);
+  { const h = sagaLinesFor(b); $('#eSaga').hidden = !h; $('#eSaga').innerHTML = h; }
+  acEditBox(b); scheduleRender(); toast('Pronto: ' + acSummary(b), 4000);
+  acWeb(b).catch(() => {});
+}
+let acQT;
+document.addEventListener('input', e => {
+  if (e.target.id !== 'acQ') return;
+  clearTimeout(acQT);
+  acQT = setTimeout(async () => {
+    const q = e.target.value.trim(), box = $('#acRes'); if (!box) return;
+    if (q.length < 3) { box.innerHTML = ''; return; }
+    const b = editing; const cat = await acCat(b && b.id);
+    // sem número: procura com o número deste volume e sem número nenhum (especiais, partes da ordem de leitura)
+    let c = acMatch(acParse(q), cat);
+    if (!/\d/.test(q) && b && b.volume) { const seen = new Set(c.map(x => x.path + '|' + x.ser + '|' + x.vol)); c = c.concat(acMatch(acParse(`${q} #${b.volume}`), cat).filter(x => !seen.has(x.path + '|' + x.ser + '|' + x.vol))).sort((x, y) => y.pts - x.pts); }
+    acRes = c.slice(0, 6).map(acSlim);
+    box.innerHTML = acRes.length ? acRes.map((x, i) => `<button type="button" data-acsel="${i}">${acAltLine(x)}</button>`).join('') : '<small class="ac-sub">Nada parecido no acervo. Escreva a série e o número nos campos acima.</small>';
+  }, 220);
+});
+document.addEventListener('click', e => {
+  const p = e.target.closest('[data-acpick]'); if (p && editing?.auto) { acPickApply(editing.auto.alts[+p.dataset.acpick]); return; }
+  const s = e.target.closest('[data-acsel]'); if (s && acRes[+s.dataset.acsel]) { acPickApply(acRes[+s.dataset.acsel]); return; }
+  const ok = e.target.closest('[data-acok]'); if (ok && editing?.auto) { editing.auto.ok = true; saveBook(editing).then(() => { acEditBox(editing); scheduleRender(); }); return; }
+  const r = e.target.closest('[data-acrev]'); if (r) { openEdit(r.dataset.acrev); }
+});
+
+// ---- internet: autor, ano, sinopse (e capa dos livros) para o que não tem ficha ----
+const acStrip = t => String(t || '').replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, '').replace(/~!.*?!~/gs, '').replace(/\(Source:[^)]*\)/gi, '').replace(/\s+/g, ' ').trim();
+const acCut = (t, n = 520) => t.length > n ? t.slice(0, t.lastIndexOf(' ', n)) + '…' : t;
+const acSame = (q, t) => { const a = acWords(q), b = acWords(t); return a.length && (a.join(' ') === b.join(' ') || acSim(a, b) >= 0.9); };
+async function acAni(q) {
+  const query = 'query($s:String){Page(perPage:5){media(search:$s,type:MANGA){title{romaji english} synonyms startDate{year} endDate{year} volumes status description(asHtml:false) staff(perPage:8,sort:RELEVANCE){edges{role node{name{full}}}}}}}';
+  const r = await fetch('https://graphql.anilist.co', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ query, variables: { s: q } }) });
+  if (!r.ok) return null;
+  const l = (await r.json())?.data?.Page?.media || [];
+  const m = l.find(x => [x.title?.romaji, x.title?.english, ...(x.synonyms || [])].some(t => t && acSame(q, t))); if (!m) return null;
+  const who = re => [...new Set((m.staff?.edges || []).filter(e => re.test(e.role || '')).map(e => e.node?.name?.full).filter(Boolean))].join(', ');
+  const y0 = m.startDate?.year, y1 = m.endDate?.year;
+  return { o: m.title?.english || m.title?.romaji, a: y0 ? (y1 && y1 !== y0 ? `${y0}–${y1}` : m.status === 'RELEASING' ? `${y0}–` : String(y0)) : '', n: m.volumes || undefined, t: 'Mangá', r: who(/^(original )?story/i), d: who(/^(story & )?art\b/i), s: acCut(acStrip(m.description)), fonte: 'AniList' };
+}
+async function acGBooks(q, comic) {
+  // o Google Books sem chave responde 429; com a chave do Drive funciona se a "Books API" estiver ativada no mesmo projeto
+  if (!S.gkey) return null;
+  for (const lang of ['&langRestrict=pt', '']) {
+    const r = await fetch(`https://www.googleapis.com/books/v1/volumes?q=intitle:${encodeURIComponent(q)}&maxResults=10&printType=books${lang}&key=${encodeURIComponent(S.gkey)}`);
+    if (!r.ok) return null;
+    const l = ((await r.json()).items || []).map(x => x.volumeInfo || {}).filter(v => v.title && acSame(q, v.title) && (!comic || /comic|graphic|quadrinho/i.test((v.categories || []).join(' '))));
+    const v = l.find(x => x.description) || l[0]; if (!v) continue;
+    const img = v.imageLinks && (v.imageLinks.thumbnail || v.imageLinks.smallThumbnail);
+    return { o: v.title + (v.subtitle ? ': ' + v.subtitle : ''), a: (v.publishedDate || '').slice(0, 4), t: comic ? 'HQ' : 'Livro', r: (v.authors || []).join(', '), s: acCut(acStrip(v.description || '')), n: v.pageCount ? undefined : undefined, fonte: 'Google Books', cover: img ? img.replace(/^http:/, 'https:').replace('&edge=curl', '') : '' };
+  }
+  return null;
+}
+async function acOpenLib(q, comic) {
+  const r = await fetch(`https://openlibrary.org/search.json?title=${encodeURIComponent(q)}&limit=8&fields=title,author_name,first_publish_year,cover_i,subject`);
+  if (!r.ok) return null;
+  const d = ((await r.json()).docs || []).find(x => x.title && acSame(q, x.title) && (!comic || /comic|graphic novel|quadrinho/i.test((x.subject || []).join(' ')))); if (!d) return null;
+  return { o: d.title, a: d.first_publish_year ? String(d.first_publish_year) : '', t: comic ? 'HQ' : 'Livro', r: (d.author_name || []).slice(0, 3).join(', '), s: '', fonte: 'Open Library', cover: d.cover_i ? `https://covers.openlibrary.org/b/id/${d.cover_i}-L.jpg` : '' };
+}
+async function acWeb(b) {
+  if (!b || !navigator.onLine || b.wf || b.source?.type === 'drive' || (b.webTry2 && b.webTry2 > Date.now() - 3 * 864e5)) return;
+  if (b.kind !== 'livro' && fichaOf(b)) return; // já tem ficha conferida
+  b.webTry2 = Date.now();
+  const unknown = !b.auto || b.auto.c === 'baixa';
+  const q = b.kind === 'livro' ? cleanTitle(b.title) : unknown ? acPretty(b.auto?.q || b.series) : cleanTitle(serParts(b.series).name).replace(/\s*\((ordem de leitura|outra versão)\)\s*$/i, '');
+  if (!q || q.length < 2) return;
+  let wf = null;
+  // mangá, ou arquivo de imagens que ninguém conhece: o AniList diz se é mangá
+  if (b.kind === 'manga' || (unknown && b.kind === 'hq' && b.format === 'cbz')) { wf = await acAni(q).catch(() => null); if (wf && b.kind !== 'manga') { b.kind = 'manga'; } }
+  if (!wf && b.kind === 'livro') wf = await acGBooks(q, false).catch(() => null) || await acOpenLib(q).catch(() => null);
+  if (!wf && b.kind === 'hq' && unknown) wf = await acGBooks(q, true).catch(() => null) || await acOpenLib(q, true).catch(() => null);
+  if (wf) {
+    const cv = wf.cover; delete wf.cover;
+    b.wf = wf; if (!b.author && wf.r) b.author = splitNames(wf.r).slice(0, 2).join(', ');
+    if (cv && b.coverGen) { const bl = await thumbBlob(cv).then(downscale).catch(() => null); if (bl) { b.cover = bl; b.coverGen = false; if (coverURL.has(b.id)) { URL.revokeObjectURL(coverURL.get(b.id)); coverURL.delete(b.id); } } }
+  }
+  await saveBook(b); fichaMemo.clear(); autMemo.clear();
+  if (wf) scheduleRender();
 }
 
 })();
