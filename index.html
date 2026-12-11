@@ -775,6 +775,15 @@ button.tag:hover { color: var(--ink); border-color: var(--muted); }
 #infoDlg .ifsec small { display: block; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; }
 #infoDlg .ifsec b { display: block; font: 700 15.5px/1.25 var(--font-display); }
 #infoDlg .ifx > :last-child:not(.fx-own) { margin-bottom: 14px; }
+#infoDlg .ifsyn { margin: 0 16px 12px; padding: 12px 14px; border-radius: 14px; background: color-mix(in srgb, var(--accent) 10%, var(--surface)); border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--line)); }
+#infoDlg .ifsyn small, #infoDlg .ifstep small { display: block; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; margin-bottom: 4px; }
+#infoDlg .ifsyn p { margin: 0; font-size: 15px; line-height: 1.5; }
+#infoDlg .ifsaga { margin: 0 16px 12px; padding: 0 14px 12px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--c) 45%, var(--line)); background: linear-gradient(100deg, color-mix(in srgb, var(--c) 15%, var(--surface)), var(--surface) 70%); }
+#infoDlg .ifsaga .ifsec .ic { background: var(--c); color: #fff; }
+#infoDlg .ifsaga .ifsec > div { flex: 1; min-width: 0; }
+#infoDlg .ifsaga p { margin: 0 0 10px; font-size: 14px; line-height: 1.45; }
+#infoDlg .ifstep { font-size: 13.5px; padding: 8px 10px; border-radius: 10px; background: color-mix(in srgb, var(--bg) 70%, transparent); }
+#infoDlg .ifstep span { color: var(--muted); }
 #infoDlg .ifnone { margin: 0 22px 22px; color: var(--muted); font-size: 14px; }
 .fx { border-radius: 14px; border: 1px solid var(--line); background: var(--surface); padding: 0 14px; }
 .fx > summary { list-style: none; display: flex; align-items: center; gap: 10px; padding: 12px 0; cursor: pointer; }
@@ -937,6 +946,7 @@ dialog.sgdlg { --surface: color-mix(in srgb, var(--c) 9%, #121614); --raised: co
 .sgx-hero .o { font-size: 13.5px; opacity: .78; font-style: italic; }
 .sgx-main { padding: 0 18px; }
 .sgx-sum { margin: 0 auto 18px; font-size: 15.5px; line-height: 1.62; color: #E3E8E4; max-width: 60ch; }
+.sgx-sum + .sgx-guide { margin: -8px auto 18px; font-size: 13px; line-height: 1.5; color: #9AA5A0; max-width: 60ch; }
 .sgx-sum::first-letter { font: 800 2.6em/0.9 var(--font-display); float: left; margin: 4px 8px 0 0; color: color-mix(in srgb, var(--c) 65%, #fff); }
 .sgx-card { border-radius: 18px; padding: 14px; background: linear-gradient(150deg, color-mix(in srgb, var(--c) 18%, #161b19), #121614); border: 1px solid color-mix(in srgb, var(--c) 28%, #2a3230); box-shadow: 0 10px 30px rgba(0,0,0,.25); }
 .sgx-prog { display: grid; grid-template-columns: 62px 1fr; gap: 14px; align-items: center; }
@@ -1859,7 +1869,7 @@ html.touch .dsk-only { display: none !important; }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 41</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 43</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -3959,7 +3969,7 @@ function fichaLine(b) {
   return `<small class="edfx">${[r.length ? 'Roteiro: ' + esc(r.join(', ')) : '', d.length && d.join() !== r.join() ? 'Arte: ' + esc(d.join(', ')) : r.length && d.join() === r.join() ? '(roteiro e arte)' : ''].filter(Boolean).join(' · ')}${f.a ? ' · ' + esc(f.a) : ''}</small>`;
 }
 const autBtns = t => { const n = splitNames(t), extra = /e outros\s*$/i.test(t || '') ? ' <span class="fx-etc">e outros</span>' : ''; return n.map(x => `<button data-aut="${esc(x)}">${esc(x)}</button>`).join('') + extra; };
-function fichaInner(f, list) {
+function fichaInner(f, list, noS) {
   const nums = new Set(list.map(b => parseFloat(b.volume)).filter(x => !isNaN(x) && x >= 1 && x === Math.floor(x)));
   const have = Math.max(nums.size, 0) || list.length, tot = typeof f.n === 'number' && f.t !== 'Coleção' && f.n > 1 ? f.n : 0;
   const unit = list[0].kind === 'manga' ? 'volumes' : 'edições';
@@ -3968,7 +3978,7 @@ function fichaInner(f, list) {
   const same = f.r && f.d && splitNames(f.r).join() === splitNames(f.d).join();
   return `<div class="fx-chips">${chips.map(c => `<span>${esc(c)}</span>`).join('')}</div>
     ${same ? `<div class="fx-who"><small>Autor</small><span>${autBtns(f.r)}</span></div>` : `${f.r ? `<div class="fx-who"><small>Roteiro</small><span>${autBtns(f.r)}</span></div>` : ''}${f.d ? `<div class="fx-who"><small>Arte</small><span>${autBtns(f.d)}</span></div>` : ''}`}
-    ${f.s ? `<p class="fx-s">${esc(f.s)}</p>` : ''}${f.c ? `<p class="fx-c"><b>Curiosidade:</b> ${esc(f.c)}</p>` : ''}
+    ${f.s && !noS ? `<p class="fx-s">${esc(f.s)}</p>` : ''}${f.c ? `<p class="fx-c"><b>Curiosidade:</b> ${esc(f.c)}</p>` : ''}
     ${own}`;
 }
 function fichaBoxFor(list) {
@@ -3996,6 +4006,21 @@ function goAuthor(name, k) {
 }
 // 26.11·39: segurar uma capa (série ou volume) abre o painel de informações com a ficha completa
 let infoCur = null;
+// a saga (ou evento) de que esta série/volume faz parte, com o resumo sem spoiler
+function infoSagas(list, hasSyn) {
+  const ix = sgIndex(); if (!ix || !list.length) return '';
+  const hits = new Map();
+  for (const b of list) for (const r of ix.bookRefs.get(b.id) || []) { let h = hits.get(r.si); if (!h) hits.set(r.si, h = { s: ix.sagas[r.si], steps: new Set() }); h.steps.add(r.i); }
+  const main = h => [...h.steps].some(i => h.s.steps[i].tipo === 'main');
+  const arr = [...hits.values()].sort((a, b) => (/^linha-/.test(a.s.id) - /^linha-/.test(b.s.id)) || (main(b) - main(a)) || (a.s.steps.length - b.s.steps.length));
+  if (!arr.length) return '';
+  const h = arr[0], sg = h.s, idx = [...h.steps].sort((a, b) => a - b), x = sg.steps[idx[0]];
+  const part = idx.length > 1 ? `partes ${idx[0] + 1} a ${idx[idx.length - 1] + 1}` : `parte ${idx[0] + 1}`;
+  return `<div class="ifsaga" style="--c:${sg.c}"><div class="ifsec"><span class="ic"><svg class="i"><use href="#i-saga"/></svg></span><div><small>${esc(SG_KIND1[sgKind(sg)] || 'Saga')} · ${part} de ${sg.steps.length}</small><b>${esc(sg.nome)}</b></div><button class="btn sm" type="button" data-saga="${esc(sg.id)}">Ver saga</button></div>
+    ${(sg.sin || sg.resumo) && !(hasSyn && (sg.steps.length < 2 || kNorm(serie || list[0].series || '').includes(kNorm(sg.nome)))) ? `<p>${esc(sg.sin || sg.resumo)}</p>` : ''}
+    <div class="ifstep"><small>${idx.length > 1 ? 'Começa em' : 'Esta história na saga'}</small>${esc(x.t)}${x.nota ? ` <span>· ${esc(x.nota)}</span>` : ''}</div>
+    ${arr.length > 1 ? `<div class="sbx-also"><span>Também em:</span>${arr.slice(1, 5).map(o => `<button type="button" data-saga="${esc(o.s.id)}">${esc(o.s.nome)}</button>`).join('')}</div>` : ''}</div>`;
+}
 function openInfo(o) {
   const b0 = o.id ? books.find(x => x.id === o.id) : null;
   const sn = o.series || b0?.series || '';
@@ -4013,7 +4038,8 @@ function openInfo(o) {
   const goTxt = !one && go && go.volume && list.length > 1 ? ` <small>${list[0].kind === 'manga' ? 'cap.' : 'vol.'} ${esc(String(go.volume))}</small>` : '';
   $('#infoBody').innerHTML = `<div class="edhead ifhead"><div class="edcv">${art}</div><div class="edtx">${kick ? `<small class="ifk">${esc(kick)}</small>` : ''}<b>${esc(one ? nice(b0) : cleanTitle(serParts(sn).name))}</b>${meta ? `<small>${esc(meta)}</small>` : ''}${bar}</div></div>
     <div class="ifbtns"><button class="btn primary big" type="button" data-if="go"><svg class="i fill"><use href="#i-play"/></svg>${lab}${goTxt}</button>${sn && (!one || serie !== sn) ? `<button class="btn big" type="button" data-if="ser">Ver ${one ? 'a série' : 'volumes'}</button>` : ''}${one ? `<button class="btn big icon ifmore" type="button" data-if="edit" aria-label="Opções do volume" title="Opções do volume"><svg class="i"><use href="#i-dots"/></svg></button>` : ''}</div>
-    ${f ? `<div class="fx ifx"><div class="ifsec"><span class="ic"><svg class="i"><use href="#i-info"/></svg></span><div><small>Ficha técnica</small><b>${esc(f.o || cleanTitle(serParts(sn || '').name) || nice(b0))}</b></div></div>${fichaInner(f, list)}</div>`
+    ${f && f.s ? `<div class="ifsyn"><small>Sinopse</small><p>${esc(f.s)}</p></div>` : ''}${infoSagas(list, !!(f && f.s))}
+    ${f ? `<div class="fx ifx"><div class="ifsec"><span class="ic"><svg class="i"><use href="#i-info"/></svg></span><div><small>Ficha técnica</small><b>${esc(f.o || cleanTitle(serParts(sn || '').name) || nice(b0))}</b></div></div>${fichaInner(f, list, true)}</div>`
         : `<p class="ifnone">${(b0 || list[0]).kind === 'livro' ? 'Livros ainda não têm ficha técnica.' : 'Ainda não tenho a ficha técnica desta série.'}</p>`}`;
   infoCur = { go, sn, b0, kind: list[0].kind };
   const d = $('#infoDlg'); if (!d.open) d.showModal(); d.scrollTop = 0;
@@ -4021,6 +4047,7 @@ function openInfo(o) {
 $('#infoDlg').addEventListener('click', e => {
   const d = $('#infoDlg'), c = infoCur; if (!c) return;
   const a = e.target.closest('[data-aut]'); if (a) { d.close(); goAuthor(a.dataset.aut, c.kind); return; }
+  if (e.target.closest('[data-saga]')) { d.close(); return; } // o clique segue para openSaga
   const t = e.target.closest('[data-if]')?.dataset.if; if (!t) return;
   d.close();
   if (t === 'go' && c.go) openReader(c.go.id);
@@ -4180,7 +4207,7 @@ function renderSagas() {
   $('#libTitle').textContent = 'HQs'; $('#libCount').textContent = '';
   if (!ix) { box.innerHTML = '<p class="sg-none">Carregando as sagas…</p>'; return; }
   const q = kNorm(SGF.q);
-  const pass = s => (!SGF.pub || s.pub === SGF.pub) && (!SGF.kind || sgKind(s) === SGF.kind) && (!SGF.own || s.steps.some(x => x.l.length)) && (!q || kNorm([s.nome, s.orig, s.resumo, s.ln.nome, ...s.steps.map(x => x.t + ' ' + (x.nota || ''))].join(' ')).includes(q));
+  const pass = s => (!SGF.pub || s.pub === SGF.pub) && (!SGF.kind || sgKind(s) === SGF.kind) && (!SGF.own || s.steps.some(x => x.l.length)) && (!q || kNorm([s.nome, s.orig, s.resumo, s.sin, s.ln.nome, ...s.steps.map(x => x.t + ' ' + (x.nota || ''))].join(' ')).includes(q));
   const shown = ix.sagas.filter(pass);
   const placed = new Set(); ix.sagas.forEach(s => s.steps.forEach(x => x.l.forEach(b => placed.add(b.id))));
   const ownSteps = ix.sagas.reduce((a, s) => a + s.steps.filter(x => x.l.length).length, 0), allSteps = ix.sagas.reduce((a, s) => a + s.steps.length, 0);
@@ -4779,7 +4806,7 @@ function openSaga(id, keepScroll) {
     <h2>${esc(s.nome)}</h2>${s.orig && s.orig !== s.nome ? `<div class="o">${esc(s.orig)}</div>` : ''}${th.q ? `<p class="sgx-q">${esc(th.q)}</p>` : ''}
   </div>
   <div class="sgx-main">
-  ${s.resumo ? `<p class="sgx-sum">${esc(s.resumo)}</p>` : ''}
+  ${s.sin ? `<p class="sgx-sum">${esc(s.sin)}</p>` : ''}${s.resumo ? `<p class="${s.sin ? 'sgx-guide' : 'sgx-sum'}">${esc(s.resumo)}</p>` : ''}
   <div class="sgx-card">
     <div class="sgx-prog"><div class="sgx-ring"><svg viewBox="0 0 62 62"><circle class="bg" cx="31" cy="31" r="26"/><circle class="fg" cx="31" cy="31" r="26" stroke-dasharray="163.4" stroke-dashoffset="${(163.4 * (1 - pct / 100)).toFixed(1)}"/></svg><b>${pct}%</b></div>
       <div><div class="k">${st.done ? 'Saga concluída' : st.started ? 'Em andamento' : 'Ainda não começou'}</div><div class="s">${st.books ? `${st.rd} de ${st.books} ${st.books > 1 ? 'edições lidas' : 'edição lida'} · ` : ''}${st.own} de ${st.total} partes no acervo${st.total - st.own ? ` · ${st.total - st.own} faltam` : ''}</div></div></div>
