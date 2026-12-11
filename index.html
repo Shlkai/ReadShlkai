@@ -1614,6 +1614,100 @@ html.touch .estseg:not([hidden]) { display: flex; }
 .dy-ach .new .md { animation: achPop .8s cubic-bezier(.3,1.6,.5,1); }
 @keyframes achPop { 0% { transform: scale(.3) rotate(-30deg); } 100% { transform: none; } }
 @media (min-width: 700px) { .dy-top { grid-template-columns: 1fr 1fr; } .dy-nums { grid-template-columns: repeat(4, 1fr); } }
+/* ---------- 26.11·42: versão de computador (menu lateral, botão direito, balão e zoom em HD) ---------- */
+html.touch .dsk-only { display: none !important; }
+@media (max-width: 999px) { .dsk-only { display: none !important; } }
+@media (min-width: 1000px) {
+  html:not(.touch) { --dsw: 96px; }
+  html:not(.touch) .tabs, html:not(.touch) .top .brand { display: none !important; }
+  html:not(.touch) body { padding-left: var(--dsw); }
+  html:not(.touch) .bnav { display: flex; top: 0; bottom: 0; right: auto; width: var(--dsw); flex-direction: column; justify-content: flex-start; align-items: stretch; gap: 2px;
+    padding: 14px 10px 14px; background: color-mix(in srgb, var(--surface) 55%, var(--bg)); border: 0; border-right: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+    -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; border-radius: 0; overflow-y: auto; scrollbar-width: none; }
+  html:not(.touch) .bnav > button kbd { display: none; }
+  html:not(.touch) .bnav .bind { display: none; }
+  html:not(.touch) .bnav > button { flex: none; height: 62px; display: grid; justify-items: center; align-content: center; gap: 4px; border-radius: 14px; font-size: 11px; letter-spacing: -.01em; white-space: nowrap; color: var(--muted); transition: background .18s, color .18s; }
+  html:not(.touch) .bnav > button .bp { width: 46px; height: 30px; border-radius: 999px; }
+  html:not(.touch) .bnav > button:hover { background: color-mix(in srgb, var(--ink) 6%, transparent); color: var(--ink); }
+  html:not(.touch) .bnav > button[aria-current="page"] { color: var(--ink); }
+  html:not(.touch) .bnav > button[aria-current="page"] .bp { background: var(--seal) !important; color: #fff !important; }
+  html:not(.touch) .bnav svg.i { width: 22px; height: 22px; }
+  html:not(.touch) .bnav .dbrand { display: grid; place-items: center; height: 52px; margin: 0 0 14px; border-radius: 14px; }
+  html:not(.touch) .bnav .dbrand .mark { width: 40px; height: 40px; }
+  html:not(.touch) .bnav .dbrand .mk-bg { fill: url(#mkGD); }
+  html:not(.touch) .bnav .dbrand .wm, html:not(.touch) .bnav .dbrand .hanko, html:not(.touch) .bnav .dbrand .tagline { display: none; }
+  html:not(.touch) .bnav .dsep { height: 1px; margin: 10px 8px; background: color-mix(in srgb, var(--line) 80%, transparent); flex: none; }
+  html:not(.touch) .bnav .dlab { display: none; }
+  html:not(.touch) .bnav .dgrow { flex: 1 1 auto; min-height: 10px; }
+  html:not(.touch) .bnav .dcont { display: none !important; }
+  html:not(.touch) .bnav .dfoot { display: grid; gap: 2px; }
+  html:not(.touch) .top-in { max-width: 1320px; }
+  html:not(.touch) .search { flex: 0 1 560px; margin-right: auto; }
+  html:not(.touch) .search input { height: 44px; font-size: 15px; padding-left: 42px; background: color-mix(in srgb, var(--surface) 80%, transparent); }
+  html:not(.touch) .search svg { top: 12px; left: 14px; }
+  html:not(.touch) .search input:focus { border-color: color-mix(in srgb, var(--seal) 60%, var(--line)); box-shadow: 0 0 0 4px color-mix(in srgb, var(--seal) 16%, transparent); outline: 0; }
+  html:not(.touch) .search::after { content: "/"; position: absolute; right: 12px; top: 11px; width: 22px; height: 22px; display: grid; place-items: center; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); font: 600 12px var(--font-body); pointer-events: none; }
+  html:not(.touch) .search:focus-within::after { opacity: 0; }
+  html:not(.touch) #setBtn, html:not(.touch) #qBtn { display: none; }
+  html:not(.touch) .toast { margin-left: calc(var(--dsw) / 2); }
+  html:not(.touch) .syncpill { left: calc(var(--dsw) + 14px); }
+  html:not(.touch).reading body { padding-left: 0; }
+  html:not(.touch).reading .bnav { display: none; }
+}
+@media (min-width: 1280px) {
+  html:not(.touch) { --dsw: 240px; }
+  html:not(.touch) .bnav { padding: 16px 14px; }
+  html:not(.touch) .bnav > button { height: 44px; display: flex; justify-content: flex-start; align-items: center; gap: 12px; padding: 0 10px; font-size: 14.5px; font-weight: 600; }
+  html:not(.touch) .bnav > button .bp { width: 34px; height: 30px; border-radius: 10px; flex: none; }
+  html:not(.touch) .bnav > button[aria-current="page"] { background: color-mix(in srgb, var(--seal) 13%, transparent); }
+  html:not(.touch) .bnav > button[aria-current="page"] .bp { background: none !important; color: var(--seal) !important; }
+  html:not(.touch) .bnav > button kbd { display: inline-block; margin-left: auto; font: 600 11px var(--font-body); color: var(--muted); opacity: 0; border: 1px solid var(--line); border-radius: 6px; padding: 2px 6px; transition: opacity .15s; }
+  html:not(.touch) .bnav > button:hover kbd { opacity: 1; }
+  html:not(.touch) .bnav .dbrand { display: flex; justify-content: flex-start; gap: 10px; padding: 0 6px; margin-bottom: 18px; }
+  html:not(.touch) .bnav .dbrand .wm, html:not(.touch) .bnav .dbrand .hanko { display: inline-flex; }
+  html:not(.touch) .bnav .dlab { display: block; padding: 4px 12px 6px; font: 700 10.5px var(--font-body); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); opacity: .8; }
+  html:not(.touch) .bnav .dcont { display: grid !important; grid-template-columns: 44px 1fr; gap: 10px; align-items: center; text-align: left; padding: 10px; margin: 0 0 8px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--line) 80%, transparent); background: color-mix(in srgb, var(--surface) 70%, transparent); color: var(--ink); height: auto; }
+  html:not(.touch) .bnav .dcont[hidden] { display: none !important; }
+  html:not(.touch) .bnav .dcont:hover { border-color: color-mix(in srgb, var(--seal) 50%, var(--line)); }
+  html:not(.touch) .dcont .dc-art { width: 44px; aspect-ratio: 2/3; border-radius: 4px; overflow: hidden; background: var(--line); }
+  html:not(.touch) .dcont .dc-art img, html:not(.touch) .dcont .dc-art .ph { width: 100%; height: 100%; object-fit: cover; display: block; font-size: 4px; }
+  html:not(.touch) .dcont small { display: block; font: 700 10px var(--font-body); letter-spacing: .12em; text-transform: uppercase; color: var(--seal); }
+  html:not(.touch) .dcont b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 13px; line-height: 1.25; margin: 2px 0 6px; }
+  html:not(.touch) .dcont i { display: block; height: 3px; border-radius: 3px; background: var(--line); overflow: hidden; }
+  html:not(.touch) .dcont i::after { content: ""; display: block; height: 100%; width: var(--p, 0%); background: var(--seal); }
+}
+
+/* menu do botão direito */
+.ctxm { position: fixed; z-index: 200; min-width: 236px; max-width: 300px; padding: 6px; border-radius: 14px; color: var(--ink);
+  background: color-mix(in srgb, var(--surface) 92%, transparent); -webkit-backdrop-filter: blur(22px) saturate(1.5); backdrop-filter: blur(22px) saturate(1.5);
+  border: 1px solid color-mix(in srgb, var(--line) 90%, transparent); box-shadow: 0 18px 50px rgba(0,0,0,.45), 0 2px 8px rgba(0,0,0,.25);
+  font: 500 13.5px/1.2 var(--font-body); transform-origin: var(--ox, 0) var(--oy, 0); animation: ctxIn .14s cubic-bezier(.2,.9,.3,1.2); user-select: none; }
+.ctxm.dark { --surface: #171414; --ink: #F4EFEA; --line: #2E2828; --muted: #A39A94; }
+@keyframes ctxIn { from { opacity: 0; transform: scale(.94); } }
+.ctxm[hidden] { display: none; }
+.ctxm .cx-h { display: flex; align-items: center; gap: 10px; padding: 8px 10px 9px; margin-bottom: 4px; border-bottom: 1px solid color-mix(in srgb, var(--line) 80%, transparent); }
+.ctxm .cx-h img, .ctxm .cx-h .ph { width: 30px; height: 45px; object-fit: cover; border-radius: 3px; flex: none; font-size: 3px; overflow: hidden; }
+.ctxm .cx-h b { display: block; font-size: 13.5px; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 220px; }
+.ctxm .cx-h small { color: var(--muted); font-size: 12px; }
+.ctxm button { all: unset; box-sizing: border-box; display: flex; align-items: center; gap: 10px; width: 100%; height: 34px; padding: 0 10px; border-radius: 8px; cursor: default; white-space: nowrap; }
+.ctxm button svg.i { width: 17px; height: 17px; color: var(--muted); flex: none; }
+.ctxm button kbd { margin-left: auto; padding-left: 18px; font: 500 12px var(--font-body); color: var(--muted); }
+.ctxm button:hover, .ctxm button:focus-visible, .ctxm button.kb { background: var(--seal); color: #fff; }
+.ctxm button:hover svg.i, .ctxm button:focus-visible svg.i, .ctxm button.kb svg.i, .ctxm button:hover kbd, .ctxm button.kb kbd { color: #fff; }
+.ctxm button[aria-checked="true"]::after { content: ""; margin-left: auto; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.ctxm button.danger { color: #ff6b6b; }
+.ctxm .cx-s { height: 1px; margin: 5px 6px; background: color-mix(in srgb, var(--line) 80%, transparent); }
+.ctxm .cx-l { padding: 7px 10px 3px; font: 700 10px var(--font-body); letter-spacing: .13em; text-transform: uppercase; color: var(--muted); }
+.ctxm .cx-row { display: flex; gap: 4px; padding: 2px 4px; }
+.ctxm .cx-row button { flex: 1; justify-content: center; height: 32px; padding: 0 6px; border-radius: 8px; background: color-mix(in srgb, var(--ink) 6%, transparent); font-size: 12.5px; }
+.ctxm .cx-row button[aria-checked="true"] { background: color-mix(in srgb, var(--seal) 85%, transparent); color: #fff; }
+.ctxm .cx-row button[aria-checked="true"]::after { display: none; }
+.ctxm .cx-row .cx-z { flex: 1.3; background: none; font-variant-numeric: tabular-nums; }
+.ctxm .cx-f { padding: 7px 10px 4px; margin-top: 4px; border-top: 1px solid color-mix(in srgb, var(--line) 80%, transparent); font-size: 11px; color: var(--muted); }
+/* balão em HD: um brilho rápido mostra que a versão nítida chegou */
+.bub canvas.hd { animation: bubHD .5s ease; }
+@keyframes bubHD { from { filter: brightness(1.12) contrast(.94); } }
+@media (prefers-reduced-motion: reduce) { .ctxm, .bub canvas.hd { animation: none; } }
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -4967,7 +5061,8 @@ function viewBox() {
   let w = innerWidth, h = innerHeight;
   if (p.layout === 'rolagem') w = Math.min(w, 900);
   else if (p.layout === 'dupla') w = w / 2;
-  return { w: Math.round(w * d), h: Math.round(h * d), fit: p.layout === 'rolagem' ? 'largura' : p.fit };
+  const desk = !document.documentElement.classList.contains('touch');
+  return { w: Math.round(w * d), h: Math.round(h * d), fit: p.layout === 'rolagem' ? 'largura' : p.fit, k: desk ? (S.enh === 'max' ? 1.25 : 1) : 0 };
 }
 function targetW() {
   const v = viewBox(), k = S.enh === 'max' ? 1.6 : S.enh === 'auto' ? 1.15 : 1;
@@ -5041,6 +5136,84 @@ function blur(src, w, h) {
   }
   return a;
 }
+// 26.11·42: papel amarelado/encardido das HQs antigas volta a ser branco, sem apagar as cores do desenho
+// (o ganho vale mais nos tons claros, então pretos e cores fortes quase não mudam)
+function paper(d, k) {
+  let r = 0, g = 0, b = 0, n = 0;
+  const hist = new Uint32Array(256);
+  for (let i = 0; i < d.length; i += 16) hist[(d[i] * 77 + d[i + 1] * 150 + d[i + 2] * 29) >> 8]++;
+  let tot = 0; for (let v = 0; v < 256; v++) tot += hist[v];
+  let acc = 0, cut = 255; for (; cut > 0; cut--) { acc += hist[cut]; if (acc > tot * .12) break; }
+  if (cut < 120) return;
+  for (let i = 0; i < d.length; i += 16) { const y = (d[i] * 77 + d[i + 1] * 150 + d[i + 2] * 29) >> 8; if (y >= cut) { r += d[i]; g += d[i + 1]; b += d[i + 2]; n++; } }
+  if (n < 50) return;
+  r /= n; g /= n; b /= n;
+  const mx = Math.max(r, g, b), tint = mx - Math.min(r, g, b);
+  if (tint < 10 || tint > 90) return; // já branco, ou a página é colorida de propósito
+  const t = Math.min(250, mx + 8), gr = 1 + (t / r - 1) * k, gg = 1 + (t / g - 1) * k, gb = 1 + (t / b - 1) * k;
+  const lr = new Float32Array(256), lg = new Float32Array(256), lb = new Float32Array(256);
+  for (let v = 0; v < 256; v++) { const w = Math.pow(v / 255, 1.6); lr[v] = v * (1 + (gr - 1) * w); lg[v] = v * (1 + (gg - 1) * w); lb[v] = v * (1 + (gb - 1) * w); }
+  for (let i = 0; i < d.length; i += 4) { d[i] = lr[d[i]]; d[i + 1] = lg[d[i + 1]]; d[i + 2] = lb[d[i + 2]]; }
+}
+// balão de fala: tira o chuvisco (mediana 3x3) e a cor de papel velho, mantendo um pouco das cores fortes
+function median3(d, w, h) {
+  const src = new Uint8ClampedArray(d), n = w * 4, a = new Array(9);
+  for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) {
+    const o = y * n + x * 4;
+    for (let c = 0; c < 3; c++) {
+      let k = 0; for (let dy = -n; dy <= n; dy += n) for (let dx = -4; dx <= 4; dx += 4) a[k++] = src[o + dy + dx + c];
+      a.sort((p, q) => p - q); d[o + c] = a[4];
+    }
+  }
+}
+function desat(d) {
+  for (let i = 0; i < d.length; i += 4) {
+    const r = d[i], g = d[i + 1], b = d[i + 2], y = r * .299 + g * .587 + b * .114;
+    const mx = r > g ? (r > b ? r : b) : (g > b ? g : b), mn = r < g ? (r < b ? r : b) : (g < b ? g : b);
+    const f = mx - mn > 90 ? .45 : .06; // cor forte (letreiro vermelho, onomatopeia) fica; papel amarelado e chuvisco viram cinza
+    d[i] = y + (r - y) * f; d[i + 1] = y + (g - y) * f; d[i + 2] = y + (b - y) * f;
+  }
+}
+// letras pretas e firmes, fundo do balão branco: curva em S entre a tinta e o papel do próprio balão
+function ink(d) {
+  const hist = new Uint32Array(256); let n = 0;
+  for (let i = 0; i < d.length; i += 4) { hist[(d[i] * 77 + d[i + 1] * 150 + d[i + 2] * 29) >> 8]++; n++; }
+  let lo = 0, hi = 255, acc = 0;
+  for (; lo < 255; lo++) { acc += hist[lo]; if (acc > n * .03) break; }
+  acc = 0; for (; hi > 0; hi--) { acc += hist[hi]; if (acc > n * .45) break; }
+  lo = Math.min(lo, 120); hi = Math.max(hi, lo + 60);
+  const lut = new Float32Array(256), s0 = 1 / (1 + Math.exp(5.5)), s1 = 1 / (1 + Math.exp(-5.5));
+  for (let v = 0; v < 256; v++) { const x = (v - lo) / (hi - lo); const sg = 1 / (1 + Math.exp(-11 * (x - .5))); lut[v] = 255 * Math.min(1, Math.max(0, (sg - s0) / (s1 - s0))); }
+  for (let i = 0; i < d.length; i += 4) {
+    const y = (d[i] * 77 + d[i + 1] * 150 + d[i + 2] * 29) >> 8, dv = lut[y] - y;
+    d[i] += dv; d[i + 1] += dv; d[i + 2] += dv;
+  }
+}
+async function bubbleJob(e) {
+  const { id, blob, crop, out } = e.data;
+  const bmp = await createImageBitmap(blob), W = bmp.width;
+  const sx = Math.max(0, Math.floor(crop.x * W)), sy = Math.max(0, Math.floor(crop.y * W));
+  const w = Math.max(1, Math.min(bmp.width - sx, Math.round(crop.w * W))), h = Math.max(1, Math.min(bmp.height - sy, Math.round(crop.h * W)));
+  const o = new OffscreenCanvas(w, h), ox = o.getContext('2d', { willReadFrequently: true });
+  ox.drawImage(bmp, sx, sy, w, h, 0, 0, w, h); bmp.close();
+  const im = ox.getImageData(0, 0, w, h);
+  calm(im.data, w, h); desat(im.data); calm(im.data, w, h); ox.putImageData(im, 0, 0);
+  // amplia em passos de 2x, liso; a curva em S no fim é que deixa a borda das letras firme (sem serrilhado nem halo)
+  let src = o, cw = w, ch = h;
+  const tw = Math.max(1, Math.round(out.w)), th = Math.max(1, Math.round(out.h));
+  while (cw < tw * .97 || cw > tw * 2.05) {
+    const nw = cw < tw ? Math.min(Math.round(cw * 2), tw) : Math.max(Math.round(cw / 2), tw), nh = Math.max(1, Math.round(ch * nw / cw));
+    const m = new OffscreenCanvas(nw, nh), mx = m.getContext('2d');
+    mx.imageSmoothingEnabled = true; mx.imageSmoothingQuality = 'high'; mx.drawImage(src, 0, 0, nw, nh);
+    src = m; cw = nw; ch = nh;
+  }
+  const c = new OffscreenCanvas(tw, th), x = c.getContext('2d', { willReadFrequently: true });
+  x.imageSmoothingEnabled = true; x.imageSmoothingQuality = 'high'; x.drawImage(src, 0, 0, tw, th);
+  const fd = x.getImageData(0, 0, tw, th);
+  ink(fd.data); x.putImageData(fd, 0, 0);
+  const bm = c.transferToImageBitmap();
+  postMessage({ id, bmp: bm }, [bm]);
+}
 // máscara de nitidez: firma os traços e as letras na resolução em que a página aparece na tela
 function usm(d, w, h, amt) {
   const b = blur(d, w, h);
@@ -5048,14 +5221,15 @@ function usm(d, w, h, amt) {
 }
 onmessage = async e => {
   const { id, blob, box, level, force } = e.data;
+  if (e.data.crop) { try { await bubbleJob(e); } catch (err) { postMessage({ id, same: true, err: String(err) }); } return; }
   try {
     const bmp = await createImageBitmap(blob);
     const w = bmp.width, h = bmp.height, max = level === 'max';
     const s = box.fit === 'largura' ? box.w / w : box.fit === 'altura' ? box.h / h : Math.min(box.w / w, box.h / h);
     // trabalha no tamanho em que a página aparece (um pouco maior, para o zoom), não no tamanho do arquivo:
     // senão o celular reduz a imagem e a nitidez some
-    let t = force ? 1 : s * (max ? 1.6 : 1.2);
-    t = Math.min(t, 3, 4096 / Math.max(w, h), Math.sqrt(9e6 / (w * h)));
+    let t = force ? 1 : s * (box.k || (max ? 1.6 : 1.2));
+    t = Math.min(t, 3, (box.big ? 6000 : 4096) / Math.max(w, h), Math.sqrt((box.big ? 1.6e7 : 9e6) / (w * h)));
     if (t > .94 && t < 1.06) t = 1;
     const up = t > 1, tw = Math.max(1, Math.round(w * t)), th = Math.max(1, Math.round(h * t));
     let src = bmp;
@@ -5075,7 +5249,7 @@ onmessage = async e => {
     x.drawImage(src, 0, 0, tw, th);
     bmp.close();
     const im = x.getImageData(0, 0, tw, th), d = im.data;
-    levels(d, max ? 1 : .75); vibrance(d, max ? .22 : .14);
+    paper(d, max ? .95 : .8); levels(d, max ? 1 : .75); vibrance(d, max ? .22 : .14);
     usm(d, tw, th, max ? .75 : .5);
     cas(d, tw, th, max ? .8 : .6);
     x.putImageData(im, 0, 0);
@@ -5091,8 +5265,8 @@ function enhWorker() {
     const n = (navigator.hardwareConcurrency || 4) >= 6 ? 2 : 1;
     for (let k = 0; k < n; k++) {
       const w = new Worker(url); w.busy = false;
-      w.onmessage = e => { const j = ENH.jobs.get(e.data.id); ENH.jobs.delete(e.data.id); w.busy = false; if (j) j.res(e.data.blob || j.blob); enhPump(); };
-      w.onerror = () => { w.busy = false; ENH.ok = false; for (const j of ENH.jobs.values()) j.res(j.blob); ENH.jobs.clear(); ENH.q.forEach(j => j.res(j.blob)); ENH.q = []; };
+      w.onmessage = e => { const j = ENH.jobs.get(e.data.id); ENH.jobs.delete(e.data.id); w.busy = false; if (j) j.res(e.data.bmp || e.data.blob || (j.crop ? null : j.blob)); enhPump(); };
+      w.onerror = () => { w.busy = false; ENH.ok = false; for (const j of ENH.jobs.values()) j.res(j.crop ? null : j.blob); ENH.jobs.clear(); ENH.q.forEach(j => j.res(j.crop ? null : j.blob)); ENH.q = []; };
       ENH.pool.push(w);
     }
   } catch (e) { ENH.ok = false; }
@@ -5103,13 +5277,19 @@ function enhPump() {
     let j; while ((j = ENH.q.shift()) && j.dead && j.dead()) j.res(null);
     if (!j) return;
     w.busy = true; ENH.jobs.set(j.id, j);
-    w.postMessage({ id: j.id, blob: j.blob, box: j.box, level: j.level, force: j.force });
+    w.postMessage({ id: j.id, blob: j.blob, box: j.box, level: j.level, force: j.force, crop: j.crop, out: j.out });
   }
 }
 function enhance(blob, dead, force) {
   if (S.enh === 'off' || !ENH.ok || !blob || !/^image\/(jpeg|png|webp|bmp|avif)/.test(blob.type)) return Promise.resolve(blob);
   enhWorker(); if (!ENH.ok) return Promise.resolve(blob);
   return new Promise(res => { ENH.q.push({ id: ++ENH.seq, blob, box: viewBox(), level: S.enh, res, dead, force }); enhPump(); });
+}
+// 26.11·42: trabalhos especiais (balão em HD e página em HD com zoom) furam a fila: são o que a pessoa está olhando
+function enhJob(o) {
+  if (!ENH.ok || !o.blob) return Promise.resolve(null);
+  enhWorker(); if (!ENH.ok) return Promise.resolve(null);
+  return new Promise(res => { ENH.q.unshift({ id: ++ENH.seq, level: S.enh === 'off' ? 'auto' : S.enh, ...o, res }); enhPump(); });
 }
 function pageURL(i) {
   if (i < 0 || i >= R.doc.count) return Promise.resolve(null);
@@ -5137,7 +5317,7 @@ async function loadSpread(i) {
   const urls = await Promise.all(pages.map(pageURL));
   const els = urls.map((u, k) => {
     if (!u) { const d = document.createElement('div'); d.className = 'loading err'; d.textContent = `Não consegui abrir a página ${pages[k] + 1}`; return d; }
-    const im = new Image(); im.alt = 'Página ' + (pages[k] + 1); im.draggable = false; im.decoding = 'async'; im.src = u; return im;
+    const im = new Image(); im.alt = 'Página ' + (pages[k] + 1); im.draggable = false; im.decoding = 'async'; im.dataset.pg = pages[k]; im.src = u; return im;
   });
   await Promise.all(els.map(im => im.decode ? im.decode().catch(() => {}) : null));
   return { i, pages, els };
@@ -5937,7 +6117,7 @@ function showBubble(img, bb) {
   const k = Math.max(1.15, Math.min(innerWidth * frac / from.w, innerHeight * frac * .8 / from.h));
   const fw = from.w * k, fh = from.h * k, fl = (innerWidth - fw) / 2, ft = (innerHeight - fh) / 2;
   Object.assign(out.style, { left: fl + 'px', top: ft + 'px', width: fw + 'px', height: fh + 'px' });
-  const box = $('#bub'); $$('canvas', box).forEach(c => c.remove()); box.prepend(out); box.hidden = false; bubAt = Date.now();
+  const box = $('#bub'); $$('canvas', box).forEach(c => c.remove()); box.prepend(out); box.hidden = false; bubAt = Date.now(); window.__bubbleHD && window.__bubbleHD(img, bb, out, mc, fw, fh);
   const dxx = from.l + from.w / 2 - (fl + fw / 2), dyy = from.t + from.h / 2 - (ft + fh / 2);
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   bubAnim = { el: out, kf: [{ transform: `translate(${dxx}px, ${dyy}px) scale(${1 / k})` }, { transform: 'none' }] };
@@ -6622,6 +6802,220 @@ if ('serviceWorker' in navigator && document.querySelector('link[rel="manifest"]
     if (!S.gkey || !S.glinks.length) setTimeout(() => link(false), 400); // primeira vez: liga e baixa a lista
     else setTimeout(() => link(true), 6000); // depois: só confere se a biblioteca mudou de pasta
   }
+}
+
+/* ---------------- 26.11·42: computador caprichado (menu lateral, botão direito) + balão e zoom em HD ---------------- */
+{
+const H42 = document.documentElement;
+const pgOf = im => { const v = im && (im.dataset.pg ?? im.closest('.pg')?.dataset.i); return v == null || v === '' ? null : +v; };
+
+// balão ampliado em HD: recorta o balão da página original e amplia com realce próprio para letras
+async function bubbleHD(img, bb, out, mc, fw, fh) {
+  try {
+    if (!ENH.ok || !R.doc) return;
+    const i = pgOf(img); if (i == null) return;
+    const doc = R.doc;
+    const blob = await doc.image(i, doc.isPdf ? Math.min(4200, Math.round(img.naturalWidth * 2.5)) : undefined);
+    if (!out.isConnected || R.doc !== doc) return;
+    const d = Math.min(devicePixelRatio || 1, 3);
+    let tw = fw * d, th = fh * d; const cap = Math.sqrt(6e6 / (tw * th)); if (cap < 1) { tw *= cap; th *= cap; }
+    const crop = { x: bb.x0 / bb.w, y: bb.y0 / bb.w, w: bb.mw / bb.w, h: bb.mh / bb.w };
+    const bm = await enhJob({ blob, crop, out: { w: Math.round(tw), h: Math.round(th) }, box: {}, dead: () => !out.isConnected });
+    if (!bm || !out.isConnected) { bm && bm.close && bm.close(); return; }
+    out.width = bm.width; out.height = bm.height;
+    const x = out.getContext('2d');
+    x.globalCompositeOperation = 'source-over'; x.drawImage(bm, 0, 0); bm.close && bm.close();
+    x.globalCompositeOperation = 'destination-in'; x.imageSmoothingEnabled = true; x.imageSmoothingQuality = 'high'; x.drawImage(mc, 0, 0, out.width, out.height);
+    out.classList.add('hd');
+  } catch (e) { console.warn('balão HD', e); }
+}
+window.__bubbleHD = bubbleHD;
+
+// zoom em HD: com zoom (Ctrl + rodinha, +/−, duplo clique ou pinça), a página é refeita na resolução do zoom
+let zhT = 0; const zhURLs = new Set();
+function zoomHD() {
+  clearTimeout(zhT);
+  if (zoom <= 1.1 || !R.doc || R.mode === 'epub') return;
+  zhT = setTimeout(async () => {
+    for (const u of zhURLs) if (![...$$('#spread img')].some(im => im.dataset.hu === u)) { URL.revokeObjectURL(u); zhURLs.delete(u); }
+    const z = zoom, doc = R.doc;
+    for (const im of $$('#spread img')) {
+      const i = pgOf(im); if (i == null || +(im.dataset.hz || 1) >= z - .05) continue;
+      if (S.enh === 'off' && !doc.isPdf) continue; // sem realce, a página já está no tamanho original do arquivo
+      try {
+        const vb = viewBox();
+        const blob = await doc.image(i, Math.min(6000, Math.round(targetW() * z)));
+        if (R.doc !== doc || !im.isConnected || zoom < z - .05) return;
+        let out = blob;
+        if (S.enh !== 'off' && ENH.ok) out = await enhJob({ blob, box: { ...vb, w: vb.w * z, h: vb.h * z, k: 1, big: true }, force: doc.isPdf, dead: () => !im.isConnected }) || blob;
+        if (R.doc !== doc || !im.isConnected) return;
+        const u = URL.createObjectURL(out), pre = new Image(); pre.src = u;
+        await (pre.decode ? pre.decode().catch(() => {}) : null);
+        if (!im.isConnected) { URL.revokeObjectURL(u); return; }
+        im.src = u; im.dataset.hu = u; im.dataset.hz = z; zhURLs.add(u);
+        if (!zoomHD.told) { zoomHD.told = 1; chip('Zoom em HD'); }
+      } catch (e) { console.warn('zoom HD', e); }
+    }
+  }, 320);
+}
+{ const base = setZoom; setZoom = function () { const r = base.apply(this, arguments); zoomHD(); return r; }; }
+
+/* ---- menu lateral do computador (o mesmo #bnav do celular, em pé) ---- */
+{
+  const bn = $('#bnav');
+  const t = document.createElement('template');
+  const brand = $('#home').outerHTML.replace(/id="home"/, '').replace(/\b(mkG|mkUp|mkDn|mkS)\b/g, '$1D').replace('class="brand"', 'class="brand dbrand dsk-only"');
+  t.innerHTML = brand; const br = t.content.firstElementChild; br.onclick = e => { e.preventDefault(); setView('inicio'); };
+  bn.prepend(br);
+  $$('#bnav > button[data-view]').forEach((b, k) => { const kb = document.createElement('kbd'); kb.textContent = k + 1; kb.className = 'dsk-only'; b.appendChild(kb); });
+  const extra = document.createElement('template');
+  extra.innerHTML = `<div class="dsep dsk-only"></div><div class="dlab dsk-only">Sua estante</div>
+    <button class="dsk-only" data-view="fav"><span class="bp"><svg class="i"><use href="#i-heart"/></svg></span>Favoritos</button>
+    <button class="dsk-only" data-view="livro"><span class="bp"><svg class="i"><use href="#i-book"/></svg></span>Livros</button>
+    <div class="dgrow dsk-only"></div>
+    <button class="dcont dsk-only" id="dCont" hidden></button>
+    <button class="dsk-only" id="dSet"><span class="bp"><svg class="i"><use href="#i-gear"/></svg></span>Configurações</button>`;
+  bn.append(extra.content);
+  $('#dSet').onclick = () => openSettings();
+  const dc = $('#dCont');
+  dc.onclick = () => dc.dataset.id && openReader(dc.dataset.id);
+  const cont = () => {
+    const b = books.filter(x => x.lastReadAt && !x.finished).sort((a, c) => c.lastReadAt - a.lastReadAt)[0];
+    dc.hidden = !b; if (!b) return;
+    if (dc.dataset.id === b.id && dc.dataset.pg === String(b.page)) return;
+    dc.dataset.id = b.id; dc.dataset.pg = b.page;
+    dc.innerHTML = `<span class="dc-art">${cover(b) ? `<img src="${cover(b)}" alt="">` : phCover(b)}</span><span><small>Continuar</small><b>${esc(nice(b))}</b><i style="--p:${Math.round(progress(b) * 100)}%"></i></span>`;
+    dc.setAttribute('aria-label', 'Continuar lendo ' + nice(b));
+  };
+  { const base = render; render = function () { const r = base.apply(this, arguments); cont(); return r; }; }
+  cont();
+  // atalhos: / busca, 1 a 6 trocam de seção
+  addEventListener('keydown', e => {
+    if (e.ctrlKey || e.metaKey || e.altKey || !rd.hidden || document.querySelector('dialog[open]') || e.target.closest('input, textarea, select, [contenteditable="true"]')) return;
+    if (e.key === '/') { e.preventDefault(); $('#q').focus(); return; }
+    const n = +e.key; if (n >= 1 && n <= 6 && !H42.classList.contains('touch')) { const b = $$('#bnav > button[data-view]')[n - 1]; if (b) b.click(); }
+  });
+}
+
+/* ---- botão direito: menu do Shikai no lugar do menu do navegador (Shift + botão direito abre o do navegador) ---- */
+const CX = document.createElement('div'); CX.className = 'ctxm'; CX.id = 'ctxm'; CX.hidden = true; CX.setAttribute('role', 'menu'); document.body.appendChild(CX);
+let cxFns = [], lastPT = 'mouse';
+addEventListener('pointerdown', e => { lastPT = e.pointerType; if (!CX.hidden && !CX.contains(e.target)) ctxClose(); }, true);
+function ctxClose() { CX.hidden = true; CX.innerHTML = ''; cxFns = []; }
+function ctxItem(o) {
+  if (o === '-') return '<div class="cx-s"></div>';
+  if (o.lab) return `<div class="cx-l">${esc(o.lab)}</div>`;
+  if (o.head) return `<div class="cx-h">${o.head}</div>`;
+  if (o.row) return `<div class="cx-row">${o.row.map(ctxBtn).join('')}</div>`;
+  return ctxBtn(o);
+}
+function ctxBtn(o) {
+  const k = cxFns.push(o.on) - 1;
+  return `<button role="${o.checked == null ? 'menuitem' : 'menuitemradio'}" data-cx="${k}"${o.checked != null ? ` aria-checked="${!!o.checked}"` : ''}${o.cls ? ` class="${o.cls}"` : ''}${o.title ? ` title="${esc(o.title)}"` : ''}>${o.icon ? `<svg class="i"><use href="#i-${o.icon}"/></svg>` : ''}${o.html || esc(o.t)}${o.kbd ? `<kbd>${esc(o.kbd)}</kbd>` : ''}</button>`;
+}
+function ctxOpen(x, y, items, dark, foot = true) {
+  cxFns = [];
+  CX.innerHTML = items.filter(Boolean).map(ctxItem).join('') + (foot ? '<div class="cx-f">Shift + botão direito abre o menu do navegador</div>' : '');
+  CX.classList.toggle('dark', !!dark);
+  CX.hidden = false;
+  const w = CX.offsetWidth, h = CX.offsetHeight;
+  const l = x + w > innerWidth - 8 ? Math.max(8, x - w) : x, t = y + h > innerHeight - 8 ? Math.max(8, y - h) : y;
+  CX.style.left = l + 'px'; CX.style.top = t + 'px';
+  CX.style.setProperty('--ox', (x - l) + 'px'); CX.style.setProperty('--oy', (y - t) + 'px');
+}
+CX.addEventListener('click', e => {
+  const b = e.target.closest('[data-cx]'); if (!b) return;
+  const f = cxFns[+b.dataset.cx]; const keep = b.closest('.cx-row') && b.dataset.keep;
+  ctxClose(); try { f && f(); } catch (err) { console.warn(err); }
+});
+CX.addEventListener('contextmenu', e => e.preventDefault());
+CX.addEventListener('mousemove', e => { const b = e.target.closest('button'); if (b) { $$('button.kb', CX).forEach(x => x.classList.remove('kb')); } });
+addEventListener('keydown', e => {
+  if (CX.hidden) return;
+  const bs = $$('button', CX); let i = bs.findIndex(b => b.classList.contains('kb'));
+  if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); ctxClose(); return; }
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp' || e.key === 'Tab') { e.preventDefault(); e.stopImmediatePropagation(); if (i >= 0) bs[i].classList.remove('kb'); i = (i + (e.key === 'ArrowUp' || (e.key === 'Tab' && e.shiftKey) ? -1 : 1) + bs.length) % bs.length; bs[i].classList.add('kb'); return; }
+  if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopImmediatePropagation(); if (i >= 0) bs[i].click(); return; }
+  e.stopImmediatePropagation(); ctxClose();
+}, true);
+addEventListener('wheel', e => { if (!CX.hidden && !CX.contains(e.target)) ctxClose(); }, { passive: true, capture: true });
+addEventListener('resize', () => CX.hidden || ctxClose());
+addEventListener('blur', () => CX.hidden || ctxClose());
+
+const cxCover = b => cover(b) ? `<img src="${cover(b)}" alt="">` : phCover(b);
+const full = () => document.fullscreenElement;
+function readerMenu(e) {
+  const b = R.book, epub = R.mode === 'epub', p = prefs(), n = R.doc ? R.doc.count : b.pages;
+  const it = [{ head: `${cxCover(b)}<span><b>${esc(nice(b))}</b><small>${epub ? `${Math.round(progress(b) * 100)}% lido` : `Página ${R.page + 1} de ${n}`}</small></span>` }];
+  if (!epub && bubbleOn() && e.target.tagName === 'IMG') {
+    bubbleAt.why = ''; const bb = bubbleAt(e.target, e.clientX, e.clientY), im = e.target;
+    if (bb) it.push({ t: 'Ampliar este balão', icon: 'search', on: () => showBubble(im, bb) });
+  }
+  it.push({ t: 'Próxima página', icon: 'next', kbd: '→', on: () => epub ? bkStep(1) : step(1) }, { t: 'Página anterior', icon: 'back', kbd: '←', on: () => epub ? bkStep(-1) : step(-1) });
+  if (!epub) {
+    it.push('-', { lab: 'Zoom' }, { row: [{ t: '−', title: 'Diminuir zoom', on: () => setZoom(zoom - .25) }, { html: Math.round(zoom * 100) + '%', cls: 'cx-z', title: 'Tamanho normal', on: () => setZoom(1) }, { t: '+', title: 'Aumentar zoom', on: () => setZoom(zoom + .25) }] });
+    it.push({ lab: 'Modo de leitura' }, { row: [{ t: 'Uma', checked: p.layout === 'unica', on: () => setPref('layout', 'unica') }, { t: 'Duas', checked: p.layout === 'dupla', on: () => setPref('layout', 'dupla') }, { t: 'Rolar', checked: p.layout === 'rolagem', on: () => setMode('rolagem') }] });
+    it.push({ lab: 'Realce de qualidade' }, { row: [{ t: 'Original', checked: S.enh === 'off', on: () => { setEnh('off'); chip('Imagem original'); } }, { t: 'Realçado', checked: S.enh === 'auto', on: () => { setEnh('auto'); chip('Realce de qualidade ligado'); } }, { t: 'Máximo', checked: S.enh === 'max', on: () => { setEnh('max'); chip('Realce máximo'); } }] });
+  }
+  it.push('-', { t: full() ? 'Sair da tela cheia' : 'Tela cheia', icon: 'full', kbd: 'F', on: () => $('#rFull').click() });
+  it.push({ t: b.fav ? 'Tirar dos favoritos' : 'Favoritar', icon: 'heart', on: () => toggleFav(b.id) });
+  if (!epub) it.push({ t: 'Salvar esta página', icon: 'dl', on: async () => { try { const i = R.page, bl = await R.doc.image(i, 4000); const a = document.createElement('a'); a.href = URL.createObjectURL(bl); a.download = `${nice(b)} - p${i + 1}.${/png/.test(bl.type) ? 'png' : 'jpg'}`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); } catch (err) { toast('Não consegui salvar essa página.'); } } });
+  it.push({ t: 'Todas as opções de leitura', icon: 'sliders', on: () => $('#rOptBtn').click() }, '-', { t: 'Fechar o leitor', icon: 'x', kbd: 'Esc', on: () => closeReader() });
+  return it;
+}
+function cardMenu(cv) {
+  const id = cv.dataset.open, sn = cv.dataset.series;
+  const info = { t: 'Informações e sinopse', icon: 'info', on: () => openInfo(sn ? { series: sn } : { id }) };
+  if (sn && !id) {
+    const l = books.filter(x => x.series === sn).sort((a, c) => (parseFloat(a.volume) || 0) - (parseFloat(c.volume) || 0));
+    const nx = l.find(x => x.lastReadAt && !x.finished) || l.find(x => !x.finished) || l[0];
+    return [{ head: `${l[0] ? cxCover(l[0]) : ''}<span><b>${esc(sn)}</b><small>${l.length} volume${l.length > 1 ? 's' : ''}</small></span>` },
+      nx && { t: nx.lastReadAt && !nx.finished ? `Continuar: ${nice(nx)}` : `Ler: ${nice(nx)}`, icon: 'play', on: () => openReader(nx.id) },
+      { t: 'Abrir a série', icon: 'list', on: () => cv.click() }, info];
+  }
+  const b = books.find(x => x.id === id); if (!b) return null;
+  const lendo = b.lastReadAt && !b.finished;
+  return [{ head: `${cxCover(b)}<span><b>${esc(nice(b))}</b><small>${lendo ? `p. ${b.page + 1} de ${b.pages}` : b.finished ? 'Lido' : KL[b.kind] || ''}</small></span>` },
+    { t: lendo ? 'Continuar lendo' : b.finished ? 'Ler de novo' : 'Começar a ler', icon: 'play', on: () => openReader(b.id) },
+    info,
+    b.series && { t: 'Ver a série', icon: 'list', on: () => { navPush(); clearSel(); LIST = null; view = b.kind === 'livro' ? 'livro' : b.kind; F = view; query = ''; $('#q').value = ''; SEL.ser.add(b.series); render(); scrollTo({ top: 0 }); } },
+    '-',
+    { t: b.fav ? 'Tirar dos favoritos' : 'Favoritar', icon: 'heart', on: () => toggleFav(b.id) },
+    { t: saved(b) ? 'Não manter mais no aparelho' : 'Manter no aparelho (offline)', icon: 'saved', on: () => toggleOff(b.id) },
+    { t: b.finished ? 'Marcar como não lido' : 'Marcar como lido', icon: 'pages', on: async () => { b.finished = !b.finished; if (!b.finished) { b.page = 0; b.lastReadAt = 0; } else b.lastReadAt = b.lastReadAt || Date.now(); await saveBook(b); render(); toast(b.finished ? 'Marcado como lido.' : 'Marcado como não lido.', 1600); } },
+    { t: 'Editar detalhes', icon: 'dots', on: () => openEdit(b.id) }];
+}
+function pageMenu() {
+  const it = [{ lab: 'Ir para' }];
+  $$('#bnav > button[data-view]').forEach((b, k) => { if (k < 6 || b.offsetParent) it.push({ t: b.textContent.replace(/\d+$/, '').trim(), icon: b.querySelector('use')?.getAttribute('href').slice(3), kbd: k < 6 ? String(k + 1) : '', checked: view === b.dataset.view && !query ? true : undefined, on: () => b.click() }); });
+  it.push('-', { t: 'Buscar', icon: 'search', kbd: '/', on: () => { if (H42.classList.contains('touch')) $('#qBtn').click(); else $('#q').focus(); } },
+    { t: 'Adicionar quadrinhos', icon: 'plus', on: () => $('#addBtn').click() },
+    S.glinks && S.glinks.length && { t: 'Buscar novidades no Drive', icon: 'sync', on: () => syncDrive() },
+    { lab: 'Tema' }, { row: [['auto', 'Auto'], ['light', 'Claro'], ['dark', 'Escuro']].map(([v, t]) => ({ t, checked: (S.theme || 'dark') === v, on: () => { S.theme = v; saveS(); applyTheme(); segSet($('#themeSeg'), v); } })) },
+    '-', { t: full() ? 'Sair da tela cheia' : 'Tela cheia', icon: 'full', on: () => full() ? document.exitFullscreen().catch(() => {}) : H42.requestFullscreen?.().catch(() => {}) },
+    { t: 'Configurações', icon: 'gear', on: () => openSettings() });
+  return it;
+}
+document.addEventListener('contextmenu', e => {
+  if (e.shiftKey || lastPT === 'touch' || H42.classList.contains('touch') && !matchMedia('(any-pointer: fine)').matches) return;
+  const t = e.target;
+  if (CX.contains(t)) return;
+  if (t.closest('input, textarea, select, [contenteditable="true"], a[href^="http"]')) return; // colar, copiar link: menu do navegador
+  if (String(getSelection ? getSelection() : '').trim()) return; // texto selecionado (livros, sinopses): menu do navegador
+  let items = null, dark = false;
+  if (!rd.hidden && R.book && rd.contains(t)) {
+    if (t.closest('.ropts, #endCard')) return;
+    if (!$('#bub').hidden) closeBubble(true);
+    items = readerMenu(e); dark = true;
+  } else if (document.querySelector('dialog[open]')) return;
+  else {
+    const cv = t.closest('.book .cv, .hero-cover, .cont [data-open], [data-series].cv') || t.closest('.book')?.querySelector('.cv');
+    items = cv ? cardMenu(cv) : pageMenu();
+  }
+  if (!items) return;
+  e.preventDefault(); e.stopImmediatePropagation();
+  ctxOpen(e.clientX, e.clientY, items, dark);
+}, true);
 }
 
 })();
