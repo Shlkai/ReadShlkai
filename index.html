@@ -763,6 +763,19 @@ button.tag:hover { color: var(--ink); border-color: var(--muted); }
 .sg-none { color: var(--muted); padding: 30px 4px; text-align: center; }
 /* caixa dentro da série */
 .fichabox { margin: -4px 0 14px; }
+#infoDlg .ifhead { border-bottom: 0; padding-bottom: 12px; }
+#infoDlg .ifk { display: block; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; margin-bottom: 3px; }
+#infoDlg .ifbtns { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 22px 14px; }
+#infoDlg .ifbtns { flex-wrap: nowrap; }
+#infoDlg .ifbtns .btn { flex: 1 1 auto; justify-content: center; white-space: nowrap; }
+#infoDlg .ifbtns .ifmore { flex: none; width: 52px; padding: 0; }
+#infoDlg .ifbtns .btn small { opacity: .75; font-weight: 600; margin-left: 2px; }
+#infoDlg .ifx { margin: 0 16px 18px; padding-top: 2px; }
+#infoDlg .ifsec { display: flex; align-items: center; gap: 10px; padding: 12px 0 10px; }
+#infoDlg .ifsec small { display: block; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; }
+#infoDlg .ifsec b { display: block; font: 700 15.5px/1.25 var(--font-display); }
+#infoDlg .ifx > :last-child:not(.fx-own) { margin-bottom: 14px; }
+#infoDlg .ifnone { margin: 0 22px 22px; color: var(--muted); font-size: 14px; }
 .fx { border-radius: 14px; border: 1px solid var(--line); background: var(--surface); padding: 0 14px; }
 .fx > summary { list-style: none; display: flex; align-items: center; gap: 10px; padding: 12px 0; cursor: pointer; }
 .fx > summary::-webkit-details-marker { display: none; }
@@ -1869,6 +1882,10 @@ html.touch .estseg:not([hidden]) { display: flex; }
     </div>
     <div class="row" id="eDelConfirm" hidden><span class="hint">Remover este volume da estante?</span><button class="btn danger" type="button" id="eDelYes">Remover</button><button class="btn" type="button" id="eDelNo">Manter</button></div>
   </form>
+</dialog>
+<dialog id="infoDlg" aria-label="Informações da HQ">
+  <div class="dh"><h3>Informações</h3><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="ifbody" id="infoBody"></div>
 </dialog>
 
 <!-- Leitor -->
@@ -3302,6 +3319,7 @@ function renderHome() {
   $$('#rows .rail').forEach(rl => { railArrows(rl); rl.addEventListener('scroll', () => railArrows(rl), { passive: true }); });
 }
 function seriesProgress(l) {
+  if (!l || !l.length) return '';
   const done = l.filter(b => b.finished).length;
   const cur = l.filter(b => b.lastReadAt && !b.finished).sort((a, b) => b.lastReadAt - a.lastReadAt)[0];
   const label = l[0].kind === 'manga' ? 'cap.' : 'vol.';
@@ -3847,21 +3865,24 @@ function fichaLine(b) {
   return `<small class="edfx">${[r.length ? 'Roteiro: ' + esc(r.join(', ')) : '', d.length && d.join() !== r.join() ? 'Arte: ' + esc(d.join(', ')) : r.length && d.join() === r.join() ? '(roteiro e arte)' : ''].filter(Boolean).join(' · ')}${f.a ? ' · ' + esc(f.a) : ''}</small>`;
 }
 const autBtns = t => { const n = splitNames(t), extra = /e outros\s*$/i.test(t || '') ? ' <span class="fx-etc">e outros</span>' : ''; return n.map(x => `<button data-aut="${esc(x)}">${esc(x)}</button>`).join('') + extra; };
-function fichaBoxFor(list) {
-  const f = fichaOf(list[0]); if (!f) return '';
+function fichaInner(f, list) {
   const nums = new Set(list.map(b => parseFloat(b.volume)).filter(x => !isNaN(x) && x >= 1 && x === Math.floor(x)));
   const have = Math.max(nums.size, 0) || list.length, tot = typeof f.n === 'number' && f.t !== 'Coleção' && f.n > 1 ? f.n : 0;
   const unit = list[0].kind === 'manga' ? 'volumes' : 'edições';
   const chips = [f.e ? 'Original: ' + f.e : '', f.a, f.t, typeof f.n === 'number' ? `${f.n} ${f.n === 1 ? 'edição' : 'edições'}` : f.n].filter(Boolean);
   const own = tot ? (have >= tot ? `<div class="fx-own ok"><b>Completa no acervo</b><span>${tot} de ${tot} ${unit}</span></div>` : `<div class="fx-own"><b>Você tem ${have} de ${tot} ${unit}</b><span class="fx-bar"><i style="width:${Math.min(100, have / tot * 100)}%"></i></span></div>`) : '';
   const same = f.r && f.d && splitNames(f.r).join() === splitNames(f.d).join();
+  return `<div class="fx-chips">${chips.map(c => `<span>${esc(c)}</span>`).join('')}</div>
+    ${same ? `<div class="fx-who"><small>Autor</small><span>${autBtns(f.r)}</span></div>` : `${f.r ? `<div class="fx-who"><small>Roteiro</small><span>${autBtns(f.r)}</span></div>` : ''}${f.d ? `<div class="fx-who"><small>Arte</small><span>${autBtns(f.d)}</span></div>` : ''}`}
+    ${f.s ? `<p class="fx-s">${esc(f.s)}</p>` : ''}${f.c ? `<p class="fx-c"><b>Curiosidade:</b> ${esc(f.c)}</p>` : ''}
+    ${own}`;
+}
+function fichaBoxFor(list) {
+  const f = fichaOf(list[0]); if (!f) return '';
   const open = localStorage.getItem('shikai.fxOpen') !== '0';
   return `<details class="fx"${open ? ' open' : ''}>
     <summary><span class="ic"><svg class="i"><use href="#i-info"/></svg></span><div><small>Ficha técnica</small><b>${esc(f.o || cleanTitle(serParts(serie).name))}</b></div><svg class="i chev"><use href="#i-next"/></svg></summary>
-    <div class="fx-chips">${chips.map(c => `<span>${esc(c)}</span>`).join('')}</div>
-    ${same ? `<div class="fx-who"><small>Autor</small><span>${autBtns(f.r)}</span></div>` : `${f.r ? `<div class="fx-who"><small>Roteiro</small><span>${autBtns(f.r)}</span></div>` : ''}${f.d ? `<div class="fx-who"><small>Arte</small><span>${autBtns(f.d)}</span></div>` : ''}`}
-    ${f.s ? `<p class="fx-s">${esc(f.s)}</p>` : ''}${f.c ? `<p class="fx-c"><b>Curiosidade:</b> ${esc(f.c)}</p>` : ''}
-    ${own}
+    ${fichaInner(f, list)}
   </details>`;
 }
 // tocar num autor: tudo dele no acervo
@@ -3872,8 +3893,45 @@ function autBoxFor(name, list) {
 $('#fichaBox').addEventListener('toggle', e => { if (e.target.matches('details.fx')) localStorage.setItem('shikai.fxOpen', e.target.open ? '1' : '0'); }, true);
 $('#fichaBox').addEventListener('click', e => {
   const a = e.target.closest('[data-aut]');
-  if (a) { e.preventDefault(); navPush(); const k = (books.find(b => b.series === serie) || {}).kind; clearSel(); LIST = null; if (k === 'manga' || k === 'hq') { view = k; F = k; } query = ''; $('#q').value = ''; $('#top').classList.remove('searching'); SEL.aut.add(a.dataset.aut); hqMode = 'estante'; render(); scrollTo({ top: 0 }); return; }
+  if (a) { e.preventDefault(); goAuthor(a.dataset.aut, (books.find(b => b.series === serie) || {}).kind); return; }
   if (e.target.closest('[data-unaut]')) { SEL.aut.clear(); render(); }
+});
+
+function goAuthor(name, k) {
+  navPush(); clearSel(); LIST = null; if (k === 'manga' || k === 'hq') { view = k; F = k; } query = ''; $('#q').value = ''; $('#top').classList.remove('searching'); SEL.aut.add(name); hqMode = 'estante'; render(); scrollTo({ top: 0 });
+}
+// 26.11·39: segurar uma capa (série ou volume) abre o painel de informações com a ficha completa
+let infoCur = null;
+function openInfo(o) {
+  const b0 = o.id ? books.find(x => x.id === o.id) : null;
+  const sn = o.series || b0?.series || '';
+  const list = sn ? books.filter(x => x.series === sn).sort((a, c) => (parseFloat(a.volume) || 0) - (parseFloat(c.volume) || 0) || natural(nice(a), nice(c))) : b0 ? [b0] : [];
+  if (!list.length) return;
+  const one = !!b0, f = fichaOf(b0 || list[0]);
+  const cb = one && cover(b0) ? b0 : (list.find(x => cover(x)) || list[0]);
+  const art = !one && sciOf(cb)?.main ? `<img src="${sciOf(cb).main}" alt="">` : cover(cb) ? `<img src="${cover(cb)}" alt="">` : phCover(cb, one ? undefined : cleanTitle(serParts(sn).name));
+  const cur = list.filter(x => x.lastReadAt && !x.finished).sort((a, c) => c.lastReadAt - a.lastReadAt)[0];
+  const go = one ? b0 : cur || list.find(x => !x.finished) || list[0];
+  const st = state(go), lab = one ? (st === 'lendo' ? 'Continuar' : st === 'lidos' ? 'Ler de novo' : 'Ler agora') : cur ? 'Continuar' : list.every(x => x.finished) ? 'Ler de novo' : list.some(x => x.finished) ? 'Ler o próximo' : 'Começar';
+  const kick = [one ? (sn && !kNorm(nice(b0)).includes(kNorm(cleanTitle(serParts(sn).name).replace(/\([^)]*\)/g, '')).trim()) ? cleanTitle(serParts(sn).name) : '') : 'Série', pubOf(list[0])].filter(Boolean).join(' · ');
+  const meta = one ? metaLine(b0) : [`${list.length} ${unitsOf(list)}`, seriesProgress(list)].filter(Boolean).join(' · ');
+  const bar = one ? (st === 'lendo' ? `<div class="bar"><i style="width:${progress(b0) * 100}%"></i></div>` : '') : (() => { const d = list.filter(x => x.finished).length; return d ? `<div class="bar"><i style="width:${d / list.length * 100}%"></i></div>` : ''; })();
+  const goTxt = !one && go && go.volume && list.length > 1 ? ` <small>${list[0].kind === 'manga' ? 'cap.' : 'vol.'} ${esc(String(go.volume))}</small>` : '';
+  $('#infoBody').innerHTML = `<div class="edhead ifhead"><div class="edcv">${art}</div><div class="edtx">${kick ? `<small class="ifk">${esc(kick)}</small>` : ''}<b>${esc(one ? nice(b0) : cleanTitle(serParts(sn).name))}</b>${meta ? `<small>${esc(meta)}</small>` : ''}${bar}</div></div>
+    <div class="ifbtns"><button class="btn primary big" type="button" data-if="go"><svg class="i fill"><use href="#i-play"/></svg>${lab}${goTxt}</button>${sn && (!one || serie !== sn) ? `<button class="btn big" type="button" data-if="ser">Ver ${one ? 'a série' : 'volumes'}</button>` : ''}${one ? `<button class="btn big icon ifmore" type="button" data-if="edit" aria-label="Opções do volume" title="Opções do volume"><svg class="i"><use href="#i-dots"/></svg></button>` : ''}</div>
+    ${f ? `<div class="fx ifx"><div class="ifsec"><span class="ic"><svg class="i"><use href="#i-info"/></svg></span><div><small>Ficha técnica</small><b>${esc(f.o || cleanTitle(serParts(sn || '').name) || nice(b0))}</b></div></div>${fichaInner(f, list)}</div>`
+        : `<p class="ifnone">${(b0 || list[0]).kind === 'livro' ? 'Livros ainda não têm ficha técnica.' : 'Ainda não tenho a ficha técnica desta série.'}</p>`}`;
+  infoCur = { go, sn, b0, kind: list[0].kind };
+  const d = $('#infoDlg'); if (!d.open) d.showModal(); d.scrollTop = 0;
+}
+$('#infoDlg').addEventListener('click', e => {
+  const d = $('#infoDlg'), c = infoCur; if (!c) return;
+  const a = e.target.closest('[data-aut]'); if (a) { d.close(); goAuthor(a.dataset.aut, c.kind); return; }
+  const t = e.target.closest('[data-if]')?.dataset.if; if (!t) return;
+  d.close();
+  if (t === 'go' && c.go) openReader(c.go.id);
+  if (t === 'ser') { navPush(); clearSel(); LIST = null; query = ''; $('#q').value = ''; $('#top').classList.remove('searching'); if (c.kind === 'manga' || c.kind === 'hq') { view = c.kind; F = c.kind; } hqMode = 'estante'; SEL.ser.add(c.sn); render(); $('#libSec').scrollIntoView({ block: 'start' }); }
+  if (t === 'edit' && c.b0) openEdit(c.b0.id);
 });
 
 /* ---------------- sagas e ordem de leitura (sagas.json) ---------------- */
@@ -6387,17 +6445,21 @@ if ('serviceWorker' in navigator && document.querySelector('link[rel="manifest"]
     else if (d > 6 && !$('#top').classList.contains('searching')) html.classList.add('top-hide');
   }, { passive: true });
 
-  // segurar o dedo num volume abre os detalhes (como nos apps)
+  // segurar o dedo numa capa abre as informações (ficha técnica) da série ou do volume
+  const infoTarget = cv => !cv ? null : cv.dataset.series ? { series: cv.dataset.series } : cv.dataset.open ? { id: cv.dataset.open } : null;
   let lpT = 0, lpX = 0, lpY = 0, lpFired = false;
   document.addEventListener('touchstart', e => {
-    const cv = e.target.closest('.book .cv'); if (!cv) return;
+    const cv = e.target.closest('.book .cv, .hero-cover'); if (!cv) return;
     lpFired = false; lpX = e.touches[0].clientX; lpY = e.touches[0].clientY; clearTimeout(lpT);
-    lpT = setTimeout(() => { const m = cv.closest('.book').querySelector('[data-edit]'); if (!m) return; lpFired = true; haptic(18); m.click(); }, 480);
+    lpT = setTimeout(() => { const o = infoTarget(cv); if (!o) return; lpFired = true; haptic(18); openInfo(o); try { localStorage.setItem('shikai.tipInfo', '1'); } catch (e) {} }, 480);
   }, { passive: true });
   document.addEventListener('touchmove', e => { if (Math.hypot(e.touches[0].clientX - lpX, e.touches[0].clientY - lpY) > 10) clearTimeout(lpT); }, { passive: true });
-  document.addEventListener('touchend', () => clearTimeout(lpT), { passive: true });
-  document.addEventListener('click', e => { if (lpFired && e.target.closest('.book')) { e.preventDefault(); e.stopPropagation(); lpFired = false; } }, true);
-  document.addEventListener('contextmenu', e => { if (isTouch() && e.target.closest('.book, .hero-cover')) e.preventDefault(); });
+  document.addEventListener('touchend', () => { clearTimeout(lpT); if (lpFired) setTimeout(() => lpFired = false, 650); }, { passive: true });
+  // o toque que termina o segurar não pode abrir o volume nem fechar o painel que acabou de abrir
+  document.addEventListener('click', e => { if (lpFired) { e.preventDefault(); e.stopPropagation(); lpFired = false; } }, true);
+  document.addEventListener('contextmenu', e => { const el = e.target.closest('.book, .hero-cover'); if (!el) return; e.preventDefault(); if (!isTouch()) { const o = infoTarget(el.matches('.hero-cover') ? el : el.querySelector('.cv')); if (o) openInfo(o); } });
+  // dica única: na primeira vez, avisa que segurar a capa mostra a ficha
+  setTimeout(function tip() { try { if (localStorage.getItem('shikai.tipInfo') || !isTouch()) return; if (!FICHA || document.querySelector('dialog[open]') || !rd.hidden || !document.querySelector('.book .cv')) { setTimeout(tip, 8000); return; } localStorage.setItem('shikai.tipInfo', '1'); toast('Dica: segure o dedo numa capa para ver a ficha da HQ (autor, ano, edições).'); } catch (e) {} }, 6000);
 
   // puxar a tela para baixo no topo busca novidades no Drive
   const ptr = $('#ptr'); let pY = null, pX = 0, pD = 0, pArmed = false;
