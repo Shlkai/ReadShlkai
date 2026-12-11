@@ -698,6 +698,38 @@ button.tag:hover { color: var(--ink); border-color: var(--muted); }
 .sg-body .m { font-size: 12px; color: var(--muted); margin-top: 6px; }
 .sg-none { color: var(--muted); padding: 30px 4px; text-align: center; }
 /* caixa dentro da série */
+.fichabox { margin: -4px 0 14px; }
+.fx { border-radius: 14px; border: 1px solid var(--line); background: var(--surface); padding: 0 14px; }
+.fx > summary { list-style: none; display: flex; align-items: center; gap: 10px; padding: 12px 0; cursor: pointer; }
+.fx > summary::-webkit-details-marker { display: none; }
+.fx .ic, .fxa .ic { flex: none; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: var(--accent); color: var(--accent-ink); }
+.fx .ic svg, .fxa .ic svg { width: 18px; height: 18px; }
+.fx summary div, .fxa > div { flex: 1; min-width: 0; }
+.fx summary small, .fxa small, .fx-who small { display: block; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; }
+.fx summary b, .fxa b { display: block; font: 700 15.5px/1.25 var(--font-display); }
+.fx .chev { flex: none; width: 18px; height: 18px; color: var(--muted); transition: transform .2s; }
+.fx[open] .chev { transform: rotate(90deg); }
+.fx-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
+.fx-chips span { font-size: 12px; padding: 3px 9px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); color: var(--ink); }
+.fx-who { display: grid; grid-template-columns: 74px 1fr; gap: 8px; align-items: baseline; margin: 0 0 7px; }
+.fx-who small { font-size: 10.5px; }
+.fx-who span { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+.fx-who button { border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 8px; padding: 3px 8px; font-size: 13px; line-height: 1.3; }
+.fx-who button:active { background: var(--accent); color: var(--accent-ink); }
+.fx-etc { color: var(--muted); font-size: 12.5px; }
+.fx-s { margin: 10px 0 0; font-size: 14px; line-height: 1.45; }
+.fx-c { margin: 8px 0 0; font-size: 13px; line-height: 1.4; color: var(--muted); }
+.fx-c b { color: var(--ink); }
+.fx-own { display: flex; flex-direction: column; gap: 6px; margin: 12px 0 0; padding: 10px 0 12px; border-top: 1px solid var(--line); font-size: 13px; }
+.fx-own.ok b { color: var(--accent); }
+.fx-own.ok { flex-direction: row; justify-content: space-between; align-items: center; }
+.fx-own.ok span { color: var(--muted); }
+.fx-bar { display: block; height: 6px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.fx-bar i { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
+.fx > :last-child:not(summary):not(.fx-own) { margin-bottom: 12px; }
+.fxa { display: flex; align-items: center; gap: 10px; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); padding: 12px 14px; }
+.fxa > div span { display: block; color: var(--muted); font-size: 12.5px; }
+.edfx { display: block; color: var(--muted); font-size: 12.5px; margin-top: 3px; }
 .sagabox { margin: -4px 0 18px; display: grid; gap: 10px; }
 .sbx { border-radius: 14px; border: 1px solid color-mix(in srgb, var(--c) 45%, var(--line)); background: linear-gradient(100deg, color-mix(in srgb, var(--c) 15%, var(--surface)), var(--surface) 70%); padding: 12px 14px; }
 .sbx-h { display: flex; align-items: center; gap: 10px; }
@@ -1357,6 +1389,7 @@ html.tablet .reader .ropts { border-radius: 26px; }
   <symbol id="i-hd" viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></symbol>
   <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
   <symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
   <symbol id="i-dots" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></symbol>
   <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></symbol>
@@ -1431,6 +1464,7 @@ html.tablet .reader .ropts { border-radius: 26px; }
         <div class="perbar" id="perBar" role="toolbar" aria-label="Personagens" hidden></div>
         <div class="perbar" id="eqBar" role="toolbar" aria-label="Equipes" hidden></div>
     <div class="serhead" id="serHead" hidden><button class="btn icon ghost" id="serBack" aria-label="Voltar para todas"><svg class="i"><use href="#i-back"/></svg></button><div class="sh-t"><b id="serHeadT"></b><small id="serHeadM"></small></div><button class="btn icon ghost" id="serWeb" aria-label="Trocar as capas pelas da internet" title="Capas da internet" hidden><svg class="i"><use href="#i-img"/></svg></button><button class="btn sm" id="serOff"><svg class="i"><use href="#i-dl"/></svg><span>Salvar série offline</span></button></div>
+    <div class="fichabox" id="fichaBox" hidden></div>
     <div class="sagabox" id="sagaBox" hidden></div>
     <div class="grid" id="grid"></div>
     <div class="gridmore" id="gridMore" hidden aria-hidden="true"></div>
@@ -1492,7 +1526,7 @@ html.tablet .reader .ropts { border-radius: 26px; }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 37</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 38</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -2869,7 +2903,7 @@ async function makeSample() {
 
 /* ---------------- estante ---------------- */
 let F = 'tudo', serie = '', query = '';
-const SEL = { kind: new Set(), pub: new Set(), ser: new Set(), per: new Set(), eq: new Set(), tag: new Set(), st: new Set(), loc: new Set() };
+const SEL = { kind: new Set(), pub: new Set(), ser: new Set(), per: new Set(), eq: new Set(), aut: new Set(), tag: new Set(), st: new Set(), loc: new Set() };
 // personagens e equipes: procurados no caminho da pasta, na série e no nome do arquivo (inclusive nomes abreviados dos scans)
 const PERS = [
   ['Homem-Aranha', 'homem aranha|spider man|amigao da vizinhanca|espetacular aranha|espetacular ha'], ['Miles Morales', 'miles morales'], ['Mulher-Aranha', 'mulher aranha|spider woman|spider gwen|gwen aranha'],
@@ -3081,13 +3115,14 @@ function renderGrid() {
   $('#sortSel').value = S.sort;
   const q = query.toLowerCase();
   const byId = LIST ? new Map(books.map(b => [b.id, b])) : null;
-  const base = LIST ? LIST.ids.map(id => byId.get(id)).filter(Boolean) : books.filter(b => (F === 'tudo' || b.kind === F || (F === 'fav' && b.fav)) && (!q || [b.title, b.series, b.author, pubOf(b), KL[b.kind], ...(b.tags || [])].join(' ').toLowerCase().includes(q)));
+  const base = LIST ? LIST.ids.map(id => byId.get(id)).filter(Boolean) : books.filter(b => (F === 'tudo' || b.kind === F || (F === 'fav' && b.fav)) && (!q || [b.title, b.series, b.author, pubOf(b), KL[b.kind], ...(b.tags || []), fichaHay(b)].join(' ').toLowerCase().includes(q)));
   const FD = [
     { k: 'kind', t: 'Tipo', of: b => [b.kind], lab: v => ({ manga: 'Mangás', hq: 'HQs', livro: 'Livros' })[v], show: F === 'tudo' || F === 'fav' },
     { k: 'pub', t: 'Editora', of: b => [pubOf(b)], lab: v => v || 'Sem editora', search: 'editora', top: 8 },
     { k: 'ser', t: 'Série', of: b => [b.series || ''], lab: v => v || 'Volumes avulsos', search: 'série', top: 12, thumbs: true },
     { k: 'per', t: 'Personagem', of: charsOf, lab: v => v, search: 'personagem', top: 12, show: F === 'hq' || F === 'tudo' || F === 'fav' },
     { k: 'eq', t: 'Equipe', of: teamsOf, lab: v => v, search: 'equipe', top: 12, show: F === 'hq' || F === 'tudo' || F === 'fav' },
+    { k: 'aut', t: 'Autor (roteiro e arte)', of: creatorsOf, lab: v => v, search: 'autor', top: 10, show: F !== 'livro' },
     { k: 'tag', t: 'Categoria', of: b => b.tags || [], lab: v => v },
     { k: 'st', t: 'Leitura', of: b => [state(b)], lab: v => ({ novos: 'Não lidos', lendo: 'Lendo', lidos: 'Lidos' })[v], order: ['lendo', 'novos', 'lidos'] },
     { k: 'loc', t: 'Ler offline', of: b => [saved(b) ? 'salvo' : b.remote ? 'nuvem' : 'aparelho'], lab: v => ({ salvo: 'Salvos para offline', aparelho: 'Baixados (temporário)', nuvem: 'Só no Drive' })[v], order: ['salvo', 'aparelho', 'nuvem'] }
@@ -3186,6 +3221,7 @@ function renderGrid() {
   $('#libCount').textContent = `${books.length} volume${books.length === 1 ? '' : 's'}`;
   $('#noRes').hidden = list.length > 0;
   $('#serHead').hidden = !(serie || LIST) || !list.length;
+  const fbx = !q && !LIST ? (serie ? fichaBoxFor(list) : SEL.aut.size === 1 && !SEL.ser.size ? autBoxFor([...SEL.aut][0], list) : '') : ''; $('#fichaBox').hidden = !fbx; if (fbx) $('#fichaBox').innerHTML = fbx;
   const sbx = serie && !q && !LIST ? sagaBoxFor(list) : ''; $('#sagaBox').hidden = !sbx; if (sbx) $('#sagaBox').innerHTML = sbx;
   $('#serWeb').hidden = !serie || list[0]?.kind !== 'manga';
   if (serie) { const l = list; const all = books.filter(x => x.series === serie), k = all.filter(saved).length; $('#serOff').classList.toggle('on', k === all.length); $('#serOff span').textContent = k === all.length ? 'Série salva offline' : k ? `Salvar o resto offline (${k}/${all.length})` : 'Salvar série offline'; $('#serOff use').setAttribute('href', k === all.length ? '#i-saved' : '#i-dl'); $('#serHeadT').textContent = cleanTitle(serParts(serie).name); $('#serHeadM').textContent = [pubOf(l[0] || {}), `${l.length} ${unitsOf(l)}`, seriesProgress(l)].filter(Boolean).join(' · '); }
@@ -3545,6 +3581,64 @@ async function checkInvite(text) {
   showInvite();
 }
 $('#invCodeForm').addEventListener('submit', e => { e.preventDefault(); const v = $('#invCode').value.trim(); if (!v) { $('#invCode').focus(); return; } checkInvite(v); });
+/* ---------------- 26.11·38: ficha técnica das séries (fichas.json) ---------------- */
+// fichas.json é gerado por tools/fichas_src.py: roteiro, arte, anos, edições e sinopse de cada série, conferidos na internet
+let FICHA = null; try { FICHA = JSON.parse(localStorage.getItem('shikai.fichas') || 'null'); } catch (e) {}
+const fichaMemo = new Map(), autMemo = new Map();
+fetch('fichas.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => { if (!j || !j.f) return; FICHA = j; fichaMemo.clear(); autMemo.clear(); try { localStorage.setItem('shikai.fichas', JSON.stringify(j)); } catch (e) {} if (typeof scheduleRender === 'function') scheduleRender(); }).catch(() => {});
+function fichaOf(b) {
+  if (!FICHA || !b || b.kind === 'livro') return null;
+  const s = b.series || '', key = s + '|' + (b.path || '');
+  if (fichaMemo.has(key)) return fichaMemo.get(key);
+  const folder = String(b.path || '').split('/').filter(Boolean).pop() || '';
+  // série exata; sem "(outra versão)"/"Anual"; a pasta do Drive; o nome limpo
+  const cands = [s, s.replace(/\s*\(outra versão\)\s*$/i, ''), s.replace(/\s+Anual\b.*$/i, ''), folder, cleanTitle(serParts(s).name)];
+  let f = null; for (const c of cands) { if (!c) continue; const i = FICHA.k[kNorm(c)]; if (i != null) { f = FICHA.f[i]; break; } }
+  fichaMemo.set(key, f); return f;
+}
+// "Frank Miller, Klaus Janson e outros" -> ['Frank Miller', 'Klaus Janson']
+const splitNames = t => String(t || '').replace(/\([^)]*\)/g, '').replace(/\s+e outros\s*$/i, '').split(/\s*,\s*|\s+e\s+|\s*&\s*/).map(x => x.trim()).filter(x => x && !/^(outros|vários|irmãos\b)/i.test(x));
+function creatorsOf(b) {
+  const f = fichaOf(b); if (!f) return [];
+  let v = autMemo.get(f); if (!v) { v = [...new Set([...splitNames(f.r), ...splitNames(f.d)])]; autMemo.set(f, v); }
+  return v;
+}
+const fichaHay = b => { const f = fichaOf(b); return f ? [f.o, f.r, f.d].filter(Boolean).join(' ') : ''; };
+function fichaLine(b) {
+  const f = fichaOf(b); if (!f || (!f.r && !f.d)) return '';
+  const r = splitNames(f.r).slice(0, 2), d = splitNames(f.d).slice(0, 2);
+  return `<small class="edfx">${[r.length ? 'Roteiro: ' + esc(r.join(', ')) : '', d.length && d.join() !== r.join() ? 'Arte: ' + esc(d.join(', ')) : r.length && d.join() === r.join() ? '(roteiro e arte)' : ''].filter(Boolean).join(' · ')}${f.a ? ' · ' + esc(f.a) : ''}</small>`;
+}
+const autBtns = t => { const n = splitNames(t), extra = /e outros\s*$/i.test(t || '') ? ' <span class="fx-etc">e outros</span>' : ''; return n.map(x => `<button data-aut="${esc(x)}">${esc(x)}</button>`).join('') + extra; };
+function fichaBoxFor(list) {
+  const f = fichaOf(list[0]); if (!f) return '';
+  const nums = new Set(list.map(b => parseFloat(b.volume)).filter(x => !isNaN(x) && x >= 1 && x === Math.floor(x)));
+  const have = Math.max(nums.size, 0) || list.length, tot = typeof f.n === 'number' && f.t !== 'Coleção' && f.n > 1 ? f.n : 0;
+  const unit = list[0].kind === 'manga' ? 'volumes' : 'edições';
+  const chips = [f.e ? 'Original: ' + f.e : '', f.a, f.t, typeof f.n === 'number' ? `${f.n} ${f.n === 1 ? 'edição' : 'edições'}` : f.n].filter(Boolean);
+  const own = tot ? (have >= tot ? `<div class="fx-own ok"><b>Completa no acervo</b><span>${tot} de ${tot} ${unit}</span></div>` : `<div class="fx-own"><b>Você tem ${have} de ${tot} ${unit}</b><span class="fx-bar"><i style="width:${Math.min(100, have / tot * 100)}%"></i></span></div>`) : '';
+  const same = f.r && f.d && splitNames(f.r).join() === splitNames(f.d).join();
+  const open = localStorage.getItem('shikai.fxOpen') !== '0';
+  return `<details class="fx"${open ? ' open' : ''}>
+    <summary><span class="ic"><svg class="i"><use href="#i-info"/></svg></span><div><small>Ficha técnica</small><b>${esc(f.o || cleanTitle(serParts(serie).name))}</b></div><svg class="i chev"><use href="#i-next"/></svg></summary>
+    <div class="fx-chips">${chips.map(c => `<span>${esc(c)}</span>`).join('')}</div>
+    ${same ? `<div class="fx-who"><small>Autor</small><span>${autBtns(f.r)}</span></div>` : `${f.r ? `<div class="fx-who"><small>Roteiro</small><span>${autBtns(f.r)}</span></div>` : ''}${f.d ? `<div class="fx-who"><small>Arte</small><span>${autBtns(f.d)}</span></div>` : ''}`}
+    ${f.s ? `<p class="fx-s">${esc(f.s)}</p>` : ''}${f.c ? `<p class="fx-c"><b>Curiosidade:</b> ${esc(f.c)}</p>` : ''}
+    ${own}
+  </details>`;
+}
+// tocar num autor: tudo dele no acervo
+function autBoxFor(name, list) {
+  const sers = new Set(list.map(b => b.series || b.id));
+  return `<div class="fxa"><span class="ic"><svg class="i"><use href="#i-info"/></svg></span><div><small>Obras no seu acervo</small><b>${esc(name)}</b><span>${sers.size} ${sers.size === 1 ? 'série' : 'séries'} · ${list.length} ${list.length === 1 ? 'edição' : 'edições'}</span></div><button class="btn sm" data-unaut>Limpar</button></div>`;
+}
+$('#fichaBox').addEventListener('toggle', e => { if (e.target.matches('details.fx')) localStorage.setItem('shikai.fxOpen', e.target.open ? '1' : '0'); }, true);
+$('#fichaBox').addEventListener('click', e => {
+  const a = e.target.closest('[data-aut]');
+  if (a) { e.preventDefault(); navPush(); const k = (books.find(b => b.series === serie) || {}).kind; clearSel(); LIST = null; if (k === 'manga' || k === 'hq') { view = k; F = k; } query = ''; $('#q').value = ''; $('#top').classList.remove('searching'); SEL.aut.add(a.dataset.aut); hqMode = 'estante'; render(); scrollTo({ top: 0 }); return; }
+  if (e.target.closest('[data-unaut]')) { SEL.aut.clear(); render(); }
+});
+
 /* ---------------- sagas e ordem de leitura (sagas.json) ---------------- */
 // sagas.json lista sagas/eventos com os passos em ordem; cada passo aponta para pastas do Drive (+ faixa de números)
 var SAGA = null; try { SAGA = JSON.parse(localStorage.getItem('shikai.sagas') || 'null'); } catch (e) {}
@@ -5853,7 +5947,7 @@ if ('serviceWorker' in navigator && document.querySelector('link[rel="manifest"]
       const r = base.apply(this, arguments); const b = books.find(x => x.id === id); if (!b) return r;
       const dlg = $('#editDlg'); dlg.querySelector('.edhead')?.remove();
       const st = state(b), prog = st === 'lendo' ? `<div class="bar"><i style="width:${progress(b) * 100}%"></i></div>` : '';
-      dlg.querySelector('.dh').insertAdjacentHTML('afterend', `<div class="edhead"><div class="edcv">${cover(b) ? `<img src="${cover(b)}" alt="">` : phCover(b)}</div><div class="edtx"><b>${esc(nice(b))}</b><small>${esc([pubOf(b), metaLine(b)].filter(Boolean).join(' · '))}</small>${prog}<button class="btn primary big edgo" type="button"><svg class="i fill"><use href="#i-play"/></svg>${st === 'lendo' ? 'Continuar' : st === 'lidos' ? 'Ler de novo' : 'Ler agora'}</button></div></div>`);
+      dlg.querySelector('.dh').insertAdjacentHTML('afterend', `<div class="edhead"><div class="edcv">${cover(b) ? `<img src="${cover(b)}" alt="">` : phCover(b)}</div><div class="edtx"><b>${esc(nice(b))}</b><small>${esc([pubOf(b), metaLine(b)].filter(Boolean).join(' · '))}</small>${fichaLine(b)}${prog}<button class="btn primary big edgo" type="button"><svg class="i fill"><use href="#i-play"/></svg>${st === 'lendo' ? 'Continuar' : st === 'lidos' ? 'Ler de novo' : 'Ler agora'}</button></div></div>`);
       dlg.querySelector('.edgo').onclick = () => { dlg.close(); openReader(b.id); };
       return r;
   }; }
