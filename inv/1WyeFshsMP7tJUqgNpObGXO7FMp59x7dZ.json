@@ -1,0 +1,4616 @@
+{
+"root": "1WyeFshsMP7tJUqgNpObGXO7FMp59x7dZ",
+"folders": [
+{
+"id": "1WyeFshsMP7tJUqgNpObGXO7FMp59x7dZ",
+"path": "",
+"n": 20
+},
+{
+"id": "1UYPqZ5ekxYB9ZOjhbmHmvOon7XQNJaTD",
+"path": "1990",
+"n": 165
+},
+{
+"id": "17nwvgbB-zGBgkUBmswI5oD23uVFaHXMp",
+"path": "1990/znova tropa",
+"n": 2
+},
+{
+"id": "1icTx3_agUV1BuyDFeH8D67dLtHyaqNWb",
+"path": "2005",
+"n": 68
+},
+{
+"id": "1Q5AghbzAx7iDikrvVXtNMSp83Ookvri-",
+"path": "2011 (Geoff Johns)",
+"n": 22
+},
+{
+"id": "1hV4jjMJJqkhgiwOEzRli-dMZk9WuHtVV",
+"path": "2011(Venditti)",
+"n": 40
+},
+{
+"id": "1K1aWD3UN8jg2Wn4IMIEapo_ilDwq4QR_",
+"path": "amanhecer esmeralda",
+"n": 2
+},
+{
+"id": "1l2sGEeGZvz8_USt6_RnblgVrvenmYRf2",
+"path": "amanhecer esmeralda/parte I",
+"n": 6
+},
+{
+"id": "1gI2_nij6MU7mlcV1tRE5tdFsVpetOFbm",
+"path": "amanhecer esmeralda/parte II",
+"n": 6
+},
+{
+"id": "1BRD5kgT26a-PQWtA-AcF7TQVzcVhmMUP",
+"path": "crepusculo esmeralda",
+"n": 1
+},
+{
+"id": "1own0a7UixdtjQomxMBugPfgLtnDP7ky_",
+"path": "dia de julgamento",
+"n": 0
+},
+{
+"id": "1oZ1xI1BVl1HRJuCSTVIsEuqnoiUgBOzq",
+"path": "diario de guerra",
+"n": 12
+},
+{
+"id": "1BW1_vSIFaoeRpT70oAQR4GbiiJ3Zge0R",
+"path": "Guerreiros Esmeralda",
+"n": 13
+},
+{
+"id": "1z6F4tlMluYeFYaerPkFdgXP4gOszDGCV",
+"path": "ION",
+"n": 12
+},
+{
+"id": "1lLz3QdKoUBlTJ5iCBFmCUohOIhh--j8r",
+"path": "Lanterna Verde: Blackstars",
+"n": 3
+},
+{
+"id": "18irywsKA5rxhrWKFap1jan59YqDYiORZ",
+"path": "lanternas verdes(2016)",
+"n": 59
+},
+{
+"id": "1f5esyM5d2yEbFAe0tBKCbrEmna78KXQ_",
+"path": "Noite Mais Densa",
+"n": 3
+},
+{
+"id": "1Avs3x2Dd0_2_KmDrX6LCe7wn8S5n-LmH",
+"path": "Noite Mais Densa/Parte I",
+"n": 24
+},
+{
+"id": "1nENcUqtiHEDj6MGMpKk1rFk-MHqDaQDn",
+"path": "Noite Mais Densa/Parte II",
+"n": 25
+},
+{
+"id": "1m4CTOqug-9hQihtdR2pmlDns7E7pMLcd",
+"path": "Noite Mais Densa/Parte III",
+"n": 26
+},
+{
+"id": "13TRYMOUEwMSMRkXWlEYvrs2spl2cS-jY",
+"path": "novos guardiões",
+"n": 44
+},
+{
+"id": "15WNdffTzmKyMgry42GudPpjNgdd_iIQB",
+"path": "o lanterna verde (2018) Morrison",
+"n": 13
+},
+{
+"id": "1JI23EPss8WOx9z240-yIHfL1KA-IrEtB",
+"path": "O Lanterna Verde – Temporada Dois ",
+"n": 12
+},
+{
+"id": "1_tKvYiPvEbivNyzSclCtJM-KdvcX5IPs",
+"path": "renascimento",
+"n": 6
+},
+{
+"id": "1RMWZd5hECWHO6Ei-yjJF1tIAhrWbrDZw",
+"path": "Setor Final(Far Sector) 1-12",
+"n": 12
+},
+{
+"id": "1yNpDgoEDAya3i-irTK-4ESyHx2f-U1bZ",
+"path": "Tropa dos lanternas verdes",
+"n": 64
+},
+{
+"id": "1lYueo5DSzrQDjleCgUlurIJ5Jwkfrybn",
+"path": "Tropa dos lanternas verdes/recarga",
+"n": 5
+}
+],
+"files": [
+{
+"id": "1CSjC_MCLZZXrq2LV6PX_Y5ebXSHC2wVu",
+"folder": false,
+"name": "Lanterna Verde A Nova Tropa #001 (Satelite Sq - Capas de gibis).cbr",
+"path": "1990/znova tropa",
+"size": 22945932
+},
+{
+"id": "1E-fnoA_m9ZAwGVyGrv3hobnsSoE1OSeL",
+"folder": false,
+"name": "Lanterna Verde A Nova Tropa #002 (Satelite Sq - Capas de gibis).cbr",
+"path": "1990/znova tropa",
+"size": 24092410
+},
+{
+"id": "1LBwxT0TMzQhUbyWdrfR7ZL8RXp0CYcny",
+"folder": false,
+"name": "Lanterna.Verde.V3.000.de.181.cbr",
+"path": "1990",
+"size": 8209154
+},
+{
+"id": "11r2VGzI9Z5mR1gN1N4MsBRMcrbDY-iSg",
+"folder": false,
+"name": "Lanternaverde 001.cbr",
+"path": "1990",
+"size": 34491947
+},
+{
+"id": "170UPTuxGEXeZsGJNFl5r0ONT4N7rOSE3",
+"folder": false,
+"name": "Lanternaverde 002.cbr",
+"path": "1990",
+"size": 43996310
+},
+{
+"id": "15Tsbozz_j4ze6Vuu85y3sZEHwrnQQ1eM",
+"folder": false,
+"name": "Lanternaverde 003.cbr",
+"path": "1990",
+"size": 11809419
+},
+{
+"id": "19ud320HfTBF5m8FSWH5MHVDsPime4biS",
+"folder": false,
+"name": "Lanternaverde 004.cbr",
+"path": "1990",
+"size": 9057423
+},
+{
+"id": "1E3ey6wS3yYbbnq6ZWjm0bHCgb9HTZ5kt",
+"folder": false,
+"name": "Lanternaverde 005.cbr",
+"path": "1990",
+"size": 8210857
+},
+{
+"id": "1XNX-0En-2NKqaqgpPMo6hGCDLBFKFA1C",
+"folder": false,
+"name": "Lanternaverde 006.cbz",
+"path": "1990",
+"size": 8501853
+},
+{
+"id": "1fYA7N7cdTr-M-wRsKDIuQRJMdj9-o5wG",
+"folder": false,
+"name": "Lanternaverde 007.cbz",
+"path": "1990",
+"size": 8345060
+},
+{
+"id": "1adBlq32q1TrOyi7RaIZjXVvODTNdf6Jm",
+"folder": false,
+"name": "Lanternaverde 008.cbr",
+"path": "1990",
+"size": 8227269
+},
+{
+"id": "1rS2t2-4mdtP3CuImy3khlJ2DOEhGMKPy",
+"folder": false,
+"name": "Lanternaverde 009.cbz",
+"path": "1990",
+"size": 7809631
+},
+{
+"id": "1LED0cb9jUhCHUE9NwgXDXUGMF0HUz9OB",
+"folder": false,
+"name": "Lanternaverde 010.cbz",
+"path": "1990",
+"size": 8174071
+},
+{
+"id": "13dT1pNv1XEdQ300Je1eVJnqZkKckC-E1",
+"folder": false,
+"name": "Lanternaverde 011.cbr",
+"path": "1990",
+"size": 7034214
+},
+{
+"id": "17j0zKDbCpW0qIbymVN2W5pCUw1e6wYmk",
+"folder": false,
+"name": "Lanternaverde 012.cbr",
+"path": "1990",
+"size": 7576169
+},
+{
+"id": "12iLVGApqDWI1enzgldEqUbGBqW-eZQgm",
+"folder": false,
+"name": "Lanternaverde 013.cbr",
+"path": "1990",
+"size": 16769684
+},
+{
+"id": "1caOL3EXdF_oiZomQOHlDHx4TRjQv8-15",
+"folder": false,
+"name": "Lanternaverde 014.cbr",
+"path": "1990",
+"size": 12104044
+},
+{
+"id": "1hKHr24Y7KaS4ubETNZBigBBNQFoP6-Yu",
+"folder": false,
+"name": "Lanternaverde 015.cbr",
+"path": "1990",
+"size": 17423877
+},
+{
+"id": "1MXofMi9q3WcjF4oehNKk9Dpxv2Sp4XGl",
+"folder": false,
+"name": "Lanternaverde 016.cbr",
+"path": "1990",
+"size": 8423055
+},
+{
+"id": "1QpdNgrJ8AWAqfJNZcB1RMq7HtyrxHyf2",
+"folder": false,
+"name": "Lanternaverde 017.cbr",
+"path": "1990",
+"size": 8744625
+},
+{
+"id": "1E5lnRPUpb5b0Tz8gLsvTfydOyTy0zxMY",
+"folder": false,
+"name": "Lanternaverde 018.cbr",
+"path": "1990",
+"size": 11500971
+},
+{
+"id": "1xgy8Mpum7ySEcJwuOFdhny9nhBuw1flM",
+"folder": false,
+"name": "Lanternaverde 019.pdf",
+"path": "1990",
+"size": 16155493
+},
+{
+"id": "10g5F9W04raGHynjGTdNKflhGKjzdeVmB",
+"folder": false,
+"name": "Lanternaverde 020.cbr",
+"path": "1990",
+"size": 9655725
+},
+{
+"id": "1zOdOnVFYmBrWcaYt8D7sEJCfrvo_Ryzj",
+"folder": false,
+"name": "Lanternaverde 021.cbr",
+"path": "1990",
+"size": 13052515
+},
+{
+"id": "1P-WHG4PkgVBkix69M9dsC4I8gFcIm4Ii",
+"folder": false,
+"name": "Lanternaverde 022.cbr",
+"path": "1990",
+"size": 10484642
+},
+{
+"id": "1Vwk0ZziOQcAlQ9vBAwnkhJxQyfAVnwqJ",
+"folder": false,
+"name": "Lanternaverde 023.cbr",
+"path": "1990",
+"size": 9366365
+},
+{
+"id": "1VoLIvwmWSVhn5BXqqP__dRGlEDvGXcPp",
+"folder": false,
+"name": "Lanternaverde 024.cbr",
+"path": "1990",
+"size": 8576928
+},
+{
+"id": "1FHt1iqep7f1lHrD8V-M8f4DOay4iroF_",
+"folder": false,
+"name": "Lanternaverde 025.cbr",
+"path": "1990",
+"size": 11112697
+},
+{
+"id": "12YXw673ahH0JwzBHeemY3KWj8fFerQoi",
+"folder": false,
+"name": "Lanternaverde 026.cbr",
+"path": "1990",
+"size": 9451332
+},
+{
+"id": "10FY542TiFOjuEXyA5oVmDjvKJSXtsRLq",
+"folder": false,
+"name": "Lanternaverde 027.cbr",
+"path": "1990",
+"size": 8018747
+},
+{
+"id": "12aTyx6dTr38pC9ZmyE1q570FjplNp72s",
+"folder": false,
+"name": "Lanternaverde 028.cbr",
+"path": "1990",
+"size": 12462788
+},
+{
+"id": "1K-CaY25qG-XDn_hEa8VWgk_fEsyadK1s",
+"folder": false,
+"name": "Lanternaverde 029.cbr",
+"path": "1990",
+"size": 9778944
+},
+{
+"id": "122xHjTrmxHm9eKVHOpS2oSSkgyQrl85j",
+"folder": false,
+"name": "Lanternaverde 030.cbr",
+"path": "1990",
+"size": 28634020
+},
+{
+"id": "1tSsnxS10qHKA_LNHxAj3zPVtFyoderUe",
+"folder": false,
+"name": "Lanternaverde 031.cbr",
+"path": "1990",
+"size": 32424535
+},
+{
+"id": "1ooOcsaHJaU1fndDazaetMumoYcNZWpq5",
+"folder": false,
+"name": "Lanternaverde 032.cbr",
+"path": "1990",
+"size": 28751898
+},
+{
+"id": "111iY9aYzpbUqxMgcK97mY3NDbmVmRWxU",
+"folder": false,
+"name": "Lanternaverde 033.cbr",
+"path": "1990",
+"size": 32986716
+},
+{
+"id": "1SY5WH6CogkdRANgfni-rzFRJ3rzO0SMo",
+"folder": false,
+"name": "Lanternaverde 034.cbr",
+"path": "1990",
+"size": 22271847
+},
+{
+"id": "1JXhAOSPOWRzPANWLKkqwy8szWEz5t_1r",
+"folder": false,
+"name": "Lanternaverde 035.cbr",
+"path": "1990",
+"size": 33013662
+},
+{
+"id": "1cmOFYkzOcfD2lIJ0ASDO4pZg-1sw_HDi",
+"folder": false,
+"name": "Lanternaverde 036.cbr",
+"path": "1990",
+"size": 36106379
+},
+{
+"id": "1wuBh_TC6VOtJmVY4qAvDXqQCU9nmmhDR",
+"folder": false,
+"name": "Lanternaverde 040.cbr",
+"path": "1990",
+"size": 25607245
+},
+{
+"id": "1X3kRalL0Xz90yXssAr7RwUCgMbVT6FZI",
+"folder": false,
+"name": "Lanternaverde 044.cbr",
+"path": "1990",
+"size": 8783514
+},
+{
+"id": "1hvSflPZKu8dYsTkemwUlwjtgAqWdk0-n",
+"folder": false,
+"name": "Lanternaverde 045.cbr",
+"path": "1990",
+"size": 9836787
+},
+{
+"id": "1k6LfweSMgoOC1W9knhrgPWSCzmIdiW8e",
+"folder": false,
+"name": "Lanternaverde 046.cbr",
+"path": "1990",
+"size": 11643084
+},
+{
+"id": "1DOmlidRdJOejMf8cXQDYWMAFMbTDB7EN",
+"folder": false,
+"name": "Lanternaverde 048.cbr",
+"path": "1990",
+"size": 46798442
+},
+{
+"id": "1Vzx7l2vcCqSP-Oeuc1gl23szGedYNy-z",
+"folder": false,
+"name": "Lanternaverde 049.cbr",
+"path": "1990",
+"size": 11922002
+},
+{
+"id": "1yt6uPynj3h10L1dG-axJWusyNXMt_Unc",
+"folder": false,
+"name": "Lanternaverde 050.cbr",
+"path": "1990",
+"size": 23473726
+},
+{
+"id": "1EdbwE1cNCP0FeNQNyv3HZZmcdTs_kU7T",
+"folder": false,
+"name": "Lanternaverde 051.cbr",
+"path": "1990",
+"size": 19354122
+},
+{
+"id": "1FiGAmnBa0t1Hp1NmjQEJ67cYK4DHp3rb",
+"folder": false,
+"name": "Lanternaverde 052.cbr",
+"path": "1990",
+"size": 10784638
+},
+{
+"id": "10dPGrUlYs4wI5CzTg08tst3A9sTLjMkE",
+"folder": false,
+"name": "Lanternaverde 053.cbr",
+"path": "1990",
+"size": 13707181
+},
+{
+"id": "10omvuICYRobLHtlioD8tE-1e_YxjAE_h",
+"folder": false,
+"name": "Lanternaverde 054.cbr",
+"path": "1990",
+"size": 12004667
+},
+{
+"id": "1GOJmSc6hP-Rx7CJyuvFJkKjsEGTh8_qM",
+"folder": false,
+"name": "Lanternaverde 055(2).cbr",
+"path": "1990",
+"size": 8209154
+},
+{
+"id": "1ugmQGMlUahAvNuLi44QK3W1XN8bX_6tS",
+"folder": false,
+"name": "Lanternaverde 055.cbr",
+"path": "1990",
+"size": 14753287
+},
+{
+"id": "17s63Q8eERhnTyTnO-SpLJ__PSV9hlXuO",
+"folder": false,
+"name": "Lanternaverde 056.cbr",
+"path": "1990",
+"size": 8436373
+},
+{
+"id": "1DPWfj5zWrzQ1dOK0q0p07UEOnZKSgbF6",
+"folder": false,
+"name": "Lanternaverde 057.cbr",
+"path": "1990",
+"size": 9015376
+},
+{
+"id": "1yJ0gGEhTbQStCd8THnbC732dM07zLY_X",
+"folder": false,
+"name": "Lanternaverde 058.cbr",
+"path": "1990",
+"size": 9345773
+},
+{
+"id": "15FPUggJsdGRzRgU42TFm_WREf_YyMO_Y",
+"folder": false,
+"name": "Lanternaverde 059.cbr",
+"path": "1990",
+"size": 5954734
+},
+{
+"id": "1jSOH9fT4UyBVsv2-yUzj_SGx6cgYl92S",
+"folder": false,
+"name": "Lanternaverde 060.cbr",
+"path": "1990",
+"size": 8194302
+},
+{
+"id": "1AvW9rdl8_jOdqdsZZN2iBCsao8ePOIEt",
+"folder": false,
+"name": "Lanternaverde 061.cbr",
+"path": "1990",
+"size": 24212656
+},
+{
+"id": "1HN-Ck0c-L5GfYGOWjIzwxY6Mb8Cn601n",
+"folder": false,
+"name": "Lanternaverde 062.cbr",
+"path": "1990",
+"size": 9977021
+},
+{
+"id": "1ri_yDF_0RPy7MNk8nCeeVQ221UyY_suP",
+"folder": false,
+"name": "Lanternaverde 063.cbr",
+"path": "1990",
+"size": 11923133
+},
+{
+"id": "16tp_U7UcehPII0TCngrY8-tqz9Q7mr4L",
+"folder": false,
+"name": "Lanternaverde 064.cbr",
+"path": "1990",
+"size": 13658758
+},
+{
+"id": "1ryf-iOZoj8gIHPOaMhBX1ByClkC62lKo",
+"folder": false,
+"name": "Lanternaverde 065.cbr",
+"path": "1990",
+"size": 9779596
+},
+{
+"id": "1JtNPeBOhV_youJoPiokqpyhkRXnYJ9QB",
+"folder": false,
+"name": "Lanternaverde 066.cbr",
+"path": "1990",
+"size": 12036139
+},
+{
+"id": "1ti6VQbceYT3tZv8IWFJAfjKTaIRrK9UU",
+"folder": false,
+"name": "Lanternaverde 067.cbr",
+"path": "1990",
+"size": 13012606
+},
+{
+"id": "1Yae90NGGLeN6xo66FpMudHioHtQUoK74",
+"folder": false,
+"name": "Lanternaverde 068.cbr",
+"path": "1990",
+"size": 14145009
+},
+{
+"id": "1Bj36pTLYNbfrxRXC_f7VNHnn4lKhGVWa",
+"folder": false,
+"name": "Lanternaverde 069.cbr",
+"path": "1990",
+"size": 10448106
+},
+{
+"id": "19J3MZew92T7QuKtDse2ROzKFlK_5ji2J",
+"folder": false,
+"name": "Lanternaverde 070.cbr",
+"path": "1990",
+"size": 10231034
+},
+{
+"id": "1Aq6NqGVigKMXNg4chY15x-3dcdLcU38G",
+"folder": false,
+"name": "Lanternaverde 071.cbr",
+"path": "1990",
+"size": 9424194
+},
+{
+"id": "1_s8vmnU7r4K23g1HcKW9aDUE607VbfWY",
+"folder": false,
+"name": "Lanternaverde 072.cbr",
+"path": "1990",
+"size": 10613931
+},
+{
+"id": "1obov2u2mXG5mXmu6Nw0TXWv-QzWGPag-",
+"folder": false,
+"name": "Lanternaverde 073.cbr",
+"path": "1990",
+"size": 10735907
+},
+{
+"id": "1H1cfIM8W698_SZNrfw8ncY21bk6v5NdE",
+"folder": false,
+"name": "Lanternaverde 074.cbr",
+"path": "1990",
+"size": 10607300
+},
+{
+"id": "1pWZO9LWOblI1E9v9BFfBKUp6fSgroDnb",
+"folder": false,
+"name": "Lanternaverde 075.cbr",
+"path": "1990",
+"size": 10878894
+},
+{
+"id": "1kJ3n5yDwo1S-8k7vWpU0taPeq69ZfCW0",
+"folder": false,
+"name": "Lanternaverde 076.cbz",
+"path": "1990",
+"size": 8430736
+},
+{
+"id": "1g9H0xbkvu7F_SUCDTs3KXpHgu_VJ4Qcu",
+"folder": false,
+"name": "Lanternaverde 077.cbz",
+"path": "1990",
+"size": 7836674
+},
+{
+"id": "1ImjjOqep8jDrSxJmYfMbsEkX4cg7QgqO",
+"folder": false,
+"name": "Lanternaverde 078.cbz",
+"path": "1990",
+"size": 7834744
+},
+{
+"id": "1SrNCKUWWo01mMlcVRs362gqnIsblxcR0",
+"folder": false,
+"name": "Lanternaverde 079.cbz",
+"path": "1990",
+"size": 8651075
+},
+{
+"id": "1KRFWmOE_m-0qmloXqtkz7tTAPeiv2EUp",
+"folder": false,
+"name": "Lanternaverde 080.cbz",
+"path": "1990",
+"size": 4922092
+},
+{
+"id": "14s89vBShWcMOT5Y9fTegMUcmrAwmdE9Z",
+"folder": false,
+"name": "Lanternaverde 081.cbz",
+"path": "1990",
+"size": 6736953
+},
+{
+"id": "1L3eXc4V5GM5Ci1l7Vv3Gb1gZbbXpRZ9E",
+"folder": false,
+"name": "Lanternaverde 082.cbz",
+"path": "1990",
+"size": 7677815
+},
+{
+"id": "1-dZucD1lc7Ilg1wPsQ1oTt_07EgPSKRB",
+"folder": false,
+"name": "Lanternaverde 083.cbr",
+"path": "1990",
+"size": 10737319
+},
+{
+"id": "1fI5q9QAFl51oLqE7ZBC30VNwSHeeawr2",
+"folder": false,
+"name": "Lanternaverde 084.cbr",
+"path": "1990",
+"size": 11085699
+},
+{
+"id": "1C-sr4BAJ3kYlU00vOCzNF14TrupLUV0E",
+"folder": false,
+"name": "Lanternaverde 085.cbr",
+"path": "1990",
+"size": 10966632
+},
+{
+"id": "1c1BFfcoMmQsemLcVHVIz5DWlIYqdHYKR",
+"folder": false,
+"name": "Lanternaverde 086.cbr",
+"path": "1990",
+"size": 12006768
+},
+{
+"id": "1L9L0m2pS5vF443DTkc-ZHX0k9zcaD_Ut",
+"folder": false,
+"name": "Lanternaverde 087.cbr",
+"path": "1990",
+"size": 11847657
+},
+{
+"id": "1JdKtzuE7alVpWzdU3UwkUET0mGfBG1L5",
+"folder": false,
+"name": "Lanternaverde 088.cbr",
+"path": "1990",
+"size": 6964156
+},
+{
+"id": "1RonGqizZ4yL7PAbVfwJtBc_XwpkQkTxk",
+"folder": false,
+"name": "Lanternaverde 089.pdf",
+"path": "1990",
+"size": 8548843
+},
+{
+"id": "1TBM776SktqOJfFH0Z_XXGN7IYdieXI9b",
+"folder": false,
+"name": "Lanternaverde 090.cbr",
+"path": "1990",
+"size": 8679711
+},
+{
+"id": "1iFjd48qsr_xJfO-QX61KU1J3q5jt7wCc",
+"folder": false,
+"name": "Lanternaverde 091.cbr",
+"path": "1990",
+"size": 7994865
+},
+{
+"id": "17ss2qtvyx84PwlpKsLYfhk-php34GGFu",
+"folder": false,
+"name": "Lanternaverde 092.cbr",
+"path": "1990",
+"size": 7951121
+},
+{
+"id": "1xvyQqrMGrR6y4LuisItMQKvfkMRWLJfJ",
+"folder": false,
+"name": "Lanternaverde 093.cbr",
+"path": "1990",
+"size": 22367391
+},
+{
+"id": "1eeOxy2i8D75aJAWaSBXgSIAxxYZ4vXNI",
+"folder": false,
+"name": "Lanternaverde 094.cbr",
+"path": "1990",
+"size": 12642221
+},
+{
+"id": "1gI0qbA6qADSrve_lv6v8Fl9VMNGte6lG",
+"folder": false,
+"name": "Lanternaverde 095.cbr",
+"path": "1990",
+"size": 24072608
+},
+{
+"id": "1yr2RfwbfUo6OxUyfV1QxaEwHcreUaYOX",
+"folder": false,
+"name": "Lanternaverde 096.cbz",
+"path": "1990",
+"size": 7560377
+},
+{
+"id": "1FqfAu4Fbyt1S8MtWKBMVRmT4HOH_RAnw",
+"folder": false,
+"name": "Lanternaverde 097.cbz",
+"path": "1990",
+"size": 10642100
+},
+{
+"id": "1zD3I3K1NfDzGpFcohvcH3XpTtG0-pgNf",
+"folder": false,
+"name": "Lanternaverde 098.cbz",
+"path": "1990",
+"size": 10318273
+},
+{
+"id": "1ZNfyc0scPIltlURIIg2Zhyu6gOQk7-qS",
+"folder": false,
+"name": "Lanternaverde 099.cbz",
+"path": "1990",
+"size": 9927619
+},
+{
+"id": "1sBOJkoaErbaa45KMG9vVkeMC-iNGh33y",
+"folder": false,
+"name": "Lanternaverde 100.cbz",
+"path": "1990",
+"size": 14288102
+},
+{
+"id": "1DJ7o7nWedi0O7sne_Kr5EkMPs2NsJ2N1",
+"folder": false,
+"name": "Lanternaverde 101.cbz",
+"path": "1990",
+"size": 8993822
+},
+{
+"id": "1Z6CrUeCKXppcq9SP1lu9UHcwML8D3wYp",
+"folder": false,
+"name": "Lanternaverde 102(10000).cbz",
+"path": "1990",
+"size": 7686535
+},
+{
+"id": "1rs1ajZvRn8yKjnUPj2o6-saXb2eYuWre",
+"folder": false,
+"name": "Lanternaverde 102.cbz",
+"path": "1990",
+"size": 8645071
+},
+{
+"id": "1WsBFIKPJ8YLrUs3hu5NoOZcBmjP8ZJs1",
+"folder": false,
+"name": "Lanternaverde 103.cbz",
+"path": "1990",
+"size": 7451737
+},
+{
+"id": "1ADwEuozCTvbUVyurXDk1ynspsnx2-lzQ",
+"folder": false,
+"name": "Lanternaverde 104.cbr",
+"path": "1990",
+"size": 8335203
+},
+{
+"id": "1VJ3aH8UFEQla8toErKrbyX-15D88YAn_",
+"folder": false,
+"name": "Lanternaverde 105.cbr",
+"path": "1990",
+"size": 8644040
+},
+{
+"id": "14bKDT8Zu6Mok5l-GPolbDTV4yXf5gltP",
+"folder": false,
+"name": "Lanternaverde 106.cbr",
+"path": "1990",
+"size": 8682967
+},
+{
+"id": "1vG8LzhIjCDiYtxOdD8oWqL0e62OAYL3K",
+"folder": false,
+"name": "Lanternaverde 107.cbr",
+"path": "1990",
+"size": 8904800
+},
+{
+"id": "1zog0cm9555iBU8MWXqJGdOcq13utdHrp",
+"folder": false,
+"name": "Lanternaverde 108.cbr",
+"path": "1990",
+"size": 8326217
+},
+{
+"id": "1IWjT5eTjV_MDOi4vdo4NwniM7WAPNicT",
+"folder": false,
+"name": "Lanternaverde 109.cbr",
+"path": "1990",
+"size": 7533087
+},
+{
+"id": "1Bct_xA5AU605gaWZTitJi9qz72jxmxua",
+"folder": false,
+"name": "Lanternaverde 110.cbz",
+"path": "1990",
+"size": 10223563
+},
+{
+"id": "12p3boOImovIgyDjPP1NLCKFVVz77H-On",
+"folder": false,
+"name": "Lanternaverde 111.cbr",
+"path": "1990",
+"size": 10051857
+},
+{
+"id": "1G_cMk6jvqWk4AzQSFjeR83acGfk0WpkE",
+"folder": false,
+"name": "Lanternaverde 112.cbr",
+"path": "1990",
+"size": 11285944
+},
+{
+"id": "1epi5ZIizjo4uRbi3WGnoFzWwhxAAphQp",
+"folder": false,
+"name": "Lanternaverde 113.cbr",
+"path": "1990",
+"size": 5826301
+},
+{
+"id": "1bflxprSoyVDNIvCS3L7ZN4wqPEisUg3d",
+"folder": false,
+"name": "Lanternaverde 114.cbr",
+"path": "1990",
+"size": 5551821
+},
+{
+"id": "1uaBuGTOY_fDvjRod26P1WE4B1W_yTxcN",
+"folder": false,
+"name": "Lanternaverde 115.cbr",
+"path": "1990",
+"size": 36115270
+},
+{
+"id": "1pwD1XrazlmPFQsQY4-r1cP-JLhxO8mRr",
+"folder": false,
+"name": "Lanternaverde 116.cbr",
+"path": "1990",
+"size": 28272718
+},
+{
+"id": "1HWcgSG92JxPPAMoBYO4L5gPlofy7pFuJ",
+"folder": false,
+"name": "Lanternaverde 117.cbr",
+"path": "1990",
+"size": 45950424
+},
+{
+"id": "1bdtwX0yj5FFQ-UFGWFe9lIq9lAsbiWrY",
+"folder": false,
+"name": "Lanternaverde 118.cbz",
+"path": "1990",
+"size": 5469016
+},
+{
+"id": "1xUBtAwltinAeqRO8QbJMUQaNCOuJ4a4p",
+"folder": false,
+"name": "Lanternaverde 119.cbr",
+"path": "1990",
+"size": 7615242
+},
+{
+"id": "15S8PN2IWMkta-hfob7LK2kr4hj4mFFJ7",
+"folder": false,
+"name": "Lanternaverde 126.cbr",
+"path": "1990",
+"size": 5991266
+},
+{
+"id": "1HffqReD_LQY6nPoj_yOES_oXdPBK7PtN",
+"folder": false,
+"name": "Lanternaverde 127.cbr",
+"path": "1990",
+"size": 8908058
+},
+{
+"id": "1ovT27tDehOVrswgyMBW6HWQ-Fv8_mKme",
+"folder": false,
+"name": "Lanternaverde 128.cbr",
+"path": "1990",
+"size": 8458052
+},
+{
+"id": "1zgtAsTBTyxSg8A0tVyM8E2FVLivkD_DZ",
+"folder": false,
+"name": "Lanternaverde 129.cbr",
+"path": "1990",
+"size": 8942123
+},
+{
+"id": "1LxMQlZuy3P-mihKSDPpQtrTIdCG65d3n",
+"folder": false,
+"name": "Lanternaverde 130.cbr",
+"path": "1990",
+"size": 9026861
+},
+{
+"id": "1_65X5O6TMNqdJ4exrUNR7LaVT4FpqYKd",
+"folder": false,
+"name": "Lanternaverde 138.cbr",
+"path": "1990",
+"size": 3687363
+},
+{
+"id": "12rIvVhu9pMO524JE10iPTTh8Hec0Vr3y",
+"folder": false,
+"name": "Lanternaverde 139.cbr",
+"path": "1990",
+"size": 3190601
+},
+{
+"id": "1F_lXanoJYv-WLqkdSJtGcz6rMLjcnPte",
+"folder": false,
+"name": "Lanternaverde 140.cbr",
+"path": "1990",
+"size": 6393129
+},
+{
+"id": "1WawJgTn7ovK3pP5Uxq6eSs04OGjJZRlA",
+"folder": false,
+"name": "Lanternaverde 141.cbr",
+"path": "1990",
+"size": 8314923
+},
+{
+"id": "1F0H2qnbSnZO_pai9mG3z34AkVK8-hugb",
+"folder": false,
+"name": "Lanternaverde 142.cbr",
+"path": "1990",
+"size": 10232078
+},
+{
+"id": "1XQ4mVrdCBq-AKcLHt1UsZg1E74vHW73m",
+"folder": false,
+"name": "Lanternaverde 143.cbz",
+"path": "1990",
+"size": 4709305
+},
+{
+"id": "1wsillzr9UScf1azY9HHIh_GG4grQRUXT",
+"folder": false,
+"name": "Lanternaverde 144.cbr",
+"path": "1990",
+"size": 10540937
+},
+{
+"id": "1aMMpK2tmfjDK0GZzW4u6PMKmQlizs1sz",
+"folder": false,
+"name": "Lanternaverde 145.cbr",
+"path": "1990",
+"size": 9046622
+},
+{
+"id": "1yyFAhbSrN__b4XD3ShsqG_fe_9queQmp",
+"folder": false,
+"name": "Lanternaverde 146.cbr",
+"path": "1990",
+"size": 9939221
+},
+{
+"id": "1QpgsgW8VShJbj6pTo12C4xgx7sxLSS7l",
+"folder": false,
+"name": "Lanternaverde 147.cbr",
+"path": "1990",
+"size": 9344895
+},
+{
+"id": "15igt5lIUOwGhHWscQq5w13cDR-hCgJiE",
+"folder": false,
+"name": "Lanternaverde 148.cbr",
+"path": "1990",
+"size": 11101779
+},
+{
+"id": "1whADUfme_ML8p2XkBUdqn9WawUE5olRD",
+"folder": false,
+"name": "Lanternaverde 149.cbr",
+"path": "1990",
+"size": 7663336
+},
+{
+"id": "1_vEzLLKbp_tMPfhiOVuaHOorzJbCEP-Z",
+"folder": false,
+"name": "Lanternaverde 150.cbr",
+"path": "1990",
+"size": 14673572
+},
+{
+"id": "1YOV_AVEitLMQ2SfGWkUZLZDC3rvTRvSZ",
+"folder": false,
+"name": "Lanternaverde 151.cbr",
+"path": "1990",
+"size": 10207934
+},
+{
+"id": "1iuiJ0K5N73N_GgyX_IwTJMo48xE2x0a4",
+"folder": false,
+"name": "Lanternaverde 152.cbr",
+"path": "1990",
+"size": 10446983
+},
+{
+"id": "1ExR9wQlknxxHCH9b_zKNe478sLTOL70A",
+"folder": false,
+"name": "Lanternaverde 153.cbr",
+"path": "1990",
+"size": 11069087
+},
+{
+"id": "1CkfjLSJYlgubT8dEBe35zFKnWYcpI5j-",
+"folder": false,
+"name": "Lanternaverde 154.cbr",
+"path": "1990",
+"size": 8764791
+},
+{
+"id": "1H_wojdjUWB-3qbsx8eVas5b10E_LHHb9",
+"folder": false,
+"name": "Lanternaverde 155.cbr",
+"path": "1990",
+"size": 9098875
+},
+{
+"id": "1UqjOyocgIcQAmzyL4GuFzkFwpBW5-hOI",
+"folder": false,
+"name": "Lanternaverde 156.cbr",
+"path": "1990",
+"size": 9971572
+},
+{
+"id": "1epaCf_v_ykhGp7bhiE71_w55U9qeFAN3",
+"folder": false,
+"name": "Lanternaverde 157.cbr",
+"path": "1990",
+"size": 9526491
+},
+{
+"id": "1b1GfRGq15iMUR3BJvEws1MUVUzo9S5Ve",
+"folder": false,
+"name": "Lanternaverde 158.cbr",
+"path": "1990",
+"size": 7012778
+},
+{
+"id": "1zZUtC7shN10qPDptuV7uT8eYQrp0qB__",
+"folder": false,
+"name": "Lanternaverde 159.cbr",
+"path": "1990",
+"size": 6994023
+},
+{
+"id": "1IqmrNG3vLGAHNYPnaMTgB31BnD4niNEL",
+"folder": false,
+"name": "Lanternaverde 160.cbr",
+"path": "1990",
+"size": 7082219
+},
+{
+"id": "18xiVwMn88ijvZc5sStk2AYR7QvhWwbxJ",
+"folder": false,
+"name": "Lanternaverde 161.cbr",
+"path": "1990",
+"size": 6702107
+},
+{
+"id": "1UlnE1Btt-Ft0XrNZdcBVX08jH-cLHkYg",
+"folder": false,
+"name": "Lanternaverde 162.cbr",
+"path": "1990",
+"size": 7847496
+},
+{
+"id": "1lZw0KQALDKTWqbpYyYlT5UObZY2hA3lE",
+"folder": false,
+"name": "Lanternaverde 163.cbr",
+"path": "1990",
+"size": 8186836
+},
+{
+"id": "17fz-Kxa3JNL1lIae4ZY0VX1rvdOV89WC",
+"folder": false,
+"name": "Lanternaverde 164.cbr",
+"path": "1990",
+"size": 8666722
+},
+{
+"id": "1he9GWSxUxohQZhdWE_bCECjwp0WEeVbT",
+"folder": false,
+"name": "Lanternaverde 165.cbr",
+"path": "1990",
+"size": 7779916
+},
+{
+"id": "1bO9DnN-aJNa2PgfwdP5svRa9eX6aUqRD",
+"folder": false,
+"name": "Lanternaverde 166.cbr",
+"path": "1990",
+"size": 8366649
+},
+{
+"id": "1vDwmFq8o4DfqqhlBwgXM_7AhoA-6VQqn",
+"folder": false,
+"name": "Lanternaverde 167.cbr",
+"path": "1990",
+"size": 7130115
+},
+{
+"id": "1fBdsGf9QttHBgeCb8sU0v6yO-wGL5jPH",
+"folder": false,
+"name": "Lanternaverde 168.cbr",
+"path": "1990",
+"size": 10256537
+},
+{
+"id": "1h8pRJ8zlJsmWONf4UqHFT7V4E8rZFb2R",
+"folder": false,
+"name": "Lanternaverde 169.cbr",
+"path": "1990",
+"size": 11357248
+},
+{
+"id": "1jpgwjCTbGBmbPscVBJdSsxjxbYgFzxHQ",
+"folder": false,
+"name": "Lanternaverde 170.cbr",
+"path": "1990",
+"size": 10257561
+},
+{
+"id": "1VFeAj40zyqOwQE_TZUr_hn8DtB74Tdxr",
+"folder": false,
+"name": "Lanternaverde 171.cbr",
+"path": "1990",
+"size": 8586234
+},
+{
+"id": "1GHygv44v94P92LU8MziKaGH4AJm7Q8M5",
+"folder": false,
+"name": "Lanternaverde 172.cbr",
+"path": "1990",
+"size": 8402041
+},
+{
+"id": "1VlTOBuoGE1mPvtmM8HdQ7wa7_hXjuS04",
+"folder": false,
+"name": "Lanternaverde 173.cbr",
+"path": "1990",
+"size": 7375319
+},
+{
+"id": "1wjh5cnz9sDzMp0JLmiSOOUYF7madY3nD",
+"folder": false,
+"name": "Lanternaverde 174.cbr",
+"path": "1990",
+"size": 8476941
+},
+{
+"id": "1u6GxWPxarbnfUIJr14qfYzmUsUyeubDr",
+"folder": false,
+"name": "Lanternaverde 175.cbr",
+"path": "1990",
+"size": 11986615
+},
+{
+"id": "1p4sUkrK_WFz0n3kxaS8TPJsc2vYmrAG8",
+"folder": false,
+"name": "Lanternaverde 176.cbr",
+"path": "1990",
+"size": 10416337
+},
+{
+"id": "1m-_O-Dx7gv5hT_vFn7x0PrRBvPQ4xSzQ",
+"folder": false,
+"name": "Lanternaverde 177.cbr",
+"path": "1990",
+"size": 11173106
+},
+{
+"id": "1zbPmIpyJbkOeoLhWvkTzzYVOO7XwyeHd",
+"folder": false,
+"name": "Lanternaverde 178.cbr",
+"path": "1990",
+"size": 9329844
+},
+{
+"id": "1AH0ZYMxjnaltWpK8yyIn-t0SHA2UJg5L",
+"folder": false,
+"name": "Lanternaverde 179.cbr",
+"path": "1990",
+"size": 8588155
+},
+{
+"id": "1MY69BeR9JJ_ljZdja-vkK3DN0Jk696zZ",
+"folder": false,
+"name": "Lanternaverde 180.cbr",
+"path": "1990",
+"size": 10164666
+},
+{
+"id": "1CxxszDsYBXVn6ZMY_qt67UirdgWHPu97",
+"folder": false,
+"name": "Lanternaverde 181.cbr",
+"path": "1990",
+"size": 6184427
+},
+{
+"id": "16ox302YKSmBxtoGK1iT3YFc924XzNrUk",
+"folder": false,
+"name": "Arquivos Secretos & Origens Lanterna Verde 2005 (Satélite-SQ).cbr",
+"path": "2005",
+"size": 70957494
+},
+{
+"id": "1einXr7ZgbDZAQkQgO1OY__wWc8LbLdoN",
+"folder": false,
+"name": "v4 01.cbr",
+"path": "2005",
+"size": 8848806
+},
+{
+"id": "15cL1DHUb-wklEgJ28LqXy-5WZIfWlezW",
+"folder": false,
+"name": "v4 010.cbz",
+"path": "2005",
+"size": 8749819
+},
+{
+"id": "1E3rDrcRDk1mz1Oj1m6HsI8E-EPU2-jLX",
+"folder": false,
+"name": "v4 011.cbz",
+"path": "2005",
+"size": 12696699
+},
+{
+"id": "19hetpTLpnes2ZxUebpvCSCmOcS5HRMb8",
+"folder": false,
+"name": "v4 012.cbz",
+"path": "2005",
+"size": 11471753
+},
+{
+"id": "113nwdxiz1NjbPHhb7r3PlkK4v6BXDVam",
+"folder": false,
+"name": "v4 013.cbz",
+"path": "2005",
+"size": 13941208
+},
+{
+"id": "1HIg7PTGvoCZw9mb7T3RG9BtJbXMMnk8l",
+"folder": false,
+"name": "v4 014.cbz",
+"path": "2005",
+"size": 13133645
+},
+{
+"id": "11NFuRvTzoBaOWC84fY_LhaHsPYuhF-Oe",
+"folder": false,
+"name": "v4 015.cbz",
+"path": "2005",
+"size": 7725247
+},
+{
+"id": "1Xq7giN59wbSx24ACDspbKFhQnk_JQ2eq",
+"folder": false,
+"name": "v4 016.cbz",
+"path": "2005",
+"size": 8873941
+},
+{
+"id": "1MIUmjAyC4p_fB7YHod3AsKmSmovPHxkW",
+"folder": false,
+"name": "v4 017.cbz",
+"path": "2005",
+"size": 10064273
+},
+{
+"id": "1rYe6KQeOylXFr2W0yu1PJZoyyEsIeHaI",
+"folder": false,
+"name": "v4 018.cbz",
+"path": "2005",
+"size": 6997299
+},
+{
+"id": "11CU6Eqb9YBQxOQGryxElLe8Cw1t-Qbk4",
+"folder": false,
+"name": "v4 019.cbz",
+"path": "2005",
+"size": 11189607
+},
+{
+"id": "1Bp5bb_dSRryXJ1y-UUEw8nm9-B3b2Pp2",
+"folder": false,
+"name": "v4 02.cbr",
+"path": "2005",
+"size": 6326202
+},
+{
+"id": "11qZIZ9-eAPA0sPBLuijog9Ir0UqetjBu",
+"folder": false,
+"name": "v4 020.cbz",
+"path": "2005",
+"size": 7842043
+},
+{
+"id": "1GZ4NQx-4frEsxgNBd5f_xGOCvEAjxig5",
+"folder": false,
+"name": "v4 021.cbz",
+"path": "2005",
+"size": 8497062
+},
+{
+"id": "1lOnVzxdouYdhuNvFVlMxuZrFG7mSlL8r",
+"folder": false,
+"name": "v4 022.cbz",
+"path": "2005",
+"size": 10385784
+},
+{
+"id": "1zrzJZCboWtX8mP-ip89YpGHJQ2Z2DmG-",
+"folder": false,
+"name": "v4 023.cbr",
+"path": "2005",
+"size": 9082045
+},
+{
+"id": "1DgOylU9d9frjp-_XGiEhYHDDbT5eBZ14",
+"folder": false,
+"name": "v4 024.cbz",
+"path": "2005",
+"size": 9452517
+},
+{
+"id": "1DiTKIS3yCbliWPRo3sYznHzQba_zZ63B",
+"folder": false,
+"name": "v4 025.CBR",
+"path": "2005",
+"size": 21056126
+},
+{
+"id": "1smGNWKx-jMrDm1I5xws2ZCwcrdFiM0Xi",
+"folder": false,
+"name": "v4 026.cbz",
+"path": "2005",
+"size": 7423757
+},
+{
+"id": "19m2rfBNRlt1fimutoRIfY20csHcyfjf_",
+"folder": false,
+"name": "v4 027.cbz",
+"path": "2005",
+"size": 8302984
+},
+{
+"id": "1KrpVHH8mH8HFGtYsMw5a65XIzJ-22bU2",
+"folder": false,
+"name": "v4 028.cbz",
+"path": "2005",
+"size": 9435883
+},
+{
+"id": "1Uyc6N1u4cfQ1a8KLT9RtBfilqgezYKYF",
+"folder": false,
+"name": "v4 029.cbr",
+"path": "2005",
+"size": 10097442
+},
+{
+"id": "1ys9g4xTOLHEqzzYbf_-fbyUWY6BjJNiI",
+"folder": false,
+"name": "v4 03.cbr",
+"path": "2005",
+"size": 7787681
+},
+{
+"id": "1vJa3BIqxB2d4TTP_tx9GF-au2sANpyL0",
+"folder": false,
+"name": "v4 030.cbz",
+"path": "2005",
+"size": 12917032
+},
+{
+"id": "1k6e5Lga5ppK9EKy4IQ8W9toswak3GvxI",
+"folder": false,
+"name": "v4 031.cbz",
+"path": "2005",
+"size": 13434794
+},
+{
+"id": "1i6B0nXW_E4vpqw_igE1MswM_tFHFTj1W",
+"folder": false,
+"name": "v4 032.cbz",
+"path": "2005",
+"size": 14451273
+},
+{
+"id": "1BfapOX3yUinPPLJjvbkbWKOF11wEnvmB",
+"folder": false,
+"name": "v4 033.cbz",
+"path": "2005",
+"size": 16469281
+},
+{
+"id": "1OZnv_FDNoc9i9w-0XC1usvQZD-NaOxiB",
+"folder": false,
+"name": "v4 034.cbz",
+"path": "2005",
+"size": 14464117
+},
+{
+"id": "1IqMSUJPiZ71T17Ij0o3L7ZanEahOut8G",
+"folder": false,
+"name": "v4 035.cbz",
+"path": "2005",
+"size": 15659972
+},
+{
+"id": "1LtLZ407GwpdQ3Ywk4HsdspP4pX7-6XkZ",
+"folder": false,
+"name": "v4 036.cbz",
+"path": "2005",
+"size": 11352256
+},
+{
+"id": "197W9b_f2puJsTqUfXZeDs66tEDVT1VEW",
+"folder": false,
+"name": "v4 037.cbz",
+"path": "2005",
+"size": 10203289
+},
+{
+"id": "1fDbKT6zlsVxsssfcgMwF-cqqgb3AsknC",
+"folder": false,
+"name": "v4 038.cbz",
+"path": "2005",
+"size": 10807150
+},
+{
+"id": "1YLhq6ASdhMrSF8iY6MrIk8GaCNYJE1Oq",
+"folder": false,
+"name": "v4 039.cbz",
+"path": "2005",
+"size": 10591761
+},
+{
+"id": "1ya0X8AhB0Gp-jiJ9U5yWfTPm_tMLyU9R",
+"folder": false,
+"name": "v4 04.cbr",
+"path": "2005",
+"size": 8188835
+},
+{
+"id": "1sOsV2YWwER8trJiFxRBjV-m0FNrVO7KC",
+"folder": false,
+"name": "v4 040.cbz",
+"path": "2005",
+"size": 11904479
+},
+{
+"id": "1wPzAOJNDmz4j517I4yFf_nUTKf77Hxfs",
+"folder": false,
+"name": "v4 041.cbr",
+"path": "2005",
+"size": 14348893
+},
+{
+"id": "1zZCBFMw5oDXSIPDVMDSZ80mpqcT6MwUf",
+"folder": false,
+"name": "v4 042.cbr",
+"path": "2005",
+"size": 14337347
+},
+{
+"id": "1DJDP5XLkPFqv7_Z5eI7YuHAJJ8dyBdK5",
+"folder": false,
+"name": "v4 043.cbr",
+"path": "2005",
+"size": 15239829
+},
+{
+"id": "1DdgutjV217vU45ePxMBVvaZFYawyzRMT",
+"folder": false,
+"name": "v4 044.cbz",
+"path": "2005",
+"size": 12405919
+},
+{
+"id": "1Iy57oSVAVRSstOtvYPBpR7LUI8baIG1G",
+"folder": false,
+"name": "v4 045.cbz",
+"path": "2005",
+"size": 15338113
+},
+{
+"id": "1qveMFFddf9XDy_p1H15KigCUjrnTjbgV",
+"folder": false,
+"name": "v4 046.cbz",
+"path": "2005",
+"size": 12574488
+},
+{
+"id": "1eXLV_gB6fcX4NjfJhx1oK_SL3Y5HFXSQ",
+"folder": false,
+"name": "v4 047.cbz",
+"path": "2005",
+"size": 9997622
+},
+{
+"id": "1C4Y0eo-NLtSrBoKkN9mCX-TFaCoROB_6",
+"folder": false,
+"name": "v4 048.cbr",
+"path": "2005",
+"size": 10224698
+},
+{
+"id": "15Cu-VUZy1kkvoBwEeIyuxBXZnavPMB4P",
+"folder": false,
+"name": "v4 05.cbr",
+"path": "2005",
+"size": 10834073
+},
+{
+"id": "1fX73sYkAxXSgfc5KnWU1eRJ6aUEryRNe",
+"folder": false,
+"name": "v4 050.cbr",
+"path": "2005",
+"size": 17245350
+},
+{
+"id": "17Zakr5_KfWFnIsM4_fiCA2lzWFPIua71",
+"folder": false,
+"name": "v4 051.cbr",
+"path": "2005",
+"size": 13980843
+},
+{
+"id": "1jV2V6RxoVaF3E0PciCcEGAajCwVn5T5Z",
+"folder": false,
+"name": "v4 052.cbr",
+"path": "2005",
+"size": 14022780
+},
+{
+"id": "1NGFVja7pDSsBKTIld2hjKmnm2SWcyLHj",
+"folder": false,
+"name": "v4 053.cbr",
+"path": "2005",
+"size": 12175715
+},
+{
+"id": "17qKXWPOK9OTJeJKDQZ5RBWuqoj99eiuF",
+"folder": false,
+"name": "v4 054.cbr",
+"path": "2005",
+"size": 12142336
+},
+{
+"id": "1MIWy5LKComezW3QBgMeFso1-MDVaBdEF",
+"folder": false,
+"name": "v4 055.cbr",
+"path": "2005",
+"size": 12760292
+},
+{
+"id": "1TlEB-cWWar8jAvalqLBTMrJk7FjrHjmB",
+"folder": false,
+"name": "v4 056.cbr",
+"path": "2005",
+"size": 12935327
+},
+{
+"id": "1idj8g8454ua39P0KoluN-D1OLHyrbFI0",
+"folder": false,
+"name": "v4 057.cbr",
+"path": "2005",
+"size": 15708319
+},
+{
+"id": "1Jw7VeSCMCwihwqpUonNDXxCgsd2DlVqC",
+"folder": false,
+"name": "v4 058.cbr",
+"path": "2005",
+"size": 11979138
+},
+{
+"id": "1XnJEkYeLCT-ql9xO7ACbI2RmCxFbbiy1",
+"folder": false,
+"name": "v4 059.cbr",
+"path": "2005",
+"size": 12276125
+},
+{
+"id": "1sjd6LZYIk8SpwfCUQhf8pL9UWWLA0CFw",
+"folder": false,
+"name": "v4 06.cbr",
+"path": "2005",
+"size": 8771740
+},
+{
+"id": "1ZhaucOGAjN7LZk8FzqRa1W3oRXOQretw",
+"folder": false,
+"name": "v4 060.cbr",
+"path": "2005",
+"size": 12753117
+},
+{
+"id": "1gEic1_yh7XbRbB5OQG9XCYHA9VbY25Wk",
+"folder": false,
+"name": "v4 061.cbr",
+"path": "2005",
+"size": 12108639
+},
+{
+"id": "1w7yKPBFUIi08e8xs2B741jZ8c8bhQL8W",
+"folder": false,
+"name": "v4 062.cbr",
+"path": "2005",
+"size": 11447008
+},
+{
+"id": "1vfRxHtmtr9TorTajw6wVdxBnRzOvyll9",
+"folder": false,
+"name": "v4 063.cbr",
+"path": "2005",
+"size": 13452551
+},
+{
+"id": "1KRrd8mABMUjcVPSRfc40H1792FxMvhKW",
+"folder": false,
+"name": "v4 064.cbr",
+"path": "2005",
+"size": 12879636
+},
+{
+"id": "14UBCH6AQSDN0HQiSlP4VUE0HxoFDv98S",
+"folder": false,
+"name": "v4 065.cbr",
+"path": "2005",
+"size": 18399223
+},
+{
+"id": "1vNPiFICS2SJ5Q9Fu6C5_WvYtWOMI0xVC",
+"folder": false,
+"name": "v4 066.cbr",
+"path": "2005",
+"size": 20787253
+},
+{
+"id": "1ZZes6ERe239p5HdZLYvWLbuijfZYAZcb",
+"folder": false,
+"name": "v4 067.cbr",
+"path": "2005",
+"size": 21041815
+},
+{
+"id": "1mqWXGOMZFSE4MpCyK8_DwbIK2dp9cXn_",
+"folder": false,
+"name": "v4 07.cbr",
+"path": "2005",
+"size": 9328447
+},
+{
+"id": "1urhUqC5bcvPmclToysTr7ifVY22Eg5Rj",
+"folder": false,
+"name": "v4 08.cbr",
+"path": "2005",
+"size": 9582103
+},
+{
+"id": "12LlWccoITmJDV0b7XW_G9GwdqhN_afC8",
+"folder": false,
+"name": "v4 09.cbr",
+"path": "2005",
+"size": 9979476
+},
+{
+"id": "10vENFYQDD_rRkL3wFHn378yS3aFAzugV",
+"folder": false,
+"name": "v4 49.cbr",
+"path": "2005",
+"size": 15298421
+},
+{
+"id": "1RAS9g2wmuV90DQ8mkOOo8EYYf4LvpxGB",
+"folder": false,
+"name": "2011 01.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 17071193
+},
+{
+"id": "1qOf2S4wC8g8Ixbzsek72fH4dENfc6K-4",
+"folder": false,
+"name": "2011 02.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 12991295
+},
+{
+"id": "1Chn0mQH4zThh_iFf1ZKN4D479Z1ywyfy",
+"folder": false,
+"name": "2011 03.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 14872620
+},
+{
+"id": "1amSDFZ6rpmxPbER3_MiJBtI6_gJF95Hb",
+"folder": false,
+"name": "2011 04.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 21293320
+},
+{
+"id": "1278XQ5AGaslOQTVwfN0KzBUMeNI3V5hT",
+"folder": false,
+"name": "2011 05.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 18422641
+},
+{
+"id": "1CnQDZsmh2a1p9Kyf_kDEtQOAEGTPl2Nb",
+"folder": false,
+"name": "2011 06.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 13956938
+},
+{
+"id": "1BZJ_fp_k8_MN89bHMiVUinVpCRDpVbUy",
+"folder": false,
+"name": "2011 07.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 19726887
+},
+{
+"id": "1sjgv5h2sqblHVrBKNSYJAOhfurccLChj",
+"folder": false,
+"name": "2011 08.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 14056710
+},
+{
+"id": "1Zdkp5zi7V8AYMpdQeEKGgmttmUw9-53F",
+"folder": false,
+"name": "2011 09.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 17661143
+},
+{
+"id": "14CBRrebueOgHVwRYEywOgZLB4j0Ipm3z",
+"folder": false,
+"name": "2011 10.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 16993261
+},
+{
+"id": "1Es3BfQCYkenl0QLSU0axtrHxnahYuSz8",
+"folder": false,
+"name": "2011 11.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 15618307
+},
+{
+"id": "1tdGmxZgouGLWp8oCGHGRJnm86Rqyjj7i",
+"folder": false,
+"name": "2011 12 (2).cbr",
+"path": "2011 (Geoff Johns)",
+"size": 14095804
+},
+{
+"id": "1u_OhuTOYrlOU-vUmctKV84gZVITQKQD_",
+"folder": false,
+"name": "2011 12.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 21492885
+},
+{
+"id": "1Z8vg4jzaeeHdofxpXJOfU8v7nRtgvhDr",
+"folder": false,
+"name": "2011 13.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 16945461
+},
+{
+"id": "1LveuB77qnU0-P5x-vnhRwdlFiTUu7wDT",
+"folder": false,
+"name": "2011 14.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 17595174
+},
+{
+"id": "1_6hWD0T_PoSZ7bhIIOPi1e-Pkn6M5gIF",
+"folder": false,
+"name": "2011 15.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 31153265
+},
+{
+"id": "1whNKXB5VOcFeaC7a6xo5cQ3osrPlRIuj",
+"folder": false,
+"name": "2011 16.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 29757348
+},
+{
+"id": "1kYRA5oppzNjKKomW9cBr_Fah8mounOqh",
+"folder": false,
+"name": "2011 17.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 29086036
+},
+{
+"id": "1O2EUZXv-OoQHqyF_qgq8d0bVA21LE7Rw",
+"folder": false,
+"name": "2011 18.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 34004899
+},
+{
+"id": "1PIck00OOoxOe0ZvjFdfiv1E_i1aJeSWZ",
+"folder": false,
+"name": "2011 19.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 41263240
+},
+{
+"id": "1S20Bvp4LW2TquladDh02iKUxK4heLyDx",
+"folder": false,
+"name": "2011 20.cbr",
+"path": "2011 (Geoff Johns)",
+"size": 103357918
+},
+{
+"id": "1KwtP2SmJFuFSkhDA6ChZLNUqtRXOAuDg",
+"folder": false,
+"name": "Lanterna Verde Anual #01 (2012) (Satélite-SQ).cbr",
+"path": "2011 (Geoff Johns)",
+"size": 40568925
+},
+{
+"id": "1LxN1hmAR4qcAPkqz1rDrICEHZNqUsebO",
+"folder": false,
+"name": "Lanterna Verde #21 (2013) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 29661379
+},
+{
+"id": "1NEajC6DRPNGjJfw2U5ILqVy_--HKF9ez",
+"folder": false,
+"name": "Lanterna Verde #22 (2013) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 30000658
+},
+{
+"id": "15UAUZQrszIM-wfsFtLXe2xAqcNXAUn22",
+"folder": false,
+"name": "Lanterna Verde #23 (2013) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 30784276
+},
+{
+"id": "1tkc56UPq4uGUmdikfE86i53rrrCfOoT5",
+"folder": false,
+"name": "Lanterna Verde #23.1 (2013) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 31738902
+},
+{
+"id": "1-N4IbHg9kKCTvmKnOVd8VM82V_1oVPE2",
+"folder": false,
+"name": "Lanterna Verde #23.2 (2013) (DarkseiDClub).cbr",
+"path": "2011(Venditti)",
+"size": 29575087
+},
+{
+"id": "1cN9FOZLi3KPXfOXRvMxQJVb0ApYkmXcU",
+"folder": false,
+"name": "Lanterna Verde #23.4 (2013) (DarkseiDClub).cbr",
+"path": "2011(Venditti)",
+"size": 23496688
+},
+{
+"id": "1-b1q-D_CXVjiJPPF3mwOagPeUdebLaIe",
+"folder": false,
+"name": "Lanterna Verde #24 (2013) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 30709286
+},
+{
+"id": "1b7-3UkKuNpI6PKWOcdX5zkkFxwM_uL8l",
+"folder": false,
+"name": "Lanterna Verde #25 (2013) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 32135923
+},
+{
+"id": "1JO6pDVBvHG0ghQ2fjT2JujSuvtSuJDGg",
+"folder": false,
+"name": "Lanterna Verde Anual #01 (2012) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 30554320
+},
+{
+"id": "1-dj9ShDq4itkSNhUJv0JOh4bMZ7ogKi6",
+"folder": false,
+"name": "Lanterna Verde Anual #02 (2013) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 49840117
+},
+{
+"id": "1HzjXoEhhcQnqLPfEy7Cf1J9EHIzMJI02",
+"folder": false,
+"name": "Lntrna Vrde #26 (2013) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 31219473
+},
+{
+"id": "1tWr6Hi7RY-qXHj0tF0nTwJhMA_OR-C1U",
+"folder": false,
+"name": "Lntrna Vrde #27 (2014) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 27440697
+},
+{
+"id": "1lm9YuWUwwp8CXGypuQd8ldGp8jZd4WGB",
+"folder": false,
+"name": "Lntrna Vrde #28 (2014) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 29702869
+},
+{
+"id": "1kRp4FCEv0ttKvemOADLL17NM52e2XGAM",
+"folder": false,
+"name": "Lntrna Vrde #29 (2014) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 33949490
+},
+{
+"id": "1EoyzmGFQLsZDZPCU6xFzr_TMxkAMRUYy",
+"folder": false,
+"name": "Lntrna Vrde #30 (2014) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 36089868
+},
+{
+"id": "1snW-fGle46LixtYVgROUlscg9Gi5UGrH",
+"folder": false,
+"name": "Lntrna Vrde #31 (2014) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 33887081
+},
+{
+"id": "1WaXUDW0N9pXMu4Af30xgyMIQVtUNn6V9",
+"folder": false,
+"name": "Lntrna Vrde #32 (2014) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 34030481
+},
+{
+"id": "1CIYOA7Nc51PHwa5Jy-dzAbF7zxRNI-DX",
+"folder": false,
+"name": "Lntrna Vrde #33 (2014) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 37463340
+},
+{
+"id": "1pls6mo0gDV3H-bCmgw-tZjSTU7fNBE_d",
+"folder": false,
+"name": "Lntrna Vrde #34 (2014) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 32503408
+},
+{
+"id": "1qVWN_Lh6DW8ovKJDmYqIM7oJ_HANyerd",
+"folder": false,
+"name": "Lntrna Vrde #35 (2014) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 36385661
+},
+{
+"id": "1mJ9J-hB16HXRgR34AnUFO3bAUlVbvdvf",
+"folder": false,
+"name": "Lntrna Vrde #36 (2014) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 35491760
+},
+{
+"id": "1FlvCMfDgW39nz2A6OSuM51yh5uEWSRs-",
+"folder": false,
+"name": "Lntrna Vrde #37 (2014) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 36430973
+},
+{
+"id": "18TXNJUOV10nWnn7G12MoNUBkWd8_7Te4",
+"folder": false,
+"name": "Lntrna Vrde #38 (2015) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 28037622
+},
+{
+"id": "1MJ9qUrcRUV17kTvewy-nvtf26LifckCs",
+"folder": false,
+"name": "Lntrna Vrde #39 (2015) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 34866754
+},
+{
+"id": "1-35SJcuHF1fFvpVZeoiqNLB4EfoWwm4X",
+"folder": false,
+"name": "Lntrna Vrde #40 (2015) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 34478706
+},
+{
+"id": "1wW1d1cLCxhFuNg2sKlzbIomTMbUREg_W",
+"folder": false,
+"name": "Lntrna Vrde #41 (2015) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 39392485
+},
+{
+"id": "1g7RF0HdO-Xvt93-Oxe1QLS0biW41x_nD",
+"folder": false,
+"name": "Lntrna Vrde #42 (2015) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 36369388
+},
+{
+"id": "1s7MY7hdPdf3FlIl_9gp1y2nrXwpaxKti",
+"folder": false,
+"name": "Lntrna Vrde #43 (2015) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 41042665
+},
+{
+"id": "1BX9dDHfT3AF1l0JsFJAv8BUl1IUHAs7W",
+"folder": false,
+"name": "Lntrna Vrde #44 (2015) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 38906991
+},
+{
+"id": "1FheEniX8utXxzQiqvD4O186bG-a1JDY1",
+"folder": false,
+"name": "Lntrna Vrde #45 (2015) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 35401197
+},
+{
+"id": "1qQcLDjwYi3dk3lPexnxFpxw5MiQgFiEM",
+"folder": false,
+"name": "Lntrna Vrde #46 (2015) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 34770677
+},
+{
+"id": "1pvlyZsx34H7kmmh84DRoyut5fqq9ZyeA",
+"folder": false,
+"name": "Lntrna Vrde #47 (2015) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 36057313
+},
+{
+"id": "1o7AOTFgO-ZdpL8r8vq8baRzsSJS5cvfZ",
+"folder": false,
+"name": "Lntrna Vrde #48 (2016) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 35070623
+},
+{
+"id": "10I90kZthj0w4v3slq0MHrM_hp7EnYZxF",
+"folder": false,
+"name": "Lntrna Vrde #49 (2016) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 32628888
+},
+{
+"id": "1HeMzps3I0Ap0EAeqQUsBaqJjVSv7sMnW",
+"folder": false,
+"name": "Lntrna Vrde #50 (2016) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 58183897
+},
+{
+"id": "1Nzh8E2bD8YlIFbem_w8RJG-XpxsDZm9J",
+"folder": false,
+"name": "Lntrna Vrde #51 (2016) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 34013409
+},
+{
+"id": "1AWl_XV8I_rHI_sl10P825tPXFcQ78khR",
+"folder": false,
+"name": "Lntrna Vrde #52 (2016) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 32694579
+},
+{
+"id": "1wx9Onnf351Cmhe2d90L8IfafLjh9M96a",
+"folder": false,
+"name": "Lntrna Vrde Anual #03 (2014) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 73806561
+},
+{
+"id": "1HswOecjxgM1A723zkQOD9Lph3-kqNhZ6",
+"folder": false,
+"name": "Lntrna Vrde Anual #04 (2015) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 54903695
+},
+{
+"id": "1b8yT70zG3K9ZQJAm-LOX7zt61CvmXeGg",
+"folder": false,
+"name": "Lntrna Vrde Fm ds Ftros #01 (2014) (DarkseidClub).cbr",
+"path": "2011(Venditti)",
+"size": 38046354
+},
+{
+"id": "1yhfhn615C4ymXVnel-1cSexlqcHmfxVz",
+"folder": false,
+"name": "LntnVrd - AmnhcrEsmrld #01 (1989)(ZonaFantasma).cbr",
+"path": "amanhecer esmeralda/parte I",
+"size": 34801192
+},
+{
+"id": "1VO4dwUIhndtCjeUYKjZgu7BdeVeF1-gG",
+"folder": false,
+"name": "LntnVrd - AmnhcrEsmrld #02 (1989-1990)(ZonaFantasma).cbr",
+"path": "amanhecer esmeralda/parte I",
+"size": 36742546
+},
+{
+"id": "1DNCeMB2pj3PiYbD_b2J-CAQ4y1tQdOXo",
+"folder": false,
+"name": "LntnVrd - AmnhcrEsmrld #03 (1990)(ZonaFantasma).cbr",
+"path": "amanhecer esmeralda/parte I",
+"size": 62577112
+},
+{
+"id": "1AjNxecBN_tKBEtiqCQkYXK_gB8YlKh52",
+"folder": false,
+"name": "LntnVrd - AmnhcrEsmrld #04 (1990)(ZonaFantasma).cbr",
+"path": "amanhecer esmeralda/parte I",
+"size": 31703022
+},
+{
+"id": "1vb07w_XeA94UvTq4s2nhiCi6o38Kxs13",
+"folder": false,
+"name": "LntnVrd - AmnhcrEsmrld #05 (1990)(ZonaFantasma).cbr",
+"path": "amanhecer esmeralda/parte I",
+"size": 35525017
+},
+{
+"id": "1U2x0FpAgUWycf8Kl9jQlXXyQ1-qo2fuJ",
+"folder": false,
+"name": "LntnVrd - AmnhcrEsmrld #06 (1990)(ZonaFantasma).cbr",
+"path": "amanhecer esmeralda/parte I",
+"size": 36186217
+},
+{
+"id": "1eW2s036oyYbWYGBA6eA1EsC93QNtUFgH",
+"folder": false,
+"name": "Amanhecer Esmeralda II #01.cbr",
+"path": "amanhecer esmeralda/parte II",
+"size": 13493453
+},
+{
+"id": "1dzOw1NCVS_xDJqbOYo775fPP3_p_bs8V",
+"folder": false,
+"name": "Amanhecer Esmeralda II #02.cbr",
+"path": "amanhecer esmeralda/parte II",
+"size": 11559294
+},
+{
+"id": "1tJ7oo1VHZkDacFP4if3oFHClBJ3kqVSc",
+"folder": false,
+"name": "Amanhecer Esmeralda II #03.cbr",
+"path": "amanhecer esmeralda/parte II",
+"size": 18030765
+},
+{
+"id": "12UIkqSz2BWZkH50liajTavL58UDL4hMH",
+"folder": false,
+"name": "Amanhecer Esmeralda II #04.cbr",
+"path": "amanhecer esmeralda/parte II",
+"size": 17989403
+},
+{
+"id": "11FHgYF5JHDzSs8fQY2npmSReSfu-YsKO",
+"folder": false,
+"name": "Amanhecer Esmeralda II #05.cbr",
+"path": "amanhecer esmeralda/parte II",
+"size": 13728473
+},
+{
+"id": "1X-rfQFywkaoL95kv_Yv4CbTDbDL3inlz",
+"folder": false,
+"name": "Amanhecer Esmeralda II #06.cbr",
+"path": "amanhecer esmeralda/parte II",
+"size": 14545310
+},
+{
+"id": "1OaLK8ri7nmrVCXS0MFcbbmJHUJiidEWs",
+"folder": false,
+"name": "Coleção de Graphic Novels DC - Lanterna Verde - Crepusculo Esmeralda - Novo Amanhecer.cbr",
+"path": "crepusculo esmeralda",
+"size": 181288087
+},
+{
+"id": "182ZNxVlXRBZDjx2Kp1Ou9XAOhbnelCzS",
+"folder": false,
+"name": "Lntrn Vrd - Diário de Guerra #01 (2023) (DarkseidClub).cbr",
+"path": "diario de guerra",
+"size": 73085099
+},
+{
+"id": "1jLshGbWO2Et3C-stlsxI3L-GVtMHz7Qu",
+"folder": false,
+"name": "Lntrn Vrd - Diário de Guerra #02 (2023) (DarkseidClub).cbr",
+"path": "diario de guerra",
+"size": 61342586
+},
+{
+"id": "1m4auSb6UobqFZac7vL01-UoUs7lyEjhq",
+"folder": false,
+"name": "Lntrn Vrd - Diário de Guerra #03 (Darkseid Club).cbr",
+"path": "diario de guerra",
+"size": 48642068
+},
+{
+"id": "1grvugB4jp3YEUNm4FLvLLJTXonTWMlFS",
+"folder": false,
+"name": "Lntrn Vrd - Diário de Guerra #04 (2023) (DarkseidClub).cbr",
+"path": "diario de guerra",
+"size": 43851457
+},
+{
+"id": "1M_MMWqR4H9h-9mYke-c9OPRLvrMpB4S5",
+"folder": false,
+"name": "Lntrn Vrd - Diário de Guerra #05 (Darkseid Club).cbr",
+"path": "diario de guerra",
+"size": 37511153
+},
+{
+"id": "1ELcDJMtUHp8xLaxr7xxDOXSb4qwKT8pt",
+"folder": false,
+"name": "Lntrn Vrd - Diário de Guerra #06 (Darkseid Club).cbr",
+"path": "diario de guerra",
+"size": 43329793
+},
+{
+"id": "1vPI45pxrx7QG8PBoh6CQHlw3OQRPNtzN",
+"folder": false,
+"name": "Lntrn Vrd - Diário de Guerra #07 (2023) (DarkseidClub).cbr",
+"path": "diario de guerra",
+"size": 33359817
+},
+{
+"id": "15QQfRgE8Vz2u4DJqtiioUxpn0tPU5lfj",
+"folder": false,
+"name": "Lntrn Vrd - Diário de Guerra #08 (2023) (DarkseidClub).cbr",
+"path": "diario de guerra",
+"size": 36996332
+},
+{
+"id": "1MfEq39MufeIfeSt0Kc0DVRB2BuOFxwAO",
+"folder": false,
+"name": "Lntrn Vrd - Diário de Guerra #09 (Darkseid Club).cbr",
+"path": "diario de guerra",
+"size": 55366455
+},
+{
+"id": "1R0VW38MzFhfUHmRlF0OBlXrqygiZg-mP",
+"folder": false,
+"name": "Lntrn Vrd - Diário de Guerra #10 (2023) (DarkseidClub).cbr",
+"path": "diario de guerra",
+"size": 42946194
+},
+{
+"id": "1Tttc7NOKAwvssjYvOORQul8hLXhAxrcQ",
+"folder": false,
+"name": "Lntrn Vrd - Diário de Guerra #11 (2023) (DarkseidClub).cbr",
+"path": "diario de guerra",
+"size": 44687740
+},
+{
+"id": "1vw3f3thA1HdF4ylIcouV1HxuOkRutJT0",
+"folder": false,
+"name": "Lntrn Vrd - Diário de Guerra #12 (2023) (DarkseidClub).cbr",
+"path": "diario de guerra",
+"size": 42676408
+},
+{
+"id": "1QEjOyhqQF2E09ncZx4cjKlGNnfHdXcM0",
+"folder": false,
+"name": "Lanterna Verde Guerreiros Esmeralda #1 (2010) (RLC-SQ).cbr",
+"path": "Guerreiros Esmeralda",
+"size": 20322447
+},
+{
+"id": "1hDEpbuM-jj53qvVv1eV5DO7gPTPzzZGt",
+"folder": false,
+"name": "Lanterna Verde Guerreiros Esmeralda #10 (2011) (RLC-SQ).cbr",
+"path": "Guerreiros Esmeralda",
+"size": 26062614
+},
+{
+"id": "1c1-W0vP-exu0nKxw1bC0AxoA1hlwmoaR",
+"folder": false,
+"name": "Lanterna Verde Guerreiros Esmeralda #11 (2011) (RLC-SQ).cbr",
+"path": "Guerreiros Esmeralda",
+"size": 17642113
+},
+{
+"id": "1CtIEgaQ5L1TcV5xl0yxNvyRzzQABUyUX",
+"folder": false,
+"name": "Lanterna Verde Guerreiros Esmeralda #12 (2011) (RLC-SQ).cbr",
+"path": "Guerreiros Esmeralda",
+"size": 21883120
+},
+{
+"id": "11lz8rI1A_jXAyNWvglAg27h9ywwvprML",
+"folder": false,
+"name": "Lanterna Verde Guerreiros Esmeralda #13 (2011) (RLC-SQ).cbr",
+"path": "Guerreiros Esmeralda",
+"size": 24877177
+},
+{
+"id": "15ym5QEWiwN7s7RZJUjbT78NztSVRvF7i",
+"folder": false,
+"name": "Lanterna Verde Guerreiros Esmeralda #2 (2010) (RLC-SQ).cbr",
+"path": "Guerreiros Esmeralda",
+"size": 17924968
+},
+{
+"id": "1UBCSB9fR94D8aV9Gc_4nNsffdk1Dg4KZ",
+"folder": false,
+"name": "Lanterna Verde Guerreiros Esmeralda #3 (2010) (RLC-SQ).cbr",
+"path": "Guerreiros Esmeralda",
+"size": 24698273
+},
+{
+"id": "1Q07Lu3kBXV-dhLNTZ2SDnuWrC0kYS-Um",
+"folder": false,
+"name": "Lanterna Verde Guerreiros Esmeralda #4 (2011) (RLC-SQ).cbr",
+"path": "Guerreiros Esmeralda",
+"size": 40508984
+},
+{
+"id": "1_yGiTdfsUK1Ck-vmhLIivT0hCDLZIHF4",
+"folder": false,
+"name": "Lanterna Verde Guerreiros Esmeralda #5 (2011) (RLC-SQ).cbr",
+"path": "Guerreiros Esmeralda",
+"size": 18714854
+},
+{
+"id": "1pJdok9w7ibSl-zGyYHBMmxbRecTn_rcg",
+"folder": false,
+"name": "Lanterna Verde Guerreiros Esmeralda #6 (2011) (RLC-SQ).cbr",
+"path": "Guerreiros Esmeralda",
+"size": 16839578
+},
+{
+"id": "10ev21U5wJ1_4HuToIn1_xg0N5sjOSVZB",
+"folder": false,
+"name": "Lanterna Verde Guerreiros Esmeralda #7 (2011) (RLC-SQ).cbr",
+"path": "Guerreiros Esmeralda",
+"size": 23149780
+},
+{
+"id": "1k4dF_DUcmApdFqpQPIjC-V8YYXf3ZArT",
+"folder": false,
+"name": "Lanterna Verde Guerreiros Esmeralda #8 (2011) (RLC-SQ).cbr",
+"path": "Guerreiros Esmeralda",
+"size": 27222713
+},
+{
+"id": "1I0pURQBwmV04XxyzbYtwMq4qgjh1_6NG",
+"folder": false,
+"name": "Lanterna Verde Guerreiros Esmeralda #9 (2011) (RLC-SQ).cbr",
+"path": "Guerreiros Esmeralda",
+"size": 24508642
+},
+{
+"id": "1BcGPJYa5WJeIj1v5lsXMXfRu07NUyqD0",
+"folder": false,
+"name": "Ion.01.de.12.HQ.BR.15MAI06.Os.Impossíveis.BR.GibiHQ.pdf.cbr",
+"path": "ION",
+"size": 8553006
+},
+{
+"id": "1dX9tjxb_wSdpMb8y0CdbyXEYrXciNSxB",
+"folder": false,
+"name": "Ion.02.de.12.HQ.BR.18JUL06.Os.Impossíveis.BR.GibiHQ.pdf.cbr",
+"path": "ION",
+"size": 8125354
+},
+{
+"id": "15pTVteWbQ9HjcqHiYEFDq3-kyGYvM8hV",
+"folder": false,
+"name": "Ion.03.de.12.HQ.BR.29SET06.Os.Impossíveis.BR.GibiHQ.pdf.cbr",
+"path": "ION",
+"size": 7980956
+},
+{
+"id": "1tJsN64TfD5635PrLRcqwfqXuGO18KYog",
+"folder": false,
+"name": "Ion.04.de.12.HQ.BR.16OUT06.Os.Impossíveis.BR.GibiHQ.pdf.cbr",
+"path": "ION",
+"size": 8344434
+},
+{
+"id": "1PlygHvRyIJGNCpc1Fbo3Y7eAPtlybgYs",
+"folder": false,
+"name": "Ion.05.de.12.HQ.BR.Os.Impossíveis.BR.GibiHQ.cbr",
+"path": "ION",
+"size": 10626333
+},
+{
+"id": "1Ly3owxcbdN6AicU77OGJ6EAsH41REosK",
+"folder": false,
+"name": "Ion.06.de.12.HQ.BR.10DEZ06.Os.Impossíveis.BR.GibiHQ.pdf.cbr",
+"path": "ION",
+"size": 10631292
+},
+{
+"id": "1lefN4u9XI3HgW7kaKJfegPfpc5bpTg8Z",
+"folder": false,
+"name": "Ion.07.de.12.HQ.BR.21FEV07.Os.Impossíveis.BR.GibiHQ.pdf.cbr",
+"path": "ION",
+"size": 11590879
+},
+{
+"id": "1mY6nFE3Rd-cM_vXZHIJHPFU9iuKKUUgl",
+"folder": false,
+"name": "Ion.08.de.12.HQ.BR.20MAI07.Os.Impossiveis.BR.GibiHQ.pdf.cbr",
+"path": "ION",
+"size": 11389647
+},
+{
+"id": "14y1L7oyPlSV_YmKdfoz8FRA-jkSXyIj3",
+"folder": false,
+"name": "Ion.09.de.12.HQ.BR.13JUL07.Os.Impossiveis.BR.GibiHQ.pdf.cbr",
+"path": "ION",
+"size": 8526014
+},
+{
+"id": "1VvnCJ-zwZaH9JzR8seo-UT0rlWe_ujes",
+"folder": false,
+"name": "Ion.10.de.12.HQ.BR.24SET07.Os.Impossiveis.BR.GibiHQ.pdf.cbr",
+"path": "ION",
+"size": 8422244
+},
+{
+"id": "1koNOogyy8qB0Ptd8k1qSq1PS_-TXBWnR",
+"folder": false,
+"name": "Ion.11.de.12.HQ.BR.01OUT07.Os.Impossiveis.BR.GibiHQ.pdf.cbr",
+"path": "ION",
+"size": 9415333
+},
+{
+"id": "17vULR2YepYILewlN6A6blUrzsnJ28pfY",
+"folder": false,
+"name": "Ion.12.de.12.HQ.BR.12OUT07.Os.Impossiveis.BR.GibiHQ.pdf.cbr",
+"path": "ION",
+"size": 13730353
+},
+{
+"id": "1WUT8ibn7ZR9yl1R2ztFyJO6yid4StZPo",
+"folder": false,
+"name": "LntrnVrd - blackstars #1 (2020) (DarkseidClub).cbr",
+"path": "Lanterna Verde: Blackstars",
+"size": 41171341
+},
+{
+"id": "1wN4ZmsId0SLEq_NBcFYbgTdHZcX1Mgl9",
+"folder": false,
+"name": "LntrnVrd - Blackstars #2 (2020) (DarkseidClub).cbr",
+"path": "Lanterna Verde: Blackstars",
+"size": 48637263
+},
+{
+"id": "1TGpy9LRLXOkh4tBXJlEfNW_5famiBTTE",
+"folder": false,
+"name": "LntrnVrd - Blackstars #3 (2020) (DarkseidClub).cbr",
+"path": "Lanterna Verde: Blackstars",
+"size": 55179385
+},
+{
+"id": "1o5G8Gskfzl5yNJOL1-0uP7w2ts8JxUKu",
+"folder": false,
+"name": "#1.2.cbr",
+"path": "lanternas verdes(2016)",
+"size": 23154353
+},
+{
+"id": "1-ynHEPQqW4AHUZDbNyN4bQCBzdLB3OtS",
+"folder": false,
+"name": "#1.cbr",
+"path": "lanternas verdes(2016)",
+"size": 27975426
+},
+{
+"id": "1q_WIGkx8IU_HyUyPqNOKt5epRL1aMLNX",
+"folder": false,
+"name": "#10.cbr",
+"path": "lanternas verdes(2016)",
+"size": 22918786
+},
+{
+"id": "1SrNnHNonVS3R8-F0ENTrlgJaYsf46QIc",
+"folder": false,
+"name": "#11.cbr",
+"path": "lanternas verdes(2016)",
+"size": 22051996
+},
+{
+"id": "1d-E1WkcSs5mpry8VERtmRTRGw805U0ll",
+"folder": false,
+"name": "#12.cbr",
+"path": "lanternas verdes(2016)",
+"size": 24119232
+},
+{
+"id": "1YdLaclKYrJg1JnvS5BerV78OV4yzXdjm",
+"folder": false,
+"name": "#13.cbr",
+"path": "lanternas verdes(2016)",
+"size": 22448720
+},
+{
+"id": "1c1lNCoIk-FNo-X0OjYuZ-SvlkLhwhtAE",
+"folder": false,
+"name": "#14.cbr",
+"path": "lanternas verdes(2016)",
+"size": 23075434
+},
+{
+"id": "1VGupVp7JtktpSu2v7itAzERNAbUZ8seO",
+"folder": false,
+"name": "#15.cbr",
+"path": "lanternas verdes(2016)",
+"size": 20314047
+},
+{
+"id": "11YxNlVacgS_FlcG8uvKX2wr83PXnk-hh",
+"folder": false,
+"name": "#16.cbr",
+"path": "lanternas verdes(2016)",
+"size": 20672480
+},
+{
+"id": "1-noawBDDyBvV9YfOHdnC3Bnv-lER7Irv",
+"folder": false,
+"name": "#17.cbr",
+"path": "lanternas verdes(2016)",
+"size": 21911288
+},
+{
+"id": "1nmS8n5VGmiC8pV6u0YdouEl8iqTT366y",
+"folder": false,
+"name": "#18.cbr",
+"path": "lanternas verdes(2016)",
+"size": 23788794
+},
+{
+"id": "1O7aU0aWfwa7xFW8c7oyByckDm3KMpebI",
+"folder": false,
+"name": "#19.cbr",
+"path": "lanternas verdes(2016)",
+"size": 19734416
+},
+{
+"id": "1ydihyZO6LMqujoSga2u1J2SRKqs8OSxf",
+"folder": false,
+"name": "#2.cbr",
+"path": "lanternas verdes(2016)",
+"size": 21406244
+},
+{
+"id": "1HyMyIKHyZxs3TLmQXFv2ztUBlQ-LxDDI",
+"folder": false,
+"name": "#20.cbr",
+"path": "lanternas verdes(2016)",
+"size": 19728505
+},
+{
+"id": "1FxonNOojFM_48MjfVKRE28az57vydM-D",
+"folder": false,
+"name": "#21.cbr",
+"path": "lanternas verdes(2016)",
+"size": 23811082
+},
+{
+"id": "1Wlx6bZxLIDaK6dRxbjgJQJBAatZw4lFe",
+"folder": false,
+"name": "#22.cbr",
+"path": "lanternas verdes(2016)",
+"size": 22353910
+},
+{
+"id": "1YvQEHrcDOdGJxneov0rRzU8_-jEgszV7",
+"folder": false,
+"name": "#23.cbr",
+"path": "lanternas verdes(2016)",
+"size": 23192294
+},
+{
+"id": "1ICANwtXfL6LmXrhT47TBOTNPcbETdV1f",
+"folder": false,
+"name": "#24.cbr",
+"path": "lanternas verdes(2016)",
+"size": 20700986
+},
+{
+"id": "18hLe4U-SGd4u5-i1Qdjvacr-BNhwOwIv",
+"folder": false,
+"name": "#25.cbr",
+"path": "lanternas verdes(2016)",
+"size": 32014237
+},
+{
+"id": "1PfwBQXG1zyY2Z9ircslsVCDNzzh8snII",
+"folder": false,
+"name": "#26.cbr",
+"path": "lanternas verdes(2016)",
+"size": 23078029
+},
+{
+"id": "1KsU_kaMi0OjHcRgG5BsH0OTRPtoMVZMj",
+"folder": false,
+"name": "#27.cbr",
+"path": "lanternas verdes(2016)",
+"size": 24013128
+},
+{
+"id": "1CEv3JBXfRSce-Yf01rYLH0ForPbL1eO-",
+"folder": false,
+"name": "#28.cbr",
+"path": "lanternas verdes(2016)",
+"size": 23731433
+},
+{
+"id": "11uPBv9CqLsRs7ElgwcEPbT_tQByG_3is",
+"folder": false,
+"name": "#29.cbr",
+"path": "lanternas verdes(2016)",
+"size": 25014467
+},
+{
+"id": "1zwaE_MfUmQE20xt8F0svA7W_mDJRjHxU",
+"folder": false,
+"name": "#3.cbr",
+"path": "lanternas verdes(2016)",
+"size": 22945936
+},
+{
+"id": "1uqp_hfbd3I6VQbxEHSFc8JagPpUJAmrO",
+"folder": false,
+"name": "#30.cbr",
+"path": "lanternas verdes(2016)",
+"size": 24159217
+},
+{
+"id": "1lFm37paJEE9fivhDQtUMzXLZEcI9xw5o",
+"folder": false,
+"name": "#31.cbr",
+"path": "lanternas verdes(2016)",
+"size": 22882426
+},
+{
+"id": "1hms3P8r2PUBQ--tVqoSpDnL0cLFQsWH8",
+"folder": false,
+"name": "#32.cbr",
+"path": "lanternas verdes(2016)",
+"size": 22968497
+},
+{
+"id": "1K4bS5288sc3Fomvkh3VKok2I_TmO-FUN",
+"folder": false,
+"name": "#33.cbr",
+"path": "lanternas verdes(2016)",
+"size": 27506803
+},
+{
+"id": "1Dtan9lioq4Xd-Qv3ArfAT1YUQJGeLHzX",
+"folder": false,
+"name": "#34.cbr",
+"path": "lanternas verdes(2016)",
+"size": 25217679
+},
+{
+"id": "1MTXAtgPqDWgpVS7qP6-ZGtvsWf_cT11_",
+"folder": false,
+"name": "#35.cbr",
+"path": "lanternas verdes(2016)",
+"size": 24052633
+},
+{
+"id": "1yeqaT4MAlJk5I3y5lD_qnmuVde3UxJsY",
+"folder": false,
+"name": "#36.cbr",
+"path": "lanternas verdes(2016)",
+"size": 25623123
+},
+{
+"id": "1L1Q7WlZ_LMm0HKxWQMzfIGoVBqDlFjpy",
+"folder": false,
+"name": "#37.cbr",
+"path": "lanternas verdes(2016)",
+"size": 24698360
+},
+{
+"id": "1ySI9W0kuFd_2dFVQEofX6v1NWzOEOorF",
+"folder": false,
+"name": "#38.cbr",
+"path": "lanternas verdes(2016)",
+"size": 24205280
+},
+{
+"id": "1wP7U93bsEFfC0BtKmElf7rosYcpYgZOK",
+"folder": false,
+"name": "#39.cbr",
+"path": "lanternas verdes(2016)",
+"size": 27184443
+},
+{
+"id": "1jgE-ZgpaMhJa2QTVYtFlqCDSKYcbchvl",
+"folder": false,
+"name": "#4.cbr",
+"path": "lanternas verdes(2016)",
+"size": 19743665
+},
+{
+"id": "12dVlWxz5BM-dWh684T-lXOxJ3KkJGyUp",
+"folder": false,
+"name": "#40.cbr",
+"path": "lanternas verdes(2016)",
+"size": 24563065
+},
+{
+"id": "1aXU6APSQSovb6LnUfNGU4MNrjiEpWqUy",
+"folder": false,
+"name": "#41.cbr",
+"path": "lanternas verdes(2016)",
+"size": 22994376
+},
+{
+"id": "1sqphp_HcLqPghN5cOiMImw-86Mh1-E45",
+"folder": false,
+"name": "#42.cbr",
+"path": "lanternas verdes(2016)",
+"size": 26652081
+},
+{
+"id": "1rmzh2Q9C8djLL9lu4yINh58Hw438DUM8",
+"folder": false,
+"name": "#43.cbr",
+"path": "lanternas verdes(2016)",
+"size": 26524744
+},
+{
+"id": "1F_lnR_mvhT5gyjEKaTqUYcBeq8UYVm1h",
+"folder": false,
+"name": "#44.cbr",
+"path": "lanternas verdes(2016)",
+"size": 24429968
+},
+{
+"id": "1O3F7ZNQjkwtzc--cIVGfP3XNBBBacG57",
+"folder": false,
+"name": "#45.cbr",
+"path": "lanternas verdes(2016)",
+"size": 24455683
+},
+{
+"id": "10GGQkD-7frCSpyzx0FnfIxyC5tWMBEIM",
+"folder": false,
+"name": "#46.cbr",
+"path": "lanternas verdes(2016)",
+"size": 27270701
+},
+{
+"id": "1Xk4ucY05tbzTQmqo6ixN4cNU6qWTBlM5",
+"folder": false,
+"name": "#47.cbr",
+"path": "lanternas verdes(2016)",
+"size": 25452705
+},
+{
+"id": "1MbJgjy9t9gCEgRadh03RAwpScfGM0XZq",
+"folder": false,
+"name": "#48.cbr",
+"path": "lanternas verdes(2016)",
+"size": 25649299
+},
+{
+"id": "19XVchxEbGoW5B_lKokdtx5oxnq61kPw2",
+"folder": false,
+"name": "#49.cbr",
+"path": "lanternas verdes(2016)",
+"size": 24256716
+},
+{
+"id": "188inm5MQzPFTZalXN113dp-hnuCDK0K4",
+"folder": false,
+"name": "#5.cbr",
+"path": "lanternas verdes(2016)",
+"size": 24099443
+},
+{
+"id": "1VdRAkWqA2c8zkl8W0_iR60McKaZAoMrw",
+"folder": false,
+"name": "#50.cbr",
+"path": "lanternas verdes(2016)",
+"size": 30073274
+},
+{
+"id": "1WH77TSkAH-culR8R9HAG_fpsMLnhTFZy",
+"folder": false,
+"name": "#51.cbr",
+"path": "lanternas verdes(2016)",
+"size": 21052062
+},
+{
+"id": "10pEyuhawBGSNMcSF4fElxlalh9fKvXXQ",
+"folder": false,
+"name": "#52.cbr",
+"path": "lanternas verdes(2016)",
+"size": 23862686
+},
+{
+"id": "1paPPQkEYT-m1fzzy-z-7Ura9r1v2zzBS",
+"folder": false,
+"name": "#53.cbr",
+"path": "lanternas verdes(2016)",
+"size": 22354274
+},
+{
+"id": "1UJxE6ysgytVQj3gNg9YQuOXbEXyvOCXg",
+"folder": false,
+"name": "#54.cbr",
+"path": "lanternas verdes(2016)",
+"size": 21715348
+},
+{
+"id": "1E1jV3SSO1wfblUL8xGWp8vw_60gpLrHs",
+"folder": false,
+"name": "#55.cbr",
+"path": "lanternas verdes(2016)",
+"size": 20618566
+},
+{
+"id": "1fmV9pw5dQ3RG13tAT9BwTt5OOv7KYkJp",
+"folder": false,
+"name": "#56.cbr",
+"path": "lanternas verdes(2016)",
+"size": 22078706
+},
+{
+"id": "1AF-GvVXMhQS1bfKmp1Xl8pcms-j8ziXP",
+"folder": false,
+"name": "#57.cbr",
+"path": "lanternas verdes(2016)",
+"size": 20884941
+},
+{
+"id": "1PaKjc4f22Glv7ig2XZGOnYJeh3X246zu",
+"folder": false,
+"name": "#6.cbr",
+"path": "lanternas verdes(2016)",
+"size": 23684153
+},
+{
+"id": "1lFglU5y1paXOFoRGnAA2gn4CXVNl7oyy",
+"folder": false,
+"name": "#7.cbr",
+"path": "lanternas verdes(2016)",
+"size": 20341391
+},
+{
+"id": "1b9GMROEzQhVDtBd7BhBtqPoedDA0uI85",
+"folder": false,
+"name": "#8.cbr",
+"path": "lanternas verdes(2016)",
+"size": 20969967
+},
+{
+"id": "1e1AlYgyvaAL25sXi9X3cWVso0wvfDQHK",
+"folder": false,
+"name": "#9.cbr",
+"path": "lanternas verdes(2016)",
+"size": 22668174
+},
+{
+"id": "1aKFF0rzWqTaHXbKQ3ZeeSrZwNbnY5bJX",
+"folder": false,
+"name": "LntrnsVrdsAnl#1 (2018) (DarkseiDClub).cbr",
+"path": "lanternas verdes(2016)",
+"size": 38069317
+},
+{
+"id": "1Pu-dKMzW_a69cqHieGmLDRbKPW9_zI0d",
+"folder": false,
+"name": "Noite Mais Densa #014 - Lanterna Verde 043.cbr",
+"path": "Noite Mais Densa/Parte I",
+"size": 15239829
+},
+{
+"id": "1ZW95Y9VfGv1Bkre3kQEH99sOSVReub1k",
+"folder": false,
+"name": "Noite Mais Densa #015 - Noite Mais Densa 001.cbr",
+"path": "Noite Mais Densa/Parte I",
+"size": 29495900
+},
+{
+"id": "1msvAbGoXDABdwvWWBl0j-UWi_VR9oHxj",
+"folder": false,
+"name": "Noite Mais Densa #016 - Contos das Tropas 001.cbr",
+"path": "Noite Mais Densa/Parte I",
+"size": 17117134
+},
+{
+"id": "1ElDVGtxWFjapHh-10w3gIKpWnAeQ8eeJ",
+"folder": false,
+"name": "Noite Mais Densa #017 - Contos das Tropas 002.cbr",
+"path": "Noite Mais Densa/Parte I",
+"size": 14236698
+},
+{
+"id": "17hq_uG9FcApd780jn5demT3VrLZmOpVz",
+"folder": false,
+"name": "Noite Mais Densa #018 - Contos das Tropas 003.cbr",
+"path": "Noite Mais Densa/Parte I",
+"size": 11239445
+},
+{
+"id": "1tGWI-GOSHp0K9pjr9MR6GeeqhJEO8fkY",
+"folder": false,
+"name": "Noite Mais Densa #019 - Lanterna Verde 044.cbz",
+"path": "Noite Mais Densa/Parte I",
+"size": 12405919
+},
+{
+"id": "1t4S-QNDY8sKdGf8QOG8_w1X17a2NQ7Ka",
+"folder": false,
+"name": "Noite Mais Densa #020 - Noite mais Densa 002.cbr",
+"path": "Noite Mais Densa/Parte I",
+"size": 17321887
+},
+{
+"id": "1b5LPArLijQdm9J6crdXmYgJcDxlweCqH",
+"folder": false,
+"name": "Noite Mais Densa #021 - Lanterna Verde V5 #45 (2009).cbz",
+"path": "Noite Mais Densa/Parte I",
+"size": 15338113
+},
+{
+"id": "15nlp2JUPapZQUCrlpc66bnisAMD3YfIt",
+"folder": false,
+"name": "Noite Mais Densa #022 - Tropa dos Lanternas Verdes 039.cbz",
+"path": "Noite Mais Densa/Parte I",
+"size": 12224151
+},
+{
+"id": "1zfA7-wwEUrba5ggwXItJNPN0FSJM6-Of",
+"folder": false,
+"name": "Noite Mais Densa #023 - Batman 001.cbr",
+"path": "Noite Mais Densa/Parte I",
+"size": 12206510
+},
+{
+"id": "1sYv5bavCHxWfphncysbsbWlCbr2U1Tpo",
+"folder": false,
+"name": "Noite Mais Densa #024 - Superman 001.cbr",
+"path": "Noite Mais Densa/Parte I",
+"size": 16870035
+},
+{
+"id": "1wp8y4Kg2G2njBwmvBsCj6gnX-3QbWipG",
+"folder": false,
+"name": "Noite Mais Densa #025 - Titans 001.cbr",
+"path": "Noite Mais Densa/Parte I",
+"size": 14275187
+},
+{
+"id": "1efRbQCySW3P4iAKVio-IGlYfj8CRAUq4",
+"folder": false,
+"name": "Noite Mais Densa #026 - Noite Mais Densa 003.cbr",
+"path": "Noite Mais Densa/Parte I",
+"size": 15370940
+},
+{
+"id": "1VgYGDelAYWrsKi0y7fL9JfR0sfuJJ2uW",
+"folder": false,
+"name": "Noite Mais Densa #027 - Lanterna Verde V5 #46 (2009).cbz",
+"path": "Noite Mais Densa/Parte I",
+"size": 12574488
+},
+{
+"id": "1k9KtIN_B5q-oy-ApHRteEGNjmMBEpU_P",
+"folder": false,
+"name": "Noite Mais Densa #028 - Tropa dos Lanternas Verdes 040.cbz",
+"path": "Noite Mais Densa/Parte I",
+"size": 14050240
+},
+{
+"id": "1k_wV4drj4ryC4X1taDgb5zABo4l9xTCr",
+"folder": false,
+"name": "Noite Mais Densa #029 - Batman 002.cbr",
+"path": "Noite Mais Densa/Parte I",
+"size": 19916250
+},
+{
+"id": "1H_FiHWZLIRyLx-1JJ4k_vi6BdYCy19tU",
+"folder": false,
+"name": "Noite Mais Densa #030 - Superman 002.CBR",
+"path": "Noite Mais Densa/Parte I",
+"size": 15901083
+},
+{
+"id": "1Sn_wrYKrvibB2MVOTFTZjuMbrPdxNx9_",
+"folder": false,
+"name": "Noite Mais Densa #031 - Titans 002.cbz",
+"path": "Noite Mais Densa/Parte I",
+"size": 10515882
+},
+{
+"id": "1yQK_rMS26NBOqEB9f1TDMuJO-B__BClf",
+"folder": false,
+"name": "Noite Mais Densa #032 - Noite Mais Densa 004.cbr",
+"path": "Noite Mais Densa/Parte I",
+"size": 20618790
+},
+{
+"id": "1MimNfQ3nxsDo2AU7ck-eTRIs8hYBCjsB",
+"folder": false,
+"name": "Noite Mais Densa #033 - Lanterna Verde 047.cbz",
+"path": "Noite Mais Densa/Parte I",
+"size": 9997622
+},
+{
+"id": "1BGxoXa-RbAG2Wh8ka0pfD9AltpENeCwR",
+"folder": false,
+"name": "Noite Mais Densa #034 - Tropa dos Lanternas Verdes 041.cbz",
+"path": "Noite Mais Densa/Parte I",
+"size": 12344428
+},
+{
+"id": "1-q5UBe1ZdRMSjKFMXA3wItpruq5xRjvh",
+"folder": false,
+"name": "Noite Mais Densa #035 - Batman #003 (2009).cbz",
+"path": "Noite Mais Densa/Parte I",
+"size": 19808871
+},
+{
+"id": "1AJ50V7No9IsGfWLGY-x-Wy7Htbyw_WGx",
+"folder": false,
+"name": "Noite Mais Densa #036 - Superman 003.cbr",
+"path": "Noite Mais Densa/Parte I",
+"size": 13649692
+},
+{
+"id": "1cf7x6gM1jkADH_B_FBLME-ProdlfRXeu",
+"folder": false,
+"name": "Noite Mais Densa #037 - Titans 003.cbz",
+"path": "Noite Mais Densa/Parte I",
+"size": 13386989
+},
+{
+"id": "1vF6jiY1WB9ZT6TKadZv2ZTMUyuIP9xLu",
+"folder": false,
+"name": "Noite Mais Densa #038 - Noite Mais Densa 005.cbr",
+"path": "Noite Mais Densa/Parte II",
+"size": 15913837
+},
+{
+"id": "1sjjfWTq0HDnP-cx9XgBQnUt7aXZ_y4NA",
+"folder": false,
+"name": "Noite Mais Densa #039 - Lanterna Verde 048.cbr",
+"path": "Noite Mais Densa/Parte II",
+"size": 10224698
+},
+{
+"id": "1KIgQH1g1mLJKeiBy0RPnv8w9wWGfeVlo",
+"folder": false,
+"name": "Noite Mais Densa #040 - Tropa dos Lanternas Verdes 042.cbz",
+"path": "Noite Mais Densa/Parte II",
+"size": 12979593
+},
+{
+"id": "1JS3meW_YQYkWSVXfTABT7_ZliO0Pv91E",
+"folder": false,
+"name": "Noite Mais Densa #041 - Liga da Justiça da América 039.cbr",
+"path": "Noite Mais Densa/Parte II",
+"size": 17803625
+},
+{
+"id": "11TwjKGF7JdgUFJvLfqPvmwdZ9NvH3ci4",
+"folder": false,
+"name": "Noite Mais Densa #042 - Superman & Batman #66 (RLC) (2010).cbz",
+"path": "Noite Mais Densa/Parte II",
+"size": 11209889
+},
+{
+"id": "1K1HM9JsY6ZYKYKmP77mlHKNxkv2Rfm11",
+"folder": false,
+"name": "Noite Mais Densa #043 - Patrulha do Destino V5 #04 (2010).cbz",
+"path": "Noite Mais Densa/Parte II",
+"size": 18864893
+},
+{
+"id": "14LZCn0vCgnrYVCvjD4jEOVVtJLX7v9ID",
+"folder": false,
+"name": "Noite Mais Densa #044 - Gladiador Dourado 026.cbr",
+"path": "Noite Mais Densa/Parte II",
+"size": 27667311
+},
+{
+"id": "1vSwWsPBKfpeqFlOyiRBNXeLNt4uEY9uq",
+"folder": false,
+"name": "Noite Mais Densa #045  - R.E.B.E.L.D.E.S 010.cbr",
+"path": "Noite Mais Densa/Parte II",
+"size": 21880549
+},
+{
+"id": "1BY4_mUdsGzBGlgSaut5KnOXmNng99c1c",
+"folder": false,
+"name": "Noite Mais Densa #046 - Novos Titãs 077.cbz",
+"path": "Noite Mais Densa/Parte II",
+"size": 18285918
+},
+{
+"id": "1lDuo95PRp4qvYAKrvRjyQlEZHs0P9Aok",
+"folder": false,
+"name": "Noite Mais Densa #047 - Adventure Comics 004.cbr",
+"path": "Noite Mais Densa/Parte II",
+"size": 19840205
+},
+{
+"id": "12LGzwmt9IwfmpEC0_pMgtjSmIMgfsBYq",
+"folder": false,
+"name": "Noite Mais Densa #048 - Renegados 024.cbz",
+"path": "Noite Mais Densa/Parte II",
+"size": 14632777
+},
+{
+"id": "1JHDFdXkd-2hboASSiSRlXD4UwJCF-rzu",
+"folder": false,
+"name": "Noite Mais Densa #049 - Noite Mais Densa #006 (2010) (RLC-SQ).cbr",
+"path": "Noite Mais Densa/Parte II",
+"size": 31491049
+},
+{
+"id": "1vwH7ifkbrRxXnfe0wXTavPqy9vtoThBr",
+"folder": false,
+"name": "Noite Mais Densa #050 - Lanterna Verde 049.cbr",
+"path": "Noite Mais Densa/Parte II",
+"size": 11182068
+},
+{
+"id": "1fUEggb7AsSpf5NpahLCwk2YyJAulbooV",
+"folder": false,
+"name": "Noite Mais Densa #051 - Tropa dos Lanternas Verdes 043.cbr",
+"path": "Noite Mais Densa/Parte II",
+"size": 12356622
+},
+{
+"id": "1VE7RuB4jKuArPkSl1zg0stJwucxasN3n",
+"folder": false,
+"name": "Noite Mais Densa #052 - Flash 001.cbr",
+"path": "Noite Mais Densa/Parte II",
+"size": 10423020
+},
+{
+"id": "1JxT4Ezks5VAQbASyoKrbG3ACWRjuhaNU",
+"folder": false,
+"name": "Noite Mais Densa #053 - Mulher-Maravilha 001.cbz",
+"path": "Noite Mais Densa/Parte II",
+"size": 10972899
+},
+{
+"id": "1L1NBaxjvMnxOzxNuUbY49lsM_7-hCiAz",
+"folder": false,
+"name": "Noite Mais Densa #054 - SJA 001.cbr",
+"path": "Noite Mais Densa/Parte II",
+"size": 15298706
+},
+{
+"id": "1B0XuFxSr6cbR70kevQW8u4IBCGJUR1na",
+"folder": false,
+"name": "Noite Mais Densa #055 - LJA 040.CBR",
+"path": "Noite Mais Densa/Parte II",
+"size": 21151271
+},
+{
+"id": "18EGEMhxQfd0felna6bIlIR-EyGG1xBzT",
+"folder": false,
+"name": "Noite Mais Densa #056 - Superman & Batman 67 (RLC) (2010).cbz",
+"path": "Noite Mais Densa/Parte II",
+"size": 11390411
+},
+{
+"id": "13uxNMWX2W4jrI7BulUNuvkNbGatl6d84",
+"folder": false,
+"name": "Noite Mais Densa #057 - Patrulha do Destino V5 #05 (2010).cbz",
+"path": "Noite Mais Densa/Parte II",
+"size": 22144700
+},
+{
+"id": "1AUKUQBKLOC_JE5gCKSGfqRvydX9t-R9s",
+"folder": false,
+"name": "Noite Mais Densa #058 - Gladiador Dourado 027.cbr",
+"path": "Noite Mais Densa/Parte II",
+"size": 21993859
+},
+{
+"id": "17-eYhIuRCAaFdIekWgJoYa_NLSVSa_To",
+"folder": false,
+"name": "Noite Mais Densa #059 - R.E.B.E.L.D.E.S. #011 (2010).cbz",
+"path": "Noite Mais Densa/Parte II",
+"size": 19149380
+},
+{
+"id": "1mEmjvneyENeud-xVVILZmIIWnqXL5aIC",
+"folder": false,
+"name": "Noite Mais Densa #060 - Novos Titãs V3 078.cbr",
+"path": "Noite Mais Densa/Parte II",
+"size": 16989165
+},
+{
+"id": "17xM5_yqwwR_lToDwgPyfZptIlXU2Jfuc",
+"folder": false,
+"name": "Noite Mais Densa #061 - Adventure Comics #05.cbz",
+"path": "Noite Mais Densa/Parte II",
+"size": 19001811
+},
+{
+"id": "1HVQsJZaF9P0TNLp2oYdLOON9zEZCnu3E",
+"folder": false,
+"name": "Noite Mais Densa #062 - Renegados 025.cbz",
+"path": "Noite Mais Densa/Parte II",
+"size": 18289579
+},
+{
+"id": "1nuP08pKvUMWDRcgy2f0iM1rGZ5AHYCr5",
+"folder": false,
+"name": "Noite Mais Densa #063 - Lanterna Verde 050.cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 17245350
+},
+{
+"id": "1_OvjN1dBM4dc70bZhma4rTX8R2KqQPLe",
+"folder": false,
+"name": "Noite Mais Densa #064 - Tropa dos Lanternas Verdes 044.cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 12717453
+},
+{
+"id": "1Da5PgCHv1u-dOWUqvJGOTH3w-bOPUTfL",
+"folder": false,
+"name": "Noite Mais Densa #065 - Flash 002.cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 13371960
+},
+{
+"id": "1cgDuV0yA-fdB9wZGS3WjKYYkUJnp9YHD",
+"folder": false,
+"name": "Noite Mais Densa #066 - Mulher-Maravilha 002.cbz",
+"path": "Noite Mais Densa/Parte III",
+"size": 10771158
+},
+{
+"id": "1nL6lsPrXhbkflY-to6p2ANBrg_IHEgAM",
+"folder": false,
+"name": "Noite Mais Densa #067 - SJA 002.cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 17147151
+},
+{
+"id": "1Ea-V1a7DlqveG49V4rAXuApK_dAdyn5k",
+"folder": false,
+"name": "Noite Mais Densa #068 - Eléktron e Gavião Negro 046.cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 10012689
+},
+{
+"id": "1fjaaLiKnHZfoGZeMKR6WWZd_IgbITLmZ",
+"folder": false,
+"name": "Noite Mais Densa #069 - Vingador Fantasma 044.cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 17993144
+},
+{
+"id": "1V1VfxTgfWqJoVGkc9WfUMPLVTRJCeW4n",
+"folder": false,
+"name": "Noite Mais Densa #070 - Starman 081.cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 13054982
+},
+{
+"id": "1s011UFQOsGQs9JwkP7F0ynOe9O58d89m",
+"folder": false,
+"name": "Noite Mais Densa #071 - The Power of SHAZAM! 048.cbz",
+"path": "Noite Mais Densa/Parte III",
+"size": 11135748
+},
+{
+"id": "14lf12iEF6VGXgvKfMmqEm81kTk2TmpQj",
+"folder": false,
+"name": "Noite Mais Densa #072 - O Questão #037 (2010).cbz",
+"path": "Noite Mais Densa/Parte III",
+"size": 11296208
+},
+{
+"id": "1KoCSpLwuSl2pVyAZtx1chphfSOG4ow97",
+"folder": false,
+"name": "Noite Mais Densa #073 - Mulher-Gato 083.cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 14501814
+},
+{
+"id": "1IGdqrAtc9aM4kav7u3HZ_EfuN1z94KOf",
+"folder": false,
+"name": "Noite Mais Densa #074 - Estranhos Contos do Oeste 071.cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 10360672
+},
+{
+"id": "14eaSkpHhvRuvx6jCgPoGuaVwo5oWREWy",
+"folder": false,
+"name": "Noite Mais Densa #075 - Esquadrão Suicida #67 (2010).cbz",
+"path": "Noite Mais Densa/Parte III",
+"size": 10911008
+},
+{
+"id": "1I32tQjImWpR9dAIJzGuj-eeY-jaY13gK",
+"folder": false,
+"name": "Noite Mais Densa #076 - Sexteto Secreto #017 (RLC) (2010).cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 12588791
+},
+{
+"id": "1IRncFBoIb3EKvZgl9ZnZEGySmol8Z11t",
+"folder": false,
+"name": "Noite Mais Densa #077 - Noite Mais Densa 007.cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 19986864
+},
+{
+"id": "1ru6U65D5Rj2A4jpkJPqBYecx4pvuZU_R",
+"folder": false,
+"name": "Noite Mais Densa #078 - Lanterna Verde 051.cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 13980843
+},
+{
+"id": "1e3vsi5yDxrnctoe8rHK4KI4_g376EXuK",
+"folder": false,
+"name": "Noite Mais Densa #079 - Tropa dos Lanternas Verdes 045.cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 15637268
+},
+{
+"id": "1X5Z9rhjHkRYuK8yjDso9eR36NXCuWKTr",
+"folder": false,
+"name": "Noite Mais Densa #080 - Flash 003.cbz",
+"path": "Noite Mais Densa/Parte III",
+"size": 14876893
+},
+{
+"id": "1f7X0Z7FMF-TYDPbZ-2ytvO8lig75Le13",
+"folder": false,
+"name": "Noite Mais Densa #081 - Mulher-Maravilha 003.cbz",
+"path": "Noite Mais Densa/Parte III",
+"size": 11036080
+},
+{
+"id": "1gtqpbXJfXxucNHo7jSadGCOMgOpghG0l",
+"folder": false,
+"name": "Noite Mais Densa #082 - SJA 003.cbz",
+"path": "Noite Mais Densa/Parte III",
+"size": 14850133
+},
+{
+"id": "1V1TeEKoRx02g3HcWKII2AgKUgGUEC6Sg",
+"folder": false,
+"name": "Noite Mais Densa #083 - Arqueiro Verde 030.cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 28787252
+},
+{
+"id": "13pX8onk6rNlG4QWsnv-DcK3eaiOoqCad",
+"folder": false,
+"name": "Noite Mais Densa #084 - Adventure Comics 007.cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 24396467
+},
+{
+"id": "1hqZv5PXTNal7x44RGifZ3oFnOXQGLkoC",
+"folder": false,
+"name": "Noite Mais Densa #085 - Sexteto Secreto #18 (RLC) (2010).cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 16561668
+},
+{
+"id": "1JLxCzs8joIa9mFntRl0ELGgFR0OKzwm-",
+"folder": false,
+"name": "Noite Mais Densa #086 - Tropa dos Lanternas Verdes 046.cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 14280218
+},
+{
+"id": "1pn6vX3kIK_OufdlbZNCqhSgzN2Ja4LGw",
+"folder": false,
+"name": "Noite Mais Densa #087 - Lanterna Verde 052.cbr",
+"path": "Noite Mais Densa/Parte III",
+"size": 14022780
+},
+{
+"id": "1Zmkn4DOOX8h0oaHWApDVnUempZhZEK4L",
+"folder": false,
+"name": "Noite Mais Densa #088 - Noite Mais Densa #08 (2010).cbz",
+"path": "Noite Mais Densa/Parte III",
+"size": 28002800
+},
+{
+"id": "19jBFpkBVzCB_ifg3Bdtufn8cX3e9bXrB",
+"folder": false,
+"name": "FF-LVNvsGrds #1 (2014) (DarkseiDClub).cbr",
+"path": "novos guardiões",
+"size": 22830136
+},
+{
+"id": "13dxpw6PpDgKs9qMryTZ0f-6Tagrny1Ac",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #00 (2012) (Darkseid Club).cbr",
+"path": "novos guardiões",
+"size": 17906543
+},
+{
+"id": "1VgmXx-AeHB2cWNjKSR8x7tNu8sTjlquL",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #01 (2012) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 21165894
+},
+{
+"id": "1q2qF8nsnhVJyVYa3tfQ3BiDCe8c8CAOQ",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #02 (2012) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 20819952
+},
+{
+"id": "1mh0TnJqJmZxxJyNFi7yiKfE3AmocLnN7",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #03 (2012) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 21528009
+},
+{
+"id": "1uUoeZ1gjtnZAn9vWjpsBVMkAz6I_hqRE",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #04 (2012) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 21398046
+},
+{
+"id": "1ZQGm5Pidb-PQfwExY7TA9BXO62e556gG",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #05 (2012) (Darkseid Club).cbr",
+"path": "novos guardiões",
+"size": 18576375
+},
+{
+"id": "1Vrt9kqKBa5I_fC0TFxi-8Ai-xV99fS6D",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #06 (2012) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 21067369
+},
+{
+"id": "1iGJbKc8UoCZ-t-sC_adq2YGN0EmzEl20",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #07 (2012) (Darkseid Club).cbr",
+"path": "novos guardiões",
+"size": 22516180
+},
+{
+"id": "1mbaZKoAs0AnOQO_lJgU0xlS0Wf9Jd2bW",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #08 (2012) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 18544703
+},
+{
+"id": "1mgfEUwgQehtbq9jIQLch5lEoB-jFVaij",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #09 (Darkseid Club).cbr",
+"path": "novos guardiões",
+"size": 13797830
+},
+{
+"id": "1OBt7hxN5cnTKE0W3rJ6PTx0swB27wErr",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #10 (2012) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 16577114
+},
+{
+"id": "1NIJIe2OKfp8xUk87oVZWf4JfZm7UKxev",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #11 (2012) (Darkseid Club).cbr",
+"path": "novos guardiões",
+"size": 14776069
+},
+{
+"id": "148fY216HxW33NGLG4BF9U_LFr47pb8w1",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #12 (2012) (Darkseid Club).cbr",
+"path": "novos guardiões",
+"size": 13666280
+},
+{
+"id": "1lXMIhJws0svZU-eASQSZx6v3Ed6dyI_b",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #13 (2012) (Darkseid Club).cbr",
+"path": "novos guardiões",
+"size": 22932835
+},
+{
+"id": "1tHKv4qL1weA0WVMExbUtNTkWS1qM7L3h",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #14 (2012) (Darkseid Club).cbr",
+"path": "novos guardiões",
+"size": 18844620
+},
+{
+"id": "1FTYBDEeBy2TSDsNLXaItI85ll719n9AE",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #15 (2012) (Darkseid Club).cbr",
+"path": "novos guardiões",
+"size": 18139849
+},
+{
+"id": "1px8PaBF2Dgb2lK741qB1uRecEZymXZb2",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #16 (2012) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 30600852
+},
+{
+"id": "1xcy-9y1kLRReFRNRhnXKHaDlxj-DpNLp",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #17 (2012) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 30870574
+},
+{
+"id": "1FBGDs6NO4EQXdBdse29nVC3xuVwvf8bJ",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #18 (2012) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 33485872
+},
+{
+"id": "13jG9Xo4zFICyjyEIuqSj4rvIK4kyUu7D",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #19 (2012) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 37109382
+},
+{
+"id": "1bXm6VqQh2OweP4KZ5sqFSo_BUhj8FTFS",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #20 (2013) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 32039334
+},
+{
+"id": "18S6BcJroq6oYF0Ya4yVpQLz2bbdufEm2",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #21 (2013) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 26210944
+},
+{
+"id": "1eQEmmXBC5EBhS4wgg8eQDtgj47axY0ub",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #22 (2013) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 25043698
+},
+{
+"id": "1Hm2fmAi1Fi3IklN30-Mhh5puhCkriiCW",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #23 (2013) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 26885363
+},
+{
+"id": "1iqO9UlVmX5avetV8F0z8h6w6cpbxWmTS",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #24 (2013) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 31902144
+},
+{
+"id": "1Dw9LXVJcjWDm__VjILrrPNHI9SdwgbH0",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #25 (2013) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 33527857
+},
+{
+"id": "1DM_3zF3X2Gx8QACjjsTjVggoqAM3UlZ9",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #26 (2013) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 33299879
+},
+{
+"id": "1Kc18KzdBOW4RcgJdHGGdv7DJwvm7De8g",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #27 (2013) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 23190998
+},
+{
+"id": "1-7BXPfRLoIgRrku5nTumgq3AmVYKIjlb",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #28 (2013) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 25901524
+},
+{
+"id": "1FBLERoEXinlTdyEPiweLJaD6HCAOrLGo",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #29 (2013) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 25774035
+},
+{
+"id": "1jEQxStfx7TmQG8sl62a1KQOwIrn9W0HR",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #30 (2014) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 26205516
+},
+{
+"id": "1um0n9BwWFVcQ2fctND19yjsM47H07_C1",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #31 (2014) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 28880416
+},
+{
+"id": "18kQgDMWZV5TI8maAJx1Buu3Vxe8upu4P",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #32 (2014) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 24929590
+},
+{
+"id": "1o_-T2ETpr58EhZSBhNyjaJSlvD2q4HyF",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #33 (2014) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 21348017
+},
+{
+"id": "1BwsTINCEKY0SOZuOXPD463hOHnjxEG24",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #34 (2014) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 23518952
+},
+{
+"id": "1ga1nC3w2YaCxx_ED91lgjvbDZrjHEOT5",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #35 (2014) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 24308620
+},
+{
+"id": "10wLKCvOJ9larGU0BeETZpmY8czZV0jh-",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #36 (2014) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 23784256
+},
+{
+"id": "1ikLrf3fXP6B4Ofug68gn-sEra0EUxUki",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #37 (2014) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 21073541
+},
+{
+"id": "1g06zdCFHmTiGRwKmI2Tu0YGCkirdFPr-",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #38 (2014) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 22572980
+},
+{
+"id": "1-y8Eu9qqtw1KNLLIpkOxM5GbcPIbK42G",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #39 (2014) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 22096500
+},
+{
+"id": "1x8SwOjouBoVBiawqibOqS8QluK4NGt7t",
+"folder": false,
+"name": "Lanterna Verde - Novos Guardiões #40 (2014) (DarkseidClub).cbr",
+"path": "novos guardiões",
+"size": 33638847
+},
+{
+"id": "1Bs7EG5zOYHOOhCDqtWZr0nUqdY7B2g23",
+"folder": false,
+"name": "LV - Nvs Grds nual #2 (2014) (DarkseiDClub).cbr",
+"path": "novos guardiões",
+"size": 39576029
+},
+{
+"id": "1N6hHfgyMI2lFn4fCNiAjXQM1JJpuku3x",
+"folder": false,
+"name": "LV Nvs Grds Anl #1 (2013) (Darkseid Club).cbr",
+"path": "novos guardiões",
+"size": 63297811
+},
+{
+"id": "1O9e7iO8yJ_Ie2Z2iSjv5sS3qOk6d-Jd4",
+"folder": false,
+"name": "annual (2019) #1 (2019) (ZonaFantasma).cbr",
+"path": "o lanterna verde (2018) Morrison",
+"size": 35726213
+},
+{
+"id": "1fDX60v15YQpNHC8B6gdmRxRfJHO586yo",
+"folder": false,
+"name": "O Lanterna Verde #01 (2019) (SoQuadrinhos).cbr",
+"path": "o lanterna verde (2018) Morrison",
+"size": 49580084
+},
+{
+"id": "1Y72SG1QmBBcbsXt1P-tgPQmBtiW2j9H5",
+"folder": false,
+"name": "O Lanterna Verde #02 (2019) (SoQuadrinhos).cbr",
+"path": "o lanterna verde (2018) Morrison",
+"size": 31879950
+},
+{
+"id": "1fozUH7y5Nh67f_776l4QAJUctLXRoWfH",
+"folder": false,
+"name": "O Lanterna Verde #03 (2019) (SoQuadrinhos).cbr",
+"path": "o lanterna verde (2018) Morrison",
+"size": 42034033
+},
+{
+"id": "1wYyjanIO0VVL7btjT_EFyD76-JQ4SuYj",
+"folder": false,
+"name": "O Lanterna Verde #04 (2019) (SoQuadrinhos).cbr",
+"path": "o lanterna verde (2018) Morrison",
+"size": 33955291
+},
+{
+"id": "1U118Y_edhq0Zm93U_0ZSTq0moci1Cgmr",
+"folder": false,
+"name": "O Lanterna Verde #05 (2019) (SoQuadrinhos).cbr",
+"path": "o lanterna verde (2018) Morrison",
+"size": 38006366
+},
+{
+"id": "15iq2aS0PgCM44lU3a7qmK-RhY3HwonFF",
+"folder": false,
+"name": "OLntrnVrd (2018) #10 (2019) (ZonaFantasma).cbr",
+"path": "o lanterna verde (2018) Morrison",
+"size": 27003944
+},
+{
+"id": "1I3YbGJjrENc82eAfQs8eQwzi4BQuS5D_",
+"folder": false,
+"name": "OLntrnVrd (2018) #11 (2019) (ZonaFantasma) (Reup).cbr",
+"path": "o lanterna verde (2018) Morrison",
+"size": 28505018
+},
+{
+"id": "11cuC-ATBkn6S1S_iMhfhaXMQaVyrkCor",
+"folder": false,
+"name": "OLntrnVrd (2018) #12 (2019) (ZonaFantasma).cbr",
+"path": "o lanterna verde (2018) Morrison",
+"size": 30747252
+},
+{
+"id": "125XwssQapLXioriZ5VGCnsr7ZFo1cFAr",
+"folder": false,
+"name": "OLntrnVrd (2018) #6 (2019) (ZonaFantasma).cbr",
+"path": "o lanterna verde (2018) Morrison",
+"size": 20272750
+},
+{
+"id": "1Iwu7bFLxoEYTsRvpDwcdVOtMSXwRJIp7",
+"folder": false,
+"name": "OLntrnVrd (2018) #7 (2019) (ZonaFantasma).cbr",
+"path": "o lanterna verde (2018) Morrison",
+"size": 21012992
+},
+{
+"id": "1s43K2yilq2BZ4z4pykvjecp2ol5X0IZj",
+"folder": false,
+"name": "OLntrnVrd (2018) #8 (2019) (ZonaFantasma).cbr",
+"path": "o lanterna verde (2018) Morrison",
+"size": 24908196
+},
+{
+"id": "1HXIbNL1cJNxk-YqGEvSkonxjuVCgu30J",
+"folder": false,
+"name": "OLntrnVrd (2018) #9 (2019) (ZonaFantasma).cbr",
+"path": "o lanterna verde (2018) Morrison",
+"size": 28359497
+},
+{
+"id": "1iSJfgDBVHSofcsdeWJerwqecrk4ZjzDv",
+"folder": false,
+"name": "OLntrnVrdT2 (2020) #1 (2020) (ZonaFantasma).cbr",
+"path": "O Lanterna Verde – Temporada Dois ",
+"size": 34737567
+},
+{
+"id": "1y9m0kwKUnakKxeyzt_jNfo7cvPaZNHey",
+"folder": false,
+"name": "OLntrnVrdT2 (2020) #10 (2020) (ZF & SQ).cbr",
+"path": "O Lanterna Verde – Temporada Dois ",
+"size": 30676714
+},
+{
+"id": "1Z3F1WTnlBs456hYPqbmjY0Oqj7ySVRMU",
+"folder": false,
+"name": "OLntrnVrdT2 (2020) #11 (2020) (ZF & SQ).cbr",
+"path": "O Lanterna Verde – Temporada Dois ",
+"size": 30738499
+},
+{
+"id": "1CzS2R4ELNqMuu9MTSGq16o5qOFAJt9bl",
+"folder": false,
+"name": "OLntrnVrdT2 (2020) #12 (2020) (ZF & SQ).cbr",
+"path": "O Lanterna Verde – Temporada Dois ",
+"size": 54259791
+},
+{
+"id": "1BoIjoIckTUcvJvGkmZgurowkaYxTkpg-",
+"folder": false,
+"name": "OLntrnVrdT2 (2020) #2 (2020)( Zona Fantasma).cbr",
+"path": "O Lanterna Verde – Temporada Dois ",
+"size": 25946069
+},
+{
+"id": "1bLr9jgKmvcjjzhaq6JVVzF5sFScj4VIa",
+"folder": false,
+"name": "OLntrnVrdT2 (2020) #3 (2020) (ZonaFantasma).cbr",
+"path": "O Lanterna Verde – Temporada Dois ",
+"size": 19511793
+},
+{
+"id": "1ORpFMKG1rO3eNNf6THu9PpN_mzD4Z87m",
+"folder": false,
+"name": "OLntrnVrdT2 (2020) #4 (2020) (ZonaFantasma).cbr",
+"path": "O Lanterna Verde – Temporada Dois ",
+"size": 36915298
+},
+{
+"id": "1CQg9jwpMyJnbvupmVRTHa5A28anH93SV",
+"folder": false,
+"name": "OLntrnVrdT2 (2020) #5 (2020) (ZonaFantasma).cbr",
+"path": "O Lanterna Verde – Temporada Dois ",
+"size": 33258833
+},
+{
+"id": "1nU2XtLAGZQdtpG6rnoD1YtJUiw6dOf3Z",
+"folder": false,
+"name": "OLntrnVrdT2 (2020) #6 (2020) (ZF & SQ).cbr",
+"path": "O Lanterna Verde – Temporada Dois ",
+"size": 40293389
+},
+{
+"id": "1TwjjfCa3NeniTuPVR2BTp4CDMA-PNnQN",
+"folder": false,
+"name": "OLntrnVrdT2 (2020) #7 (2020) (ZF & SQ).cbr",
+"path": "O Lanterna Verde – Temporada Dois ",
+"size": 41601259
+},
+{
+"id": "1yey2zvG-2Ot3MPp2wxKWGxUnU1Q8Ib3U",
+"folder": false,
+"name": "OLntrnVrdT2 (2020) #8 (2020) (ZF & SQ).cbr",
+"path": "O Lanterna Verde – Temporada Dois ",
+"size": 28599987
+},
+{
+"id": "1qJZlhxAOqUMcEuYyBIGDesU2k5R5mvXo",
+"folder": false,
+"name": "OLntrnVrdT2 (2020) #9 (2020) (ZF & SQ).cbr",
+"path": "O Lanterna Verde – Temporada Dois ",
+"size": 30039446
+},
+{
+"id": "1vm7NljXTW56o0PWjZRSy652iohEqw9QX",
+"folder": false,
+"name": "Green Lantern - Rebirth #001 (2004).cbz",
+"path": "renascimento",
+"size": 16976750
+},
+{
+"id": "1WqP1_UqHKCrCDlFlFDepLKZZQ1HFF6br",
+"folder": false,
+"name": "Green Lantern - Rebirth #002 (2005).cbz",
+"path": "renascimento",
+"size": 7728744
+},
+{
+"id": "1shFgrTgji0jr8uMwJHqMFrWTR3ey3f7A",
+"folder": false,
+"name": "Green Lantern - Rebirth #003 (2005).cbz",
+"path": "renascimento",
+"size": 11591157
+},
+{
+"id": "1VxLaJda1dDT5TCBm3UMP5dzoaDqK7mEr",
+"folder": false,
+"name": "Green Lantern - Rebirth #004 (2005).cbz",
+"path": "renascimento",
+"size": 13984692
+},
+{
+"id": "140z2XZAwxSq3ZPjg0rRGUdBrF9-ni_Ff",
+"folder": false,
+"name": "Green Lantern - Rebirth #005 (2005).cbz",
+"path": "renascimento",
+"size": 13020468
+},
+{
+"id": "1iohhChZwD-vimV1JwDnHhquQIbN_o085",
+"folder": false,
+"name": "Green Lantern - Rebirth #006 (2005).cbz",
+"path": "renascimento",
+"size": 11427014
+},
+{
+"id": "1soNpJTPTD_3Vy7m60899kqNGCNGhPVfA",
+"folder": false,
+"name": "Str Fnl #01 (2019) (DarkseidClub).cbr",
+"path": "Setor Final(Far Sector) 1-12",
+"size": 62389880
+},
+{
+"id": "1crki-wZeZA00YJN3jDAtfrLqlvYRHmiw",
+"folder": false,
+"name": "Str Fnl #02 (2019) (DarkseidClub).cbr",
+"path": "Setor Final(Far Sector) 1-12",
+"size": 42866296
+},
+{
+"id": "1mK0wvH-bzGyccb4j-8s91-WM8yXJehvD",
+"folder": false,
+"name": "Str Fnl #03 (2020) (DarkseidClub).cbr",
+"path": "Setor Final(Far Sector) 1-12",
+"size": 47219133
+},
+{
+"id": "1IbTC3FLO1eQ6E9OqV56EbOXj0LXlKoco",
+"folder": false,
+"name": "Str Fnl #04 (2020) (DarkseidClub).cbr",
+"path": "Setor Final(Far Sector) 1-12",
+"size": 46642459
+},
+{
+"id": "1L3v3fny0jnILQX_q66HPtTaMIykinw3L",
+"folder": false,
+"name": "Str Fnl #05 (2020) (DarkseidClub).cbr",
+"path": "Setor Final(Far Sector) 1-12",
+"size": 54119873
+},
+{
+"id": "1CJq8cgDgTDBxE3GPDNS_apwz48zn-bfa",
+"folder": false,
+"name": "Str Fnl #06 (2020) (DarkseidClub).cbr",
+"path": "Setor Final(Far Sector) 1-12",
+"size": 51959767
+},
+{
+"id": "19RhVCyqwNW9nU2broaHEXTTxdqrOTI4U",
+"folder": false,
+"name": "Str Fnl #07 (2020) (DarkseidClub).cbr",
+"path": "Setor Final(Far Sector) 1-12",
+"size": 57289605
+},
+{
+"id": "1-xErnrk7TujqvmhZomdbEKlNqpe-7ExM",
+"folder": false,
+"name": "Str Fnl #08 (2020) (DarkseidClub).cbr",
+"path": "Setor Final(Far Sector) 1-12",
+"size": 52314581
+},
+{
+"id": "1M_fndkQ4fldfl8v88Xd0PhjFlzAbmBA1",
+"folder": false,
+"name": "Str Fnl #09 (2020) (DarkseidClub).cbr",
+"path": "Setor Final(Far Sector) 1-12",
+"size": 51519042
+},
+{
+"id": "1rdQV643F5SHJQnFU5cNNgSOqfLh_GVkh",
+"folder": false,
+"name": "Str Fnl #10 (2021) (DarkseidClub).cbr",
+"path": "Setor Final(Far Sector) 1-12",
+"size": 50988733
+},
+{
+"id": "1b8l2vXjKHFlv1B335pumM2kXEyxL4xw-",
+"folder": false,
+"name": "Str Fnl #11 (2021) (DarkseidClub).cbr",
+"path": "Setor Final(Far Sector) 1-12",
+"size": 61647919
+},
+{
+"id": "12SQ8Hd9NlZ_0rUTffEYerzVa8h27m7rU",
+"folder": false,
+"name": "Str Fnl #12 (2021) (DarkseidClub).cbr",
+"path": "Setor Final(Far Sector) 1-12",
+"size": 55271163
+},
+{
+"id": "1b6K-n69NisRCcRcjyKWCxe2oLMv6A9iq",
+"folder": false,
+"name": "Tropa.dos.Lanternas.Verdes.Recharge.01.de.05.cbr",
+"path": "Tropa dos lanternas verdes/recarga",
+"size": 8306632
+},
+{
+"id": "1fU47xSA0H505EIRYmxzIYn4vovQENl2O",
+"folder": false,
+"name": "Tropa.dos.Lanternas.Verdes.Recharge.02.de.05.cbr",
+"path": "Tropa dos lanternas verdes/recarga",
+"size": 7317931
+},
+{
+"id": "1y_TbAkDBiAX9roM4pdj79IK-ZKCnG2t5",
+"folder": false,
+"name": "Tropa.dos.Lanternas.Verdes.Recharge.03.de.05.cbr",
+"path": "Tropa dos lanternas verdes/recarga",
+"size": 8054930
+},
+{
+"id": "1oQDhYuAHR231It62mIEoEUdGTwIQdc6W",
+"folder": false,
+"name": "Tropa.dos.Lanternas.Verdes.Recharge.04.de.05.cbr",
+"path": "Tropa dos lanternas verdes/recarga",
+"size": 9471862
+},
+{
+"id": "18BRT5He_xsS5zvPUrYHPrTb17aI-5Xv0",
+"folder": false,
+"name": "Tropa.dos.Lanternas.Verdes.Recharge.05.de.05.cbr",
+"path": "Tropa dos lanternas verdes/recarga",
+"size": 9825301
+},
+{
+"id": "11-7tnvub_pVyzQfxCXe5jT9dr9cLZPK-",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #001.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 10900090
+},
+{
+"id": "1SNwzcuZHlTM6y5auaNI2sBVU6IcEHHVy",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #002.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 18169565
+},
+{
+"id": "1xcl0un5hRn5wn8ntibubQjzfzg3LYkFN",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #003.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 10793319
+},
+{
+"id": "1hDzdfr7V9SbYa7lu4XK3x7Cfo_TjhGjW",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #004.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 13263033
+},
+{
+"id": "1vzTPoji_TY_T1_0GuSIATrd_-az1FHuz",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #005.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 9554266
+},
+{
+"id": "1EgKSvtZZ3_4oQxbqCVS7029WnPgsM1dz",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #006.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 15357324
+},
+{
+"id": "1b43wDMyzLrFv9HSvZgLslP03yVsTuvhR",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #007.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 8353445
+},
+{
+"id": "1-SX_LroecfS4cXqNAppfHBUu9nIRFnXB",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #008.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 6385302
+},
+{
+"id": "1jWLS02CSoyiWHAqfijoihtVyfStLO5BQ",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #009.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 8264822
+},
+{
+"id": "1XyuaawitjfNJjbqoQmosdjzva3-NDRNY",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #010.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 8899550
+},
+{
+"id": "1UAxi1zFF-J65_tQ762OGpEXixMSOabva",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #011.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 11974033
+},
+{
+"id": "1DP8sHKfbb-CRVM1ZRnLJxY6_5cG6jYop",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #012.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 12922381
+},
+{
+"id": "128TJ1qXcjC9KyPOYvpgcZ6PBrJymfO5b",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #013.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 13939666
+},
+{
+"id": "1EpZtNVat-hl5HJtgRixcPmCfvdTKtO2X",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #014.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 11673251
+},
+{
+"id": "1wIrFNpY8FMkoU-6RgoQRVTcN-7GRjv7W",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #015.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 13557248
+},
+{
+"id": "1Ev-_iTJMHzjLTEc9u6NN2v42RYNInEu3",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #016.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 11055017
+},
+{
+"id": "1hBwbxha6B1x-xtFDSUAMBRQye1O9N_cx",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #017.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 11021664
+},
+{
+"id": "13lXY0rZYb-PRW6LI3G5VU_q7X5_kYQJL",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #018.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 10913328
+},
+{
+"id": "1YL9hs4Zd-8hT4zemFS1jB8d7miPDtiAK",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #019.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 12700858
+},
+{
+"id": "10b7yR-oHhnVcW8AJvq8thD7uYuxfPZZM",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #020.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 12089969
+},
+{
+"id": "14S1uJDduK9v03eGcKuVlwXlcVUYWotSV",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #021.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 13031935
+},
+{
+"id": "1rOuRcbV_LCmRBCVkaPexUuX-p-B9bn2I",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #022.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 12384583
+},
+{
+"id": "1gKa_jjOxZ75G1lHj8pRmKY--RntUVQRT",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #023.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 13057754
+},
+{
+"id": "1ZjCneLzmS8PMAGKCRwsztOUmSNEUT8aY",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #024.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 13426634
+},
+{
+"id": "1_Y-vIaW3TI0eI6CiEjzCtHhwpj_pJQHd",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #025.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 18200438
+},
+{
+"id": "1XEXbyOWzvYynsy8OmWwGzU5CkUzl6lkg",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #026.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 17675404
+},
+{
+"id": "1CARNE5u1bfvrQa_VVBwl3Rfceyi7ypiS",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #027.cbz",
+"path": "Tropa dos lanternas verdes",
+"size": 9480096
+},
+{
+"id": "1EgzBRgQLeNRrieYNrCVwginc4ro0vsQK",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #028.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 9171539
+},
+{
+"id": "1QkLiVocoQ4V7QYIto52OLrOyANGM5Xms",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #029.cbz",
+"path": "Tropa dos lanternas verdes",
+"size": 8801243
+},
+{
+"id": "1oz_9Kk763_rbhAvA9EdJ314Ev8XhaoD1",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #030.cbz",
+"path": "Tropa dos lanternas verdes",
+"size": 10468959
+},
+{
+"id": "1u8Hf-UlnYpb-kdk9Cj5r2-GPSa0ysG7z",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #031.cbz",
+"path": "Tropa dos lanternas verdes",
+"size": 10463750
+},
+{
+"id": "1x0bo1hbG5h57Kc3_i-GJmiwQ5cexv4f2",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #032.cbz",
+"path": "Tropa dos lanternas verdes",
+"size": 9716502
+},
+{
+"id": "1mnzCJf832a3xhzR22jbxsJvXvDAqgWtc",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #033.cbz",
+"path": "Tropa dos lanternas verdes",
+"size": 10156799
+},
+{
+"id": "1fdn6e5aAHEduwsDGf7eDCtg7jwa2wvjY",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #034.cbz",
+"path": "Tropa dos lanternas verdes",
+"size": 9294027
+},
+{
+"id": "1QzYsjc6mkzCy8DsZoGdSWsCr7h94mYez",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #035.cbz",
+"path": "Tropa dos lanternas verdes",
+"size": 11046004
+},
+{
+"id": "10PYc1VEiDcW4nV1Okmr_BerMo07cn3aX",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #036.cbz",
+"path": "Tropa dos lanternas verdes",
+"size": 11111939
+},
+{
+"id": "1T5JWgBTuFPT-htRlOMtVvWGGH1oDS0V5",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #037.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 18311159
+},
+{
+"id": "1UfLH1ojjboUYf7YnyEm0marGxVKYHADx",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #038.cbz",
+"path": "Tropa dos lanternas verdes",
+"size": 10070005
+},
+{
+"id": "1fJs42RJGYKrfDnjkOW6_eylLuEFyo-bW",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #039.cbz",
+"path": "Tropa dos lanternas verdes",
+"size": 12224151
+},
+{
+"id": "1Bhn4OHJRo7GMgKqevdBkXxoe7e8yNqKK",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #040.cbz",
+"path": "Tropa dos lanternas verdes",
+"size": 14050240
+},
+{
+"id": "1flWiMqFK2gw-HqrTGk1AAsvYccOCjGAi",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #041.cbz",
+"path": "Tropa dos lanternas verdes",
+"size": 12344428
+},
+{
+"id": "10LkdNbLcF6dGl6HZq4jXT5kQrLRCGicI",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #042.cbz",
+"path": "Tropa dos lanternas verdes",
+"size": 12979593
+},
+{
+"id": "1SiREpNYALH7iYIoUhDbat7CjWH0ZPUW3",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #043.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 12356622
+},
+{
+"id": "1dp_4y7u0uHEY-tVq5RzidFmf_Axqizz4",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #044.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 12717453
+},
+{
+"id": "1EcPj4vpM_IVqyeU7ppt_ncn1xx5_d1Jq",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #045.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 15637268
+},
+{
+"id": "1Yyc8EsLgU4RgVJYeBJFKQHJWjWX4gIrO",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #046.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 14280218
+},
+{
+"id": "1AWjMZmh_KMQugEjnBib9GL5CtCpppIwp",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #047.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 19498456
+},
+{
+"id": "16e3lqH38c0F8zzFpebPQXayZgiiU486u",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #048.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 10391138
+},
+{
+"id": "1RVs0bj-xRYd7TtA1yEGG6HGx6GNavh9k",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #049.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 13243694
+},
+{
+"id": "1HzasZnwNcXEvkCJAZM2XjTcEVyjt2ZEE",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #050.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 12745964
+},
+{
+"id": "1V8ZN1O3sMwQh4QxELgfFe2C0zRY6MJK3",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #051.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 14369132
+},
+{
+"id": "1sBKltZHRyCAoEbb-ve-7zO7e_JVE8rmE",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #052.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 13465733
+},
+{
+"id": "1N5YhowOLBnOqpo1L_i5n5PJJyJtgfxRq",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #053.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 14634622
+},
+{
+"id": "1Jrlwa6YX95df93Bo49-Mmtsv-bwDcmnZ",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #054.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 13362075
+},
+{
+"id": "1jRSZ3xeL-jd5lnyZF4slAElnDXAxmGyH",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #055.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 15514399
+},
+{
+"id": "1gqKRto21dslixBZeZFeawao5m6XhKbAv",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #056.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 15044013
+},
+{
+"id": "1gJRX1wV13diY7BbXYA-KuVO_yFcB4BnS",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #057.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 17863509
+},
+{
+"id": "1tl7LDV7c6ABJ7AnFCefElNGk27Zkg4RL",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #058.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 14702564
+},
+{
+"id": "1d7-tbYCNl5pmxyJY7orWXPZpZIgs0vnd",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #059.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 19982574
+},
+{
+"id": "1r15r4AiIZVUQBEYQu5VmSo0AG15e4zyK",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #060.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 19806727
+},
+{
+"id": "1oUsx79pJObnSowlQQcew5fJ76GalHsBH",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #061.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 15093464
+},
+{
+"id": "1YFdcTxMTx5g8ase-USxLMJLSNu5gCcq5",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #062.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 14107328
+},
+{
+"id": "17oOFzfm-65zHqjckhC05Ju__ApERFKD8",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #063.cbr",
+"path": "Tropa dos lanternas verdes",
+"size": 16294896
+},
+{
+"id": "1V8CyWeY6gurI2ZXjHhLFNP14jgyFy3MZ",
+"folder": false,
+"name": "guia.txt",
+"path": "",
+"size": 145
+}
+],
+"bytes": 12627549030
+}

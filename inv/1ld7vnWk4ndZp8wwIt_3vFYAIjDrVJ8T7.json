@@ -1,0 +1,4238 @@
+{
+"root": "1ld7vnWk4ndZp8wwIt_3vFYAIjDrVJ8T7",
+"folders": [
+{
+"id": "1ld7vnWk4ndZp8wwIt_3vFYAIjDrVJ8T7",
+"path": "",
+"n": 10
+},
+{
+"id": "1jivnALGDYmEXd-7B6irjkM74MReGHaSs",
+"path": "crise nas infinitas terras",
+"n": 1
+},
+{
+"id": "1BmzBnaBALSbyVMYBptZ2xCvkhDmVLJf-",
+"path": "FLASH FORWARD",
+"n": 6
+},
+{
+"id": "1pavjd0QQPjVj1qBNnG1SlW_ynRwyYtHw",
+"path": "Flash: O Homem Mais Rápido Vivo (2006)",
+"n": 13
+},
+{
+"id": "1LyCJ0pbqcpXxYI9W7DtxZtYeFC4b5Kh_",
+"path": "flashpoint",
+"n": 5
+},
+{
+"id": "1YtSfT6BoVGZLoYxO5vp8xIaqXlk3cple",
+"path": "Renascimento evento",
+"n": 1
+},
+{
+"id": "1ryVm7-4bRkNFPgap4BjaH3KHxurmUZ__",
+"path": "V1",
+"n": 108
+},
+{
+"id": "12TsV1FdWhyG1aohRwUbL6uTvneeRbzdq",
+"path": "V2 wally",
+"n": 230
+},
+{
+"id": "10HYPqkw85Jp_tcBlxUEMaP4T759_8Qe7",
+"path": "V2 wally/ANUAL",
+"n": 9
+},
+{
+"id": "1nVbxlScEPtENGiTyP6dBjSBYmIVUASzH",
+"path": "V3 (2009)",
+"n": 19
+},
+{
+"id": "1r56tGkgUzHhWWxssH8lHev2kdiY2cic9",
+"path": "V4 novos 52",
+"n": 61
+},
+{
+"id": "1kpN1aI-euUdnDPHHuxBEu_WH5NLm4O-q",
+"path": "V5 renascimento",
+"n": 139
+},
+{
+"id": "1DxIVTQ0QucVbSEMFph6hCueEH91H2KHm",
+"path": "V5 renascimento/anuais",
+"n": 5
+}
+],
+"files": [
+{
+"id": "1f0psc9SDio9kOmzr2sT2lHB4NExi7Y7P",
+"folder": false,
+"name": "Crise nas Infinitas Terras - Edicao Definitiva.cbr",
+"path": "crise nas infinitas terras",
+"size": 823563589
+},
+{
+"id": "19W7_1QTxW841DQYl7ButnkJxbIPHirZw",
+"folder": false,
+"name": "FlshFrwrd (2019) #1 (2019) (ZonaFantasma).cbr",
+"path": "FLASH FORWARD",
+"size": 28578261
+},
+{
+"id": "1p3rWRC_c43PvwOgTq-ncbaI1DHbQTqGZ",
+"folder": false,
+"name": "FlshFrwrd (2019) #2 (2019) (ZonaFantasma).cbr",
+"path": "FLASH FORWARD",
+"size": 30236776
+},
+{
+"id": "1oD_FJRingm4LwrM9Cf7pfZjsXTvhHow4",
+"folder": false,
+"name": "FlshFrwrd (2019) #3 (2019) (ZonaFantasma).cbr",
+"path": "FLASH FORWARD",
+"size": 28889651
+},
+{
+"id": "1kkuV_avOc-Ih2FFdE4gbpy9G9JMWMhla",
+"folder": false,
+"name": "FlshFrwrd (2019) #4 (2019) (ZonaFantasma).cbr",
+"path": "FLASH FORWARD",
+"size": 29921385
+},
+{
+"id": "1FaBZ_J9ITHrtOdkq0OL5DCl6eFPkvmdd",
+"folder": false,
+"name": "FlshFrwrd (2019) #5 (2020) (ZonaFantasma).cbr",
+"path": "FLASH FORWARD",
+"size": 30147348
+},
+{
+"id": "1bkeQ7F2NUQc-amL11KmmIovnxeUicxbC",
+"folder": false,
+"name": "FlshFrwrd (2019) #6 (2020) (ZonaFantasma).cbr",
+"path": "FLASH FORWARD",
+"size": 29434146
+},
+{
+"id": "1AGKgEeH-nC4RwuYw5Il3BmLhoQ8rwNIn",
+"folder": false,
+"name": "Flash.O.Homem.Mais.Rapido.Vivo.01.rar",
+"path": "Flash: O Homem Mais Rápido Vivo (2006)",
+"size": 11651445
+},
+{
+"id": "1ZuBRp550-cYMG_CNL8G_hBaWTo9TNBHM",
+"folder": false,
+"name": "Flash.O.Homem.Mais.Rapido.Vivo.02.rar",
+"path": "Flash: O Homem Mais Rápido Vivo (2006)",
+"size": 6282940
+},
+{
+"id": "1A22w5PKevapvjb9u9OD2SlBeFIz5E4Rk",
+"folder": false,
+"name": "Flash.O.Homem.Mais.Rapido.Vivo.03.rar",
+"path": "Flash: O Homem Mais Rápido Vivo (2006)",
+"size": 4978195
+},
+{
+"id": "15p9BhNGfY7A8SCjXEjGMnH5m7yaauS5m",
+"folder": false,
+"name": "Flash.O.Homem.Mais.Rapido.Vivo.05.rar",
+"path": "Flash: O Homem Mais Rápido Vivo (2006)",
+"size": 6242387
+},
+{
+"id": "1gkh1kII7Fw8YYJNPxL1Qk7tA-zCZnfRN",
+"folder": false,
+"name": "Flash.O.Homem.Mais.Rapido.Vivo.06.rar",
+"path": "Flash: O Homem Mais Rápido Vivo (2006)",
+"size": 6637975
+},
+{
+"id": "1SxiBgFXzwXMXK2oAWBnz0z2ze6IJpC4x",
+"folder": false,
+"name": "Flash.O.Homem.Mais.Rapido.Vivo.07.rar",
+"path": "Flash: O Homem Mais Rápido Vivo (2006)",
+"size": 7603170
+},
+{
+"id": "16efKgFHJ_PWh2VQGauGD3qQW_ShEgETp",
+"folder": false,
+"name": "Flash.O.Homem.Mais.Rapido.Vivo.08.rar",
+"path": "Flash: O Homem Mais Rápido Vivo (2006)",
+"size": 7413676
+},
+{
+"id": "1sBom_CzXPaFvOpKhVn5vSjNkpDHNnWOk",
+"folder": false,
+"name": "Flash.O.Homem.Mais.Rapido.Vivo.09.rar",
+"path": "Flash: O Homem Mais Rápido Vivo (2006)",
+"size": 14807152
+},
+{
+"id": "1T1MJwIARaDOh1Dg3jF1Siwn0lkZS73-n",
+"folder": false,
+"name": "Flash.O.Homem.Mais.Rapido.Vivo.10.rar",
+"path": "Flash: O Homem Mais Rápido Vivo (2006)",
+"size": 15874941
+},
+{
+"id": "1Y92Sjm5LtjuasPPtcWJYLIeLqbzHd8Dl",
+"folder": false,
+"name": "Flash.O.Homem.Mais.Rapido.Vivo.11.cbr",
+"path": "Flash: O Homem Mais Rápido Vivo (2006)",
+"size": 22674132
+},
+{
+"id": "18ex1Ead_9XPdyFWInV9oFS1AmXjo7OvC",
+"folder": false,
+"name": "Flash.O.Homem.Mais.Rapido.Vivo.12.rar",
+"path": "Flash: O Homem Mais Rápido Vivo (2006)",
+"size": 14404203
+},
+{
+"id": "1BULkT-ZkkEUhPDImBpFvm0RBjSrEOTU_",
+"folder": false,
+"name": "Flash.O.Homem.Mais.Rapido.Vivo.13.rar",
+"path": "Flash: O Homem Mais Rápido Vivo (2006)",
+"size": 11460248
+},
+{
+"id": "1j4T6rCmgNIEQBlmNCJIhesXIe9jECLx4",
+"folder": false,
+"name": "Flash.O.Homem.Mais.Rápido.Vivo.04.HQBR.cbr",
+"path": "Flash: O Homem Mais Rápido Vivo (2006)",
+"size": 7304121
+},
+{
+"id": "1UvUZNVY73vHhnZjBPW18NhAoZ9cQYGHA",
+"folder": false,
+"name": "Flashpoint #01 (darkseidclub).cbr",
+"path": "flashpoint",
+"size": 27408978
+},
+{
+"id": "1YrcHxYLY6n-DZS8gCl4qffCbxLL7Sc-5",
+"folder": false,
+"name": "Flashpoint #02 (Darkseid Club).cbr",
+"path": "flashpoint",
+"size": 10519154
+},
+{
+"id": "1inxOJN8SgU44lFlJt_TSoXp8NjnhNWPR",
+"folder": false,
+"name": "Flashpoint #03 (darkseid club).cbr",
+"path": "flashpoint",
+"size": 10666852
+},
+{
+"id": "12qDEois8HHQHjsFzbMGhi6PDC1cfmA3O",
+"folder": false,
+"name": "Flashpoint #04 (darkseid club).cbr",
+"path": "flashpoint",
+"size": 9503078
+},
+{
+"id": "1H8mzekShBbCCSrhg4Iio29og3H_11B8j",
+"folder": false,
+"name": "Flashpoint #05 (Darkseid Club).cbr",
+"path": "flashpoint",
+"size": 22030376
+},
+{
+"id": "1_mSmiv23ldAnhmioQFqxe6L-9I85zVsq",
+"folder": false,
+"name": "Universo DC Renascimento #01 (2016) (DSC).cbr",
+"path": "Renascimento evento",
+"size": 136713594
+},
+{
+"id": "1X8olsY_rHmgPRrakP_vfCvFHkN7wkZIA",
+"folder": false,
+"name": "#001 - A origem de Jay Garrick (The Centurions).cbr",
+"path": "V1",
+"size": 5778332
+},
+{
+"id": "1ryDDBtGPrrTS4vZHUSg-QSxZ9w6dRS9R",
+"folder": false,
+"name": "#105.cbr",
+"path": "V1",
+"size": 16847405
+},
+{
+"id": "1sQZB53IX9BGuW5cvzohMN9e9H89I_q7N",
+"folder": false,
+"name": "#106.cbr",
+"path": "V1",
+"size": 12979144
+},
+{
+"id": "1MADvLe42WyPKQZWV8bHxOFyDe3o5lz3V",
+"folder": false,
+"name": "#107.cbr",
+"path": "V1",
+"size": 15747348
+},
+{
+"id": "1_ewr39QTDjxkkqvgGlRQUZP78akbf8kC",
+"folder": false,
+"name": "#108.cbr",
+"path": "V1",
+"size": 14162019
+},
+{
+"id": "1wAhmQ1TQUGSOQoi-EBCSAdBnwp42jjkv",
+"folder": false,
+"name": "#109.cbr",
+"path": "V1",
+"size": 12643491
+},
+{
+"id": "14MNm46EDy3TvLH0SkZJ5Jbkr5NQGpazh",
+"folder": false,
+"name": "#110 - desafio do mago do tempo.cbr",
+"path": "V1",
+"size": 13732037
+},
+{
+"id": "14S0VIIB6t1At0FKhzRXEN0FujPptod9T",
+"folder": false,
+"name": "#111.cbr",
+"path": "V1",
+"size": 11243690
+},
+{
+"id": "1Rv0V90G3Uy3sV_eaH-1gDs3HNePKijs3",
+"folder": false,
+"name": "#112.cbr",
+"path": "V1",
+"size": 13365403
+},
+{
+"id": "1_cv2kDYO2L_vWK69hi5T45sN2DopN1R4",
+"folder": false,
+"name": "#113.cbr",
+"path": "V1",
+"size": 18980270
+},
+{
+"id": "1dWkH2DOu-ReLWbIy6T-RSqpQ2yHY8-V-",
+"folder": false,
+"name": "#114.cbr",
+"path": "V1",
+"size": 21115358
+},
+{
+"id": "1SAU55UW2GTUw8poafIGmt8TCez2vYnEG",
+"folder": false,
+"name": "#115.cbr",
+"path": "V1",
+"size": 17836902
+},
+{
+"id": "1so3gAgnN67LyxT4iEarxf-4YrP0WzMHH",
+"folder": false,
+"name": "#116.cbr",
+"path": "V1",
+"size": 17223198
+},
+{
+"id": "1QXboCCO6IgLgiz0WW-Qdg2FzG2hd9dv6",
+"folder": false,
+"name": "#117.cbr",
+"path": "V1",
+"size": 15331800
+},
+{
+"id": "1fwmT2Vo0o4uFL0d4Cra-phz5kTwV2QmX",
+"folder": false,
+"name": "#118.cbr",
+"path": "V1",
+"size": 15955324
+},
+{
+"id": "1RtLQE0k_VbKVCmlLONmiBFjPA8uSWSnm",
+"folder": false,
+"name": "#119.cbr",
+"path": "V1",
+"size": 15240452
+},
+{
+"id": "1_kKnfF04oaV02wtTJcDnUEqzkttKyPjO",
+"folder": false,
+"name": "#120.cbr",
+"path": "V1",
+"size": 19981122
+},
+{
+"id": "1b31VEgw31G5sEqdmpxFWmlvhHDNQJzVl",
+"folder": false,
+"name": "#121.cbr",
+"path": "V1",
+"size": 16558997
+},
+{
+"id": "1kOBhU9HbcVXnTyebyKeaVt0Is65T_qQM",
+"folder": false,
+"name": "#122.CBR",
+"path": "V1",
+"size": 15240654
+},
+{
+"id": "1hy2WIuf3k0O8qjPr4bBcl_uO78MVo44A",
+"folder": false,
+"name": "#123.cbr",
+"path": "V1",
+"size": 22568957
+},
+{
+"id": "1Kq0My14AzXEkHhy-U5KK66bizc3Mjhu4",
+"folder": false,
+"name": "#124.cbr",
+"path": "V1",
+"size": 16889713
+},
+{
+"id": "1fNWVWs37BUPHL5uwwRWcEiPTVpaaTUzR",
+"folder": false,
+"name": "#125.cbr",
+"path": "V1",
+"size": 16999797
+},
+{
+"id": "1tD1fyGrZBmjMDwCrRuDsDmR00iPtGbBW",
+"folder": false,
+"name": "#126.cbr",
+"path": "V1",
+"size": 16979438
+},
+{
+"id": "1dqUBWVd53KmkKH_tfOQsmLqmPWOiB1lX",
+"folder": false,
+"name": "#127.cbr",
+"path": "V1",
+"size": 19176693
+},
+{
+"id": "14R5dM1AMw1_ufxRXy4FWCZsfXRTHWOoU",
+"folder": false,
+"name": "#128.cbr",
+"path": "V1",
+"size": 21363490
+},
+{
+"id": "1JNwrL0R3h-ecw1IP_kbAhdqxW19XVavm",
+"folder": false,
+"name": "#129.cbr",
+"path": "V1",
+"size": 19318010
+},
+{
+"id": "12W7XHrBS90PS6uvfvNSJvhMjcgB3AIWD",
+"folder": false,
+"name": "#130.cbr",
+"path": "V1",
+"size": 19141967
+},
+{
+"id": "1lSYc0Ued2aPgAvdhGPUgOlpBz1x1GwX4",
+"folder": false,
+"name": "#131.cbr",
+"path": "V1",
+"size": 18428441
+},
+{
+"id": "1dvWEjfcYRYbiOn75uNl1XnV-DDhr7GxE",
+"folder": false,
+"name": "#132.cbr",
+"path": "V1",
+"size": 19785025
+},
+{
+"id": "1f03Eg1kUU0Mo9WzrfI-VI2uaXZBx2viZ",
+"folder": false,
+"name": "#133.cbr",
+"path": "V1",
+"size": 19326870
+},
+{
+"id": "1qM31ZOb2AyuMAmyRNFb3hDjG3XhsJNMC",
+"folder": false,
+"name": "#134.cbr",
+"path": "V1",
+"size": 27847969
+},
+{
+"id": "1fJPv_nbmzLnOPdUJvi7SK81sw1U3c5p5",
+"folder": false,
+"name": "#135.cbr",
+"path": "V1",
+"size": 17823592
+},
+{
+"id": "159I52dBT4NCOPKPzqDOcbDq6G9cPQPqJ",
+"folder": false,
+"name": "#136.cbr",
+"path": "V1",
+"size": 18978315
+},
+{
+"id": "1doZ_ikQCOY7H-H5bB8cLlgXfbp3eryhM",
+"folder": false,
+"name": "#137.cbr",
+"path": "V1",
+"size": 38855318
+},
+{
+"id": "1xTnbe_WXDAVDQ2CC_ucoLqxM-vHC5nMn",
+"folder": false,
+"name": "#138.cbr",
+"path": "V1",
+"size": 37848785
+},
+{
+"id": "1hgB9XXa-4yxQ_KLjL4cf1O5RgCp1399X",
+"folder": false,
+"name": "#139.cbr",
+"path": "V1",
+"size": 34390509
+},
+{
+"id": "1-DuZGLGp-Fy1U6_uCW7paW3eichcmExS",
+"folder": false,
+"name": "#140.cbr",
+"path": "V1",
+"size": 32701489
+},
+{
+"id": "1T9f10VGaDKjq735z1-hn6-a5Cl0PLxSB",
+"folder": false,
+"name": "#141.cbr",
+"path": "V1",
+"size": 35496536
+},
+{
+"id": "1sxh89E2TEK2xq9z35FtOs4VSeaQPVyfU",
+"folder": false,
+"name": "#142.cbr",
+"path": "V1",
+"size": 34303364
+},
+{
+"id": "1sugeyhX_lSz_zf-EHkmTbzAUviq-0hMY",
+"folder": false,
+"name": "#143.cbr",
+"path": "V1",
+"size": 37006956
+},
+{
+"id": "1qzkWVUSD0hinn0GJXzuHKM72JJ09E1VJ",
+"folder": false,
+"name": "#144.cbr",
+"path": "V1",
+"size": 39266346
+},
+{
+"id": "1neNymc6D6-FM870Wd3QLUVXkoYLEAqC9",
+"folder": false,
+"name": "#145.cbr",
+"path": "V1",
+"size": 39659599
+},
+{
+"id": "1p5IFBtJPaWjpvpZDrYsgHgb1ZsYobg6J",
+"folder": false,
+"name": "#146.cbr",
+"path": "V1",
+"size": 38774563
+},
+{
+"id": "1yO49Jov_mAExZqlK265TQirghG1WXBiu",
+"folder": false,
+"name": "#147.cbr",
+"path": "V1",
+"size": 34942930
+},
+{
+"id": "1_fQ70vqGt9Uu6mSM_5MBtkIZXhA75LZj",
+"folder": false,
+"name": "#148.cbr",
+"path": "V1",
+"size": 26153527
+},
+{
+"id": "13hMth-SGHZgNaadHsDBYvnOdmJwd2Da6",
+"folder": false,
+"name": "#149.cbr",
+"path": "V1",
+"size": 37676803
+},
+{
+"id": "1TZNF1Q6MMYbzwAtXeTIIL-e3R7nBhgQo",
+"folder": false,
+"name": "#150.cbr",
+"path": "V1",
+"size": 37188013
+},
+{
+"id": "1h2Xd1DE2eDdU1TkGGxvPzMCTCyxhyn8a",
+"folder": false,
+"name": "#151.cbr",
+"path": "V1",
+"size": 14488030
+},
+{
+"id": "1uG-haMQW8CuBeiUXFUl7YHr5RsTQtiLU",
+"folder": false,
+"name": "#152.cbr",
+"path": "V1",
+"size": 65536651
+},
+{
+"id": "1TFBnVDMWVkPwFN78oHCS0eudUZZdA2Uz",
+"folder": false,
+"name": "#153.cbr",
+"path": "V1",
+"size": 16822557
+},
+{
+"id": "1n9_7E9IfqnMtHsdFb9xhh4ThAsTRQxFv",
+"folder": false,
+"name": "#154.cbr",
+"path": "V1",
+"size": 18243116
+},
+{
+"id": "1iqiOOcQw0QaLJhG9l-OtEi2KgFDlEr49",
+"folder": false,
+"name": "#155.cbr",
+"path": "V1",
+"size": 20649938
+},
+{
+"id": "1VnNDPz86-fNshJPs5fKlbjoi1wpWX45r",
+"folder": false,
+"name": "#156.cbr",
+"path": "V1",
+"size": 18572363
+},
+{
+"id": "1Z0rpy5AfDMtK7EoezABQkvym2Wf7f2FT",
+"folder": false,
+"name": "#157.cbr",
+"path": "V1",
+"size": 31274615
+},
+{
+"id": "1EGSIFJij09L2pzCD6Kii7oOqXQSeaJzR",
+"folder": false,
+"name": "#158.cbr",
+"path": "V1",
+"size": 24056705
+},
+{
+"id": "1bogrGtihM0bk2PibF93LgWcGam8u_LAI",
+"folder": false,
+"name": "#159.cbr",
+"path": "V1",
+"size": 25516203
+},
+{
+"id": "1TENeRIHsyPK8huMtxlHTtKoU6ESQ6jwh",
+"folder": false,
+"name": "#160.cbr",
+"path": "V1",
+"size": 66444176
+},
+{
+"id": "1p7A0yUftK7E4_hidJFpKNB4mPVJMJr9k",
+"folder": false,
+"name": "#161.cbr",
+"path": "V1",
+"size": 27129953
+},
+{
+"id": "1OHQViKpdcnsiFM6u2cd0qlJa3nw6MD7J",
+"folder": false,
+"name": "#162.cbr",
+"path": "V1",
+"size": 43826941
+},
+{
+"id": "1JeCDkM934aySOSesD62quHxYAtB3St8p",
+"folder": false,
+"name": "#163.cbr",
+"path": "V1",
+"size": 28257413
+},
+{
+"id": "161nloenqtaJqKxWagFZfJ_ScuCPpDOca",
+"folder": false,
+"name": "#165.cbr",
+"path": "V1",
+"size": 22563202
+},
+{
+"id": "1l-FRPMxfghyLmUzXxGw3opfX2U6oRLDC",
+"folder": false,
+"name": "#168.cbr",
+"path": "V1",
+"size": 13700372
+},
+{
+"id": "13CexdVMNvOieQShs0acs6-4DsZGqWHMI",
+"folder": false,
+"name": "#169.cbr",
+"path": "V1",
+"size": 48353615
+},
+{
+"id": "1jk2T86mpoG3v83ZRmsJdV71Gc-0h77lC",
+"folder": false,
+"name": "#170.cbr",
+"path": "V1",
+"size": 17627481
+},
+{
+"id": "1zJ2502vnGUiEcdlhytvrPyCPNr-vvlkM",
+"folder": false,
+"name": "#172.cbr",
+"path": "V1",
+"size": 19917418
+},
+{
+"id": "1ztceHWll_Qvltut8AHPYqH_tkkV2Sr8Z",
+"folder": false,
+"name": "#173.cbr",
+"path": "V1",
+"size": 20466898
+},
+{
+"id": "18DFOW3XhpNEE4Mq1dPAQ_om6DXHIMrh3",
+"folder": false,
+"name": "#177.cbr",
+"path": "V1",
+"size": 48851329
+},
+{
+"id": "1MW4QbWfFingaiSPma70a_kjF5nOxTwfU",
+"folder": false,
+"name": "#178.cbr",
+"path": "V1",
+"size": 61694551
+},
+{
+"id": "13NIavXVlo6J7By2APjuFNSbzLZitS8Ur",
+"folder": false,
+"name": "#179.cbr",
+"path": "V1",
+"size": 20345120
+},
+{
+"id": "14dBCjuotZsMaGmrGFNcKws0_uqEt0RXd",
+"folder": false,
+"name": "#187.cbr",
+"path": "V1",
+"size": 44900232
+},
+{
+"id": "1mzQ4MyqpLpWMEhH9fNEpliavRA6Z_UjT",
+"folder": false,
+"name": "#196.cbr",
+"path": "V1",
+"size": 33662324
+},
+{
+"id": "1b4nf1bsk-UmhfxF-V5Q4Ayg_MVGxpzGa",
+"folder": false,
+"name": "#205.cbr",
+"path": "V1",
+"size": 63640519
+},
+{
+"id": "1qOu0OE9nbHJ_KefVYaoPvkUNof47bZW5",
+"folder": false,
+"name": "#214.cbr",
+"path": "V1",
+"size": 68168159
+},
+{
+"id": "1J_ul5XkOTD5Rq16gPwbt35cQTyael6n4",
+"folder": false,
+"name": "#217.cbr",
+"path": "V1",
+"size": 35902651
+},
+{
+"id": "1SgK5hiQpzV6AtUiB95YUsVzCihGJ2sYR",
+"folder": false,
+"name": "#218.cbr",
+"path": "V1",
+"size": 23214590
+},
+{
+"id": "1-D9xBvjuh_Goj3a5bI61e_vzszGpJBGa",
+"folder": false,
+"name": "#219.cbr",
+"path": "V1",
+"size": 22844786
+},
+{
+"id": "1dVFlhakMFgiT3WFFa4_bV73u9LzB5-VD",
+"folder": false,
+"name": "#226.cbr",
+"path": "V1",
+"size": 12598135
+},
+{
+"id": "1eF4BLvs2Zcg_xubqabyvhzqHsv4CtpW5",
+"folder": false,
+"name": "#237.cbr",
+"path": "V1",
+"size": 11381351
+},
+{
+"id": "18i8yd8ljEtm06Q8HoAmKR_4jwv84yMWZ",
+"folder": false,
+"name": "#238.cbr",
+"path": "V1",
+"size": 12085147
+},
+{
+"id": "1ZA_OiZFChsbb250z-dcZpY89l3JjxYuz",
+"folder": false,
+"name": "#239.cbr",
+"path": "V1",
+"size": 11357934
+},
+{
+"id": "1uN3UkPfSP3W4_K7hbmTgRfcvo236SInC",
+"folder": false,
+"name": "#240.cbr",
+"path": "V1",
+"size": 12544670
+},
+{
+"id": "1PFT7NppLI2bNgOPa1uNdg_aN7ubiEwa3",
+"folder": false,
+"name": "#241.cbr",
+"path": "V1",
+"size": 10795906
+},
+{
+"id": "14ZEtU9FlshkbPqGn76fCjx8mZc3y7q-Y",
+"folder": false,
+"name": "#242.cbr",
+"path": "V1",
+"size": 9000016
+},
+{
+"id": "1lL4sLcvu3aNW9pYsDTXmZndFgr-hQYL2",
+"folder": false,
+"name": "#249.cbr",
+"path": "V1",
+"size": 9588511
+},
+{
+"id": "13cyyEOTmmhn8uzK0fcxowxDLRVvGfglY",
+"folder": false,
+"name": "#250.cbr",
+"path": "V1",
+"size": 9627691
+},
+{
+"id": "1AEu1unlgaNbpygY1hRPr9j5v9YCQHlff",
+"folder": false,
+"name": "#251.cbr",
+"path": "V1",
+"size": 8330892
+},
+{
+"id": "1NLZlch_GEpLg0mruCNJNmt74T1NwD2Uv",
+"folder": false,
+"name": "#252.cbr",
+"path": "V1",
+"size": 8541510
+},
+{
+"id": "1C_JtnSirY63CS0lRB6C0I359YZDkGjHQ",
+"folder": false,
+"name": "#253.cbr",
+"path": "V1",
+"size": 9401300
+},
+{
+"id": "1QGgDTr-vrnfoWBI5Vp5mHgQX2U1363ZR",
+"folder": false,
+"name": "#254.cbr",
+"path": "V1",
+"size": 8911663
+},
+{
+"id": "13fdLy1TCUaXRHG9Mb7HTJeIORdTKXnoZ",
+"folder": false,
+"name": "#256.cbr",
+"path": "V1",
+"size": 8981058
+},
+{
+"id": "1VOaCxL-YECIaK3oxRwkSh9Lq6NQhJ440",
+"folder": false,
+"name": "#258.cbr",
+"path": "V1",
+"size": 12735130
+},
+{
+"id": "1SwwZP394V3KiVqsryMpo859bfFSb_VmW",
+"folder": false,
+"name": "#259.cbr",
+"path": "V1",
+"size": 12359608
+},
+{
+"id": "1EqB7fi_njZcKV_94c1Eva-bGCt0sikrj",
+"folder": false,
+"name": "#260.cbr",
+"path": "V1",
+"size": 11204728
+},
+{
+"id": "1-UHxLfubteXEMV30pW3CyLK2cBLweIUT",
+"folder": false,
+"name": "#261.cbr",
+"path": "V1",
+"size": 9168921
+},
+{
+"id": "1miBodsGF-fZgfQ04ZC_khwTkSp0kawVW",
+"folder": false,
+"name": "#262.cbr",
+"path": "V1",
+"size": 12665492
+},
+{
+"id": "1IuoReKXHC2POztwI5Q4_uVKq1RyDuFVE",
+"folder": false,
+"name": "#263.cbr",
+"path": "V1",
+"size": 9523971
+},
+{
+"id": "1l_cTJQeuj4AlMzmJMTFqaVilL2v9p22U",
+"folder": false,
+"name": "#264.cbr",
+"path": "V1",
+"size": 9237131
+},
+{
+"id": "1zP8oku4WVGG63DnYe3F53kEvFEa5NhCv",
+"folder": false,
+"name": "#265.cbr",
+"path": "V1",
+"size": 31979099
+},
+{
+"id": "12VYr4c0pNqQYL-Z-bE_ZvBTj_Gz3XNua",
+"folder": false,
+"name": "#266.cbr",
+"path": "V1",
+"size": 12545201
+},
+{
+"id": "1buz-lWzsnvLD8dgOywCtF1C7WvZdLuM0",
+"folder": false,
+"name": "#267.cbr",
+"path": "V1",
+"size": 17932926
+},
+{
+"id": "1plEPUgQp4hZ-85l1S6d3bdVxbElrSGLR",
+"folder": false,
+"name": "#268.CBR",
+"path": "V1",
+"size": 17861539
+},
+{
+"id": "1qZpzC_xYQ9wTmhIrQIAVuyBWASVDMxXV",
+"folder": false,
+"name": "#269.cbr",
+"path": "V1",
+"size": 28552969
+},
+{
+"id": "1ot19Wotw6UUr4pFiqyi_JbLQBIWeF2f9",
+"folder": false,
+"name": "#275.cbr",
+"path": "V1",
+"size": 14428607
+},
+{
+"id": "1zldPBLDf-hpcoKkfjlhdDQUO_lVsb2cu",
+"folder": false,
+"name": "#276.cbr",
+"path": "V1",
+"size": 13157027
+},
+{
+"id": "18vn7o4LP48DiiZjRMcEGzNaFoTl0xFsp",
+"folder": false,
+"name": "#277.cbr",
+"path": "V1",
+"size": 12457163
+},
+{
+"id": "11gTGMT2UfUYt3Yrn2O0aEA7nFXd45k4n",
+"folder": false,
+"name": "#338.cbr",
+"path": "V1",
+"size": 16646950
+},
+{
+"id": "1oWnA4i1xVMOS6L9rRaDcBgyQDKLXYcHY",
+"folder": false,
+"name": "#339.cbr",
+"path": "V1",
+"size": 25135895
+},
+{
+"id": "1CAvs15upbLKmIDJLTqqyeumQckECnJO_",
+"folder": false,
+"name": "O Flash v1 Anual #01 (1963) (Bau-SQ).cbr",
+"path": "V1",
+"size": 47455459
+},
+{
+"id": "1cI1rRpE9ren9summSiU_ewesjRPMMWP-",
+"folder": false,
+"name": "04 flash v2 anual 06 (1993) (satelite-sq).cbr",
+"path": "V2 wally/ANUAL",
+"size": 16937751
+},
+{
+"id": "1gVHlKUv6hUgTkvufy0rraZuyvGQMcqaS",
+"folder": false,
+"name": "Flash Anual #05 (4W-SQ-Bau-DSC-1992).cbr",
+"path": "V2 wally/ANUAL",
+"size": 59602886
+},
+{
+"id": "1GE_nrmDdI-lpddQ8zBcDqr0xF_eXZ0Gi",
+"folder": false,
+"name": "Flash Anual v2 01 (1987) remasterizado.cbr",
+"path": "V2 wally/ANUAL",
+"size": 52650601
+},
+{
+"id": "16wsnPgMDzyjomKVmpOAsDYnu6-DtWjHr",
+"folder": false,
+"name": "Flash v2 Anual #08 (1995) (Bau-Rapadura).cbr",
+"path": "V2 wally/ANUAL",
+"size": 36404025
+},
+{
+"id": "1JWX0P0aMheT_0JZezidOIpvAtJs71gzN",
+"folder": false,
+"name": "The Flash Anual 02 v2 [1988][GIBIHQ].cbr",
+"path": "V2 wally/ANUAL",
+"size": 20556583
+},
+{
+"id": "1zlv_--_FD-mzAYllK_hE5ABDQJ23XbkP",
+"folder": false,
+"name": "The Flash Anual 03 v2 [1989][GIBIHQ].cbr",
+"path": "V2 wally/ANUAL",
+"size": 15916719
+},
+{
+"id": "1hmPa2upMLRH-txMr5gespqxTN1zhSP-3",
+"folder": false,
+"name": "The Flash Anual 04 v2  - ARMAGEDDON 2001 [1987][GIBIHQ.cbr",
+"path": "V2 wally/ANUAL",
+"size": 26770093
+},
+{
+"id": "1fC_FY4YZafsoZkvKgCWP3FDzQkEsCtph",
+"folder": false,
+"name": "The Flash Anual 11 v2 1998.pdf.cbr",
+"path": "V2 wally/ANUAL",
+"size": 13049796
+},
+{
+"id": "1p1zdyIDiieTZdjsk3hQI0kW120CLk1_5",
+"folder": false,
+"name": "The Flash Anual 12 v2 1999.Guerra.Gorila.06.de.09.pdf.cbr",
+"path": "V2 wally/ANUAL",
+"size": 23960518
+},
+{
+"id": "11S-k95LpeRGUxobqUzpYaBnRo16WHPw7",
+"folder": false,
+"name": "#000.cbr",
+"path": "V2 wally",
+"size": 12253599
+},
+{
+"id": "1O_-aUzO_2PsHgKElRVyeSgu5VtS30yqf",
+"folder": false,
+"name": "#001.cbz",
+"path": "V2 wally",
+"size": 6346830
+},
+{
+"id": "1P-Sz26htbwZ7ECxAdjeoXXb8TcIyAMgO",
+"folder": false,
+"name": "#002.cbz",
+"path": "V2 wally",
+"size": 6590700
+},
+{
+"id": "1PhLjbWIdpVjEpxLgIPy03gV1vwDjy3sn",
+"folder": false,
+"name": "#003.cbz",
+"path": "V2 wally",
+"size": 6178946
+},
+{
+"id": "1ZuYdAZ4BRAwoP-vgdBS-BqpbnvhCe7tj",
+"folder": false,
+"name": "#004.cbz",
+"path": "V2 wally",
+"size": 6128648
+},
+{
+"id": "1_NARbvFGaCM0K7nF53cUq7yPLTCcI1V9",
+"folder": false,
+"name": "#005.cbz",
+"path": "V2 wally",
+"size": 10337137
+},
+{
+"id": "1Dx5k7wc0pcxp3BlQNQV4Ykl27Wm_l9mM",
+"folder": false,
+"name": "#006.cbz",
+"path": "V2 wally",
+"size": 5774779
+},
+{
+"id": "1F17VhBNGuXojle7tYBT2NmcNFt6NXBfa",
+"folder": false,
+"name": "#007.cbr",
+"path": "V2 wally",
+"size": 5517635
+},
+{
+"id": "1roUZbKwubJP4rO2D5t0WjfrU10N_rBXp",
+"folder": false,
+"name": "#008.cbr",
+"path": "V2 wally",
+"size": 6747211
+},
+{
+"id": "1bWiIWkING3qFNRAkllaxBTsgk-UFiN6F",
+"folder": false,
+"name": "#009.cbz",
+"path": "V2 wally",
+"size": 6660436
+},
+{
+"id": "1UlWZURAjD764TJL0d7mDxXwa84TU_erT",
+"folder": false,
+"name": "#010.cbr",
+"path": "V2 wally",
+"size": 5780378
+},
+{
+"id": "1zzIFcSys1vJX6bPgHB1FIPVStujKaH4O",
+"folder": false,
+"name": "#011.cbr",
+"path": "V2 wally",
+"size": 5151986
+},
+{
+"id": "1JyfDafb8Ap_E46iuwq1nIbD8hNxiTr3w",
+"folder": false,
+"name": "#012.cbr",
+"path": "V2 wally",
+"size": 8258518
+},
+{
+"id": "1CU8QQSSV0hKvy28j-DFr0FjeueH9uX1q",
+"folder": false,
+"name": "#014.cbz",
+"path": "V2 wally",
+"size": 6342273
+},
+{
+"id": "1HIA6hs28NzetFARJeYvuAE0eaLqW6Vgd",
+"folder": false,
+"name": "#015.cbz",
+"path": "V2 wally",
+"size": 6870961
+},
+{
+"id": "1FsgMYdtPSmToOdRy5I-a0t2Y1JhAS-XE",
+"folder": false,
+"name": "#016.cbr",
+"path": "V2 wally",
+"size": 5647675
+},
+{
+"id": "1gmNtB2B8HaOuGrveH90mdasq6Q4G4HfM",
+"folder": false,
+"name": "#017.cbr",
+"path": "V2 wally",
+"size": 5764101
+},
+{
+"id": "1QNsoPm7icX-uBlAOaOeIxSz-sSmNHvFn",
+"folder": false,
+"name": "#018.cbr",
+"path": "V2 wally",
+"size": 5843831
+},
+{
+"id": "1M4FeeShBtFMvzTTLTfGe2C0Fos5TBALO",
+"folder": false,
+"name": "#019.cbz",
+"path": "V2 wally",
+"size": 17950286
+},
+{
+"id": "1c0G0xbnEKXQg1s5KIx5_hxjQq7Y27PwN",
+"folder": false,
+"name": "#020.cbz",
+"path": "V2 wally",
+"size": 6948671
+},
+{
+"id": "1pKjNZPyi9YVaZA9tXxaNW9MkePSZjG5c",
+"folder": false,
+"name": "#021.cbr",
+"path": "V2 wally",
+"size": 8277385
+},
+{
+"id": "1McOKIyGT32HS7WpHmqEB2MqemVfekf3F",
+"folder": false,
+"name": "#022.cbr",
+"path": "V2 wally",
+"size": 7786157
+},
+{
+"id": "1hkD8ZXToioW2R8Iz_GfGvdC20C90QqC1",
+"folder": false,
+"name": "#023.cbz",
+"path": "V2 wally",
+"size": 8386596
+},
+{
+"id": "1aulkhFBXqsRR3Ncu5E2hCwkQID6a1Cgh",
+"folder": false,
+"name": "#024.cbr",
+"path": "V2 wally",
+"size": 8613777
+},
+{
+"id": "17YPboTxSnbZslCW-G92QBNOvTwZLFhw2",
+"folder": false,
+"name": "#025.cbz",
+"path": "V2 wally",
+"size": 8356435
+},
+{
+"id": "1wpeNTuolkLGHBKjiiIm7t-Pg0U3EFtEC",
+"folder": false,
+"name": "#026.cbr",
+"path": "V2 wally",
+"size": 7474774
+},
+{
+"id": "1cYkWFK-OKvcibWtRPvqal0ImihtYiI1e",
+"folder": false,
+"name": "#027.cbr",
+"path": "V2 wally",
+"size": 7388151
+},
+{
+"id": "1vKdNJD9aWT1UzdkWFQvundA30y6MOdM4",
+"folder": false,
+"name": "#040.pdf",
+"path": "V2 wally",
+"size": 9317675
+},
+{
+"id": "1Ze7qNs3ClatgMhX7SQ_Oh7vQyp0Nlu6j",
+"folder": false,
+"name": "#100_-_Velocidade_Terminal_-_Mach_Seis_-_Rapidos_e_Mortais.cbr",
+"path": "V2 wally",
+"size": 17792280
+},
+{
+"id": "12TbvdZb5zRcUC-oIvZ_AYnG_UmOneLLB",
+"folder": false,
+"name": "#101.cbr",
+"path": "V2 wally",
+"size": 9879459
+},
+{
+"id": "1bZS3eKyHYLWdtn54R9JRk1BKj76y_UMP",
+"folder": false,
+"name": "#102.cbr",
+"path": "V2 wally",
+"size": 9251977
+},
+{
+"id": "1BlSebgw2uHG_dIaOgmA-6y36cJZK2BtT",
+"folder": false,
+"name": "#103.cbr",
+"path": "V2 wally",
+"size": 8358636
+},
+{
+"id": "1lYv2gdl4P7Js6N2rMynJAorzOecWvMlV",
+"folder": false,
+"name": "#104.cbr",
+"path": "V2 wally",
+"size": 16960395
+},
+{
+"id": "1LITOlSjHHb6A0R4iqueCo_XhKEwWaXc0",
+"folder": false,
+"name": "#105.cbr",
+"path": "V2 wally",
+"size": 17015756
+},
+{
+"id": "1bLV4N3etwPn8JZ6Ze2xnMhFDOSdhjvgy",
+"folder": false,
+"name": "#107.cbr",
+"path": "V2 wally",
+"size": 12448857
+},
+{
+"id": "1EBDOPNw626J74i5BZNRbkzvYOZYKpcHg",
+"folder": false,
+"name": "#108.cbr",
+"path": "V2 wally",
+"size": 11223606
+},
+{
+"id": "1pbzZO2J_UoJsMIKFYaOy_l9IZLNcnUbK",
+"folder": false,
+"name": "#109.cbr",
+"path": "V2 wally",
+"size": 8104312
+},
+{
+"id": "1rn_nLqSMSar2qxc95R18edUqD9dqpuk1",
+"folder": false,
+"name": "#110.cbr",
+"path": "V2 wally",
+"size": 11468629
+},
+{
+"id": "1dM7UarGLNVQFmQO8S0QxAfvobgke7tau",
+"folder": false,
+"name": "#111.cbr",
+"path": "V2 wally",
+"size": 11354104
+},
+{
+"id": "13YJ5vjDDJGgPmSCs6mey9QJwuQkgQL7-",
+"folder": false,
+"name": "#119.cbr",
+"path": "V2 wally",
+"size": 8624826
+},
+{
+"id": "1qhMlSVrzTbc59gHn3qoZQvcP8eKDSVxy",
+"folder": false,
+"name": "#122.cbr",
+"path": "V2 wally",
+"size": 9698544
+},
+{
+"id": "1Dr3ocijKCbQzpkaZjju91jPdbvUd7LWA",
+"folder": false,
+"name": "#125.cbr",
+"path": "V2 wally",
+"size": 13991339
+},
+{
+"id": "1icUbPV7i7cYxU2URo9yx9bUXZ7aXHB5E",
+"folder": false,
+"name": "#126.cbr",
+"path": "V2 wally",
+"size": 10020292
+},
+{
+"id": "1fYhkMq5UX_81PN80czXxgYZSvKNCbjyA",
+"folder": false,
+"name": "#127.cbr",
+"path": "V2 wally",
+"size": 11713901
+},
+{
+"id": "1dLKwn5Rl5_ihdwSWYbEtQcXqHIbvVge3",
+"folder": false,
+"name": "#128.cbr",
+"path": "V2 wally",
+"size": 12269084
+},
+{
+"id": "1wmYC_pAkZsvSjW0RPVgC874Vmydwd-Mm",
+"folder": false,
+"name": "#129.cbr",
+"path": "V2 wally",
+"size": 12510816
+},
+{
+"id": "1UOWyVUH_ADErVFR_-QhTLw4lVphnDJ94",
+"folder": false,
+"name": "#130.cbr",
+"path": "V2 wally",
+"size": 5722192
+},
+{
+"id": "1CXPOE0NjvVcgnkrj21OR8SX8hRKmY6xv",
+"folder": false,
+"name": "#131.cbr",
+"path": "V2 wally",
+"size": 5308969
+},
+{
+"id": "1DfWqBdGk1Ezqngnb9U2NZKEd2E-j8bSx",
+"folder": false,
+"name": "#132.cbr",
+"path": "V2 wally",
+"size": 5329215
+},
+{
+"id": "1Oa0tHknOKMV-TLIy2cSOHQivNHKKUYo-",
+"folder": false,
+"name": "#133.cbr",
+"path": "V2 wally",
+"size": 55539024
+},
+{
+"id": "1LVdQPPxLd_rQ75KJqeKLvwCpo7ulpzOn",
+"folder": false,
+"name": "#134.cbr",
+"path": "V2 wally",
+"size": 53422210
+},
+{
+"id": "1z_ZotirPwVeNcEdIVH8bkLC9OIZIctEV",
+"folder": false,
+"name": "#135.cbr",
+"path": "V2 wally",
+"size": 7596014
+},
+{
+"id": "1LTuKB7GkfYbZso_zcn0otPwHTr6tekhR",
+"folder": false,
+"name": "#136.cbr",
+"path": "V2 wally",
+"size": 74194768
+},
+{
+"id": "1x87OLJfkEtprL5p_Hq2zcIZ61A1eKk3c",
+"folder": false,
+"name": "#137.cbr",
+"path": "V2 wally",
+"size": 67167242
+},
+{
+"id": "1FfJvEb5sGqHWEvVPOJDWRLqhD4VZl_8v",
+"folder": false,
+"name": "#138.cbr",
+"path": "V2 wally",
+"size": 68065260
+},
+{
+"id": "19NdbcSl-6wxcmpk0WjuDTFmAaNEntWcd",
+"folder": false,
+"name": "#140.cbr",
+"path": "V2 wally",
+"size": 12944430
+},
+{
+"id": "1lqRSAiWjDNfsJ3d00SqWPWPkJ_8EZe99",
+"folder": false,
+"name": "#141.cbr",
+"path": "V2 wally",
+"size": 11823931
+},
+{
+"id": "1ITwqUUWUzpErApXoYAszA_jNp667HKix",
+"folder": false,
+"name": "#142 - O CASAMENTO DO FLASH.cbr",
+"path": "V2 wally",
+"size": 9240097
+},
+{
+"id": "13ih2O7xEQ8IhJqW0JeYKFn3fxHSawSRk",
+"folder": false,
+"name": "#143.cbr",
+"path": "V2 wally",
+"size": 8673534
+},
+{
+"id": "1Zxv2SYukQDZvH2_cCrQmr0_lBPg3efG1",
+"folder": false,
+"name": "#144.cbr",
+"path": "V2 wally",
+"size": 7142304
+},
+{
+"id": "1WyblH4HeFtrS_IG2k8wLkY7y2iNKp5R2",
+"folder": false,
+"name": "#145.cbr",
+"path": "V2 wally",
+"size": 8528723
+},
+{
+"id": "1GmCf8lGj065m9NccvZa_TnZevyoGFObt",
+"folder": false,
+"name": "#146.cbr",
+"path": "V2 wally",
+"size": 8719750
+},
+{
+"id": "1YpKsk2j8m2a_bVugZ-wipUuOCSuE4S3q",
+"folder": false,
+"name": "#147.cbr",
+"path": "V2 wally",
+"size": 8255143
+},
+{
+"id": "11vdjILHLHXeV--kbAvFzslzQ0_W0UI_A",
+"folder": false,
+"name": "#148.cbr",
+"path": "V2 wally",
+"size": 7885578
+},
+{
+"id": "1Awrn3bEyy89oLFAT5oNoBZ6CTrg4hsQV",
+"folder": false,
+"name": "#149.cbr",
+"path": "V2 wally",
+"size": 8031244
+},
+{
+"id": "1F0ksAh6z9zpllevUmF6IqTniD4uEy7uF",
+"folder": false,
+"name": "#150.cbr",
+"path": "V2 wally",
+"size": 13633681
+},
+{
+"id": "1nAsi84ZCXYzQzScRro4yv4vCbku7tCdT",
+"folder": false,
+"name": "#151.cbr",
+"path": "V2 wally",
+"size": 7434527
+},
+{
+"id": "1OMdXUnNuA_Wjy2KuntfTPMqIeVF1bcJp",
+"folder": false,
+"name": "#152.cbr",
+"path": "V2 wally",
+"size": 8826511
+},
+{
+"id": "1-cvkBlu-culzUyqUHyckDB_VfDjkiD2Q",
+"folder": false,
+"name": "#153.cbr",
+"path": "V2 wally",
+"size": 10595306
+},
+{
+"id": "1sQxYCDanrzjV1JDoXch-lEPoTWjsVXJd",
+"folder": false,
+"name": "#154.cbr",
+"path": "V2 wally",
+"size": 11710473
+},
+{
+"id": "1lYL1MNIUFnc5FPZCK8_tetAd2HEOpjRm",
+"folder": false,
+"name": "#155.cbr",
+"path": "V2 wally",
+"size": 9305198
+},
+{
+"id": "138wsGINY6ouF7xUwa70wIRJGGtPwyS_Y",
+"folder": false,
+"name": "#156.cbr",
+"path": "V2 wally",
+"size": 8930998
+},
+{
+"id": "1GUDp7qhZSHfi-44AluTMbgx9QQx88C1U",
+"folder": false,
+"name": "#157.cbr",
+"path": "V2 wally",
+"size": 12422426
+},
+{
+"id": "1lFVfuYo-HfCxkKAyOIZzkY_oC4jU32LT",
+"folder": false,
+"name": "#158.cbr",
+"path": "V2 wally",
+"size": 13185467
+},
+{
+"id": "1VKUZKYHO7nlWQZB2CVpokSuHc-ubJ_5g",
+"folder": false,
+"name": "#159.cbr",
+"path": "V2 wally",
+"size": 11821362
+},
+{
+"id": "1W5wKLx_Owi9bRi_GjVmF1pkYw_C84C0_",
+"folder": false,
+"name": "#164.cbr",
+"path": "V2 wally",
+"size": 13591641
+},
+{
+"id": "1LMInaqXJHZb7DgGsIXdP9Q6R4vNvnvi-",
+"folder": false,
+"name": "#165.cbr",
+"path": "V2 wally",
+"size": 11503439
+},
+{
+"id": "1WvFsDOkFvUu13mWFYU8mpdKHutxgffuJ",
+"folder": false,
+"name": "#166.cbr",
+"path": "V2 wally",
+"size": 6323578
+},
+{
+"id": "11Uh1rPLVEYewBAEBGHU90Mjl-DpK_SCO",
+"folder": false,
+"name": "#167.cbr",
+"path": "V2 wally",
+"size": 21183758
+},
+{
+"id": "1-oSc6UjtJlHg-bUdkyLFmBzRyjRCchX2",
+"folder": false,
+"name": "#168.cbr",
+"path": "V2 wally",
+"size": 10383749
+},
+{
+"id": "1-rmiF8yUvGKmJBUi4McTzg1wTE5bAvbQ",
+"folder": false,
+"name": "#169.cbr",
+"path": "V2 wally",
+"size": 15331986
+},
+{
+"id": "17O3JhbojD133mMB1bBvT_L0qUHIT8EtK",
+"folder": false,
+"name": "#170.cbr",
+"path": "V2 wally",
+"size": 21640858
+},
+{
+"id": "1RhjSApnRlRaoW41f5UGYboMS7Lu3XJqZ",
+"folder": false,
+"name": "#171.cbr",
+"path": "V2 wally",
+"size": 13510805
+},
+{
+"id": "1sHSXSkeKf815sqWGuqKrcmpOsIYk3Vu-",
+"folder": false,
+"name": "#172.cbr",
+"path": "V2 wally",
+"size": 19931777
+},
+{
+"id": "11LTxZM_Sb1RIEX9vEKBldeBYSylbEEqT",
+"folder": false,
+"name": "#173.cbr",
+"path": "V2 wally",
+"size": 8957162
+},
+{
+"id": "17T-TwfMzvN8fE8GMqUn_XM50SBKqK7Yk",
+"folder": false,
+"name": "#174.cbr",
+"path": "V2 wally",
+"size": 11602834
+},
+{
+"id": "1gVh_JvevjEgCX_OuD9dVOx6CH4RMfPjM",
+"folder": false,
+"name": "#175.cbr",
+"path": "V2 wally",
+"size": 7881989
+},
+{
+"id": "1wF0D7PGYhFEUPRLBVgPBdpbgJUFHVLFO",
+"folder": false,
+"name": "#176.cbr",
+"path": "V2 wally",
+"size": 8110289
+},
+{
+"id": "17m9msX12iISG4NEEOxkg4YYtLPuL4e2U",
+"folder": false,
+"name": "#177.cbr",
+"path": "V2 wally",
+"size": 16034387
+},
+{
+"id": "1yTO3kDsuVhOqizwgTbSpt4pA3XkdxCGt",
+"folder": false,
+"name": "#178.cbr",
+"path": "V2 wally",
+"size": 15407556
+},
+{
+"id": "1IZKC1WqsXVTm1c0KMwLWqIMZptzZb5SV",
+"folder": false,
+"name": "#179.cbr",
+"path": "V2 wally",
+"size": 5199241
+},
+{
+"id": "1mJD6qAHPkmCOZr_v8NjNyjM9OCK8c_zk",
+"folder": false,
+"name": "#180.cbr",
+"path": "V2 wally",
+"size": 14446245
+},
+{
+"id": "1T6Dpzn-6BO-znvWe6mAF7wsu-PRcwnPr",
+"folder": false,
+"name": "#181.cbr",
+"path": "V2 wally",
+"size": 13774318
+},
+{
+"id": "1UKddNnIp4sw8pjqbS6FFlp4pjvafubXL",
+"folder": false,
+"name": "#182.cbr",
+"path": "V2 wally",
+"size": 8940684
+},
+{
+"id": "1ZTLN9PgTgLeFZ3fQuHJqhWPmYhJlzAIb",
+"folder": false,
+"name": "#183.cbr",
+"path": "V2 wally",
+"size": 9414451
+},
+{
+"id": "1fksZGgXtQl32jAeCjSznOgZADvcU9711",
+"folder": false,
+"name": "#184.cbr",
+"path": "V2 wally",
+"size": 8403587
+},
+{
+"id": "1kBgSHbaKp6FVYE6GzyUxfQtejfp2mPkk",
+"folder": false,
+"name": "#185.cbr",
+"path": "V2 wally",
+"size": 8968122
+},
+{
+"id": "1RtpYOpa4GS-R7VbiCrbhjs1BjVNdnG6t",
+"folder": false,
+"name": "#186.cbr",
+"path": "V2 wally",
+"size": 9140679
+},
+{
+"id": "1mBxr3svvsRtmEYI9jZoSnmGnGwarqf2k",
+"folder": false,
+"name": "#187.CBR",
+"path": "V2 wally",
+"size": 8230722
+},
+{
+"id": "1lwCVmf5xDFLNehe41hGXEd1ZmFzaATkv",
+"folder": false,
+"name": "#188.cbr",
+"path": "V2 wally",
+"size": 12459127
+},
+{
+"id": "13HTgQTuvvhE786XTugVurqUWowG3ex2z",
+"folder": false,
+"name": "#189.cbr",
+"path": "V2 wally",
+"size": 8080395
+},
+{
+"id": "19iTimm7DrH_ZWZQ6m5SGa1d6GbeAAm_7",
+"folder": false,
+"name": "#190.cbr",
+"path": "V2 wally",
+"size": 8570763
+},
+{
+"id": "1z7sburdCtQkmKdSr9n4c76y5KaBcKKBj",
+"folder": false,
+"name": "#191.cbr",
+"path": "V2 wally",
+"size": 11221089
+},
+{
+"id": "1WQZxUIDqVEFV786Ca3skw_YNRQGpgzD2",
+"folder": false,
+"name": "#192.cbr",
+"path": "V2 wally",
+"size": 23932811
+},
+{
+"id": "1WyhI75cA01mwERyVj347ODRrl8FRDJZr",
+"folder": false,
+"name": "#193.cbr",
+"path": "V2 wally",
+"size": 21958494
+},
+{
+"id": "17ekiU-1OnZYr1PzlswVYkE4iM8UwiQkE",
+"folder": false,
+"name": "#194.cbr",
+"path": "V2 wally",
+"size": 24348807
+},
+{
+"id": "1qpCpN_--vqP6zsvhQaiBfgKuOcaaWqyc",
+"folder": false,
+"name": "#195.cbr",
+"path": "V2 wally",
+"size": 29434334
+},
+{
+"id": "1l8_nKTBPSxM8mKPgabD_FV40VhRXMRDp",
+"folder": false,
+"name": "#196.cbr",
+"path": "V2 wally",
+"size": 33436885
+},
+{
+"id": "1V_NAIizwr76kkbWW1eI1pD_ErN9kG7KL",
+"folder": false,
+"name": "#197.cbr",
+"path": "V2 wally",
+"size": 5959336
+},
+{
+"id": "1EjLA1ADY4M8oTYpBKXXLvdHcdxFdq0At",
+"folder": false,
+"name": "#198.cbr",
+"path": "V2 wally",
+"size": 5760154
+},
+{
+"id": "18fAfL7FurLYwq-AAZ52T5NTBXTW68KVe",
+"folder": false,
+"name": "#199.cbr",
+"path": "V2 wally",
+"size": 6340146
+},
+{
+"id": "1pJDRLyuPFBFoFvtk6aMgkwrw8N5Sf4ep",
+"folder": false,
+"name": "#200.cbz",
+"path": "V2 wally",
+"size": 7214019
+},
+{
+"id": "1USJLJhj2aqNnvLG0ZxsgtFM9TN1hCS0W",
+"folder": false,
+"name": "#201.cbr",
+"path": "V2 wally",
+"size": 4570910
+},
+{
+"id": "1-ZlQfq2embprJ5CiIPkO3A2S9ZHJF4ka",
+"folder": false,
+"name": "#202.cbr",
+"path": "V2 wally",
+"size": 5967507
+},
+{
+"id": "1iSbS7TdEgt48oKtJ0ntKfBJg8NOYHawq",
+"folder": false,
+"name": "#203.cbr",
+"path": "V2 wally",
+"size": 6772665
+},
+{
+"id": "1r0w01dGUlDg49OvCUjJ12pYfz5RIpt2y",
+"folder": false,
+"name": "#204.cbr",
+"path": "V2 wally",
+"size": 5951298
+},
+{
+"id": "1VukUtNpnqqP0DRUK062HtmjO6uoWgXAl",
+"folder": false,
+"name": "#205.cbr",
+"path": "V2 wally",
+"size": 3973220
+},
+{
+"id": "1g225fyC4nyPptxCNRPREt29-6CXJQvj4",
+"folder": false,
+"name": "#206.cbr",
+"path": "V2 wally",
+"size": 21711127
+},
+{
+"id": "1IkuRgW_Zdtp7nKyv9-cwosCF6JJsaPqz",
+"folder": false,
+"name": "#207.cbr",
+"path": "V2 wally",
+"size": 6687346
+},
+{
+"id": "1xN31AxAGa5YfDwh-oLHSu8E8u8mboafz",
+"folder": false,
+"name": "#208.cbr",
+"path": "V2 wally",
+"size": 6671474
+},
+{
+"id": "1dvqtt2iElwAKuNN8vrIl-mrkxo3aFBCv",
+"folder": false,
+"name": "#209.cbr",
+"path": "V2 wally",
+"size": 6799000
+},
+{
+"id": "1t-vZrPCdbJCtboB0lQu8imwGuwl0CSMn",
+"folder": false,
+"name": "#210.cbr",
+"path": "V2 wally",
+"size": 5871675
+},
+{
+"id": "1mcXkXUXVFu2g3JDIgJ9mnpFf2_1tzZ8Y",
+"folder": false,
+"name": "#211.cbr",
+"path": "V2 wally",
+"size": 7723309
+},
+{
+"id": "1YU3ybV1B7bnuqfm-9EoiHRQFCnL_AJMc",
+"folder": false,
+"name": "#212.cbr",
+"path": "V2 wally",
+"size": 8001446
+},
+{
+"id": "1u0CMhFxSpH61dVXqZic0OzZGI-ue3KxF",
+"folder": false,
+"name": "#213.cbr",
+"path": "V2 wally",
+"size": 8021244
+},
+{
+"id": "17jjZGn6xnlg99u_SE7_HKI-q88Z3nCiz",
+"folder": false,
+"name": "#214.cbr",
+"path": "V2 wally",
+"size": 13374696
+},
+{
+"id": "1KWVFJ7uCeB1Oeul6GZAhKBg9TRaVueFR",
+"folder": false,
+"name": "#215.cbr",
+"path": "V2 wally",
+"size": 12045175
+},
+{
+"id": "1HZW3dMtY3FVSJBxvtQUuN88CctxqLz6r",
+"folder": false,
+"name": "#216.cbr",
+"path": "V2 wally",
+"size": 12457255
+},
+{
+"id": "13DCUPo5BrPh6xWZWf_sFwh_z4HxGlMoB",
+"folder": false,
+"name": "#217.cbr",
+"path": "V2 wally",
+"size": 9913583
+},
+{
+"id": "1HpsjqrA9kiF46Olne_gPPrNQhF3LgjZ2",
+"folder": false,
+"name": "#218.cbr",
+"path": "V2 wally",
+"size": 10478318
+},
+{
+"id": "17DAvMHfsSDQuWmga1_verMLyP7INqnhW",
+"folder": false,
+"name": "#219.cbr",
+"path": "V2 wally",
+"size": 11416661
+},
+{
+"id": "1xHIbpfR25bGybPm0hzS7-0ZXZtGY9A5s",
+"folder": false,
+"name": "#220.cbr",
+"path": "V2 wally",
+"size": 9027392
+},
+{
+"id": "1q_t-lNxnTX1jJMr-GMAHIC13z01bEyEK",
+"folder": false,
+"name": "#221.cbr",
+"path": "V2 wally",
+"size": 10642853
+},
+{
+"id": "1BfHGduSiRTnTkZdSPDJrp4PTLd6BONxT",
+"folder": false,
+"name": "#222.cbr",
+"path": "V2 wally",
+"size": 11508185
+},
+{
+"id": "1JWpKejXxRci4uAS_Ah0FoVpJ8UI68NF3",
+"folder": false,
+"name": "#223.cbr",
+"path": "V2 wally",
+"size": 11802607
+},
+{
+"id": "13X1REZgJblvUq10Mb-S1uy3s5mH5oECN",
+"folder": false,
+"name": "#224.cbr",
+"path": "V2 wally",
+"size": 12627547
+},
+{
+"id": "1z4a8XU4pBQbb8LklIniWRUimOMpN1gru",
+"folder": false,
+"name": "#225.cbr",
+"path": "V2 wally",
+"size": 12295194
+},
+{
+"id": "1ZRgpHI3CjhqzIkohmgfhrL30hiBWfW_W",
+"folder": false,
+"name": "#226.cbr",
+"path": "V2 wally",
+"size": 9871882
+},
+{
+"id": "1dxTzXEPUQXCbKj6WROsDyDG3Y6IsE10q",
+"folder": false,
+"name": "#227.cbr",
+"path": "V2 wally",
+"size": 12502040
+},
+{
+"id": "1nZA-N-gCvJqOPdnOucIQVB6L2rkzaxXX",
+"folder": false,
+"name": "#228.cbr",
+"path": "V2 wally",
+"size": 12954746
+},
+{
+"id": "1yIX_Cs5iv_f-wZJxrgnt0po7Kf1eYnmR",
+"folder": false,
+"name": "#229.cbr",
+"path": "V2 wally",
+"size": 10340890
+},
+{
+"id": "1ymzmTgUYFB3e_ztp23kWrh5CcjgyGvwr",
+"folder": false,
+"name": "#230.cbr",
+"path": "V2 wally",
+"size": 15779711
+},
+{
+"id": "14R2OsKODtYeVNGIP5F2pTre-A_QNQY1E",
+"folder": false,
+"name": "#231.cbr",
+"path": "V2 wally",
+"size": 11191445
+},
+{
+"id": "1_hItxurWYI7jaSJUdU_nbcAK2gQWpMEV",
+"folder": false,
+"name": "#232.cbr",
+"path": "V2 wally",
+"size": 12482941
+},
+{
+"id": "1Pz-57cQx1LpoYMuko1zuw9jbzjFThYh9",
+"folder": false,
+"name": "#233.cbr",
+"path": "V2 wally",
+"size": 13677113
+},
+{
+"id": "1BZim6fBt_crSgvLrBdGVRq4BIjqn2tkS",
+"folder": false,
+"name": "#234.cbr",
+"path": "V2 wally",
+"size": 16957396
+},
+{
+"id": "1PB_T_VlHKKNfCCar9Gy4bB-RmBok4FnQ",
+"folder": false,
+"name": "#235.cbr",
+"path": "V2 wally",
+"size": 17974573
+},
+{
+"id": "1LGtAJr3KcY4jChS4T37K0D7mEppMfOAx",
+"folder": false,
+"name": "#236.cbr",
+"path": "V2 wally",
+"size": 17764135
+},
+{
+"id": "1LtW9UwyqVTC2rBr2uq_3jjCANZ_J8sUJ",
+"folder": false,
+"name": "#237.cbr",
+"path": "V2 wally",
+"size": 13264324
+},
+{
+"id": "1e_h2awA2UKUi6u8-6PI8Tb719ovy-xEw",
+"folder": false,
+"name": "#238.cbr",
+"path": "V2 wally",
+"size": 11709926
+},
+{
+"id": "1l0IlSKLL2WVqOrj9a7uv9Svy6ePm16LQ",
+"folder": false,
+"name": "#239.cbr",
+"path": "V2 wally",
+"size": 11345311
+},
+{
+"id": "1vE1XVXSMLtQPN7WmXODGm6FESGlRb9Mr",
+"folder": false,
+"name": "#240.cbr",
+"path": "V2 wally",
+"size": 12407346
+},
+{
+"id": "1STYV8EWIILqidFURtbIZJwbrlEeai4rK",
+"folder": false,
+"name": "#241.cbr",
+"path": "V2 wally",
+"size": 9513738
+},
+{
+"id": "1MbT85ha3Oqk_a1okbo9Xc37dErQNIXdO",
+"folder": false,
+"name": "#243.cbr",
+"path": "V2 wally",
+"size": 12584108
+},
+{
+"id": "1njAGDrqsPVsrRJ5bD0XJLTHwnDiSk-Aj",
+"folder": false,
+"name": "#244.cbr",
+"path": "V2 wally",
+"size": 12113167
+},
+{
+"id": "1CO-MII0ND5Ay7wtVAYqhc5990ABkkxDv",
+"folder": false,
+"name": "#245.cbr",
+"path": "V2 wally",
+"size": 12587247
+},
+{
+"id": "1K_vZMyLLhLkbEuc7MAEXC7p7jqU4tLY6",
+"folder": false,
+"name": "#247.cbr",
+"path": "V2 wally",
+"size": 9451979
+},
+{
+"id": "1KDEvCD6KjyHb1EjbbzK-zuiW5DYTjMQr",
+"folder": false,
+"name": "#28.cbr",
+"path": "V2 wally",
+"size": 7837097
+},
+{
+"id": "13fzvLZAAHzvJN9U5jfNmm0lsnx1frHly",
+"folder": false,
+"name": "#29.cbr",
+"path": "V2 wally",
+"size": 8950310
+},
+{
+"id": "1cyyf2LTO_MRyUvV-dQW__aATudiXV3Lo",
+"folder": false,
+"name": "#30.cbr",
+"path": "V2 wally",
+"size": 7185401
+},
+{
+"id": "18zBLXUXrmYiqqos4-LR_puTGdb-jTeZZ",
+"folder": false,
+"name": "#31.cbr",
+"path": "V2 wally",
+"size": 7916029
+},
+{
+"id": "1lNZ_gNIfw46qF7jUECyEKrPLu7X5RoH0",
+"folder": false,
+"name": "#32.cbr",
+"path": "V2 wally",
+"size": 7598848
+},
+{
+"id": "1lQevRukNwgUixr0sq00u35aPLaPYW0hY",
+"folder": false,
+"name": "#33.cbr",
+"path": "V2 wally",
+"size": 7843377
+},
+{
+"id": "1MEUxkTd8J7mbkqRh3LafvoxIYPvFSoAn",
+"folder": false,
+"name": "#34.cbr",
+"path": "V2 wally",
+"size": 6556910
+},
+{
+"id": "1Q82mvCbGo-5FByvxHQsF-eZ_eu9mOLmU",
+"folder": false,
+"name": "#35.cbr",
+"path": "V2 wally",
+"size": 7842889
+},
+{
+"id": "122Z5iI6n9kKI4Id73oIGFI8Cs5acB1vx",
+"folder": false,
+"name": "#36.cbr",
+"path": "V2 wally",
+"size": 7620547
+},
+{
+"id": "1G_y7-4dFlXSPrgykBZpPBgA9Xs9frdRz",
+"folder": false,
+"name": "#37.cbr",
+"path": "V2 wally",
+"size": 7613812
+},
+{
+"id": "14Vlwdrmw1sbaid25pZoc_hxEMsKdhhh1",
+"folder": false,
+"name": "#38.cbr",
+"path": "V2 wally",
+"size": 7106897
+},
+{
+"id": "1MgJMbg1E0CCGAWighl5wakon7I3MSOY_",
+"folder": false,
+"name": "#39.cbr",
+"path": "V2 wally",
+"size": 6736222
+},
+{
+"id": "1RYoCHocn3U810oXCF6fDJQn7B4GfN_6w",
+"folder": false,
+"name": "#41.cbr",
+"path": "V2 wally",
+"size": 9986509
+},
+{
+"id": "1K0PLhgiNK0jN1rxXuEb7OKWseDgfZ8op",
+"folder": false,
+"name": "#42.cbr",
+"path": "V2 wally",
+"size": 8165426
+},
+{
+"id": "1GA096_wYvnYcdBV93YvD1VqNgE-GAYwq",
+"folder": false,
+"name": "#43.cbr",
+"path": "V2 wally",
+"size": 9601370
+},
+{
+"id": "1k10MX31aq8VrNp3Oly89qPOhlNzqWKBn",
+"folder": false,
+"name": "#44.cbr",
+"path": "V2 wally",
+"size": 9318104
+},
+{
+"id": "1vQzSLJLJzg56N3jrKIuVuhNAfL2ASxTC",
+"folder": false,
+"name": "#45.cbr",
+"path": "V2 wally",
+"size": 13704497
+},
+{
+"id": "1-qSpne8zgFSOEGAcmHHICVW84pyTh3hZ",
+"folder": false,
+"name": "#46.cbr",
+"path": "V2 wally",
+"size": 26238697
+},
+{
+"id": "1yMuMyEnn1Zh1vUd7vwpJGeEOlKz64Yhe",
+"folder": false,
+"name": "#47.cbr",
+"path": "V2 wally",
+"size": 10116579
+},
+{
+"id": "1XNfPgnJjLeSX-GnFvVh9sXEg8GCU-NlN",
+"folder": false,
+"name": "#48.cbr",
+"path": "V2 wally",
+"size": 7006559
+},
+{
+"id": "16RZ29JbhxEVjrdla19lcGd_E9owjqls1",
+"folder": false,
+"name": "#49.cbr",
+"path": "V2 wally",
+"size": 6334449
+},
+{
+"id": "1QSv16RoXctSlEdHVc5UwYh-LbcAURlL5",
+"folder": false,
+"name": "#50.cbr",
+"path": "V2 wally",
+"size": 13145466
+},
+{
+"id": "1GWqe26QEGdRi0zfxr7J7PBpgalwka40f",
+"folder": false,
+"name": "#51.cbr",
+"path": "V2 wally",
+"size": 9252752
+},
+{
+"id": "1wWLj5wf_xzBCgMZVlq-ioi2ppsTvd23V",
+"folder": false,
+"name": "#52.cbr",
+"path": "V2 wally",
+"size": 9370876
+},
+{
+"id": "1HC3Bzit6Z4bCODTd6QmbOCsfbm9caRLC",
+"folder": false,
+"name": "#53.cbr",
+"path": "V2 wally",
+"size": 10183870
+},
+{
+"id": "1tYxR9BCmokHUPBJsQlNRtpBKLMRgqh5Q",
+"folder": false,
+"name": "#54.cbr",
+"path": "V2 wally",
+"size": 12314162
+},
+{
+"id": "1MXa1iF8-5L7e-vKskPPrvy7G7jM4ZtxZ",
+"folder": false,
+"name": "#55.cbr",
+"path": "V2 wally",
+"size": 9880006
+},
+{
+"id": "1HmElown5zC7uyoOXUzxk6Ckv5bI4AE1i",
+"folder": false,
+"name": "#56.cbr",
+"path": "V2 wally",
+"size": 11247179
+},
+{
+"id": "1mi86vrvwQVdXymDklVQ0Ourx0f_N54AQ",
+"folder": false,
+"name": "#57.cbr",
+"path": "V2 wally",
+"size": 15216517
+},
+{
+"id": "1xmUQ9j3ixhzAJrEfW3BxqaKHzvcygiV_",
+"folder": false,
+"name": "#58.cbr",
+"path": "V2 wally",
+"size": 14771110
+},
+{
+"id": "1iY6ofYWyR-i4Bisec9rCKHPoPpRGR4Tm",
+"folder": false,
+"name": "#59.cbr",
+"path": "V2 wally",
+"size": 21405800
+},
+{
+"id": "1nCEN0gr4TRelYRIN0wn-i9UyOzSGdF6O",
+"folder": false,
+"name": "#60.cbr",
+"path": "V2 wally",
+"size": 27339984
+},
+{
+"id": "1e59-ykPddNXEuqtdIkd0g5fb7kucFC5R",
+"folder": false,
+"name": "#61.cbr",
+"path": "V2 wally",
+"size": 38480725
+},
+{
+"id": "1PFWMsor2w6fJUJmazn1fjmcnHAQSO0uU",
+"folder": false,
+"name": "#62.cbr",
+"path": "V2 wally",
+"size": 31064467
+},
+{
+"id": "1M5kur2yAoLULmg48UQBzHZUgv0s7FSIY",
+"folder": false,
+"name": "#63.cbr",
+"path": "V2 wally",
+"size": 29302595
+},
+{
+"id": "1Ge4UWdYOLIMrdxigYc_Hp58qeNg4G_GW",
+"folder": false,
+"name": "#64.cbr",
+"path": "V2 wally",
+"size": 30878241
+},
+{
+"id": "1G8s_iuEyjSArNlZw9d-1goGQhIyuNhyA",
+"folder": false,
+"name": "#65.cbr",
+"path": "V2 wally",
+"size": 35781049
+},
+{
+"id": "1OrX3ntD7Xwp8byEqkRSfrG-cteyybMZj",
+"folder": false,
+"name": "#66.cbr",
+"path": "V2 wally",
+"size": 14156808
+},
+{
+"id": "1ZQ83HJ8ENjXBIibs4LZQbqQXfnSlT55f",
+"folder": false,
+"name": "#67.cbr",
+"path": "V2 wally",
+"size": 33682748
+},
+{
+"id": "1Ws1HHW_4VR12d89FzvmI-280oxqsdCQA",
+"folder": false,
+"name": "#68.cbr",
+"path": "V2 wally",
+"size": 30270082
+},
+{
+"id": "1B0rs-z9o_-abAVWIGKmfQUza6cJn6Ewe",
+"folder": false,
+"name": "#69.cbr",
+"path": "V2 wally",
+"size": 31941805
+},
+{
+"id": "13AyfUMqqu-L7C4pvLYBgYRwal8Hda6oU",
+"folder": false,
+"name": "#70.cbr",
+"path": "V2 wally",
+"size": 38020527
+},
+{
+"id": "1jqsstK7cCL_kR7p981nnuZmgpVmrLCT4",
+"folder": false,
+"name": "#71.cbr",
+"path": "V2 wally",
+"size": 24591735
+},
+{
+"id": "1wMOqPkm7-wjGV1I6_tKF7EU-za6gqVXj",
+"folder": false,
+"name": "#72.cbr",
+"path": "V2 wally",
+"size": 35712487
+},
+{
+"id": "180fjwYP-2tJR2N2GaQtfqa8a6BMFf2rM",
+"folder": false,
+"name": "#73.cbr",
+"path": "V2 wally",
+"size": 12998187
+},
+{
+"id": "1tcg_GDjT-Dw1zZO3JgGPVqWBsmkj3_NA",
+"folder": false,
+"name": "#74- A VOLTA DE BARRY ALLEN 01 DE 06 [MAR 1993].cbr",
+"path": "V2 wally",
+"size": 11252364
+},
+{
+"id": "1E7FUUBAUuPJOL8t43xSUl6ykJAIq1_Bl",
+"folder": false,
+"name": "#75.cbr",
+"path": "V2 wally",
+"size": 12147391
+},
+{
+"id": "1QHVpzb26epZbZZKv666s5WCWettNr8US",
+"folder": false,
+"name": "#76.cbr",
+"path": "V2 wally",
+"size": 11832282
+},
+{
+"id": "1fvDfcUroPCLrmnA1SSzqDalrwN0xsh_u",
+"folder": false,
+"name": "#77.cbr",
+"path": "V2 wally",
+"size": 13007567
+},
+{
+"id": "1TtI2SmFbWAjCKgdkTdXh9SM6cTse9KIQ",
+"folder": false,
+"name": "#78.cbr",
+"path": "V2 wally",
+"size": 13469400
+},
+{
+"id": "12dwtNk_RIRhTLZVKJerv4Z0AHLazpkX0",
+"folder": false,
+"name": "#79 - A VOLTA DE BARRY ALLEN 06 DE 06 [AGO 1993][TROPABR].cbr",
+"path": "V2 wally",
+"size": 30176049
+},
+{
+"id": "1MGTb_pUdRdd1aRtNCoDl1d4fMjiN0pph",
+"folder": false,
+"name": "#80.cbr",
+"path": "V2 wally",
+"size": 10440076
+},
+{
+"id": "1jOUIyeZ9XMKy-nJXmB3Tck1mDbQApomT",
+"folder": false,
+"name": "#81.cbr",
+"path": "V2 wally",
+"size": 10327513
+},
+{
+"id": "1yET229gcKn8MDNhcHZuQqu1pD6QNyMur",
+"folder": false,
+"name": "#82.pdf",
+"path": "V2 wally",
+"size": 13268526
+},
+{
+"id": "1p8IFrEolKffq2nimJPqYVbhTIW1nwLOA",
+"folder": false,
+"name": "#83.pdf",
+"path": "V2 wally",
+"size": 13097778
+},
+{
+"id": "1BOkdFpMdLAJgHDlZXUCEepaQvCwsenjj",
+"folder": false,
+"name": "#84.cbr",
+"path": "V2 wally",
+"size": 23553053
+},
+{
+"id": "1i1hqyEDtdXkYmvexfhIjuFQ1mARv3hK_",
+"folder": false,
+"name": "#85.cbr",
+"path": "V2 wally",
+"size": 36834790
+},
+{
+"id": "1QVOx9g1VM7WlYJbTI-vIBOPC9rEOiUTE",
+"folder": false,
+"name": "#86.cbr",
+"path": "V2 wally",
+"size": 35586719
+},
+{
+"id": "15aZps9MrCnwNnO_Y70RmiUrw8rqfb5Nq",
+"folder": false,
+"name": "#87.cbr",
+"path": "V2 wally",
+"size": 32891470
+},
+{
+"id": "1oBKDaaKI0uLYAv-6A0gOIXhbT_FxGWA8",
+"folder": false,
+"name": "#89.cbr",
+"path": "V2 wally",
+"size": 36847675
+},
+{
+"id": "1coK9OkO7aofh_fjdfrLh9OrsIDYSME7k",
+"folder": false,
+"name": "#90.cbr",
+"path": "V2 wally",
+"size": 24369348
+},
+{
+"id": "1zYkA4q4vMpXsbioEjbJBbVTT6uR214Xm",
+"folder": false,
+"name": "#91.cbr",
+"path": "V2 wally",
+"size": 11567870
+},
+{
+"id": "1RZCIZdaHDEHxYW0_Q3hVqA1iBTEgKmdZ",
+"folder": false,
+"name": "#92 - A SAGA DO IMPULSO - ORIGEM 01 DE 03 [JUL 1994][RNCBR].cbr",
+"path": "V2 wally",
+"size": 8621492
+},
+{
+"id": "1Vt5K6wpNdHVBoydENHQ-eeo0jsBbou-o",
+"folder": false,
+"name": "#93 - A SAGA DO IMPULSO - ORIGEM 02 DE 03 [JUL 1994][RNCBR].cbr",
+"path": "V2 wally",
+"size": 9717509
+},
+{
+"id": "1kQbxceaiPOUwNhSlVG2r4Ms3cbrGytqw",
+"folder": false,
+"name": "#94.cbr",
+"path": "V2 wally",
+"size": 6423501
+},
+{
+"id": "1N7NLaePljMiB_FuKLyAytlvUJo4Q93Vh",
+"folder": false,
+"name": "#95 - Velocidade Terminal - Mach um - O Morto Vivo.cbr",
+"path": "V2 wally",
+"size": 11391019
+},
+{
+"id": "1xBzsX08I4cWfCSoziUybDlPBV2sSgQJt",
+"folder": false,
+"name": "#96 - Velocidade Terminal - Mach Dois - Os Movimentos Errados.cbr",
+"path": "V2 wally",
+"size": 10043745
+},
+{
+"id": "102H_bT_kiZ06e9PNwE2V8lqRCp15olhC",
+"folder": false,
+"name": "#97_-_Velocidade_Terminal_-_Mach_Tres_-_O_Outro_Lado_da_Luz.cbr",
+"path": "V2 wally",
+"size": 12171255
+},
+{
+"id": "1dec0D77jciInHBZ0qI25V-hGP4-kLEzi",
+"folder": false,
+"name": "#98 -_Velocidade_Terminal_-_Mach_Quatro_-_A_Rapidez_do_Destino.pdf.cbr",
+"path": "V2 wally",
+"size": 12276539
+},
+{
+"id": "1SVSbUMG8CNflqfN5-zyUYEpKaSt2Pqb4",
+"folder": false,
+"name": "#99 -_Velocidade_Terminal_-_Mach_Cinco_-_Corrida_Definitiva.cbr",
+"path": "V2 wally",
+"size": 11908326
+},
+{
+"id": "1VAKVnzlQKw4VgDClfw6aZf_l-iwPhD7q",
+"folder": false,
+"name": "246.cbr",
+"path": "V2 wally",
+"size": 9727670
+},
+{
+"id": "1y6IFrg-5qoHjrHLcQoieOGeIgO2XhI1c",
+"folder": false,
+"name": "The Flash v2 #013 (GibiHQ!).cbr",
+"path": "V2 wally",
+"size": 8568346
+},
+{
+"id": "16ICCEymtfAXqViMFgD38EhO6mldFXx_d",
+"folder": false,
+"name": "1 - Flash - Renascer - 01 de 06.cbr",
+"path": "V3 (2009)",
+"size": 24138434
+},
+{
+"id": "1jmEH-pkmFgLSgJzTRIucLalu5ypni4ms",
+"folder": false,
+"name": "1 - Flash - Renascer - 02 de 06.cbr",
+"path": "V3 (2009)",
+"size": 14214394
+},
+{
+"id": "1SZgVp-5KjbCoSDTzz3l0iQMdlFTeaDtI",
+"folder": false,
+"name": "1 - Flash - Renascer - 03 de 06.cbr",
+"path": "V3 (2009)",
+"size": 13528772
+},
+{
+"id": "1RY-lx64Bm4YUb9nOkMq0xLXjeS4RqZZ1",
+"folder": false,
+"name": "1 - Flash - Renascer - 04 de 06.cbr",
+"path": "V3 (2009)",
+"size": 19656438
+},
+{
+"id": "1E3hNaXbgDI-zncg9VOinLYwrO3qZ5BmZ",
+"folder": false,
+"name": "1 - Flash - Renascer - 05 de 06.cbr",
+"path": "V3 (2009)",
+"size": 20774309
+},
+{
+"id": "1odTj41MXkSTp6l0PIxI_D6T-vCjslcef",
+"folder": false,
+"name": "1 - Flash - Renascer - 06 de 06.cbr",
+"path": "V3 (2009)",
+"size": 16277007
+},
+{
+"id": "1y7lgfBSPqWwqBFn_zxD8V0mhYP3Kap0G",
+"folder": false,
+"name": "The Flash - Arquivo Secreto e Origens (2010) (Satelite-SQ).cbr",
+"path": "V3 (2009)",
+"size": 34892237
+},
+{
+"id": "1v1oFFKWtDRFns3FYTTAlmYDplkdT4cve",
+"folder": false,
+"name": "v3 01.cbr",
+"path": "V3 (2009)",
+"size": 28599455
+},
+{
+"id": "1D_EtoqA7gEj0FZ5TSMu6h22eYh5bQo8V",
+"folder": false,
+"name": "v3 012.cbr",
+"path": "V3 (2009)",
+"size": 12655158
+},
+{
+"id": "1wUqOA4W-vp6_9Oy10hhn_2owI7GTuMOM",
+"folder": false,
+"name": "v3 02.cbr",
+"path": "V3 (2009)",
+"size": 5011034
+},
+{
+"id": "1nC5obTPWPfS2_oId98q_rrAK2O73YHVf",
+"folder": false,
+"name": "v3 03.cbz",
+"path": "V3 (2009)",
+"size": 14597665
+},
+{
+"id": "1NMQU-FbwZ00WG8YquDoc1aIXL8PMFg6B",
+"folder": false,
+"name": "v3 04.cbr",
+"path": "V3 (2009)",
+"size": 15467643
+},
+{
+"id": "104nhxQF020R3WszRe-2bs1KOpN6Ht3GN",
+"folder": false,
+"name": "v3 05.cbr",
+"path": "V3 (2009)",
+"size": 9911409
+},
+{
+"id": "1xnqAB7XYi_N85fspkH1EkL8DFp4214kB",
+"folder": false,
+"name": "v3 06.cbr",
+"path": "V3 (2009)",
+"size": 12126012
+},
+{
+"id": "1G7b2Wpj80c6StG-Q65Y5nY_KIMLg7Izw",
+"folder": false,
+"name": "v3 07.cbr",
+"path": "V3 (2009)",
+"size": 12006670
+},
+{
+"id": "1WCBlwn4VosXxB-jYK2Iu5jZw1_h9gnMN",
+"folder": false,
+"name": "v3 08.CBR",
+"path": "V3 (2009)",
+"size": 28747690
+},
+{
+"id": "1fo_SXCSCaMb0rgkRD0Z5w31mamrP8N6m",
+"folder": false,
+"name": "v3 09.CBR",
+"path": "V3 (2009)",
+"size": 8438808
+},
+{
+"id": "1hRPe0WHIAnd60x9DZPTetv4DSCZBvTRe",
+"folder": false,
+"name": "v3 10.cbr",
+"path": "V3 (2009)",
+"size": 17752766
+},
+{
+"id": "1OIPMLaB_22cWEyoScGzKNR0G3ETuqwT9",
+"folder": false,
+"name": "v3 11.cbr",
+"path": "V3 (2009)",
+"size": 19733786
+},
+{
+"id": "10r2zeM8VR9sSuupyQSAlFUtEYtsbzDsR",
+"folder": false,
+"name": "O Flash - Fim Dos Futuros #01 (2014) Darkseid Club.cbz",
+"path": "V4 novos 52",
+"size": 28924146
+},
+{
+"id": "1Qnq6KPSGcFDe63gke2vy8ot0ZPHmPnmx",
+"folder": false,
+"name": "The Flash #00 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 13293011
+},
+{
+"id": "1MJkritjxeAbhuQfXacaln1UyI-kS0Q3g",
+"folder": false,
+"name": "The Flash #01 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 10789142
+},
+{
+"id": "1_H1J6xTCH0bQjMr0ecXphKBbI8qR-TZF",
+"folder": false,
+"name": "The Flash #02 (2011) (DarkseidClub).cbr",
+"path": "V4 novos 52",
+"size": 13659202
+},
+{
+"id": "1SZSPNukUitvvAByUvxZlro9FDHxZHR9W",
+"folder": false,
+"name": "The Flash #03 (2011) (DarkseidClub).cbr",
+"path": "V4 novos 52",
+"size": 13046101
+},
+{
+"id": "1ldPH8zOkbx4HIzy5QoKK6XKauNHuRAJH",
+"folder": false,
+"name": "The Flash #04 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 13831102
+},
+{
+"id": "1L-O_h4IBFQzMiZ7TOtmlyDBsoblML8Hd",
+"folder": false,
+"name": "The Flash #05 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 14262873
+},
+{
+"id": "166_tgVg_cc_s5zJZu3L4o0BpVeFbx7HY",
+"folder": false,
+"name": "The Flash #06 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 13283818
+},
+{
+"id": "1rR4c7HBK50DekcW-3pcKcRon-EteS4un",
+"folder": false,
+"name": "The Flash #07 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 15097010
+},
+{
+"id": "1SA_SuAeWq9mAB_ZvBHRggvTgujLQ-aAq",
+"folder": false,
+"name": "The Flash #08 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 13533364
+},
+{
+"id": "1wg-Q3tBWimy-K5wOAolpuLwC-JvVGqX7",
+"folder": false,
+"name": "The Flash #09 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 13734872
+},
+{
+"id": "1-uW_TaALNkWkd3OcmdazFRHNSx73uwFo",
+"folder": false,
+"name": "The Flash #10 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 15196004
+},
+{
+"id": "13qZD7D0M4UBtyZWTOkVBO7OLzeqLLKYk",
+"folder": false,
+"name": "The Flash #11 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 13824286
+},
+{
+"id": "1uQse09I8eKKAfQ_FnCMYs0s_8flOoMLF",
+"folder": false,
+"name": "The Flash #12 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 14994385
+},
+{
+"id": "135OOBvon6BQRFhpYsNNVmibfqknt1zDo",
+"folder": false,
+"name": "The Flash #13 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 15241337
+},
+{
+"id": "1v4o_AMgGrRvB6V_7-hdAEDM2naXVtOov",
+"folder": false,
+"name": "The Flash #14 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 13293332
+},
+{
+"id": "1_XrNeSE6OZ_uJoO71Z4FYip14s2oD93P",
+"folder": false,
+"name": "The Flash #15 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 22308268
+},
+{
+"id": "1A0HdtWpe7FLCrYsrmjZwRH0nghP3AsmW",
+"folder": false,
+"name": "The Flash #16 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 24728540
+},
+{
+"id": "1INrt6B_E9dXsUt0N5ErRgQmmMo5vAVO8",
+"folder": false,
+"name": "The Flash #17 (2011) (Darkseid  Club).cbr",
+"path": "V4 novos 52",
+"size": 28712456
+},
+{
+"id": "1-6egCjTXagUaPsHo74gujSH6wc7mtTr1",
+"folder": false,
+"name": "The Flash #18 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 26313882
+},
+{
+"id": "1dnG7DVNmi3WTMaleX3QKT6uZbQePOQ5L",
+"folder": false,
+"name": "The Flash #19 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 12597658
+},
+{
+"id": "17-3__rcLcqBjuAw0U6Qfkqa2CJWwfjKv",
+"folder": false,
+"name": "The Flash #20 (2011) (DarkseidClub).cbr",
+"path": "V4 novos 52",
+"size": 14332462
+},
+{
+"id": "1O2i1sBD7RCK4PdjHL9QjUoMgEm5a5LzN",
+"folder": false,
+"name": "The Flash #21 (2011) (DarkseidClub).cbr",
+"path": "V4 novos 52",
+"size": 12409233
+},
+{
+"id": "11b8c2Za5z55PWh_KHYxNdMMFoYQQYQ0B",
+"folder": false,
+"name": "The Flash #22 (2011) (DarkseidClub).cbr",
+"path": "V4 novos 52",
+"size": 25144127
+},
+{
+"id": "1poO1cnvuRZ1uavdH9twoznmx3ZEZqv8b",
+"folder": false,
+"name": "The Flash #23 (2011) (DarkseidClub).cbr",
+"path": "V4 novos 52",
+"size": 14479593
+},
+{
+"id": "1zt6BmvwLbh3uSWx5D69EHasuFIP-COF9",
+"folder": false,
+"name": "The Flash #23.1 (2011) (DarkseidClub).cbr",
+"path": "V4 novos 52",
+"size": 23745081
+},
+{
+"id": "1wAQH1j-JcivSpt-bduBRzXOyOMVBj3wQ",
+"folder": false,
+"name": "The Flash #23.2 (2011) (DarkseidClub).cbr",
+"path": "V4 novos 52",
+"size": 19898582
+},
+{
+"id": "1IRCVRwEZ2KmimcoNK-YBXiQNTwXSJo1Z",
+"folder": false,
+"name": "The Flash #23.3 (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 23115406
+},
+{
+"id": "1C7W-NLKVeg_iS0ttvlCeczXrdbYThRPZ",
+"folder": false,
+"name": "The Flash #24 (2011) (DarkseidClub).cbr",
+"path": "V4 novos 52",
+"size": 21683940
+},
+{
+"id": "1dNbbq60KxnlJBBpGhuto1nop7Ds_H40R",
+"folder": false,
+"name": "The Flash #25 (2013) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 24329298
+},
+{
+"id": "19h3k-19xN9A5_3A2P0n4hjPEMvCYtcxp",
+"folder": false,
+"name": "The Flash #26 (2014) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 20243503
+},
+{
+"id": "1DUFHOPej7psaFEfEtatAy1X0u7Z_ZNRp",
+"folder": false,
+"name": "The Flash #27 (2014) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 24243555
+},
+{
+"id": "1dNcyyWMShqkJeXVqkaGdITFfWcCsWITu",
+"folder": false,
+"name": "The Flash #28 (2014) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 21955715
+},
+{
+"id": "1tLjGsysEj1Fj5HE59cturm7t2DThBhIl",
+"folder": false,
+"name": "The Flash #29 (2014) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 21551352
+},
+{
+"id": "1Je803rCic3VFFm11BLqyAVVNMigOImS-",
+"folder": false,
+"name": "The Flash #30 (2014) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 24245493
+},
+{
+"id": "1aLhPqqGjhwqYOrt8SSoeyUzfekl-Z8Wx",
+"folder": false,
+"name": "The Flash #31 (2014) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 32705902
+},
+{
+"id": "1j41sgycF5lyGuv4v43SLGnJE_EhCOQq1",
+"folder": false,
+"name": "The Flash #32 (2014) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 40004731
+},
+{
+"id": "1fQ4ZKMvXWItCVI7tPTEzrFfh0N3dEcsN",
+"folder": false,
+"name": "The Flash #33 (2014) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 33390836
+},
+{
+"id": "1-jvSbsQydDK3_DAhpBModPP3d5EACoT1",
+"folder": false,
+"name": "The Flash #34 (2014) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 32924264
+},
+{
+"id": "14ihL8Z6guZP_KFn0wciEHG1ITLtE2-22",
+"folder": false,
+"name": "The Flash #35 (2014) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 37284647
+},
+{
+"id": "1eQ-z6tqfaTHKqnZz8YaPRxhZUC-FGqtF",
+"folder": false,
+"name": "The Flash #36 (DarkseiDClub).cbz",
+"path": "V4 novos 52",
+"size": 23748313
+},
+{
+"id": "1OAHsDhq6Nle3istpGAOzxf3Uvi6db9LP",
+"folder": false,
+"name": "The Flash #37 (DarkseiDClub).cbr",
+"path": "V4 novos 52",
+"size": 24140619
+},
+{
+"id": "1BMd5ZhOC8-5dp-aB1sVdiwqREZrfoCMf",
+"folder": false,
+"name": "The Flash #38 (DarkseiDClub).cbr",
+"path": "V4 novos 52",
+"size": 22898346
+},
+{
+"id": "1eGp2Qs1K2F0_1Y4_ssCRXe9pkBLLHv87",
+"folder": false,
+"name": "The Flash #39 (DarkseiDClub).cbr",
+"path": "V4 novos 52",
+"size": 22317174
+},
+{
+"id": "1H1vV20MMGpxPYuOFgeXw9_K03uNs2qeR",
+"folder": false,
+"name": "The Flash #40 (DarkseiDClub).cbr",
+"path": "V4 novos 52",
+"size": 29197492
+},
+{
+"id": "1G0KxjoJkKYWng81zy_0XogkHqyJFEuiI",
+"folder": false,
+"name": "The Flash #41 (DarkseiDClub).cbr",
+"path": "V4 novos 52",
+"size": 25434190
+},
+{
+"id": "1Mk21r05ZjI0pab73KM9Hr5eK2DHByglN",
+"folder": false,
+"name": "The Flash #42 (DarkseiDClub).cbr",
+"path": "V4 novos 52",
+"size": 35426013
+},
+{
+"id": "1a3cmMRV5UkG1zi7yiBkrAaMzHMZ4pwUN",
+"folder": false,
+"name": "The Flash #43 (DarkseiDClub).cbr",
+"path": "V4 novos 52",
+"size": 25966693
+},
+{
+"id": "1r2bximLvtIpsqPzyQk6ylCn2lTdZU4nb",
+"folder": false,
+"name": "The Flash #44 (DarkseiDClub).cbr",
+"path": "V4 novos 52",
+"size": 28909433
+},
+{
+"id": "1ESjNefFW39E1xeiwL1FFwNfGhV8xxAj2",
+"folder": false,
+"name": "The Flash #45 (DarkseiDClub).cbr",
+"path": "V4 novos 52",
+"size": 27759970
+},
+{
+"id": "16DmGIcqaBdkuJFEtmBw-Rj70Cdw9vgqG",
+"folder": false,
+"name": "The Flash #46 (DarkseiDClub).cbr",
+"path": "V4 novos 52",
+"size": 26792147
+},
+{
+"id": "1u3Kcg1h5VerSwxTlCIbWRQ5_AfyIS1zF",
+"folder": false,
+"name": "The Flash #47 (DarkseiDClub).cbr",
+"path": "V4 novos 52",
+"size": 32768157
+},
+{
+"id": "1cXnwgTzxwDJg0mvk4NvfnMcC71pMARpy",
+"folder": false,
+"name": "The Flash #48 (DarkseiDClub).cbr",
+"path": "V4 novos 52",
+"size": 27090253
+},
+{
+"id": "1ZIm-72Epz1U7B8AGSUOYDBcSkXrbJ5D_",
+"folder": false,
+"name": "The Flash #49 (DarkseiDClub).cbr",
+"path": "V4 novos 52",
+"size": 26676436
+},
+{
+"id": "1lIzBxayA3mzGrqkesGG0PtYojcYncgZF",
+"folder": false,
+"name": "The Flash #50 (DarkseiDClub).cbr",
+"path": "V4 novos 52",
+"size": 46501984
+},
+{
+"id": "1QklFQgT4KyGnK_Km1bZqvgVyjjeXiA2f",
+"folder": false,
+"name": "The Flash #51 (DarkseiDClub).cbr",
+"path": "V4 novos 52",
+"size": 23587901
+},
+{
+"id": "1vNGXlLIhKIe_tjbQ8y48ANeduyl3YNSS",
+"folder": false,
+"name": "The Flash #52 (DarkseiDClub).cbr",
+"path": "V4 novos 52",
+"size": 29049803
+},
+{
+"id": "1m85s9JRYGBPCN7gcCjnVYNqYj7QTwLh9",
+"folder": false,
+"name": "The Flash Anual #01 (2011) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 22482594
+},
+{
+"id": "19jcj3zauNNmpsAmHm-TlWtQW09XRJ1j5",
+"folder": false,
+"name": "The Flash Anual #02 (2011) (DarkseidClub).cbr",
+"path": "V4 novos 52",
+"size": 42817868
+},
+{
+"id": "1XPOKeXiQn1bpCQ89MfRad9dZ_lH4YqQw",
+"folder": false,
+"name": "The Flash Anual #03 (2014) (Darkseid Club).cbr",
+"path": "V4 novos 52",
+"size": 63703562
+},
+{
+"id": "1EsrJxckVikUEn2GY-mjrigc1S9XWdHZv",
+"folder": false,
+"name": "The Flash Anual #04 (2015) (DarkseiDClub).cbr",
+"path": "V4 novos 52",
+"size": 40831608
+},
+{
+"id": "1VE3aNGhnbZ9960i_PQx3kseiivDlDLgk",
+"folder": false,
+"name": "DeFlsh Anual #1 (DarkseiDClub).cbr",
+"path": "V5 renascimento/anuais",
+"size": 40046094
+},
+{
+"id": "1k7Xf_eUHFQCpgIc05acDOkWF48-wr4ny",
+"folder": false,
+"name": "flash anl #02 (2018) (DarkseidClub).cbr",
+"path": "V5 renascimento/anuais",
+"size": 54956545
+},
+{
+"id": "1VUmfdeSuw8xL5nVgcA_YNZ3WiLhczmic",
+"folder": false,
+"name": "FlshAnl #03 (2020) (ZonaFantasma).cbr",
+"path": "V5 renascimento/anuais",
+"size": 56138631
+},
+{
+"id": "1m1os0PDGCNQCBbOnoX5UPnv8SvO7xqbt",
+"folder": false,
+"name": "The Flsh Anual 2021 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento/anuais",
+"size": 98251077
+},
+{
+"id": "1Yus07pRz2X-dZgU-GWvvb0qgVHgckM3d",
+"folder": false,
+"name": "The Flsh Anual 2022 (2022) (DarkseidClub).cbr",
+"path": "V5 renascimento/anuais",
+"size": 93608267
+},
+{
+"id": "1ccVOCU3oYzzFNSbhyLsdQtlqj71e3A_p",
+"folder": false,
+"name": "O Flash v5 00.cbr",
+"path": "V5 renascimento",
+"size": 225082495
+},
+{
+"id": "1_KV7MalZEfdw3-m1juAD4_mm0D3RdM4_",
+"folder": false,
+"name": "O Flash v5 01.cbr",
+"path": "V5 renascimento",
+"size": 20326709
+},
+{
+"id": "1P1BzhvP88mRQrP3XA4_xsA5-x69XRmZo",
+"folder": false,
+"name": "O Flash v5 02.cbr",
+"path": "V5 renascimento",
+"size": 16445850
+},
+{
+"id": "1eRP2lHKPVqukr8y0qKvVRI3q8xghQzpX",
+"folder": false,
+"name": "O Flash v5 03.cbz",
+"path": "V5 renascimento",
+"size": 24165766
+},
+{
+"id": "1Mf1661l3S03lEyoCsQvhPsWwfc9jJ2jd",
+"folder": false,
+"name": "O Flash v5 04.cbr",
+"path": "V5 renascimento",
+"size": 23537158
+},
+{
+"id": "1geW7mKDsN_vfmtsOKjFpjzXMbi8Ml9AN",
+"folder": false,
+"name": "O Flash v5 05.cbr",
+"path": "V5 renascimento",
+"size": 18955891
+},
+{
+"id": "1nhW_A-GUfkOnRy_UGuNJkP-eBcRqdGL-",
+"folder": false,
+"name": "O Flash v5 06.cbr",
+"path": "V5 renascimento",
+"size": 18596621
+},
+{
+"id": "1dt4he4r0AHnwLn2KkiqR6LdBlsEeoP6O",
+"folder": false,
+"name": "The Flash #07 (2016) (Aliança Comics & Satélite-SQ).cbr",
+"path": "V5 renascimento",
+"size": 60609316
+},
+{
+"id": "1qt6s7_uxUh7A0cZLEsB9gXzob3eRm7Kg",
+"folder": false,
+"name": "The Flash #08 (2016) (Aliança Comics & Satélite-SQ).cbr",
+"path": "V5 renascimento",
+"size": 60549392
+},
+{
+"id": "1DtFs3AXGaKOVYP9Blutnh0uwUYXUQAUc",
+"folder": false,
+"name": "The Flash #09 (2016) (Aliança Comics & Satélite-SQ).cbr",
+"path": "V5 renascimento",
+"size": 62770054
+},
+{
+"id": "1x8hXrYK0uF0VECMEpaLopCfaWitmRuwK",
+"folder": false,
+"name": "The Flash #10 (2016) (Aliança Comics & Satélite-SQ).cbr",
+"path": "V5 renascimento",
+"size": 57697101
+},
+{
+"id": "1NBt6VZmr0CfE-Jgjp5fY6c-l1vso6IeS",
+"folder": false,
+"name": "The Flash #11 (2016) (Aliança Comics & Satélite-SQ).cbr",
+"path": "V5 renascimento",
+"size": 33985578
+},
+{
+"id": "1IuW9AQ2YjQClb-l7ohbOjsPVYlRwXQHf",
+"folder": false,
+"name": "The Flash #12 (2017) (SoQuadrinhos).cbr",
+"path": "V5 renascimento",
+"size": 18351134
+},
+{
+"id": "1sUjB2t9FqRMpY33Vwst2QgNMB8Jb-xg8",
+"folder": false,
+"name": "The Flash #13 (2017) (SoQuadrinhos).cbr",
+"path": "V5 renascimento",
+"size": 17569683
+},
+{
+"id": "1HX_okDKywAXg19ROMyxW3Vs5V4bshTLj",
+"folder": false,
+"name": "The Flash #14 (2017) SóQuadrinhos.cbr",
+"path": "V5 renascimento",
+"size": 14087868
+},
+{
+"id": "1qdwJbmIzDWlHGoxH5UndH84nisFClbxs",
+"folder": false,
+"name": "The Flash #15 (2017) SóQuadrinhos.cbr",
+"path": "V5 renascimento",
+"size": 17275690
+},
+{
+"id": "1MvW89YoD7Q8l8kodxdym7X0lAJkFYIAT",
+"folder": false,
+"name": "The Flash #16 (2017)_SóQuadrinhos.cbr",
+"path": "V5 renascimento",
+"size": 16742923
+},
+{
+"id": "1zUXy8k1YsCcIJA7a_RZPt-iDbG3wkMb-",
+"folder": false,
+"name": "The Flash #17 (2017)_SóQuadrinhos.cbr",
+"path": "V5 renascimento",
+"size": 16092438
+},
+{
+"id": "1FKB6lhMml_u0mA9gDzM7MKnC2P0QJV-O",
+"folder": false,
+"name": "The Flash #18 (2016) (SoQuadrinhos).cbr",
+"path": "V5 renascimento",
+"size": 32737364
+},
+{
+"id": "1sm4NUGXX_olMP-onN_L9sHY5eE_o_VHD",
+"folder": false,
+"name": "The Flash #19 (2017) (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 19713792
+},
+{
+"id": "1K6e50mO-JabFMVLvUDNqBLCbDVgntWVc",
+"folder": false,
+"name": "The Flash #20 2017 (So Quadrinhos).cbr",
+"path": "V5 renascimento",
+"size": 17975894
+},
+{
+"id": "1HwRwTS9TGUcIi7u1KHefhy7e0uYcC4ve",
+"folder": false,
+"name": "The Flash #21 2017 (So Quadrinhos).cbr",
+"path": "V5 renascimento",
+"size": 23977326
+},
+{
+"id": "1U0J0_xQJhV_uxfDEM4c60Eg3bjZX2ZzC",
+"folder": false,
+"name": "The Flash #22 2017 (So Quadrinhos).cbr",
+"path": "V5 renascimento",
+"size": 21978573
+},
+{
+"id": "1fzDnt5XzpP0o-lGhOzGWyOrvZJ5GlN8u",
+"folder": false,
+"name": "The Flash #23 2017 (So Quadrinhos).cbr",
+"path": "V5 renascimento",
+"size": 19050119
+},
+{
+"id": "1xl0jEsowVDp-IesFK_kxtqORHeKBuqpK",
+"folder": false,
+"name": "The Flash #24 (2017) (SoQuadrinhos).cbr",
+"path": "V5 renascimento",
+"size": 28304313
+},
+{
+"id": "1Rc2QYkl1H2N2ZgSvtxOHlTYQuW-98alt",
+"folder": false,
+"name": "The Flash #25 (2017) (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 24459156
+},
+{
+"id": "1IrfaH6xUsJbCQ_luSosaQM49Ije0sn22",
+"folder": false,
+"name": "The Flash #26 (2017) (SoQuadrinhos).cbr",
+"path": "V5 renascimento",
+"size": 37310101
+},
+{
+"id": "1-z-Jwp3HNrnQaU5FYCQ4xilE_y90qV6_",
+"folder": false,
+"name": "The Flash #27 (2017) (SoQuadrinhos).cbr",
+"path": "V5 renascimento",
+"size": 40841389
+},
+{
+"id": "1LiXv7WTlo6hIyH_5fGqR-OXxmzAsbswF",
+"folder": false,
+"name": "The Flash #28 (2017) (SoQuadrinhos).cbr",
+"path": "V5 renascimento",
+"size": 27111356
+},
+{
+"id": "1IVf7NtbwmeZnoi1TQcz1A_W2HRUUX8RR",
+"folder": false,
+"name": "The Flash #29 (2017) (SoQuadrinhos).cbr",
+"path": "V5 renascimento",
+"size": 29277158
+},
+{
+"id": "1ZMHj6JeYB5TIBFGVY8OQipAcKlNd2kzC",
+"folder": false,
+"name": "The Flash #30 (2016) (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 19568240
+},
+{
+"id": "1J81WooJr576rHtNlrZ_1xlNzQrrni-YC",
+"folder": false,
+"name": "The Flash #31 (2016) (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 21032485
+},
+{
+"id": "1GcQEKuu_fII0ycxwLnnPI3o2yVOO0UyJ",
+"folder": false,
+"name": "The Flash #32 (2016) (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 20914598
+},
+{
+"id": "1wQ_qbHOuDw4oEp87tRYFYXeXjzhS0i7u",
+"folder": false,
+"name": "The Flash #33 (2016) (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 30452611
+},
+{
+"id": "1KhJMtbdl1B0UB1SdJuYu4U3b6yO9xqKc",
+"folder": false,
+"name": "The Flash #34 (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 16908095
+},
+{
+"id": "1bQiNHzUSTQRhOJPZVXMmTpVNFH7jdS28",
+"folder": false,
+"name": "The Flash #35 (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 24542873
+},
+{
+"id": "1FHsuPh2CaDQC7XlyG3n-G2tfGzWCY7bL",
+"folder": false,
+"name": "The Flash #36 (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 23331567
+},
+{
+"id": "1j1ar7DNoZpJz-YNV6RQtRB0Qa3aXqBzR",
+"folder": false,
+"name": "The Flash #37 (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 19171469
+},
+{
+"id": "149Hxrn179cCdbzofAXd2qmYmTwMtujlw",
+"folder": false,
+"name": "The Flash #38 (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 21955359
+},
+{
+"id": "1I5f42avGW-FCjl1XLWO9tovWlAVM0YR7",
+"folder": false,
+"name": "The Flash #39 (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 17700672
+},
+{
+"id": "18QzRndCy5rNT0zonUZSTUvikWflbuKLs",
+"folder": false,
+"name": "The Flash #40 (2016) (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 22123553
+},
+{
+"id": "1DCSbOkaOiEf8VROE2ZESrttliRDu3pwc",
+"folder": false,
+"name": "The Flash #41 (2016) (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 20312132
+},
+{
+"id": "1AVqC5q_YgbbQGVfwL2j2UrJpeIn-ML05",
+"folder": false,
+"name": "The Flash #42(2016) (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 21083724
+},
+{
+"id": "1Q4p86arsRaXzqjCR_plcUGtD5RrAwLhc",
+"folder": false,
+"name": "The Flash #43(2016) (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 20321325
+},
+{
+"id": "12msECXcyhnlQNjT_b0MPPDuCkqgmjCic",
+"folder": false,
+"name": "The Flash #44(2016) (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 20127429
+},
+{
+"id": "1NUBWlWZ0iW8sEEdoNZDgjXHhZYCdCPNO",
+"folder": false,
+"name": "The Flash #45 (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 23384176
+},
+{
+"id": "108jf6sRnQlntH6LfPk-GkgDeybpvyu6z",
+"folder": false,
+"name": "The Flash #46 (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 23294855
+},
+{
+"id": "10UGI7HeMlWX_rWZCiIZOxH5QHzGoHNtD",
+"folder": false,
+"name": "The Flash #47 (2018) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 28772510
+},
+{
+"id": "1OdE92KOFg82ngqiq_6Cgxtus37G0glGz",
+"folder": false,
+"name": "The Flash #48(2018) (DarkseidClub).cbr.cbr",
+"path": "V5 renascimento",
+"size": 34274690
+},
+{
+"id": "1-q96F1N0PdmqnDrz8GFGiuylqRDMVgyi",
+"folder": false,
+"name": "The Flash #49 (2018) (DarkseidClub).cbr.cbr",
+"path": "V5 renascimento",
+"size": 40559073
+},
+{
+"id": "1xWRQuCoZ4osI5W4rOFfhYllOA3WDmCfe",
+"folder": false,
+"name": "The Flash #50 (2018) (DarkseidClub).cbr.cbr",
+"path": "V5 renascimento",
+"size": 46502935
+},
+{
+"id": "1rWWnmiIlqB_YgWXx9g6EL_E9s5K6Cxjg",
+"folder": false,
+"name": "The Flash #51 (2018) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 33109536
+},
+{
+"id": "1k8oazsY_CYH7lkbfR5KRGBEa_MeUS0FO",
+"folder": false,
+"name": "The Flash #52 (2018).cbr",
+"path": "V5 renascimento",
+"size": 36874435
+},
+{
+"id": "1FcnA2Wq-Lt8aekznym6z2fPMZygNVQeR",
+"folder": false,
+"name": "The Flash #53 (2018) (SoQuadrinhos).cbz",
+"path": "V5 renascimento",
+"size": 32066896
+},
+{
+"id": "1Vm_Dj4iHSom5rTfVylLpnyl5rXx_jCb1",
+"folder": false,
+"name": "The Flash #54(2018) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 36692118
+},
+{
+"id": "1Ht4lWR8w4vgqRbKPC4YGOIlxWiQsZT3O",
+"folder": false,
+"name": "The Flash #55 (2018) (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 27539631
+},
+{
+"id": "15wPPkT5K5qFSQpBQe3nfaCR2Os4irhk4",
+"folder": false,
+"name": "The Flash #56 (2018) (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 26405294
+},
+{
+"id": "1GAixiiWSXKeBMkj7-6CXrqwHcEecw7j8",
+"folder": false,
+"name": "The Flash #57 (2018) (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 25315800
+},
+{
+"id": "1-wpeWFZ9felTt3tE92yAZucHMwmXnJ3v",
+"folder": false,
+"name": "The Flash #58(2018) (DarkseiDClub).cbr",
+"path": "V5 renascimento",
+"size": 26141517
+},
+{
+"id": "17S9v6wTpX1ASkaN-Z7nEX03Z9r6rJkFE",
+"folder": false,
+"name": "The Flash #59.cbr",
+"path": "V5 renascimento",
+"size": 26107721
+},
+{
+"id": "1u_NIFPbIYBxCWZOG0rIA42rdieCmtEbl",
+"folder": false,
+"name": "The Flash #60.cbr",
+"path": "V5 renascimento",
+"size": 25639781
+},
+{
+"id": "1cnGIYpFN4KZ3vcY4pEoeSXJTFYnUwjdW",
+"folder": false,
+"name": "The Flash #61.cbr",
+"path": "V5 renascimento",
+"size": 26408178
+},
+{
+"id": "1ElUEkhGI3nDMXgyUs68EXuxxEDysrJTX",
+"folder": false,
+"name": "The Flash #62.cbr",
+"path": "V5 renascimento",
+"size": 24466043
+},
+{
+"id": "1H1S9gaspHV-QsUjdVAkdGcpG5RdcecPj",
+"folder": false,
+"name": "The Flash #63.cbr",
+"path": "V5 renascimento",
+"size": 25423730
+},
+{
+"id": "1DW81CYvv01rM9Jui7NTfmTeAHcFzRtHO",
+"folder": false,
+"name": "The Flash #64.cbr",
+"path": "V5 renascimento",
+"size": 30733879
+},
+{
+"id": "1sfq1BuP5n0zW6r1eqrPTN-o0ukoh1G3Z",
+"folder": false,
+"name": "The Flash #65.cbr",
+"path": "V5 renascimento",
+"size": 31663079
+},
+{
+"id": "1jwJ07UY3b_knytccNcGnilydfRPAyKNI",
+"folder": false,
+"name": "The Flash #66.cbr",
+"path": "V5 renascimento",
+"size": 34304286
+},
+{
+"id": "19yj4Uf4cQrKIBcOj5CiTvO-mfk3ugzgh",
+"folder": false,
+"name": "The Flash #67.cbr",
+"path": "V5 renascimento",
+"size": 33878797
+},
+{
+"id": "1i6GXf8xeeaCq-WmGu0Jvu6H8cbbcsvkv",
+"folder": false,
+"name": "The Flash #68.cbr",
+"path": "V5 renascimento",
+"size": 35058118
+},
+{
+"id": "1zechLpSh34UK3rUU10U8HKfjlLgpy9i5",
+"folder": false,
+"name": "The Flash #69.cbr",
+"path": "V5 renascimento",
+"size": 32607508
+},
+{
+"id": "1KovXHzs60hvQ5mdwR1988pXVh2Q6P-0m",
+"folder": false,
+"name": "The Flash #70.cbr",
+"path": "V5 renascimento",
+"size": 30885583
+},
+{
+"id": "1A48F0I5T73TikIGxkbLtnhaO_OY2YTaB",
+"folder": false,
+"name": "The Flash #71.cbr",
+"path": "V5 renascimento",
+"size": 34918510
+},
+{
+"id": "1rMQJqoWhUQy3Xum_-R_b7uv6Y8bZpzYB",
+"folder": false,
+"name": "The Flash #72.cbr",
+"path": "V5 renascimento",
+"size": 33026410
+},
+{
+"id": "1V43wQBZy3pzrMfqaHSJCQf3xxROea7I7",
+"folder": false,
+"name": "The Flash #73.cbr",
+"path": "V5 renascimento",
+"size": 20282558
+},
+{
+"id": "1jsiW4QflRbkV8mM1oV1CbWHalWjuk9ic",
+"folder": false,
+"name": "The Flash #74.cbr",
+"path": "V5 renascimento",
+"size": 35032891
+},
+{
+"id": "1lXfy6UZk1kkj_ltOJt-40d_2FrgproYG",
+"folder": false,
+"name": "The Flash #75.cbr",
+"path": "V5 renascimento",
+"size": 65137689
+},
+{
+"id": "14a55hBgp8QJS-7-sCaxfHc3XyQCDnnVR",
+"folder": false,
+"name": "The Flash #750 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 129967142
+},
+{
+"id": "1zTFTPl73XF9vPX60QOvQG1YDWiEtL_Ok",
+"folder": false,
+"name": "The Flash #751 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 28424163
+},
+{
+"id": "15rbl2q-GV4TwZpJplGjdbMfd-U1vkVLb",
+"folder": false,
+"name": "The Flash #752 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 38214411
+},
+{
+"id": "1NB8ksaD2Xbs0VF7BLKBemnY0zxGpLaGy",
+"folder": false,
+"name": "The Flash #753 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 44094372
+},
+{
+"id": "1ummo7Ze05IOApNSGeV_DAQblIGcNPoKl",
+"folder": false,
+"name": "The Flash #754 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 39499026
+},
+{
+"id": "1WfBPI5t_m248_iil_M3m_bgcSIy6wiV5",
+"folder": false,
+"name": "The Flash #755 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 38415689
+},
+{
+"id": "1MLvwimh8-OmzL6ntB1USKMz4ckw3-Gxr",
+"folder": false,
+"name": "The Flash #756 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 31303793
+},
+{
+"id": "1AJFEeXn7tAuT6HuVynlzx4KXpl7A0Tn7",
+"folder": false,
+"name": "The Flash #757 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 42891483
+},
+{
+"id": "1oDljkluMCp7ssl6FhqnEZVZ8JjX9Pgpo",
+"folder": false,
+"name": "The Flash #758 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 40853183
+},
+{
+"id": "16HV6U0FTznnmfK_eEVwA4dn7Xl-7pyib",
+"folder": false,
+"name": "The Flash #759 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 47867829
+},
+{
+"id": "1Kg_JQe04RTsMM49xBLY6P9iRaWWafECj",
+"folder": false,
+"name": "The Flash #76.cbr",
+"path": "V5 renascimento",
+"size": 35767477
+},
+{
+"id": "1Vm4FORbDZc8pDqLzFz93xzjvycKWGFAt",
+"folder": false,
+"name": "The Flash #760 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 43638104
+},
+{
+"id": "1hIiype5-A_oPnmix1ASkCu7McWMayTG5",
+"folder": false,
+"name": "The Flash #761 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 51713824
+},
+{
+"id": "187GwYBTPBulywpJj6mzTzXiG-AWR0gsX",
+"folder": false,
+"name": "The Flash #762 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 46522855
+},
+{
+"id": "1VphGqrSyi6iYFjZAbG9f1RqK7eoKXWbJ",
+"folder": false,
+"name": "The Flash #763 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 41615260
+},
+{
+"id": "17vaefzTkXtvIj7qVvvckreYn4E2Mwe3f",
+"folder": false,
+"name": "The Flash #764 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 35792838
+},
+{
+"id": "1pG-RVLibIUHpuzFEM7TN6kAc-WecrA4n",
+"folder": false,
+"name": "The Flash #765 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 35940481
+},
+{
+"id": "1_UvulhZDyVUt-FATmz1mURnNUTXzAfNw",
+"folder": false,
+"name": "The Flash #766.cbr",
+"path": "V5 renascimento",
+"size": 33500153
+},
+{
+"id": "1cAjK_5EyuBVcsdmWUzcOmeYC5k9vtXpF",
+"folder": false,
+"name": "The Flash #767 (ZonaFantasma).cbr",
+"path": "V5 renascimento",
+"size": 32773333
+},
+{
+"id": "1HuRkgkIzOH_S0601siiVGGPYWTMHJdl6",
+"folder": false,
+"name": "The Flash #768 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 74444599
+},
+{
+"id": "16V0re_4mYNgDoKjYiqNWTc46-wA8YQdn",
+"folder": false,
+"name": "The Flash #769 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 37058980
+},
+{
+"id": "1IDVukOkqvrnsutfW7ADOvypqxmIrN5Rw",
+"folder": false,
+"name": "The Flash #77.cbr",
+"path": "V5 renascimento",
+"size": 32806510
+},
+{
+"id": "17crBemSKJtN4MUszmt3Zz2GM-pjqCrK3",
+"folder": false,
+"name": "The Flash #770 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 39253356
+},
+{
+"id": "1_c0S2lJS0fszaECCHGIDlI-y-7GUy5RT",
+"folder": false,
+"name": "The Flash #771 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 45760419
+},
+{
+"id": "1CMBHrYjesPaz50_XejLn9f1vtY17_G74",
+"folder": false,
+"name": "The Flash #772 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 46649373
+},
+{
+"id": "1gTZ90t_oyFgPxrMLuRDOm10A6_k07w_L",
+"folder": false,
+"name": "The Flash #773 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 50146566
+},
+{
+"id": "1j6N5g8nWdidwjv-iEcDfr8BBiuvbjFwW",
+"folder": false,
+"name": "The Flash #774 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 35158144
+},
+{
+"id": "1TRBlmI-MtnALYthHiFJItgIhl2MfQS0M",
+"folder": false,
+"name": "The Flash #775 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 86905928
+},
+{
+"id": "12Md1I_Bes1371gx_6ftEnKcllVQxe7ro",
+"folder": false,
+"name": "The Flash #776 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 47920701
+},
+{
+"id": "1nd_QQuXI37z52iiX-8MAoKiMaYIrIdT-",
+"folder": false,
+"name": "The Flash #777 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 51019185
+},
+{
+"id": "1ndyQFdVq7BKmNpA_eLoxwN4xoY0H2O25",
+"folder": false,
+"name": "The Flash #778 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 45059514
+},
+{
+"id": "1AgWNTNTTI2yINGGrVtEQdo9SHUIvxZ8I",
+"folder": false,
+"name": "The Flash #779 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 47534312
+},
+{
+"id": "1xWKMK6WupSCsmU0pwRC0aOZ_14L6eX_-",
+"folder": false,
+"name": "The Flash #78 (2019) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 35144756
+},
+{
+"id": "1fDAFDGgZS02mhTwXZMcgb9LRWRSTN288",
+"folder": false,
+"name": "The Flash #780.cbr",
+"path": "V5 renascimento",
+"size": 39164397
+},
+{
+"id": "1xmQ4yfqSz7iU71BVMu9w9OJKp73afvVQ",
+"folder": false,
+"name": "The Flash #781 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 47405478
+},
+{
+"id": "1u4Dx2ZNFtc0z_40NtjMCU5yTynarT66_",
+"folder": false,
+"name": "The Flash #782 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 47723763
+},
+{
+"id": "1yyca3PqxGQkg1fYx9DxfiG52n0x7VgxX",
+"folder": false,
+"name": "The Flash #783.cbr",
+"path": "V5 renascimento",
+"size": 53275357
+},
+{
+"id": "1TuqRlP07J-UfFX418sSWHHgbEkOzopf0",
+"folder": false,
+"name": "The Flash #784.cbr",
+"path": "V5 renascimento",
+"size": 87235248
+},
+{
+"id": "1GrpY2rPPJnbKoDtUa2ka_6YfHFW0cuJR",
+"folder": false,
+"name": "The Flash #785.cbr",
+"path": "V5 renascimento",
+"size": 68107450
+},
+{
+"id": "135WaWzvSp_QYq3TPTo3LJC0_YZEEuk7z",
+"folder": false,
+"name": "The Flash #786.cbr",
+"path": "V5 renascimento",
+"size": 62576371
+},
+{
+"id": "1vnXwNGfp8BZIsfIiKV3GQmGstKIgJOED",
+"folder": false,
+"name": "The Flash #787 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 52313390
+},
+{
+"id": "1x9YYOjaFhLc4GXdBgE2KQjnrEki_gsyZ",
+"folder": false,
+"name": "The Flash #788.cbr",
+"path": "V5 renascimento",
+"size": 71222540
+},
+{
+"id": "16tUtC2QuHvoSMa3Uf16HwOIoDLRuMF-B",
+"folder": false,
+"name": "The Flash #789.cbr",
+"path": "V5 renascimento",
+"size": 63192340
+},
+{
+"id": "1TmmjjJH53MNsAcDE7MnQN-VgR_yz7TnN",
+"folder": false,
+"name": "The Flash #79 (2019) (Darkseidclub).cbr",
+"path": "V5 renascimento",
+"size": 34143162
+},
+{
+"id": "1VFYkrmEJRltSBHHgjMScn361wWtn9Vpd",
+"folder": false,
+"name": "The Flash #790.cbr",
+"path": "V5 renascimento",
+"size": 51038703
+},
+{
+"id": "1vEoKa1wKuwtcBweu5g1YvTwzViLPPgNR",
+"folder": false,
+"name": "The Flash #791.2.cbr",
+"path": "V5 renascimento",
+"size": 103190885
+},
+{
+"id": "1DUj0Mr1MLQMla2eflv9rtuucAIDvcAuG",
+"folder": false,
+"name": "The Flash #791.cbr",
+"path": "V5 renascimento",
+"size": 51595790
+},
+{
+"id": "1IAKlVwI-J-HGmqJvEpW6gnl3PW61Bi8B",
+"folder": false,
+"name": "The Flash #792.cbr",
+"path": "V5 renascimento",
+"size": 54074909
+},
+{
+"id": "1LPGHXeTGaln4z40beXA9M-Lp7K2VJjmD",
+"folder": false,
+"name": "The Flash #793.cbr",
+"path": "V5 renascimento",
+"size": 50146362
+},
+{
+"id": "17quoeHlpxBc7BBDj2m2v6EAJxhp8Rugu",
+"folder": false,
+"name": "The Flash #794.cbr",
+"path": "V5 renascimento",
+"size": 53190855
+},
+{
+"id": "1ZtpU3fAI9uc9dv0F6kzA8u9HIISMOZRE",
+"folder": false,
+"name": "The Flash #795.cbr",
+"path": "V5 renascimento",
+"size": 49193182
+},
+{
+"id": "14PWfYYSc7SBcHw0sMs80FN_VFcc6-als",
+"folder": false,
+"name": "The Flash #796.cbr",
+"path": "V5 renascimento",
+"size": 57257910
+},
+{
+"id": "1m_X8cxOhG2FABmK1yIeEWP_i50zM0pNV",
+"folder": false,
+"name": "The Flash #797.cbr",
+"path": "V5 renascimento",
+"size": 61103760
+},
+{
+"id": "1CxytslWEFUQc1W-vxjwqO2LdUp5uMdcv",
+"folder": false,
+"name": "The Flash #80 (2019) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 34875528
+},
+{
+"id": "1y-c1O-vDyleUK3FtgGd-VMV8FfYoWJky",
+"folder": false,
+"name": "The Flash #81 (2019) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 33687368
+},
+{
+"id": "1x3TNrRT2Fl5ZlpyTEzlBXk_k-2CDBS3Z",
+"folder": false,
+"name": "The Flash #82 (2019) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 33832296
+},
+{
+"id": "1Pm0OY1-_AHMzKMGUh_WuHwmKxgheev4m",
+"folder": false,
+"name": "The Flash #83 (2019) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 33743616
+},
+{
+"id": "1g3Gw7NJ1Ny2F6mjJr2ko0SBEXan7PfEw",
+"folder": false,
+"name": "The Flash #84 (2019) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 35578212
+},
+{
+"id": "1mhiuWZdnCX0KC6pg-ANts8j2sgm1i4SX",
+"folder": false,
+"name": "The Flash #85 (2019) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 33211406
+},
+{
+"id": "1p2-M9tYQVM4oRTUszW0NKNKIMxXOZfSR",
+"folder": false,
+"name": "The Flash #86 (2019) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 39329370
+},
+{
+"id": "1ynzblRyy0acp21a5JjdcVtlwICikbXsl",
+"folder": false,
+"name": "The Flash #87 (2019) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 30232365
+},
+{
+"id": "1Eon-7X_-owlQU_tFjcKyu9WDqXArhg82",
+"folder": false,
+"name": "The Flash #88 (2020) (DarkseidClub).cbr",
+"path": "V5 renascimento",
+"size": 35668609
+}
+],
+"bytes": 14705165371
+}

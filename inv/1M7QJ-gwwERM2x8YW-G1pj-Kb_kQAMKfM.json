@@ -1,0 +1,548 @@
+{
+"root": "1M7QJ-gwwERM2x8YW-G1pj-Kb_kQAMKfM",
+"folders": [
+{
+"id": "1M7QJ-gwwERM2x8YW-G1pj-Kb_kQAMKfM",
+"path": "",
+"n": 10
+},
+{
+"id": "1TEOvHF0UZhk77ItrxTa4NqT6_1L8Ba75",
+"path": "especial",
+"n": 1
+},
+{
+"id": "1LAr-y4Uho1ntRkc7gENVaDxewSyK_YSZ",
+"path": "JLA(2006)",
+"n": 8
+},
+{
+"id": "1D6GCgReqTsAUvVMWxlLNcGcyzTDU0czJ",
+"path": "MILESTONE RETURN(2020)",
+"n": 2
+},
+{
+"id": "1_ByhkcEv0AX5upxuEzYrNQNM0W2AS5qq",
+"path": "STATIC(1993)(incompleto)",
+"n": 14
+},
+{
+"id": "1PUZANpr1aCkvzJXrilmIkZLaw0APQm-g",
+"path": "SUPER CHOQUE (2011) N52",
+"n": 8
+},
+{
+"id": "1ITfPff3eYXs0Nd9fl4ywjOJ_UV-VVKJv",
+"path": "Super Choque: O Renascimento do Cool (2001)",
+"n": 4
+},
+{
+"id": "14Nqte7db5ZWK8dHzYSeP0t4zlMn0Ag-t",
+"path": "superchoque primeira temporada",
+"n": 6
+},
+{
+"id": "1wbB-_N0e_p2pr2ssS2U5vUMXrUOU6KPe",
+"path": "superchoque sombra de dakota(incompleto)",
+"n": 7
+},
+{
+"id": "1bMxv_h7rpjALxh4kaSy4tHBMT6sQBOq0",
+"path": "titãs (2003)",
+"n": 19
+}
+],
+"files": [
+{
+"id": "1DySIBsAA-4EqBugEq41M1405U0oWeSrA",
+"folder": false,
+"name": "Super.Choque.Especial#01.HQ.PtBr.DarkSeiDClub.cbr",
+"path": "especial",
+"size": 26216311
+},
+{
+"id": "1Z6y8yE8nOdNl6HiHtwwWdzCUNN3-__-h",
+"folder": false,
+"name": "Liga da Justica da America v4 #27 HQ BR TropaBR.cbr",
+"path": "JLA(2006)",
+"size": 10861644
+},
+{
+"id": "14gE2D5prMo4sZXY3r_QDOOoq9gfFtu97",
+"folder": false,
+"name": "Liga da Justica da America V4 #30 (DSC).cbr",
+"path": "JLA(2006)",
+"size": 25344853
+},
+{
+"id": "1YlA7AIDsQ7tSeUmlGGMGt3sz8uRWpqX8",
+"folder": false,
+"name": "Liga da Justica da America V4 #31.cbr",
+"path": "JLA(2006)",
+"size": 26129277
+},
+{
+"id": "1ov-jWYrLwAbEKbLJxHAjNjeWu5iCRAhE",
+"folder": false,
+"name": "Liga da Justica da America v4 #32 HQ BR DarkseiDClub.cbr",
+"path": "JLA(2006)",
+"size": 13051061
+},
+{
+"id": "1aXyfskL6P-1829PGGdhVW6X7UvDIQFGv",
+"folder": false,
+"name": "Liga da Justiça da América v4 #28 (Darkseid Club).cbr",
+"path": "JLA(2006)",
+"size": 11479929
+},
+{
+"id": "1E19ez184B3zqKmyW5iYBflwyC3gH9Hhj",
+"folder": false,
+"name": "Liga da Justiça da América v4 #29 (Darkseid Club).cbr",
+"path": "JLA(2006)",
+"size": 27592323
+},
+{
+"id": "1BI7rJq-HvucWbov0J4SZj2pZzbpkLCCG",
+"folder": false,
+"name": "Liga da Justiça da América v4 #33 (DSC & TropaBR).cbr",
+"path": "JLA(2006)",
+"size": 20105482
+},
+{
+"id": "1jGnX_yqJ-egygZy5L11A1z5CGNeaY_Ey",
+"folder": false,
+"name": "Liga da Justiça da América v4 #34 (DSC & TropaBR).cbr",
+"path": "JLA(2006)",
+"size": 15972492
+},
+{
+"id": "1i3tu-RvVLJc-EuU7UyHs67lfeMWL9YKa",
+"folder": false,
+"name": "Milestone O Retorno Zero (2020) (Darkseid Club).cbr",
+"path": "MILESTONE RETURN(2020)",
+"size": 37874372
+},
+{
+"id": "1Cyxu0ICEufRRp_d56WD1FzUZzEiJS52K",
+"folder": false,
+"name": "Mlstn O Rtrn Zro Infnt (2021) (Darkseid Club).cbr",
+"path": "MILESTONE RETURN(2020)",
+"size": 74596170
+},
+{
+"id": "18XnihQ9oFxtbjWn0vqOEAvQ_Sk9i2evK",
+"folder": false,
+"name": "Superchoque #01 (1993) (Bau-SQ).cbz",
+"path": "STATIC(1993)(incompleto)",
+"size": 35753839
+},
+{
+"id": "1WWMAcz0xKy1i06uKMgqSXc-G5-R9tdge",
+"folder": false,
+"name": "Superchoque #02 (1993) (Bau-SQ).cbz",
+"path": "STATIC(1993)(incompleto)",
+"size": 25026027
+},
+{
+"id": "1PhOvU2AbDhayVXDtLoCavYFofM-MP-Xc",
+"folder": false,
+"name": "Superchoque #03 (1993) (Bau-SQ).cbz",
+"path": "STATIC(1993)(incompleto)",
+"size": 30676827
+},
+{
+"id": "1mK61cLuzQDo7WJXWZKCbC3TyNlqvL5cL",
+"folder": false,
+"name": "Superchoque #04 (1993) (Bau-SQ).cbz",
+"path": "STATIC(1993)(incompleto)",
+"size": 30073799
+},
+{
+"id": "12tS5tae5tWkwpBrwvQJHuhlp5QY2-Nbe",
+"folder": false,
+"name": "Superchoque #05 (1993) (Bau-SQ-ZF).cbz",
+"path": "STATIC(1993)(incompleto)",
+"size": 37638162
+},
+{
+"id": "1f6Z_zdBwkk1T-wWwNjPvRggT-R4yuJtj",
+"folder": false,
+"name": "Superchoque #06 (1993) (Bau-SQ-ZF).cbz",
+"path": "STATIC(1993)(incompleto)",
+"size": 49065570
+},
+{
+"id": "1sajXL22r0Af0EpbiHMUTyC-IgO4mEKu7",
+"folder": false,
+"name": "Superchoque #07 (1993) (Bau-SQ-ZF).cbz",
+"path": "STATIC(1993)(incompleto)",
+"size": 40732761
+},
+{
+"id": "1IdXfwD4TlfbKII8NLUaTspPjbOKpr1jq",
+"folder": false,
+"name": "Superchoque #08 (1994) (Baú-SQ).cbr",
+"path": "STATIC(1993)(incompleto)",
+"size": 46721122
+},
+{
+"id": "1D5NjjHRTZe0G_tY_0D8rg38DmaMvxnwx",
+"folder": false,
+"name": "Superchoque #09 (1994) (Baú-SQ).cbr",
+"path": "STATIC(1993)(incompleto)",
+"size": 54918891
+},
+{
+"id": "1OSj3vlhMAxHDJH0zTSbXfpCBFMrSxNaR",
+"folder": false,
+"name": "Superchoque #11 (1994) (Baú-SQ).cbr",
+"path": "STATIC(1993)(incompleto)",
+"size": 44541064
+},
+{
+"id": "1268XbWSOnkYpl4EzLdPqYtZ0K-WXx0z0",
+"folder": false,
+"name": "Superchoque #12 (1994) (Baú-SQ).cbr",
+"path": "STATIC(1993)(incompleto)",
+"size": 57821428
+},
+{
+"id": "1Celb336JRgB3TDEgV7KEC-sGWmntiMQw",
+"folder": false,
+"name": "Superchoque #13 (1994) (Baú-SQ).cbr",
+"path": "STATIC(1993)(incompleto)",
+"size": 42581726
+},
+{
+"id": "1qaGey0IPlf-xpSf0TjfSj-zzNqEdgRcy",
+"folder": false,
+"name": "Superchoque #14 (1994) (Lemuria).cbr",
+"path": "STATIC(1993)(incompleto)",
+"size": 43458140
+},
+{
+"id": "1trI99Eqo9Kdklm5kdHbkKqco3_RaZTBR",
+"folder": false,
+"name": "Superchoque #15 (1994) (Baú-SQ).cbr",
+"path": "STATIC(1993)(incompleto)",
+"size": 42248515
+},
+{
+"id": "1qPGgDeG4zhmN5vpSrIued3iqjZ5oHZwS",
+"folder": false,
+"name": "Super Choque #01 (2011) (DarkseidClub).cbr",
+"path": "SUPER CHOQUE (2011) N52",
+"size": 27638352
+},
+{
+"id": "1XKDyTq_ssHVLzVUEd_hdfbFu4qm3uUqT",
+"folder": false,
+"name": "Super Choque #02 (2011) (DarkseidClub).cbr",
+"path": "SUPER CHOQUE (2011) N52",
+"size": 22959302
+},
+{
+"id": "1KcYt9stBtFoPqUDV0p7eM9iIU_ZmnZCv",
+"folder": false,
+"name": "Super Choque #03 (2011) (Darkseid Club).cbr",
+"path": "SUPER CHOQUE (2011) N52",
+"size": 19452855
+},
+{
+"id": "1nBPVKFeTG4KhRIEOXKcnv-A3Ax47yQv5",
+"folder": false,
+"name": "Super Choque #04 (2011) (Darkseid Club).cbr",
+"path": "SUPER CHOQUE (2011) N52",
+"size": 17329588
+},
+{
+"id": "1czPXSFH_9aOnWA9FkY8UXdqJRaE4VyxQ",
+"folder": false,
+"name": "Super Choque #05 (2011) (Darkseid Club).cbr",
+"path": "SUPER CHOQUE (2011) N52",
+"size": 18765467
+},
+{
+"id": "1zUB8-PJQ1VvpU0jd8TWsKIgkOCEl3JWD",
+"folder": false,
+"name": "Super Choque #06 (2012) (Darkseid Club).cbr",
+"path": "SUPER CHOQUE (2011) N52",
+"size": 19677551
+},
+{
+"id": "1bH9H_9XNrt5HOJcmyc1oCrqnab8rEDfM",
+"folder": false,
+"name": "Super Choque #07 (2012) (DarkseidClub).cbr",
+"path": "SUPER CHOQUE (2011) N52",
+"size": 17910088
+},
+{
+"id": "1ehfZ95gfswDnJxdMF1Sv1WENGoleagli",
+"folder": false,
+"name": "Super Choque #08 (2012) (Darkseid Club).cbr",
+"path": "SUPER CHOQUE (2011) N52",
+"size": 20396246
+},
+{
+"id": "1JG1F1-RkmW8LCn-BS2atelEpz9jB-Niu",
+"folder": false,
+"name": "Super Choque - Renascimento do Cool - 01 de 04 (DSC).cbr",
+"path": "Super Choque: O Renascimento do Cool (2001)",
+"size": 7531954
+},
+{
+"id": "1aarBDdzj3exn5bmlDnJyC0klzWtofa4Z",
+"folder": false,
+"name": "Super Choque - Renascimento do Cool - 02 de 04 (DSC).cbr",
+"path": "Super Choque: O Renascimento do Cool (2001)",
+"size": 15407995
+},
+{
+"id": "1uD6vLcWOl135JHtaFx5SBSU1-FPQ0tUd",
+"folder": false,
+"name": "Super Choque - Renascimento do Cool - 03 de 04 (DSC).cbr",
+"path": "Super Choque: O Renascimento do Cool (2001)",
+"size": 6608127
+},
+{
+"id": "1VmIhQotcARz3ewGUlpIxW4mX2DpJb1pb",
+"folder": false,
+"name": "Super Choque - Renascimento do Cool - 04 de 04 (DSC).cbr",
+"path": "Super Choque: O Renascimento do Cool (2001)",
+"size": 5240822
+},
+{
+"id": "1prMc7yTP6uqUZisjd3p4qTH_8kNjz1vR",
+"folder": false,
+"name": "Spr Chq 1ª Temp. #1 (2021) (DarkseidClub).cbr",
+"path": "superchoque primeira temporada",
+"size": 36482357
+},
+{
+"id": "185UC85XgVyPBA4WzPflP1DiksVZP27y2",
+"folder": false,
+"name": "Spr Chq 1ª Temp. #2 (2021) (DarkseidClub).CBR",
+"path": "superchoque primeira temporada",
+"size": 34995063
+},
+{
+"id": "1jVY9T6Rktu1H1ZhjCWnSOZAMAlZbULry",
+"folder": false,
+"name": "Spr Chq 1ª Temp. #3 (2021) (DarkseidClub).cbr",
+"path": "superchoque primeira temporada",
+"size": 32225302
+},
+{
+"id": "1eS3eETA-_1wrfxP45oEp1O1ItMZbxlXh",
+"folder": false,
+"name": "Spr Chq 1ª Temp. #4 (2021) (DarkseidClub).cbr",
+"path": "superchoque primeira temporada",
+"size": 33805585
+},
+{
+"id": "1SMeF2tduw2XPzJHqU897oCaYlMMy3YFn",
+"folder": false,
+"name": "Spr Chq 1ª Temp. #5 (2021) (DarkseidClub).cbr",
+"path": "superchoque primeira temporada",
+"size": 35254285
+},
+{
+"id": "1ORKhDuSpBSF4D4nX1h1pl64B3v1_7sgd",
+"folder": false,
+"name": "Spr Chq 1ª Temp. #6 (2021) (DarkseidClub).cbr",
+"path": "superchoque primeira temporada",
+"size": 38014186
+},
+{
+"id": "1S4_A8I4pkx9Scg9uN5KdDmFD2dq5hqCJ",
+"folder": false,
+"name": "Spr Chq Smbrs Dkt #01 de 06 (2023) (DarkseidClub).cbr",
+"path": "superchoque sombra de dakota(incompleto)",
+"size": 31267015
+},
+{
+"id": "1qBbpIy_UFoa3VFSjic1CSbqVuztmFgIj",
+"folder": false,
+"name": "Spr Chq Smbrs Dkt #02 de 07 (2023) (DarkseidClub).cbr",
+"path": "superchoque sombra de dakota(incompleto)",
+"size": 33120981
+},
+{
+"id": "1N8IOziqe6bfoJ1bcmGe3p-wAx4RfTnTH",
+"folder": false,
+"name": "SprChq Smbrs Dkt #03 de 07 (2023) (DarkseidClub).cbr",
+"path": "superchoque sombra de dakota(incompleto)",
+"size": 28690007
+},
+{
+"id": "1qrIvTHd1EI-0S2u8tvXzxoFHe7u_R4O5",
+"folder": false,
+"name": "SprChq Smbrs Dkt #04 de 07 (2023) (DarkseidClub).cbr",
+"path": "superchoque sombra de dakota(incompleto)",
+"size": 26403270
+},
+{
+"id": "1MlOOrxtz23boX_xHykUgYo8PpwsQpkDh",
+"folder": false,
+"name": "SprChq Smbrs Dkt #05 de 07 (2023) (DarkseidClub).cbr",
+"path": "superchoque sombra de dakota(incompleto)",
+"size": 23926479
+},
+{
+"id": "1nzYCFfyAaNU1xIxxArB2IZWjeZhTY4Yw",
+"folder": false,
+"name": "SprChq Smbrs Dkt #06 de 07 (2023) (DarkseidClub).cbr",
+"path": "superchoque sombra de dakota(incompleto)",
+"size": 34393010
+},
+{
+"id": "1g7mFxFr6hjwgh5WPpfbDOnl9yBSvC07F",
+"folder": false,
+"name": "SprChq Smbrs Dkt #07 de 07 (2023) (DarkseidClub).cbr",
+"path": "superchoque sombra de dakota(incompleto)",
+"size": 31359904
+},
+{
+"id": "1XADSU3Tqotb5cjh68LFOC8Ef6v7cvAvj",
+"folder": false,
+"name": "Novos Titas 69.cbr",
+"path": "titãs (2003)",
+"size": 13276415
+},
+{
+"id": "1M8rBK4pb9qMqBa2HdW_HPTnzG4I3Xobz",
+"folder": false,
+"name": "Novos Titas 70.cbr",
+"path": "titãs (2003)",
+"size": 15123718
+},
+{
+"id": "1suYJH_74dARaUa00yL1EmTGQGq4_SvIH",
+"folder": false,
+"name": "Novos Titas 71.cbr",
+"path": "titãs (2003)",
+"size": 18392749
+},
+{
+"id": "1Ve7NJRNC1pU2tufu_YQ8Uw1bFjetJTyR",
+"folder": false,
+"name": "Novos Titas 72.cbr",
+"path": "titãs (2003)",
+"size": 23424233
+},
+{
+"id": "1K88-q_PwGZMbvbkc0Z0VHrzzZpYkEtgh",
+"folder": false,
+"name": "Novos Titas 73.cbr",
+"path": "titãs (2003)",
+"size": 20798911
+},
+{
+"id": "1lTAUELpqnzhdGc-9ilNSc-o-IWedfw4t",
+"folder": false,
+"name": "Novos Titas 74.cbr",
+"path": "titãs (2003)",
+"size": 23066569
+},
+{
+"id": "1vR3zNMyqbVSKGq3ZznUBMjxyJwEjolBR",
+"folder": false,
+"name": "Novos Titas 75.cbr",
+"path": "titãs (2003)",
+"size": 25721084
+},
+{
+"id": "1F6QI7OsOaaijARwwLlCFNTtwafXgCLst",
+"folder": false,
+"name": "Novos Titas 76.cbr",
+"path": "titãs (2003)",
+"size": 15504760
+},
+{
+"id": "1AfUFNIYAI8keso8lZlYAUPwwlWjaKsQw",
+"folder": false,
+"name": "Novos Titas 77.cbr",
+"path": "titãs (2003)",
+"size": 23072907
+},
+{
+"id": "1OcjmdJyRrgpm1S1yLIizkipk7CGZh45S",
+"folder": false,
+"name": "Novos Titas 78.cbr",
+"path": "titãs (2003)",
+"size": 16989165
+},
+{
+"id": "1GYW7nEMjyaAPEuUutj8UV5WxlCBhMl_l",
+"folder": false,
+"name": "Novos Titas 79.cbr",
+"path": "titãs (2003)",
+"size": 22931495
+},
+{
+"id": "1bYhpptlEJoTqodBDpQXiKqFg9q6Riu_k",
+"folder": false,
+"name": "Novos Titas 80.cbr",
+"path": "titãs (2003)",
+"size": 24562575
+},
+{
+"id": "15SsDV_fftyv9rr_e0IJ6pZ9khyJccDrA",
+"folder": false,
+"name": "Novos Titas 81.cbr",
+"path": "titãs (2003)",
+"size": 25859277
+},
+{
+"id": "1RIJXeKlk3ovo-rteKhyRpNeFBaMCCwCb",
+"folder": false,
+"name": "Novos Titas 82 HQ BR DarkseiDClub.cbr",
+"path": "titãs (2003)",
+"size": 24623189
+},
+{
+"id": "1ULwxx6WRVHz8iDDTRBc_zwmGgaPl-pN9",
+"folder": false,
+"name": "Novos Titas 83 HQ BR DarkseiDClub.cbr",
+"path": "titãs (2003)",
+"size": 27662232
+},
+{
+"id": "1A-bSQ9fGFXOhBfkTfzcpI2jgCgJ14CcX",
+"folder": false,
+"name": "Novos Titas 84 HQ BR DarkseiDClub.cbr",
+"path": "titãs (2003)",
+"size": 28430820
+},
+{
+"id": "1en0ZyOy-ZIqPBA1tmpv9m9PGtndp0YLM",
+"folder": false,
+"name": "Novos Titas 85 HQ BR DarkseiDClub.cbr",
+"path": "titãs (2003)",
+"size": 27633699
+},
+{
+"id": "1QuJmADEElyYox8pU6bc2JaN1akNPYfkz",
+"folder": false,
+"name": "Novos Titas 86 HQ BR DarkseiDClub.cbr",
+"path": "titãs (2003)",
+"size": 29401293
+},
+{
+"id": "10B5c5fN9RWZwlVQ3-XPfWELM09iIBpHD",
+"folder": false,
+"name": "Novos Titas 87 HQ BR DarkseiDClub.cbr",
+"path": "titãs (2003)",
+"size": 26759136
+},
+{
+"id": "1iggdNS0SC2PeYnVUdC9mTQxwAhLD-SNI",
+"folder": false,
+"name": "guia.txt",
+"path": "",
+"size": 2145
+}
+],
+"bytes": 1922573948
+}

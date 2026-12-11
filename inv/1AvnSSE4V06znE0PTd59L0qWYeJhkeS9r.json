@@ -1,0 +1,2719 @@
+{
+"root": "1AvnSSE4V06znE0PTd59L0qWYeJhkeS9r",
+"folders": [
+{
+"id": "1AvnSSE4V06znE0PTd59L0qWYeJhkeS9r",
+"path": "",
+"n": 20
+},
+{
+"id": "18Tf2hMrI4OruPFB8Z7k8IZisonyBl8Jn",
+"path": "80 Anos (2020)",
+"n": 1
+},
+{
+"id": "14nfR8Qa2J-_sS7gyl63az_1ZU6Wzg8Do",
+"path": "Alan Scott: O Lanterna Verde (2023)",
+"n": 6
+},
+{
+"id": "15rn3EhxVzr-44NS4aPzFW_iFA633Dwoa",
+"path": "BEIRA DO ESQUECIMENTOS (TROPA)(2016)",
+"n": 6
+},
+{
+"id": "1lT7syIRLCN_0MyDqKa2Ei4UEnujTvERE",
+"path": "circulo de fogo",
+"n": 7
+},
+{
+"id": "10qH8aN923ivVhuVWqafXEB98Yb-jIC9P",
+"path": "CONTOS DA TROPA DOS LANTERNAS VERDES(1986)",
+"n": 5
+},
+{
+"id": "1o18CBTUsAANa6X1DiLSOXmpsFeCtPU0X",
+"path": "EXERCICITO PERDIDO(TROPA)(2015)",
+"n": 7
+},
+{
+"id": "1MRiklZrYc77kwqnBA2L5adTrWzATMjwU",
+"path": "GL V2 (1960)",
+"n": 114
+},
+{
+"id": "1469yF9m5f6jQ4wr9e03XeOrjiL4Zixqo",
+"path": "HAL JORDAN E A TROPA",
+"n": 51
+},
+{
+"id": "1azdVMmlJUfHCDl88q6jh9pWk2Xd9cnuZ",
+"path": "LANTERNA E FLASH",
+"n": 1
+},
+{
+"id": "1hv_yam1pvMI-jvedAMuLscXwx8KXDv1n",
+"path": "lanterna verde (2023)(atual)",
+"n": 19
+},
+{
+"id": "1Js5TZQ8CrK7Pvx9_QkoaQJ1OFWj1njey",
+"path": "lanterna verde 2021(incompleto)",
+"n": 3
+},
+{
+"id": "1Me1P6iIZ6vZm7z3xQRMBzIszuQm5hYWF",
+"path": "lanterna verde:sombrio (incompleto)",
+"n": 1
+},
+{
+"id": "1qLDfZBMVpf7Nw8yOhv6rT-rQiA2yKkcI",
+"path": "LARFLEEZE",
+"n": 12
+},
+{
+"id": "1_VBpKigoFmZSvdAv7ynrBIg52FWdJKE_",
+"path": "Mundo Surreal",
+"n": 2
+},
+{
+"id": "1SPtdlaSbwom6YbJNtksVZ8AcqJEjGm3K",
+"path": "SINESTRO",
+"n": 26
+},
+{
+"id": "1rFuS4zxjo5mWmyyn5nM9sOT3sJM1N7P2",
+"path": "tangent",
+"n": 1
+},
+{
+"id": "1gDif-cB1wmnvno7AoMBem1TDR0nx7mCk",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"n": 43
+},
+{
+"id": "1JLFunAXcmGIw3OrGXl1NC8DEBbZiy53u",
+"path": "TROPA(1986)",
+"n": 23
+},
+{
+"id": "12um_j8pEotkgH2FR_4safsAm21tNn4fm",
+"path": "TROPA(2011)",
+"n": 44
+}
+],
+"files": [
+{
+"id": "1dUtG8VL_LYJLB5nA4ucWi_sLB0cfxI7E",
+"folder": false,
+"name": "Lntrn Vrd Espcl 80 Anos #1 (2020) (DarkseidClub).cbr",
+"path": "80 Anos (2020)",
+"size": 147169978
+},
+{
+"id": "1oIwcUkCpiTQHvkYQUGfXEel6NtznHBJ5",
+"folder": false,
+"name": "Aln Sctt Lntrn Vrd #01 de 06 (2023) (DarkseidClub).cbr",
+"path": "Alan Scott: O Lanterna Verde (2023)",
+"size": 44129205
+},
+{
+"id": "1g-zzlQXdUse5EqIY3CbTeQznARP1ufeM",
+"folder": false,
+"name": "Aln Sctt Lntrn Vrd #02 de 06 (2023) (DarkseidClub).cbr",
+"path": "Alan Scott: O Lanterna Verde (2023)",
+"size": 39646216
+},
+{
+"id": "1TtVeKd0GN6ibcwOEaRXe1dLKYPKQi-ZZ",
+"folder": false,
+"name": "Aln Sctt Lntrn Vrd #03 de 06 (2023) (DarkseidClub).cbr",
+"path": "Alan Scott: O Lanterna Verde (2023)",
+"size": 35299478
+},
+{
+"id": "12avk3CzaQOVUAPVbplHMhwlknqLISttz",
+"folder": false,
+"name": "Aln Sctt Lntrn Vrd #04 de 06 (2023) (DarkseidClub).cbr",
+"path": "Alan Scott: O Lanterna Verde (2023)",
+"size": 44286242
+},
+{
+"id": "1pK5PAca87b--EbaadHNGkfUruaXLFYlK",
+"folder": false,
+"name": "Aln Sctt Lntrn Vrd #05 de 06 (2023) (DarkseidClub).cbr",
+"path": "Alan Scott: O Lanterna Verde (2023)",
+"size": 39546912
+},
+{
+"id": "1ArDGzAZGjwJcZ6xlY9ZYHgn-qHogF7AM",
+"folder": false,
+"name": "Aln Sctt Lntrn Vrd #06 de 06 (2023) (DarkseidClub).cbr",
+"path": "Alan Scott: O Lanterna Verde (2023)",
+"size": 39327007
+},
+{
+"id": "138Q1UomZdubSDfXH17UYd9S5zSXQL00B",
+"folder": false,
+"name": "Trpa Lntrns Vrds - Esqcmnto #01 de 06 (2016) (DarkseidClub).cbr",
+"path": "BEIRA DO ESQUECIMENTOS (TROPA)(2016)",
+"size": 34954017
+},
+{
+"id": "1BDyxE8QA0Wt0-tJRQ8UtdCDFoCbpJfjv",
+"folder": false,
+"name": "Trpa Lntrns Vrds - Esqcmnto #02 de 06 (2016) (DarkseidClub).cbr",
+"path": "BEIRA DO ESQUECIMENTOS (TROPA)(2016)",
+"size": 30750040
+},
+{
+"id": "1PMIbdODWUhBDrdqBpf5RW_usRIjQbEP_",
+"folder": false,
+"name": "Trpa Lntrns Vrds - Esqcmnto #03 de 06 (2016) (DarkseidClub).cbr",
+"path": "BEIRA DO ESQUECIMENTOS (TROPA)(2016)",
+"size": 35181285
+},
+{
+"id": "1c_wisWZv8myypeBg0_4O53Au57FBZWsV",
+"folder": false,
+"name": "Trpa Lntrns Vrds - Esqcmnto #04 de 06 (2016) (DarkseidClub).cbr",
+"path": "BEIRA DO ESQUECIMENTOS (TROPA)(2016)",
+"size": 30699165
+},
+{
+"id": "1W9t1-d1w3LXHtzyLaxem8Gkz288615Or",
+"folder": false,
+"name": "Trpa Lntrns Vrds - Esqcmnto #05 de 06 (2016) (DarkseidClub).cbr",
+"path": "BEIRA DO ESQUECIMENTOS (TROPA)(2016)",
+"size": 31918806
+},
+{
+"id": "1LTP9bsSXcW3xkC9fDp1Ep2tR5l8aKYVr",
+"folder": false,
+"name": "Trpa Lntrns Vrds - Esqcmnto #06 de 06 (2016) (DarkseidClub).cbr",
+"path": "BEIRA DO ESQUECIMENTOS (TROPA)(2016)",
+"size": 35881305
+},
+{
+"id": "1xDGeeIOqPu2vvVyWMQPbzp8QlgNgbXXz",
+"folder": false,
+"name": "1 - Lanterna Verde - Círculo de Fogo #01.cbr",
+"path": "circulo de fogo",
+"size": 84850735
+},
+{
+"id": "1zzMgorJ2qZr35rKwAL7NCVB23sqYWqjL",
+"folder": false,
+"name": "2 - Lanterna Verde e Eléktron - Círculo de Fogo - Parte 02 (2000) (Bau-SQ).cbr",
+"path": "circulo de fogo",
+"size": 13642017
+},
+{
+"id": "1OYF0-z4dJMRPgmCEvKjrQVQ9NodsbKVk",
+"folder": false,
+"name": "3 - Lanterna Verde e Poderosa - Círculo de Fogo - Parte 03 (2000) (Bau-SQ).cbr",
+"path": "circulo de fogo",
+"size": 15844592
+},
+{
+"id": "1u_ckl8W4FWY4DgI-v764nBLc1XMXposx",
+"folder": false,
+"name": "4 - Lanterna Verde e Adam Strange (2000) (Bau-SQ).cbr",
+"path": "circulo de fogo",
+"size": 11558646
+},
+{
+"id": "1lrYB_1vwukv8UK1Y_OVZCiU_mrNGulOI",
+"folder": false,
+"name": "5 - Lanterna Verde e Nuclear - Círculo de Fogo - Parte 05 (2000) (Bau-SQ).cbr",
+"path": "circulo de fogo",
+"size": 36527710
+},
+{
+"id": "1BfIQRiCc__SS0hGpzN1JHg4JQsQY_NWn",
+"folder": false,
+"name": "6 - Lanterna Verde e Lanterna Verde - Círculo de Fogo - Parte 06 (2000) (Bau-SQ).cbr",
+"path": "circulo de fogo",
+"size": 45554265
+},
+{
+"id": "12vDOdjLNbpCrIWBbrqznlcyDkvDwPM-O",
+"folder": false,
+"name": "7 - Lanterna Verde - Círculo de Fogo - Parte 02 (2000) (Bau-SQ).cbr",
+"path": "circulo de fogo",
+"size": 54609526
+},
+{
+"id": "11_XXl11wDzbUz0TPaZBT3qXHD5CI5NMm",
+"folder": false,
+"name": "Contos da Tropa dos Lanternas Verdes 01 (1981).cbr",
+"path": "CONTOS DA TROPA DOS LANTERNAS VERDES(1986)",
+"size": 17097343
+},
+{
+"id": "1DIhdR0c3w37EyO6Qi6nl4fr9bl03UryE",
+"folder": false,
+"name": "Contos da Tropa dos Lanternas Verdes 02.cbr",
+"path": "CONTOS DA TROPA DOS LANTERNAS VERDES(1986)",
+"size": 9161342
+},
+{
+"id": "1I0prEIUI_SScXcY1WuDOH9JeuOCDd8vw",
+"folder": false,
+"name": "Contos da Tropa dos Lanternas Verdes 03 (1981).cbr",
+"path": "CONTOS DA TROPA DOS LANTERNAS VERDES(1986)",
+"size": 9964822
+},
+{
+"id": "1F37844034YPANhoEiTsQzJPhUlMFH_kf",
+"folder": false,
+"name": "Contos da Tropa dos Lanternas Verdes Anual #01 (1985) (Bau-SQ).cbr",
+"path": "CONTOS DA TROPA DOS LANTERNAS VERDES(1986)",
+"size": 29333216
+},
+{
+"id": "1Oc0eF6nfp7_fUyBe_yrhKpDjN1K6PWom",
+"folder": false,
+"name": "Contos da Tropa dos Lanternas Verdes Anual #02 (1986) (Bau-SQ).cbr",
+"path": "CONTOS DA TROPA DOS LANTERNAS VERDES(1986)",
+"size": 74401850
+},
+{
+"id": "1h3YbYn1wPKvF5LOGC1NSfzdx6NmQgx9I",
+"folder": false,
+"name": "Lntna Vrd Exrc Prdo #01 (2015) (DarkseidClub).cbr",
+"path": "EXERCICITO PERDIDO(TROPA)(2015)",
+"size": 28547888
+},
+{
+"id": "1xl-0MhBn7cAnxK_duZT7i35TUUj4er4J",
+"folder": false,
+"name": "Lntna Vrd Exrc Prdo #02 (2015) (DarkseidClub).cbr",
+"path": "EXERCICITO PERDIDO(TROPA)(2015)",
+"size": 30234269
+},
+{
+"id": "1ghaXKrb_LYwYrVrGrAJTfPnF4gvWd64-",
+"folder": false,
+"name": "Lntna Vrd Exrc Prdo #03 (2015) (DarkseidClub).cbr",
+"path": "EXERCICITO PERDIDO(TROPA)(2015)",
+"size": 28647025
+},
+{
+"id": "1qOn75bgKMnnr4Am8YmLtX7yiqoW7PVxt",
+"folder": false,
+"name": "Lntna Vrd Exrc Prdo #04 (2015) (DarkseidClub).cbr",
+"path": "EXERCICITO PERDIDO(TROPA)(2015)",
+"size": 29688956
+},
+{
+"id": "1wjHP4tuMQJf_7Fzr_U4Qk_sxmBb07uXF",
+"folder": false,
+"name": "Lntna Vrd Exrc Prdo #05 (2015) (DarkseidClub).cbr",
+"path": "EXERCICITO PERDIDO(TROPA)(2015)",
+"size": 28967579
+},
+{
+"id": "112kzcgfEBvknMdx-VEZaWejsiKy-4cot",
+"folder": false,
+"name": "Lntna Vrd Exrc Prdo #06 (2015) (DarkseidClub).cbr",
+"path": "EXERCICITO PERDIDO(TROPA)(2015)",
+"size": 30520447
+},
+{
+"id": "1EtC7Mwa-w5oQJZOJpQK3LZC9F6WF5WqT",
+"folder": false,
+"name": "Lntna Vrd Exrc Prdo - Pre Estreia (2015) (DarkseidClub).cbr",
+"path": "EXERCICITO PERDIDO(TROPA)(2015)",
+"size": 14740187
+},
+{
+"id": "1GiBvWU_4I715cSdozMaHZjUjqf9z8zVa",
+"folder": false,
+"name": "Lanterna Verde v2 #01 .cbz",
+"path": "GL V2 (1960)",
+"size": 22339849
+},
+{
+"id": "1cjfYEBC21Bjr-A7euf66QGIQdg-UsSCF",
+"folder": false,
+"name": "Lanterna Verde v2 #02 .cbz",
+"path": "GL V2 (1960)",
+"size": 21876293
+},
+{
+"id": "1dMFPDcHuE-Jz8r1-T2a5104uhCI5RzQ0",
+"folder": false,
+"name": "Lanterna Verde v2 #03 (1960) (Capas-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 12883575
+},
+{
+"id": "1QIZaWxa9HXp3-bClLphtcV-eRhi1Ua97",
+"folder": false,
+"name": "Lanterna Verde v2 #04 .cbr",
+"path": "GL V2 (1960)",
+"size": 15374735
+},
+{
+"id": "1gJtw9rA_LR39yYhIhGVuSrsl36Y2A-oA",
+"folder": false,
+"name": "Lanterna Verde v2 #05 .cbz",
+"path": "GL V2 (1960)",
+"size": 17886950
+},
+{
+"id": "1Nz7QGwPAOsv9kkFzCY687F2FJwfO5_x_",
+"folder": false,
+"name": "Lanterna Verde v2 #06 (1961) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 19928382
+},
+{
+"id": "1BAhbNJ4LqIMELFq6nNVwbxRIltAhJgGn",
+"folder": false,
+"name": "Lanterna Verde v2 #07 (1961) (Bau-SQ-VacaVerde).cbr",
+"path": "GL V2 (1960)",
+"size": 10234601
+},
+{
+"id": "1FevutD5hxrm42PrpdgXwNguKd9R-riYd",
+"folder": false,
+"name": "Lanterna Verde v2 #08 (1961) (Bau-SQ-VacaVerde).cbr",
+"path": "GL V2 (1960)",
+"size": 17963611
+},
+{
+"id": "1esyM7LMyZL1qabtLyhXG6pWjF4RuJYGD",
+"folder": false,
+"name": "Lanterna Verde v2 #09 (1961) (Bau-SQ-VacaVerde).cbr",
+"path": "GL V2 (1960)",
+"size": 19023717
+},
+{
+"id": "1gUstVe8VLTrPCm3k1sja0fWnkz_hQQzR",
+"folder": false,
+"name": "Lanterna Verde v2 #10 (1962) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 17316906
+},
+{
+"id": "1HWGoTs8pLPqDEvNv9nijqtnrW3vlkajM",
+"folder": false,
+"name": "Lanterna Verde v2 #100 .cbr",
+"path": "GL V2 (1960)",
+"size": 17890799
+},
+{
+"id": "1vxO15oZyQgS5H1UvFXKIy9s1tZkoZ6F5",
+"folder": false,
+"name": "Lanterna Verde v2 #101 .cbr",
+"path": "GL V2 (1960)",
+"size": 9291455
+},
+{
+"id": "1Ks2WygXjouYt2ePl4ZOzP782A59X8yT_",
+"folder": false,
+"name": "Lanterna Verde v2 #102 .cbr",
+"path": "GL V2 (1960)",
+"size": 9090376
+},
+{
+"id": "1AU8-35OtCGu1KXcFbTic2MLi7EssSt-H",
+"folder": false,
+"name": "Lanterna Verde v2 #103 (1978) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 11064683
+},
+{
+"id": "1zIUO880hfVNcNUQUFg0Ctojp4bpRHxTw",
+"folder": false,
+"name": "Lanterna Verde v2 #104 .cbr",
+"path": "GL V2 (1960)",
+"size": 9204111
+},
+{
+"id": "1gEr9fezhaYxnh9bucn1s1CcS6xkRLSlR",
+"folder": false,
+"name": "Lanterna Verde v2 #105 .cbr",
+"path": "GL V2 (1960)",
+"size": 9231110
+},
+{
+"id": "115OFNvIlwYdXDX5JFtlpf6w16qjlJ8e1",
+"folder": false,
+"name": "Lanterna Verde v2 #106 .cbr",
+"path": "GL V2 (1960)",
+"size": 8658878
+},
+{
+"id": "14jW1hjLrpVzFbwbB3sesBI1Diwot0cCe",
+"folder": false,
+"name": "Lanterna Verde v2 #107 .cbr",
+"path": "GL V2 (1960)",
+"size": 8694773
+},
+{
+"id": "1mxSHQ0Cmalk5ExlsSK0oGiFWK-0qjiAQ",
+"folder": false,
+"name": "Lanterna Verde v2 #108 .cbr",
+"path": "GL V2 (1960)",
+"size": 8642399
+},
+{
+"id": "13aeAGx0IjZzYki3yc5DvAb5Yn7SuqHj6",
+"folder": false,
+"name": "Lanterna Verde v2 #109 (1978) (Bau-GuiaEbal).cbr",
+"path": "GL V2 (1960)",
+"size": 22536724
+},
+{
+"id": "1E-4xaf3Kix18FygYYPbRn1Ig1KdJN3mp",
+"folder": false,
+"name": "Lanterna Verde v2 #11 (1962) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 20424906
+},
+{
+"id": "18EY_2ImcKUKAgGDVMQQZMNvfIEm7XIjt",
+"folder": false,
+"name": "Lanterna Verde v2 #110 (1978) (Bau-GuiaEbal).cbr",
+"path": "GL V2 (1960)",
+"size": 23328191
+},
+{
+"id": "1L7GoabL45VkR3k-En3nuOofEXXQDFfHk",
+"folder": false,
+"name": "Lanterna Verde v2 #111 .cbr",
+"path": "GL V2 (1960)",
+"size": 9003453
+},
+{
+"id": "1NwqCRbfw5WpprkoAF5F7d4TrrBxZ3Tpc",
+"folder": false,
+"name": "Lanterna Verde v2 #112 .cbr",
+"path": "GL V2 (1960)",
+"size": 8296721
+},
+{
+"id": "17Bfa_Xf4MUfbgCT2HquzJo8xH4gZDoN2",
+"folder": false,
+"name": "Lanterna Verde v2 #113 .cbr",
+"path": "GL V2 (1960)",
+"size": 19195368
+},
+{
+"id": "14dCwY06iicDZzrbgHQ5u0pm0D8GQ8Igj",
+"folder": false,
+"name": "Lanterna Verde v2 #114 .cbr",
+"path": "GL V2 (1960)",
+"size": 10459216
+},
+{
+"id": "10nkqjCerDv6wkgIkqiZja22MCCg0VfRm",
+"folder": false,
+"name": "Lanterna Verde v2 #115 (1979) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 13225140
+},
+{
+"id": "1ukz13Qe-8sEQnlIy2LdGd_W6mV8Y1_hH",
+"folder": false,
+"name": "Lanterna Verde v2 #116 .cbr",
+"path": "GL V2 (1960)",
+"size": 10448711
+},
+{
+"id": "10PJBy8bqrw_Sqxb_8_r8IimU0W2-dK9A",
+"folder": false,
+"name": "Lanterna Verde v2 #117 (1979) (Bau-SQ-DSC).cbr",
+"path": "GL V2 (1960)",
+"size": 17116201
+},
+{
+"id": "1eN3phFh9k1xdi0sVx21rvALVpaj1Xfu_",
+"folder": false,
+"name": "Lanterna Verde v2 #12 (1962) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 22307930
+},
+{
+"id": "1gjABTafRbMoH_L_tG_9zpIHd8PcOewwD",
+"folder": false,
+"name": "Lanterna Verde v2 #120 (1979) (Bau-SQ-DSC).cbr",
+"path": "GL V2 (1960)",
+"size": 14313500
+},
+{
+"id": "1E0CrIiNfCKR50Q6Yn9PiYCmORl9ZSUt0",
+"folder": false,
+"name": "Lanterna Verde v2 #121 (1979) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 43339488
+},
+{
+"id": "1JvVKASy45dYWhCWGA0brDGsUuTp_BbaE",
+"folder": false,
+"name": "Lanterna Verde v2 #122 (1979) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 23755268
+},
+{
+"id": "1BvXRMveKo9ujz_Ps4MYELNH7tnmY-kHS",
+"folder": false,
+"name": "Lanterna Verde v2 #13 (1962) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 18987541
+},
+{
+"id": "1U31umoSif0b0_mtS7kH61FrdFH2vT-TG",
+"folder": false,
+"name": "Lanterna Verde v2 #14 (1962) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 19901810
+},
+{
+"id": "14_Y-xgO4tiplX7l9hjxTDbQLX_7z_AA5",
+"folder": false,
+"name": "Lanterna Verde v2 #141 .cbr",
+"path": "GL V2 (1960)",
+"size": 13958676
+},
+{
+"id": "1yyh7yS1WO7bxcBGo7oiB2-PUB-fhSv0h",
+"folder": false,
+"name": "Lanterna Verde v2 #142 (1981) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 15373418
+},
+{
+"id": "1zHLkaPOpkf71Fd1jgnofvmS_qnyS4ETh",
+"folder": false,
+"name": "Lanterna Verde v2 #143 .cbr",
+"path": "GL V2 (1960)",
+"size": 20499701
+},
+{
+"id": "1EvwfME59smYuyirZtrqFnbw_vPj6HcJu",
+"folder": false,
+"name": "Lanterna Verde v2 #144 .cbr",
+"path": "GL V2 (1960)",
+"size": 20816953
+},
+{
+"id": "1iOSzhMe9LjhUiYz9aBNTSh8dr3DwIPYB",
+"folder": false,
+"name": "Lanterna Verde v2 #145 (1981) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 26768385
+},
+{
+"id": "19iGWBTPj4bsDzxh_G0FsqwgYpmSA8jKG",
+"folder": false,
+"name": "Lanterna Verde v2 #146 (1981) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 20845215
+},
+{
+"id": "1Pm9hGFbP4OIVZNwd492dKR9C6GJOVMNU",
+"folder": false,
+"name": "Lanterna Verde v2 #147 (1981) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 11973677
+},
+{
+"id": "1FyQE1eNKvuU-8hTYZA7nhpRwo0Fz0HP_",
+"folder": false,
+"name": "Lanterna Verde v2 #148 (1982) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 13640635
+},
+{
+"id": "16cjQkOOgC4SfuPPs3fRclKULjxU9B-2-",
+"folder": false,
+"name": "Lanterna Verde v2 #149 .cbr",
+"path": "GL V2 (1960)",
+"size": 15427538
+},
+{
+"id": "1A2GSZxKpkBKOPfK9n2nyI9PrCp9yA-y0",
+"folder": false,
+"name": "Lanterna Verde v2 #15 (1962) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 21123070
+},
+{
+"id": "18Jj_541sqTRFG5QrixQWHisso7Y88y-q",
+"folder": false,
+"name": "Lanterna Verde v2 #150 .cbr",
+"path": "GL V2 (1960)",
+"size": 37296119
+},
+{
+"id": "1I-C_u5ZOEcr7nTGRo-rrc9QDVhiDZ48d",
+"folder": false,
+"name": "Lanterna Verde v2 #151 (1982) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 13862468
+},
+{
+"id": "156extMIonGSpGm4x-g-bprhp5vZrSLRd",
+"folder": false,
+"name": "Lanterna Verde v2 #16 (1962) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 19459604
+},
+{
+"id": "1__lR46EHIoczltAiSg6xbzBvhV5sHavj",
+"folder": false,
+"name": "Lanterna Verde v2 #171 (1983) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 30273086
+},
+{
+"id": "1aUhojIrmTKl1EJ4RAaVKo3gj2jF-Qzpt",
+"folder": false,
+"name": "Lanterna Verde v2 #172 .cbr",
+"path": "GL V2 (1960)",
+"size": 21619175
+},
+{
+"id": "1Sd22Qae0PZE3FLZaZP8HZWNhpuXiAIZN",
+"folder": false,
+"name": "Lanterna Verde v2 #173 .cbr",
+"path": "GL V2 (1960)",
+"size": 8610924
+},
+{
+"id": "13DQwMknLMdTCJXyOBw1IN44CQLID3aLd",
+"folder": false,
+"name": "Lanterna Verde v2 #174 .cbz",
+"path": "GL V2 (1960)",
+"size": 24065015
+},
+{
+"id": "1Pr5yBUH88N5U22FPeVhzdAO0jK_vkBY6",
+"folder": false,
+"name": "Lanterna Verde v2 #175 (1983) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 51903315
+},
+{
+"id": "1RRLFRVh9bKdKsisB9i8ZPxMA1iqg_xPi",
+"folder": false,
+"name": "Lanterna Verde v2 #176 (1984) Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 30033909
+},
+{
+"id": "1pJ0Ne8ujmOgAbm9LurYonzYcejMrEHJr",
+"folder": false,
+"name": "Lanterna Verde v2 #177 (1984) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 40847574
+},
+{
+"id": "1FVcdF4yvhpv47Mz_6U9vP8e1ltSldukh",
+"folder": false,
+"name": "Lanterna Verde v2 #178 (1984) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 18639344
+},
+{
+"id": "1h0RyRqjU49D0rRu836g0GiwhmR8Jpg5h",
+"folder": false,
+"name": "Lanterna Verde v2 #179 (1984) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 45861464
+},
+{
+"id": "14c-AeuVVMVneg-R1r4rm0N_lBWX4XHYy",
+"folder": false,
+"name": "Lanterna Verde v2 #180 (1984) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 46955355
+},
+{
+"id": "1afmTYVP4F4NuBuozQ4g1qa-uYED60mtY",
+"folder": false,
+"name": "Lanterna Verde v2 #181 (1984) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 27386081
+},
+{
+"id": "1YflRtYQ_xJjpkIqsvBo_Rpfd_kJgigh2",
+"folder": false,
+"name": "Lanterna Verde v2 #182.cbr",
+"path": "GL V2 (1960)",
+"size": 71037470
+},
+{
+"id": "13Rgs-2jkxFzcyLy7bxVoGlbS158VD3M1",
+"folder": false,
+"name": "Lanterna Verde v2 #183 (1984) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 42689573
+},
+{
+"id": "1jSYTK52xyVNT4SzSk_vhvMzSyYfC5MMO",
+"folder": false,
+"name": "Lanterna Verde v2 #184 (1985) (Bau&SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 40568732
+},
+{
+"id": "1atSYpmW8y1g_yy5brcS-qGC_ad0A6wJl",
+"folder": false,
+"name": "Lanterna Verde v2 #185 (1985) (Bau-SQ).cbz",
+"path": "GL V2 (1960)",
+"size": 26680763
+},
+{
+"id": "1QXLEHkkIKMNngHr4Ejz6qZQJ2p0VLbys",
+"folder": false,
+"name": "Lanterna Verde v2 #186 (1985) (Bau-SQ).cbz",
+"path": "GL V2 (1960)",
+"size": 25454116
+},
+{
+"id": "1yHgO7_3JltiDF2-B3fMtMy9xQzgW2KKa",
+"folder": false,
+"name": "Lanterna Verde v2 #187 (1985) (Bau-SQ).cbz",
+"path": "GL V2 (1960)",
+"size": 30777254
+},
+{
+"id": "1X6VwOn7CIK85_LyUJjISwnj8hmXcjTgh",
+"folder": false,
+"name": "Lanterna Verde v2 #188.cbr",
+"path": "GL V2 (1960)",
+"size": 26751841
+},
+{
+"id": "1_c-a8gfk3tvhd44VmvCIeHafgrpDwdU_",
+"folder": false,
+"name": "Lanterna Verde v2 #189.cbr",
+"path": "GL V2 (1960)",
+"size": 34861896
+},
+{
+"id": "1XfOrzHXvE9NYHaOe2X3c0WRT3w8JmnQI",
+"folder": false,
+"name": "Lanterna Verde v2 #19 (1963) (Bau&SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 22320992
+},
+{
+"id": "10c7EC94edWchDzuD4LYq7wkCIZEH34Ui",
+"folder": false,
+"name": "Lanterna Verde v2 #190 (1985) (Bau-SQ).cbz",
+"path": "GL V2 (1960)",
+"size": 35719076
+},
+{
+"id": "1A2hcQW7jGwaJU705IDnBmU0b7jWhSiGQ",
+"folder": false,
+"name": "Lanterna Verde v2 #191 (1985) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 29311769
+},
+{
+"id": "1s7_d3zw8IOobOGxM_VzCUU7qNrujwMRq",
+"folder": false,
+"name": "Lanterna Verde v2 #192 (1985) (Baú-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 44321783
+},
+{
+"id": "1WVS6mwXwYlQzUOxAztSTmrtNoC16vF8E",
+"folder": false,
+"name": "Lanterna Verde v2 #193 (1985) (Baú-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 48225159
+},
+{
+"id": "1IibAqVmM1sOMeYg-TmgZv1KLCfaDKFlP",
+"folder": false,
+"name": "Lanterna Verde v2 #194 (1985) (Satelite SQ e Capas de Gibis).cbr",
+"path": "GL V2 (1960)",
+"size": 9986995
+},
+{
+"id": "1SePUtJMszFqP_jcOkBgJ65gmxPhRM-CE",
+"folder": false,
+"name": "Lanterna Verde v2 #195 (1985) (Satelite SQ e Capas de Gibis).cbr",
+"path": "GL V2 (1960)",
+"size": 8994743
+},
+{
+"id": "1QV1hdIi3lZS_y2SYZ5cpI9QRsyqADp6P",
+"folder": false,
+"name": "Lanterna Verde v2 #196 (1986) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 11296357
+},
+{
+"id": "1NwiD6C3WDcFxlvv2NOSoWnLa5u0lD89K",
+"folder": false,
+"name": "Lanterna Verde v2 #197 (1986) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 12497427
+},
+{
+"id": "16al7EbBlyhQWOcmBREOJZk9WHEY8WsGE",
+"folder": false,
+"name": "Lanterna Verde v2 #198.cbr",
+"path": "GL V2 (1960)",
+"size": 30784494
+},
+{
+"id": "15eqFS1Ag53FlzHScstixA9G7avBYSv17",
+"folder": false,
+"name": "Lanterna Verde v2 #199.cbz",
+"path": "GL V2 (1960)",
+"size": 11489851
+},
+{
+"id": "13-nhJm-TD7-SizHIHp0CdHPzSCgrsh7Q",
+"folder": false,
+"name": "Lanterna Verde v2 #20 (1963) (Bau-SQ) (1).cbr",
+"path": "GL V2 (1960)",
+"size": 47799635
+},
+{
+"id": "1qnOSckS5ox4osIIZEwYIdHzl0fFxL34g",
+"folder": false,
+"name": "Lanterna Verde v2 #200 (1986) (Satelite SQ e Capas de Gibis).cbr",
+"path": "GL V2 (1960)",
+"size": 23908397
+},
+{
+"id": "1Nmnb74nfJrLQxC-kALNUovSU3ni46Lv1",
+"folder": false,
+"name": "Lanterna Verde v2 #21 (1963) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 49648829
+},
+{
+"id": "14YZmnk_w6uZoSZqFV5Pup06bH4ORBFOM",
+"folder": false,
+"name": "Lanterna Verde v2 #22 (1963) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 50245372
+},
+{
+"id": "1r0pGqVctiy7myF3hx3AvCDKTboMZvjMX",
+"folder": false,
+"name": "Lanterna Verde v2 #23 (1963) (Bau&SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 23409400
+},
+{
+"id": "1neM_Z0oUyPxQne9dvxulfFgwj0XK8rtp",
+"folder": false,
+"name": "Lanterna Verde v2 #24 (1963) (Bau&SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 23039903
+},
+{
+"id": "1o1lUiSG4HPJmqOV1k6j0p6JXxgGrqXyn",
+"folder": false,
+"name": "Lanterna Verde v2 #25 (1963) (Bau&SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 25291024
+},
+{
+"id": "1w9zeoc62dzaz43gh-jWShsePSmsEAgPZ",
+"folder": false,
+"name": "Lanterna Verde v2 #40 (1965) (Bau&SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 24019184
+},
+{
+"id": "1F8xwUFITHdTJXkPPyvZj21NjBVm5MaYO",
+"folder": false,
+"name": "Lanterna Verde v2 #59 (1968) (Bau&SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 38581413
+},
+{
+"id": "1u0jNIy9ta04qxMKevxkcRMmfOx38GRou",
+"folder": false,
+"name": "Lanterna Verde v2 #74 .cbr",
+"path": "GL V2 (1960)",
+"size": 21792139
+},
+{
+"id": "1AD6aGYU1A6MAFaVuQDvjjfClGjvr4lli",
+"folder": false,
+"name": "Lanterna Verde v2 #76 .cbr",
+"path": "GL V2 (1960)",
+"size": 21926659
+},
+{
+"id": "1wOHXj3gWzHaEqyd5h1WNA4UsbyC8it81",
+"folder": false,
+"name": "Lanterna Verde v2 #77 .cbr",
+"path": "GL V2 (1960)",
+"size": 23878757
+},
+{
+"id": "118qEt8jinkw2ijPNgjWHhDWWmj8WXdUD",
+"folder": false,
+"name": "Lanterna Verde v2 #78 .CBR",
+"path": "GL V2 (1960)",
+"size": 22792778
+},
+{
+"id": "1e_2z7l9ZApeMLVAwy0oR_plo4sXATz3g",
+"folder": false,
+"name": "Lanterna Verde v2 #79 (1970) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 19614168
+},
+{
+"id": "1dL6s7G76-dOkUGjqXl3dasqRIksm4k25",
+"folder": false,
+"name": "Lanterna Verde v2 #80 .cbr",
+"path": "GL V2 (1960)",
+"size": 13165937
+},
+{
+"id": "1X9rGPKOgebTY6jgbEf6ZfAjRPYvBsuj1",
+"folder": false,
+"name": "Lanterna Verde v2 #81 .cbr",
+"path": "GL V2 (1960)",
+"size": 5362450
+},
+{
+"id": "1pf0V_E7x0KifMIyUpB3-seT7X8VrAzT1",
+"folder": false,
+"name": "Lanterna Verde v2 #82 .cbr",
+"path": "GL V2 (1960)",
+"size": 5086389
+},
+{
+"id": "10-ivVibjTRrcdD3-AO9eaOwop5vFBo_m",
+"folder": false,
+"name": "Lanterna Verde v2 #83 .cbr",
+"path": "GL V2 (1960)",
+"size": 8297874
+},
+{
+"id": "1YGa2cElOBL1JoHOikkxsi8cp6b_pbQpN",
+"folder": false,
+"name": "Lanterna Verde v2 #84 .cbr",
+"path": "GL V2 (1960)",
+"size": 8672579
+},
+{
+"id": "1lHjUIHhs4kHt1o-t0RW-05T0Ui0X_GNX",
+"folder": false,
+"name": "Lanterna Verde v2 #84 .cbr",
+"path": "GL V2 (1960)",
+"size": 8672579
+},
+{
+"id": "12xOfQzNx656RU37a0is_eSagOaqCV8cI",
+"folder": false,
+"name": "Lanterna Verde v2 #85 .cbr",
+"path": "GL V2 (1960)",
+"size": 9223707
+},
+{
+"id": "1jqv0XhB--xjCFJBIOun-k1N625_6gq34",
+"folder": false,
+"name": "Lanterna Verde v2 #85 .cbr",
+"path": "GL V2 (1960)",
+"size": 9223707
+},
+{
+"id": "1KVG9pLsSSOYdTbCfH7DFPmHQamDwnuaS",
+"folder": false,
+"name": "Lanterna Verde v2 #86 .cbr",
+"path": "GL V2 (1960)",
+"size": 10671120
+},
+{
+"id": "1bIfko8ktF6hh3kZC3ApKHZM28ammBcZ3",
+"folder": false,
+"name": "Lanterna Verde v2 #87 .cbr",
+"path": "GL V2 (1960)",
+"size": 8350665
+},
+{
+"id": "1gG7F2-EvklMoh2m4a7tqmvqr_4MsHzX8",
+"folder": false,
+"name": "Lanterna Verde v2 #88 (1972) (Bau-SQ).cbr",
+"path": "GL V2 (1960)",
+"size": 28422515
+},
+{
+"id": "1OjlRbH0cnY2CsIiSjPFIOPZr66n7Gv59",
+"folder": false,
+"name": "Lanterna Verde v2 #89 .cbr",
+"path": "GL V2 (1960)",
+"size": 16380729
+},
+{
+"id": "18NIiWvdFzMq_2OZOa0jlqCOA0Fephu2l",
+"folder": false,
+"name": "Lanterna Verde v2 #90 .cbz",
+"path": "GL V2 (1960)",
+"size": 16386669
+},
+{
+"id": "1phSud4Qabo9nWGYpe4J_nmsVXueWAeGZ",
+"folder": false,
+"name": "Lanterna Verde v2 #91 .cbz",
+"path": "GL V2 (1960)",
+"size": 15670056
+},
+{
+"id": "1OtOg4lYv85XizCigECxeYlORnMuKo_xc",
+"folder": false,
+"name": "Lanterna Verde v2 #92 .cbr",
+"path": "GL V2 (1960)",
+"size": 8530300
+},
+{
+"id": "1DWndogZYByk4laW2FWpIwbZdbw_ZJQgu",
+"folder": false,
+"name": "Lanterna Verde v2 #93 .cbr",
+"path": "GL V2 (1960)",
+"size": 10823287
+},
+{
+"id": "1Qqj_8iz4VKwRUiuKjFI7n0tfIvhcs89u",
+"folder": false,
+"name": "Lanterna Verde v2 #94 .cbr",
+"path": "GL V2 (1960)",
+"size": 8803884
+},
+{
+"id": "1c8xH1E3GR2BH-3Wm8MsspiMcVoeSa8jr",
+"folder": false,
+"name": "Lanterna Verde v2 #95 .cbr",
+"path": "GL V2 (1960)",
+"size": 8772349
+},
+{
+"id": "1Gpc66YTRtzOScjfLtTbD6ZhfoLCxaIlL",
+"folder": false,
+"name": "Lanterna Verde v2 #96 .cbr",
+"path": "GL V2 (1960)",
+"size": 9388162
+},
+{
+"id": "1G51R4ab7_dh562aswHHlVfXPm9krhwsS",
+"folder": false,
+"name": "Lanterna Verde v2 #97.cbr",
+"path": "GL V2 (1960)",
+"size": 13235987
+},
+{
+"id": "1t8Ti6dSDaHO_owTNLkEuq0_NZAaWWZKq",
+"folder": false,
+"name": "Lanterna Verde v2 #98 .cbr",
+"path": "GL V2 (1960)",
+"size": 8918036
+},
+{
+"id": "1jDkNeiYIdoMFfm5KeelbJzCO0OwhdM8n",
+"folder": false,
+"name": "Lanterna Verde v2 #99 .cbr",
+"path": "GL V2 (1960)",
+"size": 9549087
+},
+{
+"id": "10VXWd3dxrl3P5F6k_vfIMzbytaUwDEpU",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #01 (2016) (Satélite-SQ).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 38307021
+},
+{
+"id": "1Bj2kwIlbIYcaoloFdQ8kC0-8kmOCRDQF",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #02 (2016) (Satélite-SQ).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 35894206
+},
+{
+"id": "1oeQ2q6_iQq3IljGZrxGF2hQBLzkrQFka",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #03 (2016) (Satélite-SQ).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 35288548
+},
+{
+"id": "1qEdsVFzAkB3cqq-iC4UGvcRmieJDvm4h",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #04 (2016) (Satélite-SQ).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 41710031
+},
+{
+"id": "1WEtPwO0Et6mhd2uNPYJ5sB39hTk2mmBc",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #05 (2016) (Satélite-SQ).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 38210929
+},
+{
+"id": "17R73Np8QQIps9FBC1uXyden_US9GaUAR",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #06 (2016) (Satélite-SQ).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 41314251
+},
+{
+"id": "1DFUqR1ghmBAE2mvtCHEoz6XZZqFC9YEx",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #07 (2016) (Satélite-SQ).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 42831651
+},
+{
+"id": "1dTgI5B4GhtbHpkf6TsWp2LSlaLaQh7Em",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #08 (2016) (Satélite-SQ).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 35308277
+},
+{
+"id": "1N-IPwRXMWMV-zi-yKfJYSIa_m4ar5FuB",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #09 (2016) (Satélite-SQ).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 29680188
+},
+{
+"id": "1DdD8H6xpO6_r-XYfxf5CCPbkqopPKFMd",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #10 (2016) (Satélite-SQ).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 30854384
+},
+{
+"id": "1u7yLG6c-tckLHFZUuD7Z9C_XUnbLfRWw",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #11 (2017) (Satélite-SQ).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 33186122
+},
+{
+"id": "1vtOVaOLqNWpAqYmZNsSxIhsiWb_8WXIu",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #12 (2017) (Satélite-SQ).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 36017739
+},
+{
+"id": "1R1itVOP1Ywo_0-kwRS2gbtTTzKXAJB0h",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #13 (2017) (Satélite-SQ).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 33347739
+},
+{
+"id": "18OU59rInZHjSG1DplpxfgP9kTaYV8iAh",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #14 (2017) (Satélite-SQ).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 35260637
+},
+{
+"id": "1CLmWLlthclDOMBxC2JwWGpUivFX9vuU_",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #15 (2017) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 30631054
+},
+{
+"id": "1V0GwxPsHwoyOZwehzP28WrB8vc6smj9r",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #16 (2017) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 24744183
+},
+{
+"id": "1bFcV9VxqQI-hx8UfLdiZN4OLDMH04nVy",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #17 (2017) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 27601094
+},
+{
+"id": "1N-gi9tuU5LIkntO0_E9gIvQyq9UGntZW",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #18 (2017).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 25579119
+},
+{
+"id": "1t8gUeDtnujKJxqjbajYvBDVJtwF4_yiH",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #19 (2017).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 26294284
+},
+{
+"id": "1wQEXAA9Df79EBku0BsCKYJ-NwCdTP3n9",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #20 (2017).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 20947911
+},
+{
+"id": "1PwXS60K0Djn7nBtdnZMUlmFZbqk_2HtY",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #21 (2017).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 27551866
+},
+{
+"id": "1W0InYJVR5p-Q3jBOlOuzJVnULxq14oq5",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #22 (2017) .cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 21661288
+},
+{
+"id": "1GG1TgN9RRPvhkp8geCcvTPcx9jI0q_09",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #23 (2017)  (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 35535597
+},
+{
+"id": "13AuckP-ZbC7HvgOb_4vXMj7E49Hczsan",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #24 (2017) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 33854913
+},
+{
+"id": "1Sx0vA-F2ad6g7Be15MiwAIFTiPVxZvRn",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #25 (2017) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 48448419
+},
+{
+"id": "15020NhVGVniy7p7AqV7n91iBOiEUyQHr",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #26 (2017) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 29355398
+},
+{
+"id": "1OTo63GhubuqFKcpVSkmY_LWa9xEDh0jl",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #27 (2017) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 34557488
+},
+{
+"id": "1MfCxWq6r_7bhgIrMlbwI57fzb3qVL94x",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #28 (2017).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 32554384
+},
+{
+"id": "1CNEHFTj-Vg58gYucY-oYPy_K9cA4LSZh",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #29 (2017) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 36700559
+},
+{
+"id": "1RpYBcZIefJyiQMNA7tbQ-b7OYa7K1YGo",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #30 (2017) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 37628523
+},
+{
+"id": "1hvdbmBhCIksYWg9tAWHpFH4hvQ52uoKd",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #31 (2017) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 37391292
+},
+{
+"id": "1ahq5DVz8mpoxUrZUlDF0k0rHHUjK3n-9",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #32 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 32693769
+},
+{
+"id": "1hbMXmfPeoTGy9jiy19Byk3t2OIbcIVfB",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #33 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 34212724
+},
+{
+"id": "162ATrvRfuo4jU31t26Bf_sojmaYARG7m",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #34 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 36316229
+},
+{
+"id": "1nkaY4IdPLe28lNEzdyngrPI1Zwc2s9Tb",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #35 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 39869944
+},
+{
+"id": "1S-3tRmftac9pEjycgXhr-EvaT-DM0vmZ",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #36 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 36672571
+},
+{
+"id": "1FBrKkmg1OT-5QOQP89zMTuO0Fb7JfnJS",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #37 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 33893116
+},
+{
+"id": "1sriZDNSxaB_Ya3BbVzosB5LRAQMpzJFl",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #38 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 37418697
+},
+{
+"id": "1gLSxc7W7gyqyGsOOczJjL2su-RW8gNwZ",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #39 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 30932869
+},
+{
+"id": "10-IHnKXAmU2XCtX5vPynuDeXFTKE_mOd",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #40 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 33961589
+},
+{
+"id": "1Kc6tbKB5JpOkCKWVHK0Z-23KzaYk1Mkh",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #41 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 36312854
+},
+{
+"id": "1NVzyhp1xs3V89E4pKb7Ps4DUPVT9vdEu",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #42 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 32493797
+},
+{
+"id": "1AKChRJ3u1YFhTkKdAYGmTKHgytzE3D14",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #43 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 34794722
+},
+{
+"id": "1zNCNql1-yXUBTR1VKmFiwSsqPnlxkFnp",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #44 (2018) (DarkseiDClub).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 29189566
+},
+{
+"id": "1AVgSYZFa409Q6VhPVXJoslCxlFq6ntSm",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #45 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 35954351
+},
+{
+"id": "1pKwRiMV14kGs76BewMHsfddKUNDGMsyK",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #46 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 33863223
+},
+{
+"id": "1I5iO-wCRwh59FX76ktvF9Jeghm14ozH9",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #47 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 43411324
+},
+{
+"id": "1aRVcyz3F1N01t5Ttn5W5mWme9PqFo2Ef",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #48 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 36499918
+},
+{
+"id": "1WVRw9HUHre6aZVZkKN6hbejR2Aj2Lx4O",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #49 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 36731019
+},
+{
+"id": "1u-zhNEtTziOkdhjkZW_j-bZ9apPo07ta",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes #50 (2018) (SoQuadrinhos).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 46997051
+},
+{
+"id": "1VDaA7CtetxZ-EnAUkXrtwE3QQBdCyuTP",
+"folder": false,
+"name": "Hal Jordan e a Tropa dos Lanternas Verdes - Renascimento 01 (2016) (Satélite-SQ).cbr",
+"path": "HAL JORDAN E A TROPA",
+"size": 43038222
+},
+{
+"id": "1q0TG2wmZceS37MQ6zPPCjhFEl2mJZZJf",
+"folder": false,
+"name": "Flash & Lanterna Verde - De Volta a Era de Prata.cbr",
+"path": "LANTERNA E FLASH",
+"size": 27027159
+},
+{
+"id": "1n8mp1CqJRjuDchTbYM4a0N7-eUwVSuYU",
+"folder": false,
+"name": "1 - Lntrn Vrd #01 (2023) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 83411261
+},
+{
+"id": "1EElBhvCM1JU1R9R5vycRtMwJiIDuVAEN",
+"folder": false,
+"name": "2 - Lntrn Vrd #02 (2023) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 75017605
+},
+{
+"id": "1l6UswU7Ts7J_5ePMhDm_-s11etGp6aog",
+"folder": false,
+"name": "3 - Trrors dos cvlrs - Lntrn Vrd #01 (2023) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 92214297
+},
+{
+"id": "1-7o8_e4On4hJJKdpBYriO0defCY5ITPV",
+"folder": false,
+"name": "4 - Trrors dos cvlrs - Lntrn Vrd #02 (2023) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 75476396
+},
+{
+"id": "1mV2RqpoKVUvwpin2M8v7IRk58j_wILxU",
+"folder": false,
+"name": "5 - Lntrn Vrd #03 (2023) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 72106942
+},
+{
+"id": "1tlTG2TCfmabIxA3lNVqgq3TiQ5ZojLK7",
+"folder": false,
+"name": "6 - Lntrn Vrd #04 (2023) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 70228561
+},
+{
+"id": "1yyGUZ60jzFcFL6lLdyBat94FXXAvDfK9",
+"folder": false,
+"name": "Lntrn Vrd #05 (2023) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 52113491
+},
+{
+"id": "1GCU_o2WAnr0qNP41TBBc0cpBVWWfIFTH",
+"folder": false,
+"name": "Lntrn Vrd #06 (2023) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 62673605
+},
+{
+"id": "1XAspHon_sA0RkActNO5ELCLWrpP0N1Vk",
+"folder": false,
+"name": "Lntrn Vrd #07 (2023) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 52826979
+},
+{
+"id": "1m4yDs9h9jwMizeqQRPI6vvP8UIx2qjJ9",
+"folder": false,
+"name": "Lntrn Vrd #08 (2023) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 66415113
+},
+{
+"id": "1UQNOQoKkKqTsfGF70pHHp-opHp8eW_TX",
+"folder": false,
+"name": "Lntrn Vrd #09 (2024) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 59283451
+},
+{
+"id": "1jBCdSmLdY5zI--F4wORXc9v-BtXRBOHL",
+"folder": false,
+"name": "Lntrn Vrd #10 (2023) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 57574172
+},
+{
+"id": "1Y-dmD9xJYe4DvS8AEgKGBtY7JaleJMUA",
+"folder": false,
+"name": "Lntrn Vrd #11 (2023) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 56936353
+},
+{
+"id": "1dzWxu_AcNipujLVwxv5GSi3dDWA4Cqjs",
+"folder": false,
+"name": "Lntrn Vrd #12 (2023) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 49304056
+},
+{
+"id": "1zGVvDsCv23q2xhqC12Qyko1ShSG2oBRZ",
+"folder": false,
+"name": "Lntrn Vrd #13 (2024) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 74834674
+},
+{
+"id": "1wnH-i1oBEOiSBfNj8fzDNKcwZK8CMkmb",
+"folder": false,
+"name": "Lntrn Vrd #14 (2024) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 68765802
+},
+{
+"id": "1VnH0t5dyxdIBSRrvLu-SY0BBCrs4s8df",
+"folder": false,
+"name": "Lntrn Vrd #15 (2024) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 70927577
+},
+{
+"id": "1adTyMYWsY2QxBZqF2tw3msGmiNn_G9iE",
+"folder": false,
+"name": "Lntrn Vrd #16 (2023) (DarkseidClub).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 42459699
+},
+{
+"id": "1htgeCg4ldRaYgmj2cnnpChlx-DfRnvWP",
+"folder": false,
+"name": "LntrnVrdSpeclTrpCvl (2024) (Darkseid Club).cbr",
+"path": "lanterna verde (2023)(atual)",
+"size": 64210288
+},
+{
+"id": "1ox5NcnH8z-rbNg6N1YmaAmIXvs3mpLpF",
+"folder": false,
+"name": "LntrnVrd (2021) #1 (ZF-SQ).cbr",
+"path": "lanterna verde 2021(incompleto)",
+"size": 37626554
+},
+{
+"id": "1wNp3_txjyoF0jRiJrYC0D0UOV04K0UFm",
+"folder": false,
+"name": "LntrnVrd (2021) #2 (ZF-SQ-CI).cbr",
+"path": "lanterna verde 2021(incompleto)",
+"size": 33003907
+},
+{
+"id": "1daAAMgfsx7eiQB_S9RDLA39r66ZH7bmr",
+"folder": false,
+"name": "LntrnVrd (2021) #3 (ZF-SQ-CI).cbr",
+"path": "lanterna verde 2021(incompleto)",
+"size": 39535977
+},
+{
+"id": "1qfRuRUYgb7yVE4N5HzvnmnPdR-31IqIE",
+"folder": false,
+"name": "Lanterna Verde - Escuridão (Shinobi-2024).cbr",
+"path": "lanterna verde:sombrio (incompleto)",
+"size": 49702634
+},
+{
+"id": "1TEEIN0UePCnNUrzsFoY1EgVlVDZd6THi",
+"folder": false,
+"name": "Lrflz #01 (2013) (Darkseid Club).cbr",
+"path": "LARFLEEZE",
+"size": 42037631
+},
+{
+"id": "1oyH4XujLXTNY6yZE_p6U_SNhj0Lu2W5Y",
+"folder": false,
+"name": "Lrflz #2 (2013) (Darkseid Club).cbr",
+"path": "LARFLEEZE",
+"size": 39444279
+},
+{
+"id": "1-kPQE_TBBRxN0ZQ4JdYl9U4jPhIDr7_D",
+"folder": false,
+"name": "Lrflz #3 (2013) (DarkseiDClub).cbr",
+"path": "LARFLEEZE",
+"size": 28996367
+},
+{
+"id": "1FdOm-44ca8IFQhjadXoclXB28QBNchVK",
+"folder": false,
+"name": "Lrflz #4 (2013) (DarkseiDClub).cbr",
+"path": "LARFLEEZE",
+"size": 30446570
+},
+{
+"id": "1EsocSI-5-Y6tb2I7PN-dputDthhCYzY3",
+"folder": false,
+"name": "Lrflz #5 (2013) (DarkseiDClub).cbr",
+"path": "LARFLEEZE",
+"size": 27384617
+},
+{
+"id": "1PZLhuLdGT1mpbNHVjtf4DNO8fZVFbsKI",
+"folder": false,
+"name": "Lrflz #6 (2013) (DarkseiDClub).cbr",
+"path": "LARFLEEZE",
+"size": 27299852
+},
+{
+"id": "1Xq3Ciiww6RoTH-IC6tCHhKXulDSJJab3",
+"folder": false,
+"name": "Lrflz #7 (2014) (DarkseiDClub).cbr",
+"path": "LARFLEEZE",
+"size": 34630791
+},
+{
+"id": "1XS_ZLhyian74aOQKUr0njEHnPclZfu2F",
+"folder": false,
+"name": "Lrflz#10 (2014) (DarkseiDClub).cbr",
+"path": "LARFLEEZE",
+"size": 28435379
+},
+{
+"id": "1QB25wlRNfwtZ0SuEc7wsl5ze3NsiDCJA",
+"folder": false,
+"name": "Lrflz#11 (2013) (DarkseiDClub).cbr",
+"path": "LARFLEEZE",
+"size": 32276111
+},
+{
+"id": "1iXu6qAm44TZX7P4xJBK3WR-OTNzMAeTv",
+"folder": false,
+"name": "Lrflz#12 (2013) (DarkseiDClub).cbr",
+"path": "LARFLEEZE",
+"size": 39261325
+},
+{
+"id": "1ktaf_96EKOc11h_y7pv-FPdM-L64Ln5R",
+"folder": false,
+"name": "Lrflz#8 (2014) (DarkseiDClub).cbr",
+"path": "LARFLEEZE",
+"size": 27912575
+},
+{
+"id": "17R6F1-bZnlEl9ENDym8wJf-k0kDldJra",
+"folder": false,
+"name": "Lrflz#9 (2014) (DarkseiDClub).cbr",
+"path": "LARFLEEZE",
+"size": 27932622
+},
+{
+"id": "1dcj7NBKyM80FWNXF_1A0hpqGTqGpFuUz",
+"folder": false,
+"name": "Lanterna Verde - Mundo Surreal #01 (de 02) (RetreatBRScans).cbr",
+"path": "Mundo Surreal",
+"size": 11704018
+},
+{
+"id": "1d-4n3ji2G6zy0ZhZpEfY1WtRhXQzl2y8",
+"folder": false,
+"name": "Lanterna Verde - Mundo Surreal #02 de #02.cbr",
+"path": "Mundo Surreal",
+"size": 4708051
+},
+{
+"id": "1fJuNWNhIegUKw8JkIi9VVZZ3HUFRv3Dq",
+"folder": false,
+"name": "snstr #1 (2014) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 39131483
+},
+{
+"id": "19SF2qYIgZJQsGpwThq4I2e4LY-bVORsS",
+"folder": false,
+"name": "Snstr #2 (2014) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 29506804
+},
+{
+"id": "1siloK2nbe3JbcscL69qzaB4YC9-cfG7y",
+"folder": false,
+"name": "Snstr #3 (2014) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 27783764
+},
+{
+"id": "1sk6Ip62RkhGRC1-w4vQjTNh0aL3UnNwx",
+"folder": false,
+"name": "Snstr #4 (2014) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 23993427
+},
+{
+"id": "1lABS-y5jYChNMZUf2OpR4Lo1CFkDJXRO",
+"folder": false,
+"name": "Snstr #5 (2014) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 24838561
+},
+{
+"id": "1Pey9P-PdU8k3bnQENfmZh9gfUPSZOdjr",
+"folder": false,
+"name": "Snstr #5.2 (2014) (DarkseiDClub) (1).cbr",
+"path": "SINESTRO",
+"size": 25856351
+},
+{
+"id": "13OAqnkFuMkTsLgn8Ld0TJ9eqOkKVEeWn",
+"folder": false,
+"name": "Snstr#10 (2015) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 22320147
+},
+{
+"id": "1o_OMK_P3U4-5i5sqsi7M4LzZGPUg7FeV",
+"folder": false,
+"name": "Snstr#11 (2015) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 29051205
+},
+{
+"id": "1Sf6ksXzxw8W3J6jylmkbZ05ZuvQM-BFg",
+"folder": false,
+"name": "Snstr#11.2 (2015) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 9315659
+},
+{
+"id": "1zLlB4sFR0jr4-8b8o21YkQ3upfRjfvhM",
+"folder": false,
+"name": "Snstr#12 (2015) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 20112021
+},
+{
+"id": "1WVkHx6zY_uQy818X5x5E_01OQbo_y2B_",
+"folder": false,
+"name": "Snstr#13 (2015) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 25025501
+},
+{
+"id": "1fPJTGojOgIZeogmhJ3k_LQ5L0DDN4kLa",
+"folder": false,
+"name": "Snstr#14 (2015) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 24416757
+},
+{
+"id": "1YCdMvXsCJYVdiyNM83wj-CLPyFGtWfzQ",
+"folder": false,
+"name": "Snstr#15 (2015) (darkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 23813258
+},
+{
+"id": "18WET8CPJmHm9Kk8XyUgUUP9pbvQkHtqg",
+"folder": false,
+"name": "Snstr#16 (2015) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 23044049
+},
+{
+"id": "1tAVr-_uI4eaKrz1hheCdcQhrwjRhmrj7",
+"folder": false,
+"name": "Snstr#17 (2015) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 22930038
+},
+{
+"id": "1_4qbGyAwN49VLwdV8bND8hc8kKU75Wtd",
+"folder": false,
+"name": "Snstr#18.cbr",
+"path": "SINESTRO",
+"size": 67329012
+},
+{
+"id": "13jnrQLCE59pUPk2vV10ZGaUzLQR-JTky",
+"folder": false,
+"name": "Snstr#19 (2016) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 25682756
+},
+{
+"id": "17eHS4db8cGGYDy0IWuDuM5x3f0NJdS2Q",
+"folder": false,
+"name": "Snstr#20 (2016) (DarkseiDClub)(2).cbr",
+"path": "SINESTRO",
+"size": 23783550
+},
+{
+"id": "1P98k3X0aZxM1UJjoSzu30ZUVzhH-uZpi",
+"folder": false,
+"name": "Snstr#21 (2016) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 20153610
+},
+{
+"id": "10g0-Vx8VAAF3cEdncA_I-G0VV0PpQzkO",
+"folder": false,
+"name": "Snstr#22 (2016) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 23231260
+},
+{
+"id": "1bFrRN21xm4t7L9RjTxbGK39eBtmLPY8O",
+"folder": false,
+"name": "Snstr#23 (2016) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 24655159
+},
+{
+"id": "1E9cGFfeWPiHKoNh9S1scHCMNqc8EYqA2",
+"folder": false,
+"name": "Snstr#6 (2014) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 30491796
+},
+{
+"id": "1-lNIWRCtC4YpJHThqmYytlqM2T01k3Sh",
+"folder": false,
+"name": "Snstr#7 (2014) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 23198722
+},
+{
+"id": "1YYLIItAjXuF05SVNFvfyVP0ezK3qbWy1",
+"folder": false,
+"name": "Snstr#8 (2014) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 25353193
+},
+{
+"id": "15PLc0THdXrFRiTFj5BOwsu8BQ_55Tho6",
+"folder": false,
+"name": "Snstr#9 (2015) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 23539573
+},
+{
+"id": "1Tnxc3fCxABAtSg6W8521G2gl4SZn2cdI",
+"folder": false,
+"name": "SnstrAnl#1 (2015) (DarkseiDClub).cbr",
+"path": "SINESTRO",
+"size": 36184681
+},
+{
+"id": "17RBRbcpNDEK-f1w5_EdZjn4vdkUUYRHD",
+"folder": false,
+"name": "Tangent.Comics.Lanterna.Verde.01(1997).cbz",
+"path": "tangent",
+"size": 18206669
+},
+{
+"id": "1en_PnLM-OMwgI-AQ9A9QHVNazy-QcTP2",
+"folder": false,
+"name": "lanternas vermelhos #00 (2011) (darkseidclub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 22855579
+},
+{
+"id": "1bEChOgkHAOuF0uiFTQvWY1VvVEmo141q",
+"folder": false,
+"name": "lanternas vermelhos #01 (2011) (darkseid club).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 30733121
+},
+{
+"id": "1_lnVj8QI5u004klGAyl8f7rjzUBYzGi8",
+"folder": false,
+"name": "lanternas vermelhos #02 (2011) (darkseidclub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 19967013
+},
+{
+"id": "1St6MelHrNxMHtA66sx_RQ2LZEp4k2Xza",
+"folder": false,
+"name": "lanternas vermelhos #03 (2011) (darkseidclub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 18488584
+},
+{
+"id": "1_3YwUV9YJj_82BulXAWw_OGlef6WNhUY",
+"folder": false,
+"name": "lanternas vermelhos #04 (2011) (darkseidclub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 16471640
+},
+{
+"id": "10l6uvhPXUWA_XZ_NcdbIdT2tcSe9-z4l",
+"folder": false,
+"name": "Lanternas Vermelhos #05 (2011) (DarkseidClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 16308187
+},
+{
+"id": "1ck2M5s-7ulr6F6Yi-cHvdyYE4ZhYfJnP",
+"folder": false,
+"name": "Lntrns Vrmlhs #06 (2011) (DarkseidClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 20912968
+},
+{
+"id": "1g1wwKQKlWwFm1fnTmJbPLNmss9WPGIzM",
+"folder": false,
+"name": "Lntrns Vrmlhs #07 (2011) (DarkseidClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 20241042
+},
+{
+"id": "1AMgCY0YAVyTPxG7jj99ffrSit4sRu3-_",
+"folder": false,
+"name": "Lntrns Vrmlhs #08 (2012) (DarkseidClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 20268231
+},
+{
+"id": "1ae79iRyM4NHlk2XfmKV65K3tZJmi6Dcf",
+"folder": false,
+"name": "Lntrns Vrmlhs #09 (2012) (DarkseidClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 21533430
+},
+{
+"id": "1sHylyjUGZ83gqtAeGHwVrZeRRa9yhmmO",
+"folder": false,
+"name": "Lntrns Vrmlhs #10 (2011) (DarkseidClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 21141006
+},
+{
+"id": "1yrrjmuFVCZjjjFcERSRjYXwlgoELIm4T",
+"folder": false,
+"name": "Lntrns Vrmlhs #11 (2011) (DarkseidClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 26563500
+},
+{
+"id": "19iexRU47IVGpKLmh1tjFR--UkJOppA08",
+"folder": false,
+"name": "Lntrns Vrmlhs #12 (2012) (DarkseidClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 23394625
+},
+{
+"id": "1yRlm39t3emQdhHKEOrzLKAoPgQhkwhg6",
+"folder": false,
+"name": "Lntrns Vrmlhs #13 (2012) (DarkseidClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 27768660
+},
+{
+"id": "1CD99CHmZ3-53DHR8U5AKtCwmKGhGrN1q",
+"folder": false,
+"name": "Lntrns Vrmlhs #14 (2012) (DarkseidClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 28839738
+},
+{
+"id": "1w4Wfvz7w2ygX0-SXhoRWoiCEBkLkTYMn",
+"folder": false,
+"name": "Lntrns Vrmlhs #15 (2012) (DarkseidClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 39117235
+},
+{
+"id": "1w111nshL8giO64wEkphqWGaK7JfJQNaN",
+"folder": false,
+"name": "Lntrns Vrmlhs #16 (2013) (DarkseidClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 32073495
+},
+{
+"id": "1iG1-nFZfVeoVAuPqJvsuxNiKacDktQi0",
+"folder": false,
+"name": "Lntrns Vrmlhs #17 (2013) (Darkseid Club).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 42786135
+},
+{
+"id": "1SEcHB2TvSsdbYmw7t5zehj-1L6D9Emut",
+"folder": false,
+"name": "Lntrns Vrmlhs #18 (2013) (Darkseid Club).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 38548047
+},
+{
+"id": "1vYB2acF567dxVKUW71Kq3F9EY5EN6GTr",
+"folder": false,
+"name": "Lntrns Vrmlhs #19 (2013) (Darkseid Club).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 41121232
+},
+{
+"id": "1htYpQ8xzO8AkljQkgXCFRBtR6U6JdIQX",
+"folder": false,
+"name": "Lntrns Vrmlhs #20 (2013) (Darkseid Club).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 35004383
+},
+{
+"id": "1FOc-HJvkg_jP57y54R1tPpruHOxzmTz1",
+"folder": false,
+"name": "Lntrns Vrmlhs #21 (2013) (Darkseid Club).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 33421214
+},
+{
+"id": "1uGTzN-CxqYcUtYjXftlAZYTb1QCGvGc6",
+"folder": false,
+"name": "Lntrns Vrmlhs #22 (2013) (Darkseid Club).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 21667272
+},
+{
+"id": "1viXeHHNFqZGZum-qM9YMwJeu65so2oEH",
+"folder": false,
+"name": "Lntrns Vrmlhs #23 (2013) (Darkseid Club).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 21383484
+},
+{
+"id": "1zjBXglx2no1I2zVCS9h13mKRE9ABkTFN",
+"folder": false,
+"name": "Lntrns Vrmlhs #24 (2013) (DarkseidClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 23118277
+},
+{
+"id": "1aBM-vdUDqeWE6_LOWTwcaV15M50fWXtF",
+"folder": false,
+"name": "Lntrns Vrmlhs #25 (2013) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 26646684
+},
+{
+"id": "1ulPNDvdHNIoPhm1KTf71Yj-b9hbykcW0",
+"folder": false,
+"name": "Lntrns Vrmlhs #26 (2013) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 22058886
+},
+{
+"id": "1ozKKsIv7-vXnyQCPLCoh96mSEBFgPLuc",
+"folder": false,
+"name": "Lntrns Vrmlhs #27 (2014) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 27238822
+},
+{
+"id": "11TMW5ZU1WfnDyIyzvsxHRwYGHGUhRtXU",
+"folder": false,
+"name": "Lntrns Vrmlhs #28 (2014) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 22842186
+},
+{
+"id": "1_jlnMr_gLDST5VMd9TPxwBU0cBhW_aj2",
+"folder": false,
+"name": "Lntrns Vrmlhs #29 (2014) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 22547820
+},
+{
+"id": "1_HELlGduo_1LR849tNGXbKRpRuMT3lIg",
+"folder": false,
+"name": "Lntrns Vrmlhs #31 (2014) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 23101729
+},
+{
+"id": "1XRTDfx5gA74VEfFfFLawnqonmmZC-F2u",
+"folder": false,
+"name": "LntrnsVrmlhs #30 (2014) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 22944097
+},
+{
+"id": "195NrZPdZJjKdJN2uV3V-1ygZi5NQgrRE",
+"folder": false,
+"name": "LntrnsVrmlhs #32 (2014) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 29638900
+},
+{
+"id": "1OtedGfZTGKUKAzgjtBJAbqacJFMpw41h",
+"folder": false,
+"name": "LntrnsVrmlhs #33 (2014) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 22779991
+},
+{
+"id": "1P3T3A540-jJXOZT2sSIUMLV82bvV4JCU",
+"folder": false,
+"name": "LntrnsVrmlhs #34 (2014) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 25444221
+},
+{
+"id": "1oe_F7I7TqnY4TnuwIq7nWyQdh5t5uYym",
+"folder": false,
+"name": "LntrnsVrmlhs #35 (2014) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 24709918
+},
+{
+"id": "1UjPH5dnUa1TizcZK8OGa1SO9jeYLM1aQ",
+"folder": false,
+"name": "LntrnsVrmlhs #36 (2014) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 22292628
+},
+{
+"id": "1SOUEKaA4H2H15KU-OEQuv0KvaNDGlRmP",
+"folder": false,
+"name": "LntrnsVrmlhs #37 (2014) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 21872759
+},
+{
+"id": "1oaEswCNgeWvqDUgBay_0HTy-3thS-Y13",
+"folder": false,
+"name": "LntrnsVrmlhs #37.2 (2014) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 25788372
+},
+{
+"id": "1_o7P-jl_Q7pi5XdGLI_3sSIzqXeCugCm",
+"folder": false,
+"name": "LntrnsVrmlhs#38 (2015) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 20379578
+},
+{
+"id": "1FA1jbxpSmcUKlRuxBcTXbR724ceqn7ND",
+"folder": false,
+"name": "LntrnsVrmlhs#39 (2015) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 20091711
+},
+{
+"id": "1QkasVfm-rugE7bQRDRtRhc7zktHZVWdv",
+"folder": false,
+"name": "LntrnsVrmlhs#40 (2015) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 25903962
+},
+{
+"id": "1EpJt-eLzNs1_-t-s71LZoN9g3Xx3GDOo",
+"folder": false,
+"name": "LntrnsVrmlhsAnl #1 (2014) (DarkseiDClub).cbr",
+"path": "TROPA DOS LANTERNAS VERMELHOS",
+"size": 39501735
+},
+{
+"id": "1Wu9-cSsGlipgGgogHHbMv2wHTBdKhAUE",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #201.cbr",
+"path": "TROPA(1986)",
+"size": 17405592
+},
+{
+"id": "1AkLM0kSMnkadyr75DoXojvS1lngauLQf",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #202.cbr",
+"path": "TROPA(1986)",
+"size": 14656283
+},
+{
+"id": "1igVC1ojPoWIr8iEMeBEv4tNA_cyKqix-",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #203.cbr",
+"path": "TROPA(1986)",
+"size": 15680139
+},
+{
+"id": "1jOMIwWys_wAHWDuUtpGOKczWYINtdy-D",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #204.cbr",
+"path": "TROPA(1986)",
+"size": 15269492
+},
+{
+"id": "1KlFPjcfspxgSG6U1bS5XFOglY-3K4-hb",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #205.cbr",
+"path": "TROPA(1986)",
+"size": 18341687
+},
+{
+"id": "1vZL6GFp3wvG6e0m1pKmb2LLAyyMb-cIa",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #206.cbr",
+"path": "TROPA(1986)",
+"size": 14737680
+},
+{
+"id": "1cmfsVd2od_amgUbv3eF649io3sRR0lwO",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #207.cbr",
+"path": "TROPA(1986)",
+"size": 16213421
+},
+{
+"id": "1FKCDxRhA-_5HNMHmYmtHEyDDaFVm2Guy",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #208 (1987) (Bau-SQ).cbr",
+"path": "TROPA(1986)",
+"size": 14321605
+},
+{
+"id": "1RAHpFrtcOieFkyjnD5S66ELpRGlTPxdT",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #209 (1987) (Satelite SQ-Bau).cbr",
+"path": "TROPA(1986)",
+"size": 17237619
+},
+{
+"id": "1t2MEb7jHjh9cFm4eEIZ6q-PkfbyLLHTP",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #210 (1987) (Satelite SQ-Bau).cbr",
+"path": "TROPA(1986)",
+"size": 16526608
+},
+{
+"id": "1Ip-28sQmT1nceGdgJ12QYv9EZJuuqpjw",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #211.cbr",
+"path": "TROPA(1986)",
+"size": 11025640
+},
+{
+"id": "16yW2jQFW2ii9LWrfzoESnqYTW_ocXQnu",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #212 (1987) (Bau-SQ).cbr",
+"path": "TROPA(1986)",
+"size": 10826514
+},
+{
+"id": "1l1jS8MDSypGJcD7kSKrix4LuT9EZG4J2",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #213 (1987) (Bau-SQ).cbr",
+"path": "TROPA(1986)",
+"size": 26164578
+},
+{
+"id": "1r6NhCs-NJ6rW6i2rPgZB_8ahwj_QuHDq",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #214 (1987) (Bau-SQ).cbr",
+"path": "TROPA(1986)",
+"size": 32727739
+},
+{
+"id": "1mjkwuW3k6oIk9W9ZzJlymrYUW5KuE6k0",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #216 (1987) (Bau-SQ).cbr",
+"path": "TROPA(1986)",
+"size": 26224611
+},
+{
+"id": "1Lu3ajQhkf_9L_9u6iDar-jhTYMu3cssX",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #217 (1987) (Bau-SQ).cbr",
+"path": "TROPA(1986)",
+"size": 35202656
+},
+{
+"id": "1I9NZjflAcwmHx5MND_ra6CkbIR8HawbL",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #218 (1987) (Bau-SQ).cbr",
+"path": "TROPA(1986)",
+"size": 33229618
+},
+{
+"id": "1pi7tFbRzJ9NUJtyvd07COORx0ce-ncGb",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #219 (1987) (Bau-SQ).cbr",
+"path": "TROPA(1986)",
+"size": 23755001
+},
+{
+"id": "16jVhljH49aqY3fnYJeHblemKWGq3ItEG",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #220.cbz",
+"path": "TROPA(1986)",
+"size": 6001527
+},
+{
+"id": "1uNs0n1RsOAJuTMRrjp-Clz8kZuWcVK0g",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #221.cbz",
+"path": "TROPA(1986)",
+"size": 9951227
+},
+{
+"id": "1KEkYKAPKDUhOoo_zMzT7igsG55DmxR4N",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #222.cbr",
+"path": "TROPA(1986)",
+"size": 18466316
+},
+{
+"id": "1-Rm31PGqrTHq0EqMAttObrLrUDfSNE2x",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #223 (1988) (Satelite SQ-Bau).cbr",
+"path": "TROPA(1986)",
+"size": 18011919
+},
+{
+"id": "1smbtHnFx6NvE1SSRABE-Qdm-lBkrFokl",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes v1 #224 (1988) (Satelite SQ-Bau).cbr",
+"path": "TROPA(1986)",
+"size": 30260062
+},
+{
+"id": "1LnasV5HNHoub7TbXDTifRNHwzfxm8qzb",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #00 (2012) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 15266980
+},
+{
+"id": "1uPy3WovhE8Q7FP_cBk5qFobN9j2Ckhm0",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #01 (2011) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 18608411
+},
+{
+"id": "1-KIzznaq4I45M_ZiR5Uwkxp6cFAChllr",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #02 (2011) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 15831948
+},
+{
+"id": "1ZA5XJekmYJ3Ty8AdjTkLuQ2JU-yc1yCP",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #03 (2011) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 14411511
+},
+{
+"id": "1npct7j2kO6WF8i3vD0Sh1r0X2fm0VSO2",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #04 (2011) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 15536276
+},
+{
+"id": "1WnueGDnqimLLzdoARCkVYVBNl1U7YWdV",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #05 (2012) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 16402156
+},
+{
+"id": "1wEkBePV0_JJ7IfuOiMZUBa3ejJfREs_7",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #06 (2012) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 17026665
+},
+{
+"id": "1aSj6jRJ0TMoMfJStMvRXLnKDhNVx3PJV",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #07 (2012) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 13285497
+},
+{
+"id": "14E2z-PctlQ8t6ACec4rN5-tAf-hJ7mj7",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #08 (2012) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 18565723
+},
+{
+"id": "1zVADoqbdX2KgSuV1dI9TRBu7FJUtgFw5",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #09 (2012) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 16366245
+},
+{
+"id": "1aeVOUQx9odlyD22JnuycSJwT2MlKJ4tU",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #10 (2012) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 15726237
+},
+{
+"id": "1sMNn1ZUOXRgIIhUh3xUGeEGXgQ_Mw_CV",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #11 (2012) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 16713077
+},
+{
+"id": "16Mu3BCqgwWN4QEhRIJJtMqbKeIti4uQp",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #12 (2012) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 15128869
+},
+{
+"id": "1EOR_oiLXfw8ZmF-z99vUKf0CpE4jlRpB",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #13 (2012) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 17397431
+},
+{
+"id": "1jOGoYdamP-Vid3YcTo6VzmSSksVymqUH",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #14 (2012) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 17494096
+},
+{
+"id": "1S1_TVL7lIU_eJqeyIZSBB4rTgaklydmq",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #15 (2012) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 16032866
+},
+{
+"id": "1UNaRrq5m9TaT25zDv9BFYACC3FLkq0-I",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #16 (2013) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 18788633
+},
+{
+"id": "1vNmiiyM36T2w4zhRmjiAufgwGE1Fa9_l",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #17 (2013) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 22015728
+},
+{
+"id": "1-Rs7dsmTHRWn-NptbxF51fq9tylVZ9k_",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #18 (2013) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 25833442
+},
+{
+"id": "1Q0qltSBQlLQ9xs-hXS8I3_TNHA115ZBR",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #19 (2013) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 31528885
+},
+{
+"id": "1pAH23arr71e8-T8GG4mrybWbB3jtFtNj",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #20 (2013) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 23499673
+},
+{
+"id": "1EMgrvRja6wNfHS-EwD3ZsNHob37UD-NU",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #21 (2013) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 23491576
+},
+{
+"id": "19PnVOf07m24YkKo-9EfrReF4P9xL574h",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #22 (2013) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 25738471
+},
+{
+"id": "179Vj2GpK-uvRwjMO-SW166ACesZnIV3O",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #23 (2013) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 24795137
+},
+{
+"id": "1v0erfLYNfuru-P5EQ3eyN17EIWWCMdhu",
+"folder": false,
+"name": "Tropa dos Lanternas Verdes #24 (2013) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 32664316
+},
+{
+"id": "1_nfrDH6oyKNSHa10a79lOYP1UikVRfLH",
+"folder": false,
+"name": "Trpa Lntrns Vrdes #25 (2013) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 35914394
+},
+{
+"id": "1b-TYR8G2MfeW8l70MI2uQ_mJ9dJzltBN",
+"folder": false,
+"name": "Trpa Lntrns Vrdes #26 (2013) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 30190421
+},
+{
+"id": "1bFvffMkXAHHGej83YdqZMea1kVKj3RW3",
+"folder": false,
+"name": "Trpa Lntrns Vrdes #27 (2014) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 30093772
+},
+{
+"id": "1Namx9_X95PxJZ3OXd8Y9lnya2-uo_MWF",
+"folder": false,
+"name": "Trpa Lntrns Vrdes #28 (2014) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 31921773
+},
+{
+"id": "1TfSNmCHzw1HbkbS_HAl2kz-tx8ui_ct_",
+"folder": false,
+"name": "Trpa Lntrns Vrdes #29 (2014) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 37780915
+},
+{
+"id": "1fJ90EubXNjvQk9qdivwWJlXiZmdRGHYO",
+"folder": false,
+"name": "Trpa Lntrns Vrdes #30 (2014) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 35921226
+},
+{
+"id": "1dpq_DQlgKLo98SEEzW7nrgfwWYOT04ho",
+"folder": false,
+"name": "Trpa Lntrns Vrdes #31 (2014) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 34101083
+},
+{
+"id": "1MgmuAwq5NhXgtA9Sloetg9Zt6Dpd0VGG",
+"folder": false,
+"name": "Trpa Lntrns Vrdes #32 (2014) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 34435810
+},
+{
+"id": "1LlUddg8OQrI2Df-uDyqfA3kRiLztd5VJ",
+"folder": false,
+"name": "Trpa Lntrns Vrdes #33 (2014) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 31682753
+},
+{
+"id": "1a23d79XP68LQK6UaIRm3lv1P5PawFdfA",
+"folder": false,
+"name": "Trpa Lntrns Vrdes #34 (2014) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 34811763
+},
+{
+"id": "17SyVgs8LyGJ2avJ4FLc5OvxrsLE0dQn5",
+"folder": false,
+"name": "Trpa Lntrns Vrdes #35 (2014) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 40848468
+},
+{
+"id": "1qBB54ttDJSLImK1mLskklNDetyitw1XA",
+"folder": false,
+"name": "Trpa Lntrns Vrdes #36 (2014) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 33198048
+},
+{
+"id": "1HETfkqWGLRs0o7715rIErhxyQV29HDdZ",
+"folder": false,
+"name": "Trpa Lntrns Vrdes #37 (2014) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 30291872
+},
+{
+"id": "1RuukIfms8cNI9iaoy6c9tvsyWwsV8tPj",
+"folder": false,
+"name": "Trpa Lntrns Vrdes #38 (2015) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 31015793
+},
+{
+"id": "1pgT-Ljb3Lzo0j8vCzA808vVDN0nRTb7j",
+"folder": false,
+"name": "Trpa Lntrns Vrdes #39 (2015) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 30237313
+},
+{
+"id": "1ZY6fW09YfAEl2NRDrZ9mjprGsfMYxATR",
+"folder": false,
+"name": "Trpa Lntrns Vrdes #40 (2015) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 46538127
+},
+{
+"id": "16huvlXr5CK9XwxsrtiaEO1GmDddDJQQF",
+"folder": false,
+"name": "Trpa Lntrns Vrdes Anual #01 (2013) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 39107590
+},
+{
+"id": "19MxejDj2SE_Xbr76CqHpzoffybWituMF",
+"folder": false,
+"name": "Trpa Lntrns Vrdes Anual #02 (2014) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 57539122
+},
+{
+"id": "1tBIXnPRhDdvCoecqp4hjhclJE9B77D3T",
+"folder": false,
+"name": "Trpa Lntrns Vrdes Anual fm futuros (2014) (DarkseidClub).cbr",
+"path": "TROPA(2011)",
+"size": 38982461
+},
+{
+"id": "1uqv0cSUqNE4lJQb4e5OmCkhPpepGG60i",
+"folder": false,
+"name": "guia.txt",
+"path": "",
+"size": 145
+}
+],
+"bytes": 10601600886
+}
