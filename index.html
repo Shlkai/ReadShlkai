@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1E5C52">
+<meta name="theme-color" content="#0B0A0A">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Shikai">
@@ -12,45 +12,102 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 </head>
 <body>
+<!-- abertura (26.11·39): a lâmina corta a tela, o S se separa no corte, o selo 始解 carimba e a tela se abre em duas metades -->
+<style>
+#intro { position: fixed; inset: 0; z-index: 9999; pointer-events: auto; overflow: hidden; contain: strict; -webkit-tap-highlight-color: transparent; }
+#intro .ih { position: absolute; inset: -2px; background: radial-gradient(120% 80% at 50% 45%, #1A1514 0%, #0B0A0A 60%); will-change: transform; }
+#intro .ih.a { clip-path: polygon(0 0, 100% 0, 100% 41%, 0 59.4%); }
+#intro .ih.b { clip-path: polygon(0 59.4%, 100% 41%, 100% 100%, 0 100%); }
+#intro .ih::after { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(242,236,228,.07) 1px, transparent 1.2px); background-size: 6px 6px; mask-image: radial-gradient(70% 50% at 50% 50%, #000, transparent); -webkit-mask-image: radial-gradient(70% 50% at 50% 50%, #000, transparent); }
+#intro .ic { position: absolute; left: 50%; top: 50%; width: 260px; margin-left: -130px; margin-top: -56px; display: grid; justify-items: center; will-change: transform, opacity; animation: icUp .55s .62s cubic-bezier(.2,.9,.2,1) both; }
+#intro .mk-bg { fill: url(#iG); } #intro .mk-rim { fill: none; stroke: rgba(229,72,77,.3); stroke-width: .7; } #intro .mk-s { fill: #F2ECE4; stroke: #F2ECE4; stroke-width: .5; stroke-linejoin: round; } #intro .mk-cut { fill: #E5484D; } #intro .mk-gl { stroke: #fff; stroke-width: .4; stroke-linecap: round; opacity: .85; }
+#intro .imk { width: 112px; height: 112px; overflow: visible; animation: imkHit .32s .3s ease-out both; }
+#intro .imk .mk-up { transform: none; animation: imkCut .8s .3s cubic-bezier(.2,1.4,.3,1) both; }
+#intro .imk .mk-cut, #intro .imk .mk-gl { transform-box: view-box; transform-origin: 0 37px; animation: imkBlade .3s .22s cubic-bezier(.6,0,.2,1) both; }
+#intro .iwr { display: flex; align-items: center; gap: 12px; margin-top: 22px; height: 48px; }
+#intro .iwm { display: flex; font: 800 42px/1 "Bricolage Grotesque", "Avenir Next", system-ui, sans-serif; letter-spacing: -.035em; color: #F2ECE4; }
+#intro .iwm span { display: inline-block; animation: iLet .5s cubic-bezier(.2,.9,.2,1) both; animation-delay: calc(.78s + var(--i) * .045s); }
+#intro .ihk { display: grid; place-items: center; width: 27px; height: 48px; border-radius: 4px; background: #E5484D; color: #FFF4EC; font: 700 16px/1.04 "Shippori Mincho", "Noto Serif JP", "Yu Mincho", serif; writing-mode: vertical-rl; box-shadow: inset 0 0 0 2px rgba(255,255,255,.16), 0 6px 22px rgba(229,72,77,.35); animation: iStamp .42s 1.08s cubic-bezier(.3,1.5,.5,1) both; }
+#intro .itg { margin-top: 14px; font: 600 11px/1 "Onest", system-ui, sans-serif; letter-spacing: .32em; text-transform: uppercase; color: #A49B94; animation: iFade .5s 1.25s ease both; }
+#intro .isw { position: absolute; left: -20%; top: calc(50% + 5px); width: 140%; height: 0; rotate: -24deg; }
+#intro .isl { position: absolute; left: 0; top: -1.5px; width: 100%; height: 3px; transform-origin: 0 50%; background: linear-gradient(90deg, transparent, #E5484D 12%, #FFD9D2 50%, #E5484D 88%, transparent); box-shadow: 0 0 18px 2px rgba(229,72,77,.75), 0 0 60px 8px rgba(229,72,77,.35); animation: iSlash .55s .12s cubic-bezier(.7,0,.2,1) both; }
+#intro .ifl { position: absolute; inset: 0; background: radial-gradient(40% 30% at 50% 50%, rgba(255,230,220,.55), transparent 70%); opacity: 0; animation: iFlash .5s .3s ease-out both; }
+#intro.out .ih.a { animation: iOpenA .62s cubic-bezier(.7,0,.25,1) forwards; }
+#intro.out .ih.b { animation: iOpenB .62s cubic-bezier(.7,0,.25,1) forwards; }
+#intro.out .ic { animation: iOut .38s ease-in forwards; }
+#intro.out .isw, #intro.out .ifl { display: none; }
+#intro.out { pointer-events: none; }
+@keyframes iSlash { 0% { transform: scaleX(0); opacity: 1; } 55% { transform: scaleX(1); opacity: 1; height: 3px; } 100% { transform: scaleX(1); opacity: 0; height: 1px; } }
+@keyframes iFlash { 0% { opacity: 0; } 25% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes imkBlade { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes imkCut { 0% { transform: none; } 35% { transform: translate(5px, -4.2px); } 100% { transform: translate(1.3px, -1.1px); } }
+@keyframes imkHit { 0% { transform: none; } 30% { transform: translate(-2px, 2px) rotate(-2deg); } 60% { transform: translate(1px, -1px); } 100% { transform: none; } }
+@keyframes icUp { from { transform: none; } to { transform: translateY(-46px); } }
+@keyframes iLet { from { opacity: 0; transform: translateY(18px) skewX(-8deg); filter: blur(4px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes iStamp { 0% { opacity: 0; transform: scale(2.2) rotate(-14deg); } 70% { opacity: 1; transform: scale(.94) rotate(-3deg); } 100% { opacity: 1; transform: rotate(-3deg); } }
+@keyframes iFade { from { opacity: 0; transform: translateY(6px); } }
+@keyframes iOut { from { transform: translateY(-46px); } to { opacity: 0; transform: translateY(-46px) scale(1.08); filter: blur(3px); } }
+@keyframes iOpenA { to { transform: translate(-14%, -62%); } }
+@keyframes iOpenB { to { transform: translate(14%, 62%); } }
+@media (prefers-reduced-motion: reduce) { #intro, #intro * { animation-duration: .01s !important; animation-delay: 0s !important; } }
+</style>
+<div id="intro" aria-hidden="true"><div class="ih a"></div><div class="ih b"></div><i class="ifl"></i><div class="ic"><svg class="imk" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="iG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#262020"/><stop offset="1" stop-color="#0A0808"/></linearGradient><clipPath id="iUp"><path d="M-10 -10H58V10.7L-10 41.3Z"/></clipPath><clipPath id="iDn"><path d="M-10 41.3L58 10.7V58H-10Z"/></clipPath><path id="iS" transform="translate(24 24.4) scale(1.62) translate(-19.85 -18.1)" d="M25.6 12.6c-1.2-1.3-2.9-1.9-4.8-1.9-3 0-5.2 1.6-5.2 4 0 2.3 1.8 3.2 4.6 3.8 2 .4 2.6.8 2.6 1.6 0 .9-.9 1.5-2.4 1.5-1.6 0-2.9-.6-3.9-1.7l-2.1 2.4c1.4 1.6 3.5 2.4 5.9 2.4 3.4 0 5.7-1.7 5.7-4.3 0-2.4-1.7-3.3-4.6-3.9-1.9-.4-2.6-.7-2.6-1.5 0-.7.8-1.2 2-1.2 1.2 0 2.3.4 3.2 1.2z"/></defs><rect class="mk-bg" x="2" y="2" width="44" height="44" rx="11"/><rect class="mk-rim" x="2.4" y="2.4" width="43.2" height="43.2" rx="10.6"/><g class="mk-dn" clip-path="url(#iDn)"><use class="mk-s" href="#iS"/></g><g class="mk-up"><g clip-path="url(#iUp)"><use class="mk-s" href="#iS"/></g></g><path class="mk-cut" d="M-2 37.7 L24 25.3 L50 14.3 L24 26.7 Z"/><path class="mk-gl" d="M9 32.6 L38 19.6"/></svg><div class="iwr"><div class="iwm"><span style="--i:0">s</span><span style="--i:1">h</span><span style="--i:2">i</span><span style="--i:3">k</span><span style="--i:4">a</span><span style="--i:5">i</span></div><span class="ihk">始解</span></div><div class="itg">leitor de quadrinhos</div></div><div class="isw"><i class="isl"></i></div></div>
+<script>(function(){var el=document.getElementById('intro'),s={};try{s=JSON.parse(localStorage.getItem('shikai.settings')||'{}')}catch(e){}
+var last=0;try{last=+sessionStorage.getItem('shikai.introAt')||0}catch(e){}
+var force=/[#&]intro\b/.test(location.hash);
+if(!force&&(s.intro===false||Date.now()-last<6e5)){el.remove();return}
+try{sessionStorage.setItem('shikai.introAt',Date.now())}catch(e){}
+var done=false,t1,t2;function out(){if(done)return;done=true;clearTimeout(t1);el.classList.add('out');t2=setTimeout(function(){el.remove()},640)}
+t1=setTimeout(out,matchMedia('(prefers-reduced-motion: reduce)').matches?150:1650);
+el.addEventListener('pointerdown',out);window.__introOut=out;})();</script>
+
 <title>Shikai Estante</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <script>/* aparelho: phone | tablet (antes de pintar) */(function(){var d=document.documentElement,ua=navigator.userAgent,app=/ShikaiApp/.test(ua),c=matchMedia('(pointer: coarse)').matches||app,t=false;try{t=window.ShikaiAndroid&&ShikaiAndroid.isTablet?ShikaiAndroid.isTablet():c&&Math.min(screen.width,screen.height)>=600}catch(e){}d.classList.toggle('touch',c);d.classList.toggle('tablet',c&&t);d.classList.toggle('phone',c&&!t);d.classList.toggle('inapp',app);d.classList.add('acervo');})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@700&text=%E5%A7%8B%E8%A7%A3&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@700;800&text=%E5%A7%8B%E8%A7%A3&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Onest:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap">
 <style>
 /* Layout: uma estante — prateleira "continuar lendo" + grade de capas; leitor em tela cheia por cima. Motivo: retícula (screentone) de mangá. */
 :root {
-  --bg: #E9ECE5;
-  --surface: #F7F8F4;
+  --bg: #F2EDE6;
+  --surface: #FAF7F2;
   --raised: #FFFFFF;
-  --ink: #1A211F;
-  --muted: #5C6863;
-  --line: #D2D8CF;
-  --accent: #1E5C52;
-  --accent-ink: #F4FAF7;
-  --mark: #EFB72C;
-  --seal: #B8322A; --seal-ink: #F7EEE2;
+  --ink: #1A1514;
+  --muted: #6E645D;
+  --line: #DED5CB;
+  --accent: #C2262E;
+  --accent-ink: #FFF7F2;
+  --mark: #D99A1E;
+  --seal: #C2262E; --seal-ink: #FFF4EC;
   --danger: #A9402C;
-  --tone: rgba(26,33,31,.13);
-  --shadow: 0 1px 2px rgba(20,30,26,.08), 0 6px 18px rgba(20,30,26,.08);
+  --tone: rgba(26,21,20,.12);
+  --shadow: 0 1px 2px rgba(40,20,16,.08), 0 6px 18px rgba(40,20,16,.08);
   --font-display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
   --font-body: "Onest", "Segoe UI", system-ui, -apple-system, sans-serif;
   --r: 10px;
   --hero-filter: blur(28px) saturate(1.1) brightness(1.12) opacity(.75);
-  --hero-ink: #141A18;
-  --glass: rgba(20,30,26,.08);
+  --hero-ink: #1A1514;
+  --glass: rgba(40,20,16,.08);
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  --bg: #0B0E0D; --surface: #151A18; --raised: #1D2321; --ink: #EEF2EE; --muted: #97A39D; --line: #263030;
-  --accent: #74C4B2; --accent-ink: #0E1A17; --mark: #F2C24C; --seal: #D9483B; --seal-ink: #FBF1E6; --danger: #E5866F; --tone: rgba(231,236,231,.09);
-  --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35); --hero-filter: blur(24px) saturate(1.3) brightness(.74); --hero-ink: #F3F6F3; --glass: rgba(255,255,255,.14); color-scheme: dark; } }
+  --bg: #0B0A0A; --surface: #151312; --raised: #1F1C1B; --ink: #F2ECE4; --muted: #A49B94; --line: #2D2826;
+  --accent: #E5484D; --accent-ink: #FFFFFF; --mark: #E8B04A; --seal: #E5484D; --seal-ink: #FFF4EC; --danger: #FF8A7A; --tone: rgba(242,236,228,.08);
+  --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35); --hero-filter: blur(24px) saturate(1.3) brightness(.74); --hero-ink: #F6F1EA; --glass: rgba(255,255,255,.14); color-scheme: dark; } }
 :root[data-theme="dark"] {
-  --bg: #0B0E0D; --surface: #151A18; --raised: #1D2321; --ink: #EEF2EE; --muted: #97A39D; --line: #263030;
-  --accent: #74C4B2; --accent-ink: #0E1A17; --mark: #F2C24C; --seal: #D9483B; --seal-ink: #FBF1E6; --danger: #E5866F; --tone: rgba(231,236,231,.09);
-  --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35); --hero-filter: blur(24px) saturate(1.3) brightness(.74); --hero-ink: #F3F6F3; --glass: rgba(255,255,255,.14); color-scheme: dark; }
+  --bg: #0B0A0A; --surface: #151312; --raised: #1F1C1B; --ink: #F2ECE4; --muted: #A49B94; --line: #2D2826;
+  --accent: #E5484D; --accent-ink: #FFFFFF; --mark: #E8B04A; --seal: #E5484D; --seal-ink: #FFF4EC; --danger: #FF8A7A; --tone: rgba(242,236,228,.08);
+  --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35); --hero-filter: blur(24px) saturate(1.3) brightness(.74); --hero-ink: #F6F1EA; --glass: rgba(255,255,255,.14); color-scheme: dark; }
 
+/* cor de destaque (26.11·39): carmesim (padrão, preto e vermelho) · jade (a antiga) · ouro */
+:root[data-accent="jade"] { --accent: #1E5C52; --accent-ink: #F4FAF7; }
+:root[data-accent="ouro"] { --accent: #A8740F; --accent-ink: #FFF9EC; --seal: #A8740F; }
+@media (prefers-color-scheme: dark) { :root[data-accent="jade"]:not([data-theme="light"]) { --accent: #74C4B2; --accent-ink: #0E1A17; } :root[data-accent="ouro"]:not([data-theme="light"]) { --accent: #E8B04A; --accent-ink: #1A1206; --seal: #E8B04A; } }
+:root[data-theme="dark"][data-accent="jade"] { --accent: #74C4B2; --accent-ink: #0E1A17; }
+:root[data-theme="dark"][data-accent="ouro"] { --accent: #E8B04A; --accent-ink: #1A1206; --seal: #E8B04A; }
+
+.accseg i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--c); margin-right: 6px; vertical-align: -1px; }
 [hidden] { display: none !important; }
 * { box-sizing: border-box; }
 html, body { height: 100%; }
@@ -69,13 +126,20 @@ svg.i { width: 20px; height: 20px; flex: none; stroke: currentColor; fill: none;
 .brand { align-items: center !important; gap: 9px !important; }
 .brand .mark { width: 34px; height: 34px; flex: none; overflow: visible; transition: transform .35s cubic-bezier(.3,1.6,.5,1); }
 .brand:hover .mark { transform: rotate(-6deg) scale(1.06); }
-.mk-bg { fill: #121212; stroke: color-mix(in srgb, var(--seal) 55%, #121212); stroke-width: 1; }
-.mk-s { fill: #F4EDE2; }
-.mk-cut { fill: var(--seal); }
+/* logo (26.11·39): S cortado pela lâmina, metade de cima deslizando no corte */
+.mk-bg { fill: url(#mkG); }
+.mk-rim { fill: none; stroke: rgba(229,72,77,.3); stroke-width: .7; }
+.mk-s { fill: #F2ECE4; stroke: #F2ECE4; stroke-width: .5; stroke-linejoin: round; }
+.mk-up { transform: translate(1.3px, -1.1px); transition: transform .45s cubic-bezier(.2,.9,.2,1.2); }
+.brand:hover .mk-up { transform: translate(2.4px, -1.9px); }
+.mk-cut { fill: #E5484D; }
+.mk-gl { stroke: #fff; stroke-width: .4; stroke-linecap: round; opacity: .85; }
+.brand .hanko { display: grid; place-items: center; width: 19px; height: 34px; padding: 0; border-radius: 3px; background: var(--seal); color: var(--seal-ink); font: 700 11.5px/1.04 "Shippori Mincho", "Noto Serif JP", "Yu Mincho", serif; letter-spacing: .02em; writing-mode: vertical-rl; text-transform: none; transform: rotate(-3deg); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.16); align-self: center; }
 .brand .kanji { display: inline-block; writing-mode: vertical-rl; font: 700 11px/1 "Shippori Mincho", "Noto Serif JP", "Yu Mincho", "Hiragino Mincho ProN", serif; letter-spacing: .12em; color: var(--seal); text-transform: none; padding: 1px 0 1px 7px; margin-left: -2px; border-left: 1px solid color-mix(in srgb, var(--seal) 45%, transparent); align-self: center; }
 .brand .wm span, .brand .wm { font-size: inherit; color: inherit; letter-spacing: inherit; text-transform: none; }
 @media (pointer: fine) { #tapHint { display: none !important; } }
 .brand .wm { position: relative; font: 800 25px/1 var(--font-display); letter-spacing: -.035em; color: var(--ink); white-space: nowrap; }
+.wm-b::before { display: none; }
 .wm-b { position: relative; z-index: 0; }
 .wm-b::before { content: ""; position: absolute; z-index: -1; left: -2px; right: -3px; bottom: 1px; height: .42em; background: var(--seal); opacity: .9; height: .2em; bottom: -1px; border-radius: 0; clip-path: polygon(0 55%, 100% 0, 96% 100%, 0 100%); transform: skewX(-12deg) rotate(-1.5deg); transform-origin: left; transition: transform .4s cubic-bezier(.2,.8,.2,1); }
 .brand:hover .wm-b::before { transform: skewX(-12deg) rotate(-1.5deg) scaleX(1.06); }
@@ -1411,7 +1475,7 @@ html.tablet .reader .ropts { border-radius: 26px; }
 
 <header class="top" id="top">
   <div class="top-in">
-    <a class="brand" href="#" id="home" aria-label="Shikai, início"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><defs><filter id="mkInk" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.1"/></filter><clipPath id="mkUp"><path d="M0 0H40V12.2L0 27.2Z"/></clipPath><clipPath id="mkDn"><path d="M0 27.2L40 12.2V40H0Z"/></clipPath></defs><g filter="url(#mkInk)"><rect class="mk-bg" x="4" y="4" width="32" height="32" rx="3"/></g><g clip-path="url(#mkDn)"><path class="mk-s" transform="translate(20 20) scale(1.3) translate(-19.85 -18.1)" d="M25.6 12.6c-1.2-1.3-2.9-1.9-4.8-1.9-3 0-5.2 1.6-5.2 4 0 2.3 1.8 3.2 4.6 3.8 2 .4 2.6.8 2.6 1.6 0 .9-.9 1.5-2.4 1.5-1.6 0-2.9-.6-3.9-1.7l-2.1 2.4c1.4 1.6 3.5 2.4 5.9 2.4 3.4 0 5.7-1.7 5.7-4.3 0-2.4-1.7-3.3-4.6-3.9-1.9-.4-2.6-.7-2.6-1.5 0-.7.8-1.2 2-1.2 1.2 0 2.3.4 3.2 1.2z"/></g><g transform="translate(1.25 -.47)"><g clip-path="url(#mkUp)"><path class="mk-s" transform="translate(20 20) scale(1.3) translate(-19.85 -18.1)" d="M25.6 12.6c-1.2-1.3-2.9-1.9-4.8-1.9-3 0-5.2 1.6-5.2 4 0 2.3 1.8 3.2 4.6 3.8 2 .4 2.6.8 2.6 1.6 0 .9-.9 1.5-2.4 1.5-1.6 0-2.9-.6-3.9-1.7l-2.1 2.4c1.4 1.6 3.5 2.4 5.9 2.4 3.4 0 5.7-1.7 5.7-4.3 0-2.4-1.7-3.3-4.6-3.9-1.9-.4-2.6-.7-2.6-1.5 0-.7.8-1.2 2-1.2 1.2 0 2.3.4 3.2 1.2z"/></g></g><path class="mk-cut" d="M2.6 27.4 L37.6 13.4 L36.2 14.9 Z"/></svg><span class="wm"><span class="wm-a">shi</span><span class="wm-b">kai</span></span><span class="kanji" aria-hidden="true">始解</span><span class="tagline">leitor de quadrinhos</span></a>
+    <a class="brand" href="#" id="home" aria-label="Shikai, início"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="mkG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#262020"/><stop offset="1" stop-color="#0A0808"/></linearGradient><clipPath id="mkUp"><path d="M-10 -10H58V10.7L-10 41.3Z"/></clipPath><clipPath id="mkDn"><path d="M-10 41.3L58 10.7V58H-10Z"/></clipPath><path id="mkS" transform="translate(24 24.4) scale(1.62) translate(-19.85 -18.1)" d="M25.6 12.6c-1.2-1.3-2.9-1.9-4.8-1.9-3 0-5.2 1.6-5.2 4 0 2.3 1.8 3.2 4.6 3.8 2 .4 2.6.8 2.6 1.6 0 .9-.9 1.5-2.4 1.5-1.6 0-2.9-.6-3.9-1.7l-2.1 2.4c1.4 1.6 3.5 2.4 5.9 2.4 3.4 0 5.7-1.7 5.7-4.3 0-2.4-1.7-3.3-4.6-3.9-1.9-.4-2.6-.7-2.6-1.5 0-.7.8-1.2 2-1.2 1.2 0 2.3.4 3.2 1.2z"/></defs><rect class="mk-bg" x="2" y="2" width="44" height="44" rx="11"/><rect class="mk-rim" x="2.4" y="2.4" width="43.2" height="43.2" rx="10.6"/><g class="mk-dn" clip-path="url(#mkDn)"><use class="mk-s" href="#mkS"/></g><g class="mk-up"><g clip-path="url(#mkUp)"><use class="mk-s" href="#mkS"/></g></g><path class="mk-cut" d="M-2 37.7 L24 25.3 L50 14.3 L24 26.7 Z"/><path class="mk-gl" d="M9 32.6 L38 19.6"/></svg><span class="wm"><span class="wm-a">shi</span><span class="wm-b">kai</span></span><span class="hanko" aria-hidden="true">始解</span><span class="tagline">leitor de quadrinhos</span></a>
     <nav class="tabs" id="tabs" aria-label="Seções"><button data-view="inicio">Início</button><button data-view="manga">Mangás</button><button data-view="hq">HQs</button><button data-view="livro">Livros</button><button data-view="fav">Favoritos</button><button data-view="tudo">Estante</button><span class="tabink" id="tabInk" aria-hidden="true"></span></nav>
     <button class="btn icon ghost" id="qBtn" aria-label="Buscar"><svg class="i"><use href="#i-search"/></svg></button>
     <label class="search" for="q"><svg class="i"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Buscar título, autor, série ou categoria" autocomplete="off"></label>
@@ -1531,6 +1595,8 @@ html.tablet .reader .ropts { border-radius: 26px; }
     <div class="group">
       <h4>Aparência</h4>
       <div class="srow">Tema <div class="seg" id="themeSeg"><button data-v="auto">Automático</button><button data-v="light">Claro</button><button data-v="dark">Escuro</button></div></div>
+      <div class="srow">Cor de destaque <div class="seg accseg" id="accentSeg"><button data-v="carmesim"><i style="--c:#E5484D"></i>Carmesim</button><button data-v="jade"><i style="--c:#74C4B2"></i>Jade</button><button data-v="ouro"><i style="--c:#E8B04A"></i>Ouro</button></div></div>
+      <div class="srow">Animação ao abrir <div class="seg" id="introSeg"><button data-v="1">Ligada</button><button data-v="0">Desligada</button></div></div>
     </div>
     <div class="group">
       <h4>Jeito de ler</h4>
@@ -1736,7 +1802,7 @@ const natural = (a, b) => naturalColl.compare(a, b);
 const fmtSize = b => b > 1e9 ? (b / 1e9).toFixed(1).replace('.', ',') + ' GB' : (b / 1e6).toFixed(b > 1e8 ? 0 : 1).replace('.', ',') + ' MB';
 
 /* ---------------- configurações (local) ---------------- */
-const DEFAULTS = { v: 2, theme: 'dark', mangaDir: 'rtl', hqDir: 'ltr', kind: 'auto', gkey: '', glinks: [], gauto: false, glast: 0, sort: 'added', bg: 'preto', fit: 'tela', layout: 'unica', seenTapHint: false, swipe: 'ambos', bubble: true, bubSens: 'normal', bubZoom: '2.8', awake: true, autoCalm: true, nextPrompt: true, maxGB: 4, turn: 'curl', enh: 'auto', vgap: false, skip: [], bk: { size: 19, font: 'serif', lh: '1.65', theme: 'papel', cols: 'auto' } };
+const DEFAULTS = { v: 2, theme: 'dark', accent: 'carmesim', intro: true, mangaDir: 'rtl', hqDir: 'ltr', kind: 'auto', gkey: '', glinks: [], gauto: false, glast: 0, sort: 'added', bg: 'preto', fit: 'tela', layout: 'unica', seenTapHint: false, swipe: 'ambos', bubble: true, bubSens: 'normal', bubZoom: '2.8', awake: true, autoCalm: true, nextPrompt: true, maxGB: 4, turn: 'curl', enh: 'auto', vgap: false, skip: [], bk: { size: 19, font: 'serif', lh: '1.65', theme: 'papel', cols: 'auto' } };
 let S = { ...DEFAULTS };
 try { S = { ...DEFAULTS, ...JSON.parse(localStorage.getItem('shikai.settings') || '{}') }; } catch (e) {}
 if (S.v !== 2) { S.v = 2; S.theme = 'dark'; }
@@ -1747,6 +1813,7 @@ const saveS = () => { try { localStorage.setItem('shikai.settings', JSON.stringi
 function applyTheme() {
   const r = document.documentElement;
   if (S.theme === 'auto') r.removeAttribute('data-theme'); else r.setAttribute('data-theme', S.theme);
+  if (!S.accent || S.accent === 'carmesim') r.removeAttribute('data-accent'); else r.setAttribute('data-accent', S.accent);
 }
 applyTheme();
 
@@ -3478,7 +3545,7 @@ $('#eDelYes').onclick = async () => {
 
 /* ---------------- configurações ---------------- */
 function openSettings(focusDrive) {
-  segSet($('#themeSeg'), S.theme); segSet($('#mangaDirSeg'), S.mangaDir); segSet($('#hqDirSeg'), S.hqDir); segSet($('#kindSeg'), S.kind);
+  segSet($('#themeSeg'), S.theme); segSet($('#accentSeg'), S.accent || 'carmesim'); segSet($('#introSeg'), S.intro === false ? '0' : '1'); segSet($('#mangaDirSeg'), S.mangaDir); segSet($('#hqDirSeg'), S.hqDir); segSet($('#kindSeg'), S.kind);
   $('#gkey').value = S.gkey; $('#gAuto').checked = S.gauto; $('#gCovers').checked = S.covers !== false; $('#gCoversCell').checked = !!S.coversCell; covTxt(); $('#sBub').checked = S.bubble; segSet($('#sSwipe'), S.swipe || 'ambos'); $('#sAwake').checked = S.awake; $('#sWheel').checked = S.wheel !== false; $('#sCalm').checked = S.autoCalm; $('#sNext').checked = S.nextPrompt; $('#wipeConfirm').hidden = true;
   renderLinks(); updateUsage();
   $('#setDlg').showModal();
@@ -3486,6 +3553,8 @@ function openSettings(focusDrive) {
 }
 $('#setBtn').onclick = () => openSettings();
 segBind($('#themeSeg'), v => { S.theme = v; saveS(); applyTheme(); });
+segBind($('#accentSeg'), v => { S.accent = v; saveS(); applyTheme(); });
+segBind($('#introSeg'), v => { S.intro = v === '1'; saveS(); try { localStorage.setItem('shikai.intro', S.intro ? '1' : '0'); } catch (e) {} });
 segBind($('#mangaDirSeg'), v => { S.mangaDir = v; saveS(); });
 segBind($('#hqDirSeg'), v => { S.hqDir = v; saveS(); });
 segBind($('#kindSeg'), v => { S.kind = v; saveS(); });
