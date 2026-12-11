@@ -1,0 +1,929 @@
+{
+"root": "1-0-G5WCbZH5WG7Iz2ZVLlw2mlaSUp0cP",
+"folders": [
+{
+"id": "1-0-G5WCbZH5WG7Iz2ZVLlw2mlaSUp0cP",
+"path": "",
+"n": 12
+},
+{
+"id": "1-21N9MnAvBfamdaX0xvK2OY2Sq1XA8jF",
+"path": "1 - DC - All In",
+"n": 1
+},
+{
+"id": "1sk3s0Qfh82T43FeLcrc-333v06yLNcZx",
+"path": "10 - Arqueiro Verde Absoluto",
+"n": 3
+},
+{
+"id": "11NtsF-LJEx7JwAn7XT5zXU5fpuFxpXgt",
+"path": "11 - Mulher Gato Absoluta",
+"n": 1
+},
+{
+"id": "1-3KxZaPPh5jb1nxgvV0UXMoaO2I1zjMD",
+"path": "2 - Batman Absoluto",
+"n": 25
+},
+{
+"id": "1-5HIjJ0WkgbyfhmX-nZe6PqHHe46qxKR",
+"path": "3 - Mulher Maravilha Absoluta",
+"n": 24
+},
+{
+"id": "1-5WTNFQ7RfC1BI2UTAx8XkQtISN4oRqq",
+"path": "4 - Superman Absoluto",
+"n": 22
+},
+{
+"id": "1-8-0Mjqct6YlIUYTq3FolY8VkrlADoIM",
+"path": "5 - Flash Absoluto",
+"n": 18
+},
+{
+"id": "1EOSi4Fjl8c6RUWbXko4XAEGzF_-w_k_h",
+"path": "6 - Caçador de Marte Absoluto",
+"n": 8
+},
+{
+"id": "1GiHlj7WeK0AcgJCaBqxKr2YIOI6KyE7a",
+"path": "7 - Lanterna Verde Absoluta",
+"n": 18
+},
+{
+"id": "13M0TC6dzXvhH72k5sqVPpDG9x6ehZTCa",
+"path": "8 - DC: Tudo ou Nada Especial #1",
+"n": 1
+},
+{
+"id": "1oo0q_ct6--2SeCXkQJRYc4kepWfY_RRE",
+"path": "9 - Mal Absoluto",
+"n": 1
+}
+],
+"files": [
+{
+"id": "1-8SAoB2wPI3rEH3bdwMjWTOHKooxQlGQ",
+"folder": false,
+"name": "DC All In Especial #01 (2024) (SoQuadrinhos).cbz",
+"path": "1 - DC - All In",
+"size": 87361840
+},
+{
+"id": "1SX7kjl2caAFCmZH0_X7Ri0BgWRl2Ms4n",
+"folder": false,
+"name": "Arqueiro Verde Absoluto #01 (2026) (DarkseidClub).cbr.7z",
+"path": "10 - Arqueiro Verde Absoluto",
+"size": 66038065
+},
+{
+"id": "1aXv1mtbK1B992qEzzH9fKXPmNP0rHgh5",
+"folder": false,
+"name": "Arqueiro Verde Absoluto #2 (2026) (DarkseidClub).cbr.7z",
+"path": "10 - Arqueiro Verde Absoluto",
+"size": 75972347
+},
+{
+"id": "1R1mtD3uqmXIz_hBEAZUV0iJeJFyMkZma",
+"folder": false,
+"name": "Arqueiro Verde Absoluto #3 (2026) (DarkseidClub).cbr.zip",
+"path": "10 - Arqueiro Verde Absoluto",
+"size": 56413164
+},
+{
+"id": "1SLfOZpk9MC-BCt278EHJrxL_Q1gUw62w",
+"folder": false,
+"name": "Mulher Gato Absoluta #1 (2026) (Darkseid Club).cbr",
+"path": "11 - Mulher Gato Absoluta",
+"size": 57226129
+},
+{
+"id": "1-yiVk_kv6pLEzU6dzjYS06FG2KvZFrzV",
+"folder": false,
+"name": "Batman Absoluto #1 (2024) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 80156432
+},
+{
+"id": "1DDDA6RvmNliGAZe8OUAWecnsxCIqRi9_",
+"folder": false,
+"name": "Batman Absoluto #10 (2025) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 44135834
+},
+{
+"id": "1wwjNqvpiRNqEcKcWtAIhXvpZqQXff186",
+"folder": false,
+"name": "Batman Absoluto #11 (2025) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 48092308
+},
+{
+"id": "1gwwXpudmerEOr5PwITTA0dBN6cvazJpg",
+"folder": false,
+"name": "Batman Absoluto #12 (2025) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 37996626
+},
+{
+"id": "1OM-y33ZJKbDnRFasmAzxnF52aiTNm9eJ",
+"folder": false,
+"name": "Batman Absoluto #13 (2025) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 40155121
+},
+{
+"id": "1lHsL6wgEgF3vyBFqot7SVpVIvcJDVTvq",
+"folder": false,
+"name": "Batman Absoluto #13.5 (2025) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 99505882
+},
+{
+"id": "1anlwlk456SwYECypZGV-6GQDEr9uKieo",
+"folder": false,
+"name": "Batman Absoluto #14 (2025) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 62915172
+},
+{
+"id": "18VqLToJMvetPG9mLTBOpepNoEVenZ-_M",
+"folder": false,
+"name": "Batman Absoluto #15 (2025) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 43159791
+},
+{
+"id": "1YboPHunKXg1ZVcs02d9TP2-HQfel_KYT",
+"folder": false,
+"name": "Batman Absoluto #15.5 (2025) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 52429303
+},
+{
+"id": "1nx1suvEq69B2IxDHZIurkD4EBsoPYCTj",
+"folder": false,
+"name": "Batman Absoluto #16 (2025) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 46688682
+},
+{
+"id": "1HYlUc-2mRCgcHRHQ1ZJCyMfDHl4cL2rF",
+"folder": false,
+"name": "Batman Absoluto #17 (2025) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 67903594
+},
+{
+"id": "1pHivFl1i_pmHHeqxXjL4m60bvKCJWAT_",
+"folder": false,
+"name": "Batman Absoluto #18 (2026) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 66737223
+},
+{
+"id": "1wgjOkbM-JFJaGHQO4d9SGEJDH4uKrFCE",
+"folder": false,
+"name": "Batman Absoluto #19 (2026) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 46028168
+},
+{
+"id": "1-yznXaCyWb5RFu-qnotcYw18FRUt1d-O",
+"folder": false,
+"name": "Batman Absoluto #2 (2024) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 47574441
+},
+{
+"id": "1zXt48KqOjy-xUavbDWpXYe0u1OR_PHp9",
+"folder": false,
+"name": "Batman Absoluto #20 (2026) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 44996238
+},
+{
+"id": "1a2zOg9h3U1XWEGJmR8ytbRA7tZ6A7N-S",
+"folder": false,
+"name": "Batman Absoluto #21 (2026) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 39740575
+},
+{
+"id": "1GV-57meD8jWR8dANqDNkU5XiMISbhaX0",
+"folder": false,
+"name": "Batman Absoluto #22 (2026) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 58093851
+},
+{
+"id": "1kEVz5cYI2VVVPMZQCK0qRz1501qVaD0K",
+"folder": false,
+"name": "Batman Absoluto #23 (2026) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 49513441
+},
+{
+"id": "106XcNukcjKuamHVYGZe5RNVrN53Zlhen",
+"folder": false,
+"name": "Batman Absoluto #3 (2024) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 44646325
+},
+{
+"id": "107QrLoNUoXAU6cfQ9pV7QmK43n5YmaC0",
+"folder": false,
+"name": "Batman Absoluto #4 (2024) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 45461886
+},
+{
+"id": "108IvRxYcS8XJIGqpjOHDAU3tsL2F7OB6",
+"folder": false,
+"name": "Batman Absoluto #5 (2025) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 43943272
+},
+{
+"id": "10GvC-d3FbRzAKtzmK-X30TDNFvMbdWN8",
+"folder": false,
+"name": "Batman Absoluto #6 (2025) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 39682080
+},
+{
+"id": "1JJGKYkuLrTEicn4Ik5SWG0V2nO91xfYU",
+"folder": false,
+"name": "Batman Absoluto #7 (2025) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 43349915
+},
+{
+"id": "13OwSXq1K9t0avXhijSTiJgKh3wOK53V1",
+"folder": false,
+"name": "Batman Absoluto #8 (2025) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 40633471
+},
+{
+"id": "17WRAP-6Cign1AlC_T3wMB05HEW6sIH_J",
+"folder": false,
+"name": "Batman Absoluto #9 (2025) (DarkseidClub).cbr",
+"path": "2 - Batman Absoluto",
+"size": 42873354
+},
+{
+"id": "1-ZZZWi-N_5m9HRUNk1QFjN3dcXtbu9hx",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #1 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 58296205
+},
+{
+"id": "1ETrS7DKZLoA6ra_VRwJusyRPilGjuW3m",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #10 (2024) (DarkseidClub)(2).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 43620671
+},
+{
+"id": "1cTsHb6_gkiOuGHf4ab7o031h49fholpv",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #11 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 44052221
+},
+{
+"id": "1GI2E1E1gTVwITgda1K7EeZOJDFGH1Hui",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #12 (2025) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 50906132
+},
+{
+"id": "1Q6g_98Icjkubx6eNFq_pIKlTf5ErNtTb",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #13 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 41696514
+},
+{
+"id": "1Gu0Zxd4YCo8GuqHcQBcYO_DvbJAlnfSY",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #14 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 40780908
+},
+{
+"id": "1MarimYWNRruImNf3U8Vd9NY3q7bcFkUk",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #15 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 48010979
+},
+{
+"id": "1-Rcc9r5krNYr9rOy0Mj5E0ZJbB1VnXyk",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #16 (2024) (DarkseidClub)(2).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 50327663
+},
+{
+"id": "17HGKQBrUhWLx782FlRqL39EL6fovsuze",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #16.5 2026 (2026) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 49732987
+},
+{
+"id": "19YK9f7o3TiZh7TAey5p9XG9qTPJvnbUf",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #17 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 51282553
+},
+{
+"id": "15t_A7LdA4bJ4NORXIUQwXmNTXlflWD5X",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #18 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 43334816
+},
+{
+"id": "1uadM_olFgYUNlIdYqv0azw7ZfYJQYXI_",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #19 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 46999370
+},
+{
+"id": "1-bYuWmv4Zj5CpynfihpoQ8VNoifPfwOi",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #2 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 46453292
+},
+{
+"id": "1ZLT3WdZz9Bl2oYPG3oqbAO0u7CLWqm8W",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #20 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 40517078
+},
+{
+"id": "1-s2KqcTHhbj9xouYcGVQW3yKh02gYijN",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #21 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 42818503
+},
+{
+"id": "13Wd1tLV2mEw55FK-nlh5lObP7b5FAoEp",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #22 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 44348582
+},
+{
+"id": "1EkAy2C4mpeTxQfvhAHpjk1AahbJaOT3x",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #23 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 41223316
+},
+{
+"id": "1-bbf4Sx64QArg-GXAsD8XDyLxXx-L4Er",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #3 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 51689097
+},
+{
+"id": "1-i9JmaO3WkECjmNzMOVVf7Slzkyw6sEn",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #4 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 46769517
+},
+{
+"id": "1-sZkT2l3GSL7pBqG9RivzL1pCtqza13M",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #5 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 44373899
+},
+{
+"id": "1-vXq4V7-n3_1KZ0XByq80jN6j60vb7xe",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #6 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 39266835
+},
+{
+"id": "1TRMwmI7sBrlEjR-HepM-JEIH7hCUJZBt",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #7 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 37176358
+},
+{
+"id": "14z228rQsyVCeCeTfxPtFUOj98fizQf_f",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #8 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 46075731
+},
+{
+"id": "1AKlMSNOTgbbbJWKV99BMmf3jnmLgLtb1",
+"folder": false,
+"name": "Mulher Maravilha Absoluta #9 (2024) (DarkseidClub).cbr",
+"path": "3 - Mulher Maravilha Absoluta",
+"size": 41759723
+},
+{
+"id": "10HZiqSVqAKgxF-GL451nsPE-vEqgc_aH",
+"folder": false,
+"name": "Superman Absoluto #1 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 65311380
+},
+{
+"id": "1YC1IHE7QBZHNxmQ9v35voG7ls65fkaa8",
+"folder": false,
+"name": "Superman Absoluto #10 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 44848593
+},
+{
+"id": "1BO_FgWxzvW9yREBgFG9nxcc3G2u9QBLL",
+"folder": false,
+"name": "Superman Absoluto #11 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 48976413
+},
+{
+"id": "1eCqFfCO4Y2Vhl5f9UetuncedqMR4uieb",
+"folder": false,
+"name": "Superman Absoluto #12 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 43597788
+},
+{
+"id": "1Z2487hrWVQNSvz6S3zm_TVUS2TCHbrA1",
+"folder": false,
+"name": "Superman Absoluto #13 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 48218207
+},
+{
+"id": "1d8B7Mymm7VG_y0E0xIW0mgmTKTQ2bYRn",
+"folder": false,
+"name": "Superman Absoluto #14 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 46783198
+},
+{
+"id": "1CiOxo8vr6RCXf5b-SxKos-9ACgOw3yiQ",
+"folder": false,
+"name": "Superman Absoluto #15 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 43713249
+},
+{
+"id": "1eqKwH3nRwXWD9U-VcBgeZC7HNK7d9jlS",
+"folder": false,
+"name": "Superman Absoluto #16 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 48164924
+},
+{
+"id": "1nHIP7ut7zUZGkxVbYIYJaTcw6qR8OOyn",
+"folder": false,
+"name": "Superman Absoluto #17 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 46240493
+},
+{
+"id": "1DCJg-N-R3yQ8VVH9XXXay1jxPXYWw9hB",
+"folder": false,
+"name": "Superman Absoluto #18 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 46625123
+},
+{
+"id": "1iYTMXV7Vks38dpJBF7vfYsUBSFKhiVx7",
+"folder": false,
+"name": "Superman Absoluto #19 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 43546570
+},
+{
+"id": "10N9h2l0CsRTPAUNcUsjWYabr0bYtYpXP",
+"folder": false,
+"name": "Superman Absoluto #2 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 45314325
+},
+{
+"id": "1JRD6AvbMGDPrYnly7AYDUsec78hcnipH",
+"folder": false,
+"name": "Superman Absoluto #20 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 51858104
+},
+{
+"id": "1hUzhraYgx4wrZnyCdGL3l1cHxdnK1EKQ",
+"folder": false,
+"name": "Superman Absoluto #21 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 48141329
+},
+{
+"id": "1dy-VCPI_SIKbvADxYtto3texzYDk3Nza",
+"folder": false,
+"name": "Superman Absoluto #22 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 50792463
+},
+{
+"id": "10QI8v4fJtBnWfD0Xqe2pUABv7khzJ1ZT",
+"folder": false,
+"name": "Superman Absoluto #3 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 43559983
+},
+{
+"id": "10RUSwqhB89m4WGMkz6VYK4nLo0eZ5k-7",
+"folder": false,
+"name": "Superman Absoluto #4 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 43010379
+},
+{
+"id": "10Rf9G8dvjIaFbhJYOadc__DMUmDwUadp",
+"folder": false,
+"name": "Superman Absoluto #5 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 45597178
+},
+{
+"id": "1HCUP8g5EZsrivAa9SUYvz2jLWPus88Xn",
+"folder": false,
+"name": "Superman Absoluto #6 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 45218396
+},
+{
+"id": "168ogibfcxpJi0pMpj4xEF69Vj699tPbV",
+"folder": false,
+"name": "Superman Absoluto #7 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 44412370
+},
+{
+"id": "168kEn7SfxVyweF7csF4NlwFFGBqVs1jB",
+"folder": false,
+"name": "Superman Absoluto #8 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 42373874
+},
+{
+"id": "1BmTdUa2QluFZnxZlp6w6LJeLkUzVSMCT",
+"folder": false,
+"name": "Superman Absoluto #9 (2024) (DarkseidClub).cbr",
+"path": "4 - Superman Absoluto",
+"size": 41097896
+},
+{
+"id": "10Y7OeHDl6PoB3QVOEru85Hi5Jn7a53JT",
+"folder": false,
+"name": "Flash Absoluto #1 (2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 55067479
+},
+{
+"id": "1XtRDWYLgVoZFTqRN-_6MlnnvdhnqOuVj",
+"folder": false,
+"name": "Flash Absoluto #10 (2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 40005916
+},
+{
+"id": "11YHlqDqQrJgaEoF3xMDsowmTYmeourRy",
+"folder": false,
+"name": "Flash Absoluto #11(2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 46006170
+},
+{
+"id": "1oH9au_nmGlOkfZBVZ_J8XjHeq24Yf7JD",
+"folder": false,
+"name": "Flash Absoluto #12 (2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 44030899
+},
+{
+"id": "1j4suvEGGCyC8FwMUg23R0rgw7QlUV1hC",
+"folder": false,
+"name": "Flash Absoluto #13 (2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 48325167
+},
+{
+"id": "1YoAsG5aJgJMMLLDHYzGIzJjwOH7FpRTg",
+"folder": false,
+"name": "Flash Absoluto #14 (2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 46512156
+},
+{
+"id": "1T5jU2MdSYTPK1ANVWm-pZII3VpOR8l2-",
+"folder": false,
+"name": "Flash Absoluto #15 (2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 41763514
+},
+{
+"id": "1Yzpoepa-BwcE1pPgU9IYcNn6TBMl76iG",
+"folder": false,
+"name": "Flash Absoluto #16 (2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 49358302
+},
+{
+"id": "16SKuqDjew6DLMsacdpt1-1J7wQWe58sp",
+"folder": false,
+"name": "Flash Absoluto #17 (2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 45650694
+},
+{
+"id": "1_uBlCQi1H0bOgiLhLgXrv-N5iNoM7HJ4",
+"folder": false,
+"name": "Flash Absoluto #18 (2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 54861011
+},
+{
+"id": "1NQl2LBjyLnQuxpb8DklC7A2WSEpV6pk9",
+"folder": false,
+"name": "Flash Absoluto #2 (2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 42087292
+},
+{
+"id": "14b_OB35NRJSk71YXmBR7QCDcn9hAKaZs",
+"folder": false,
+"name": "Flash Absoluto #3 (2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 39018823
+},
+{
+"id": "19GdPUm5hkWOGZBcoiP4_i_TTLKn6MMiR",
+"folder": false,
+"name": "Flash Absoluto #4 (2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 34657751
+},
+{
+"id": "1CjgAAWb76riy5LpsVWllpYfd-BGYS-Qd",
+"folder": false,
+"name": "Flash Absoluto #5 (2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 33180394
+},
+{
+"id": "1BcxRrjF3x01Wt6FwK_nYAqA6QVWTwBcO",
+"folder": false,
+"name": "Flash Absoluto #6 (2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 29492658
+},
+{
+"id": "1fbVlPgzhVzXWQqUGWO2s-ScI0HHjn7DA",
+"folder": false,
+"name": "Flash Absoluto #7 (2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 45604991
+},
+{
+"id": "18RZmNR6Rry379YQQ2oKRmd93Yu-IF8R_",
+"folder": false,
+"name": "Flash Absoluto #8 (2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 46579791
+},
+{
+"id": "1o8dl0_0YO2jTpzAPmJlUWH0e_cO4r-Qk",
+"folder": false,
+"name": "Flash Absoluto #9 (2025) (DarkseidClub).cbr",
+"path": "5 - Flash Absoluto",
+"size": 40254846
+},
+{
+"id": "1EVQSUeWmy5FraKTIoL6JzmgVzKDv9SDz",
+"folder": false,
+"name": "Caçador de Marte Absoluto #01 (2025) (DarkseidClub).cbr",
+"path": "6 - Caçador de Marte Absoluto",
+"size": 46092976
+},
+{
+"id": "1tnnA-dQo1WSVR5RX4r1P8-ZOUz2jzLvi",
+"folder": false,
+"name": "Caçador de Marte Absoluto #02 (2025) (DarkseidClub).cbr",
+"path": "6 - Caçador de Marte Absoluto",
+"size": 37171081
+},
+{
+"id": "1Ar36CfvJgShpg9XL58tgWXfPlLhouTkq",
+"folder": false,
+"name": "Caçador de Marte Absoluto #03 (2025) (DarkseidClub).cbr",
+"path": "6 - Caçador de Marte Absoluto",
+"size": 38861452
+},
+{
+"id": "1Q7WetTuGnl2NTe3f5W8yWIANUERYOEpn",
+"folder": false,
+"name": "Caçador de Marte Absoluto #04 (2025) (DarkseidClub).cbr",
+"path": "6 - Caçador de Marte Absoluto",
+"size": 36366173
+},
+{
+"id": "1SCO19_4pYZnSnOe02-ew85mb_VZ0YZJ5",
+"folder": false,
+"name": "Caçador de Marte Absoluto #05 (2025) (DarkseidClub).cbr",
+"path": "6 - Caçador de Marte Absoluto",
+"size": 35657601
+},
+{
+"id": "1ZvjNUEIqVmSoPOZmuxfMwHw5RLE0qaoa",
+"folder": false,
+"name": "Caçador de Marte Absoluto #06 (2025) (DarkseidClub).cbr",
+"path": "6 - Caçador de Marte Absoluto",
+"size": 33465525
+},
+{
+"id": "149m2v49h0z-6PtsyriKrNtzV8p9-c3T9",
+"folder": false,
+"name": "Caçador de Marte Absoluto #07 (2025) (DarkseidClub).cbr",
+"path": "6 - Caçador de Marte Absoluto",
+"size": 34500580
+},
+{
+"id": "1l82hrzLTB4NNobaxYAe0ejNfGJPNzgdN",
+"folder": false,
+"name": "Caçador de Marte Absoluto #08 (2025) (DarkseidClub).cbr",
+"path": "6 - Caçador de Marte Absoluto",
+"size": 34597692
+},
+{
+"id": "1GiVPtI3VNpIYopXVEOsgxx1z1rMiyhR5",
+"folder": false,
+"name": "Lanterna Verde Absoluta #1 (2025) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 51333792
+},
+{
+"id": "1ZJbOaHrs-7IV2Q5wlq11X74s5EMdMjHf",
+"folder": false,
+"name": "Lanterna Verde Absoluta #10 (2025) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 45898993
+},
+{
+"id": "1ExIeDQxBn3U0gRAFS6NTTySAerxuuhxi",
+"folder": false,
+"name": "Lanterna Verde Absoluta #11 (2025) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 44014342
+},
+{
+"id": "1IAj8_EQVrLDx77MFVoze7hEFNxKNaToB",
+"folder": false,
+"name": "Lanterna Verde Absoluta #12 (2026) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 46013821
+},
+{
+"id": "1ATFC5ij2rYHYtzvuJe12Cc_SbvR_Nn_V",
+"folder": false,
+"name": "Lanterna Verde Absoluta #13 (2026) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 46942424
+},
+{
+"id": "1c5k8iPWnkHSnlTRFiyItxrXEpzOnks1c",
+"folder": false,
+"name": "Lanterna Verde Absoluta #14 (2026) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 47583184
+},
+{
+"id": "1-eimyF3IGLrCBwiHe03oIkOJSRu3ALKF",
+"folder": false,
+"name": "Lanterna Verde Absoluta #15 (2026) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 53641270
+},
+{
+"id": "1wUAz5cO7xHGMe8kvDvKBigcvai9pBcm6",
+"folder": false,
+"name": "Lanterna Verde Absoluta #16 (2026) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 42207441
+},
+{
+"id": "18TLGRiJOW4zYgvziPPL0xaV77WUL3Vcg",
+"folder": false,
+"name": "Lanterna Verde Absoluta #17 (2026) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 48634344
+},
+{
+"id": "1K3F1Qs_Z2qWyl5pLLARc5F7oCsuW7Zim",
+"folder": false,
+"name": "Lanterna Verde Absoluta #18 (2026) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 40473355
+},
+{
+"id": "1v67cH3iiNj7VGrgHi0tx14aRf12Sn7Vv",
+"folder": false,
+"name": "Lanterna Verde Absoluta #2 (2025) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 38684215
+},
+{
+"id": "15c5OnmhDqkxO58SORl4ng0bJFZeJdge0",
+"folder": false,
+"name": "Lanterna Verde Absoluta #3 (2025) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 36488753
+},
+{
+"id": "1BPk2_y6EEQ_Y0YqO0qPAoB7VVjah2Mu4",
+"folder": false,
+"name": "Lanterna Verde Absoluta #4 (2025) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 35694392
+},
+{
+"id": "1swTe6EuePRcM3U8Fo2BNj4VnXYPyImYq",
+"folder": false,
+"name": "Lanterna Verde Absoluta #5 (2025) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 38789062
+},
+{
+"id": "17QPgLQOoVDsKxX8xtjldlzx_sK9REOPY",
+"folder": false,
+"name": "Lanterna Verde Absoluta #6 (2025) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 37421523
+},
+{
+"id": "1CDwCdEQ_msjdAUj654m-4B6LOU7UYGy2",
+"folder": false,
+"name": "Lanterna Verde Absoluta #7 (2025) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 55002990
+},
+{
+"id": "1HaTtOhwJ6kF1tNoi1NZTW9b0Sqd2mQpf",
+"folder": false,
+"name": "Lanterna Verde Absoluta #8 (2025) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 41610668
+},
+{
+"id": "1F5rW4b3nBmGC-HIDYDhQeR_wwqhEy7cz",
+"folder": false,
+"name": "Lanterna Verde Absoluta #9 (2025) (DarkseidClub).cbr",
+"path": "7 - Lanterna Verde Absoluta",
+"size": 43303545
+},
+{
+"id": "13M0pLL9fpfe2VObSXsIh4emnokVEVI7x",
+"folder": false,
+"name": "DC Tudo ou Nada Especial FCBD #1 (2025) (DarkseidClub).cbr",
+"path": "8 - DC: Tudo ou Nada Especial #1",
+"size": 50246496
+},
+{
+"id": "13eKKayX9nukNi664Jf81zHG85oAQwl9G",
+"folder": false,
+"name": "Mal Absoluto #1 (2025) (DarkseidClub).cbr",
+"path": "9 - Mal Absoluto",
+"size": 58729393
+},
+{
+"id": "1Dq_rsqTe34Rh2Q0GF8XncXHX0hUeZ63XG4OJb2wZXUc",
+"folder": false,
+"name": "0 - Créditos ao Darkseid Club",
+"path": "",
+"size": null
+}
+],
+"bytes": 5720224652
+}

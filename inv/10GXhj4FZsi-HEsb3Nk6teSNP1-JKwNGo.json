@@ -1,0 +1,2418 @@
+{
+"root": "10GXhj4FZsi-HEsb3Nk6teSNP1-JKwNGo",
+"folders": [
+{
+"id": "10GXhj4FZsi-HEsb3Nk6teSNP1-JKwNGo",
+"path": "",
+"n": 50
+},
+{
+"id": "10H44a0kgjP3UPFO2W54QENm8Y5lUfMim",
+"path": "1 - Batman: Ano Um",
+"n": 1
+},
+{
+"id": "12h7cxDZqxORunOZ5BexsL7FMlcfc-iJL",
+"path": "10 - Batman: Vitória Sombria",
+"n": 1
+},
+{
+"id": "12vmcC6qviXxSoj7VzNLBS0TIPp_KqCje",
+"path": "11 - Robin: Ano Um",
+"n": 4
+},
+{
+"id": "12y5bOPPkr4UGpD3s-NQWwzILVLoT0X4k",
+"path": "12 - O Dia que O Robin Morreu",
+"n": 1
+},
+{
+"id": "131LgyRC--BSh1gpyC5TtEEau9rT7Yevy",
+"path": "13 - Batgirl: Ano Um",
+"n": 1
+},
+{
+"id": "13iiMe15GWTt61ms-9JfiAa0H9n_qiYI6",
+"path": "14 - Asa Noturna: Ano Um",
+"n": 6
+},
+{
+"id": "1_bjpld33jYaJ_JXdb95t83WqIVS5f6eM",
+"path": "15 - Batman: A Piada Mortal",
+"n": 1
+},
+{
+"id": "13qwEJwFztvqi0nvP_pAEwVMMljQjScnk",
+"path": "16 - Batman: Morte em Família",
+"n": 1
+},
+{
+"id": "14FjNaFb76ogRpTNSKPC65QzRQJQPLjA2",
+"path": "17 - Batman: Um Lugar Solitário Para Morrer",
+"n": 1
+},
+{
+"id": "13PnxwSST5XXMi9Gd98LvPlvZqlUe277Z",
+"path": "18 - Batman: O Messias",
+"n": 1
+},
+{
+"id": "14KqoYjaoD9A-K8E_K5CmyQtbCFv6rjV6",
+"path": "19 - Batman: A Trilogia do Demônio",
+"n": 1
+},
+{
+"id": "10NwBnbwQT6yh8xPTyXguZR5ccOzxLzno",
+"path": "2 - Batman: Xamã",
+"n": 1
+},
+{
+"id": "14WAguRtwOW6v2mfs_eucV_NPClA-JSFH",
+"path": "20 - Asilo Arkham",
+"n": 1
+},
+{
+"id": "14ZhRD79urs1MCxpGVUpZer-gGZDjAfD-",
+"path": "21 - A Queda do Morcego",
+"n": 2
+},
+{
+"id": "14wjGiwdZi1DuieJ_EAtwqDdSyrt8_rhG",
+"path": "22 - Bruce Wayne - Assassino",
+"n": 13
+},
+{
+"id": "15-cWwz7yq4wLUegxZS0Jy_nOZ5QxfepR",
+"path": "23 - Bruce Wayne - Fugitivo",
+"n": 18
+},
+{
+"id": "16dLESrtxVxM8ftEJQqI0TuaFQa5BwhCj",
+"path": "24 - Consequências",
+"n": 6
+},
+{
+"id": "16zi6wY2CuoAhAZyv4iesZsQc_UOgrVU0",
+"path": "25 - Batman: Guerra ao Crime",
+"n": 1
+},
+{
+"id": "13rMb0XqnL9fxTAUSd6iUUYpUDUKztZpl",
+"path": "26 - Batman: Contágio",
+"n": 12
+},
+{
+"id": "17-40GgX0DOjE1TMEV8BS8USNZAyfdTBl",
+"path": "27 - Batman: Terremoto",
+"n": 1
+},
+{
+"id": "173PkuQe8kll-rQBxu6zDt7t46FDjI9lt",
+"path": "28 - Batman: Terra de Ninguém",
+"n": 90
+},
+{
+"id": "17TKrVorAseV-TsNBwF3Jm3AwVSEsHU-V",
+"path": "29 - Batman: Louco Amor e Outras Histórias",
+"n": 1
+},
+{
+"id": "10YCTTA8AvVFHNQeKTf01RQjMDotT9-Nj",
+"path": "3 - Batman e Os Homens Monstros",
+"n": 6
+},
+{
+"id": "17EAICTiOSUoKm7QppGfHs6tXF5Krn-Vi",
+"path": "30 - Batman: Silêncio",
+"n": 1
+},
+{
+"id": "17ctKBQ5vN8zRdQMJDblcrLZaHs7fcDEA",
+"path": "31 - Batman: A Morte e As Donzelas",
+"n": 9
+},
+{
+"id": "18EIIGmh7WQPEYwho5xybMenzBnKqtAbv",
+"path": "32 - Batman: Cidade Castigada",
+"n": 6
+},
+{
+"id": "1Ei4WdYeh6ngzaIS3YWZslFzladfwzHKQ",
+"path": "33 - Batman: Jogos de Guerra",
+"n": 3
+},
+{
+"id": "1Er5HRB8_0mpIknZipQ2pC50u93X2s9vi",
+"path": "33 - Batman: Jogos de Guerra/1 - Tambores de Guerra",
+"n": 10
+},
+{
+"id": "1FUX9sCx4xXvRbAHVOhOoR_tqOMWzwAFh",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"n": 26
+},
+{
+"id": "1GbgknDtMpHO15QB2XJlQSnn8P2h1Ru1N",
+"path": "33 - Batman: Jogos de Guerra/3 - Crimes de Guerra",
+"n": 4
+},
+{
+"id": "1Dq2zCRo3wOfYU02-oBN0RoAk45O6YN4b",
+"path": "34 - Batman: Sob o Capuz",
+"n": 7
+},
+{
+"id": "1HPeE06RQBxo8srt2ubP0c_Yzb70xdDAf",
+"path": "35 - Batman: Cara à Cara",
+"n": 8
+},
+{
+"id": "1IBzJ8g0eZs8UezCDxIezwhVyv6Ceu1jp",
+"path": "36 - Batman por Grant Morrison Vol. 1",
+"n": 1
+},
+{
+"id": "1I5AnoEbpyCdUwz-zzlrNYxoTJKfDd97i",
+"path": "37 - Batman e Filho",
+"n": 1
+},
+{
+"id": "1KmE5Qvw6kgyjRw0Sr3H550a7uWsPk2cJ",
+"path": "38 - Batman: A Ressureição de Ra's Al Ghul",
+"n": 1
+},
+{
+"id": "1KtN-WCZyIFRFhWgiuG9PRuMs-AWG7JDU",
+"path": "39 - Batman: A Luva Negra",
+"n": 1
+},
+{
+"id": "10Yh_V-1ube3ljmmtiiLWcFUNXszoJfPg",
+"path": "4 - Batman e O Monge Louco",
+"n": 6
+},
+{
+"id": "1L3VsWB0m8nKCv_YV-gutnfyP3O_yORqO",
+"path": "40 - Batman: Descanse em Paz",
+"n": 1
+},
+{
+"id": "1Mujet6F7Z-m3nJVh7UQemhXnRh0SQ3vK",
+"path": "41 - Batman e o Tempo",
+"n": 1
+},
+{
+"id": "1LLfja1T_ctXyTs4evBnx7SXV8TEciJR0",
+"path": "42 - Batman: O Que Aconteceu ao Cavaleiro das Trevas",
+"n": 1
+},
+{
+"id": "1Laq0EvKqj84EjBmZs7oib6rIsrW6EpNq",
+"path": "43 - Batman: Batalha pelo Manto",
+"n": 16
+},
+{
+"id": "1N4hzVXhUJbV_hHMyo_tKZBspLl52pNoq",
+"path": "44 - Batman por Grant Morrison Vol. 2",
+"n": 1
+},
+{
+"id": "1MIBRbTGOXNpkRb1LycJ086GqqwnUvUjn",
+"path": "45 - Batman: O Retorno de Bruce Wayne",
+"n": 6
+},
+{
+"id": "1N5ZTVdhJJSUmVOGkENlSeZ6E1XZUi3es",
+"path": "46 - Batman por Grant Morrison Vol. 3",
+"n": 2
+},
+{
+"id": "1WSmcW43zbmISo8vtOoGJhuqk5YBAW7jy",
+"path": "46 - Batman por Grant Morrison Vol. 3/Batman e Robin (ao mesmo tempo que corp. batman)",
+"n": 10
+},
+{
+"id": "1NIYyeiatiDXUc05shu46lgyQs1_R31Ae",
+"path": "47 - Batman: Portões de Gotham",
+"n": 1
+},
+{
+"id": "1LNZT2ADq893pncvTPXCj7CUpi9NCXdgp",
+"path": "48 - Batman: Espelho Sombrio",
+"n": 3
+},
+{
+"id": "1NTFVMpn-vO9GibAcPQxGkM7NN1ag5iZt",
+"path": "49 - Batman N52",
+"n": 3
+},
+{
+"id": "10cQeEu30UGixhZ7JaCdgASOPpoTg4mFf",
+"path": "5 - Batman: O Homem que Ri",
+"n": 1
+},
+{
+"id": "1z1XwDZMKeiU4LZAk9qJAwZA7p9V_ggJW",
+"path": "50 - Continuação do Drive",
+"n": 1
+},
+{
+"id": "10dxmfta8vtjgLLlOutb8hPgwO-QJXHkh",
+"path": "6 - Batman: Gótico",
+"n": 1
+},
+{
+"id": "10fmJqgagr-60J3FoLLCiN9dTgYUTlNBN",
+"path": "7 - Batman: Veneno",
+"n": 1
+},
+{
+"id": "10guE6hLO_LmKuOUsC33gHqG5KMe_cr4F",
+"path": "8 - Batman: Ano Dois",
+"n": 4
+},
+{
+"id": "12rRl17Qb_I4GWqwiOBMNIElIqdisceCY",
+"path": "9 - Batman: O Longo Dia das Bruxas",
+"n": 1
+}
+],
+"files": [
+{
+"id": "10HWRYJIDRvPd-XCDU4YUqFtZi0gQqHgL",
+"folder": false,
+"name": "Batman - Ano Um.cbr",
+"path": "1 - Batman: Ano Um",
+"size": 117938084
+},
+{
+"id": "13-q9Vh2JrRjO5BspG4BNN4BU7MJV-0xi",
+"folder": false,
+"name": "Batman Vitória Sombria.cbr",
+"path": "10 - Batman: Vitória Sombria",
+"size": 250888229
+},
+{
+"id": "13JV9CUyOgV8wF-vkZluoLIhLzk4IrsGK",
+"folder": false,
+"name": "Robin - Ano Um - 01 de 04.cbr",
+"path": "11 - Robin: Ano Um",
+"size": 27463166
+},
+{
+"id": "13HONhhEVOxvbtQeFZIp3BJt4LDKelC2q",
+"folder": false,
+"name": "Robin - Ano Um - 02 de 04.cbr",
+"path": "11 - Robin: Ano Um",
+"size": 27946788
+},
+{
+"id": "137NgFdU2R_5bqUeLV1u1wwYsGxmg6Zem",
+"folder": false,
+"name": "Robin - Ano Um - 03 de 04.cbr",
+"path": "11 - Robin: Ano Um",
+"size": 28163355
+},
+{
+"id": "131pDtQJdFtVqQGz0jBHBWBIWttaksjxl",
+"folder": false,
+"name": "Robin - Ano Um - 04 de 04.cbr",
+"path": "11 - Robin: Ano Um",
+"size": 28347245
+},
+{
+"id": "12yCA93mSj3oGZZPWX52YU_4hkOmR1fOi",
+"folder": false,
+"name": "19 BAT_Bat 408_ODiaEmQueRobinMorreu[batmanguide.wordpress.com].pdf",
+"path": "12 - O Dia que O Robin Morreu",
+"size": 6962226
+},
+{
+"id": "13PFFf2W9lwWDIeQl3916rFH9rXrhzypM",
+"folder": false,
+"name": "Batgirl Ano Um - Panini.cbz",
+"path": "13 - Batgirl: Ano Um",
+"size": 312166082
+},
+{
+"id": "140LqfnLjgUE7SU935tgifDdecyP1-L_S",
+"folder": false,
+"name": "Asa Noturna - 101 de 153.pdf",
+"path": "14 - Asa Noturna: Ano Um",
+"size": 10260852
+},
+{
+"id": "140rKctGrO934RLQuf86A3YksspcBj2TI",
+"folder": false,
+"name": "Asa Noturna - 102 de 153.pdf",
+"path": "14 - Asa Noturna: Ano Um",
+"size": 10029724
+},
+{
+"id": "141d9hmuvtwWkp-BV33_eV2F9Uhuw6Gk3",
+"folder": false,
+"name": "Asa Noturna - 103 de 153.pdf",
+"path": "14 - Asa Noturna: Ano Um",
+"size": 10499993
+},
+{
+"id": "14AuSuLN4-bLU6oPgSq_vpDoA9bfHnvmh",
+"folder": false,
+"name": "Asa Noturna - 104 de 153.pdf",
+"path": "14 - Asa Noturna: Ano Um",
+"size": 10366206
+},
+{
+"id": "14BwBCisebNOC_8rAtNDb0LJHq7pH9lW7",
+"folder": false,
+"name": "Asa Noturna - 105 de 153.pdf",
+"path": "14 - Asa Noturna: Ano Um",
+"size": 10074838
+},
+{
+"id": "14-rttfOBJf7B7pfksa8hu8_y6zLs4yXz",
+"folder": false,
+"name": "Asa Noturna - 106 de 153.pdf",
+"path": "14 - Asa Noturna: Ano Um",
+"size": 10032104
+},
+{
+"id": "1e4X7Bbn_Cis_P7b7PwiH3EQs89BR19nH",
+"folder": false,
+"name": "Batman - A Piada Mortal.cbr",
+"path": "15 - Batman: A Piada Mortal",
+"size": 33323785
+},
+{
+"id": "14R-6WTqe-6osgt9RbU47npXUICFhX_RL",
+"folder": false,
+"name": "Batman - Morte em Família.cbr",
+"path": "16 - Batman: Morte em Família",
+"size": 252875454
+},
+{
+"id": "14KjjidWZgl9etp84wfpp7yOZg2epGpi1",
+"folder": false,
+"name": "32 bat_umlugarsolitarioparamorrer[batmanguide.wordpress.com].pdf",
+"path": "17 - Batman: Um Lugar Solitário Para Morrer",
+"size": 38363042
+},
+{
+"id": "13_dL1WG7nCyxSbSvTlEdmAks5bHjTjQw",
+"folder": false,
+"name": "Batman - O Messias.pdf",
+"path": "18 - Batman: O Messias",
+"size": 186991782
+},
+{
+"id": "14L6295JzLSqbQvpRvVJP9fSHpzG-WK1O",
+"folder": false,
+"name": "Batman Trilogia do Demônio (HqsManíacos).cbr",
+"path": "19 - Batman: A Trilogia do Demônio",
+"size": 115729957
+},
+{
+"id": "10ynBObRPZZXqPrbcbjxPKa01DghyB1U9",
+"folder": false,
+"name": "Batman - Xamã.cbz",
+"path": "2 - Batman: Xamã",
+"size": 284227159
+},
+{
+"id": "14ZsDLrSpG7UDorHgaTrf2JsKClW053BT",
+"folder": false,
+"name": "Batman - Asilo Arkham.cbr",
+"path": "20 - Asilo Arkham",
+"size": 88619894
+},
+{
+"id": "14cw5hl4dUrTH8w2hnfiM8NvsQRUTTR_Z",
+"folder": false,
+"name": "Batman - A Queda do Morcego Vol. 01.pdf",
+"path": "21 - A Queda do Morcego",
+"size": 596035252
+},
+{
+"id": "150MK6uzCmTmDave_fWP3DBdcaUHshIhL",
+"folder": false,
+"name": "Batman - A Queda do Morcego Vol. 02.pdf",
+"path": "21 - A Queda do Morcego",
+"size": 888503322
+},
+{
+"id": "15Xmdy6ibC46mb_9vEnAwVWmrZGNwrkaN",
+"folder": false,
+"name": "Batman - Bruce Wayne - Assassino # 00 de 12.cbr",
+"path": "22 - Bruce Wayne - Assassino",
+"size": 8538658
+},
+{
+"id": "15WVx-YlNInHUuImZeLBbNHRmIodmsmT_",
+"folder": false,
+"name": "Batman - Bruce Wayne - Assassino # 01 de 12.cbr",
+"path": "22 - Bruce Wayne - Assassino",
+"size": 11802460
+},
+{
+"id": "15QgJ3-kmFRVpM4YR7M_EVaY-m0L3qRfJ",
+"folder": false,
+"name": "Batman - Bruce Wayne - Assassino # 02 de 12.cbr",
+"path": "22 - Bruce Wayne - Assassino",
+"size": 5746783
+},
+{
+"id": "15KmUW5NVjYWusfGUKsxtr41Zx1jxOTuM",
+"folder": false,
+"name": "Batman - Bruce Wayne - Assassino # 03 de 12.cbr",
+"path": "22 - Bruce Wayne - Assassino",
+"size": 6798532
+},
+{
+"id": "15FlmMWRjJakuOpcH5mbaqzB80ZJuFYs9",
+"folder": false,
+"name": "Batman - Bruce Wayne - Assassino # 04 de 12.cbr",
+"path": "22 - Bruce Wayne - Assassino",
+"size": 8758629
+},
+{
+"id": "15FlRlkN3cdqSgHDu8OUfkgWum5BiHZHr",
+"folder": false,
+"name": "Batman - Bruce Wayne - Assassino # 05 de 12.cbr",
+"path": "22 - Bruce Wayne - Assassino",
+"size": 4859909
+},
+{
+"id": "15Fhe4cfPqRzuNWNCxMqaheEK5tAgmE0t",
+"folder": false,
+"name": "Batman - Bruce Wayne - Assassino # 06 de 12.cbr",
+"path": "22 - Bruce Wayne - Assassino",
+"size": 7620776
+},
+{
+"id": "15A2oLuECZbcevMMv1YIDTSPR1S8MvyGm",
+"folder": false,
+"name": "Batman - Bruce Wayne - Assassino # 07 de 12.cbr",
+"path": "22 - Bruce Wayne - Assassino",
+"size": 9648222
+},
+{
+"id": "159teclDcuBa_bBznLZfY-M_58WtTQa2G",
+"folder": false,
+"name": "Batman - Bruce Wayne - Assassino # 08 de 12.cbr",
+"path": "22 - Bruce Wayne - Assassino",
+"size": 12080198
+},
+{
+"id": "15975VyCE94K7KpgEegA50e2_bVGnq_dC",
+"folder": false,
+"name": "Batman - Bruce Wayne - Assassino # 09 de 12.cbr",
+"path": "22 - Bruce Wayne - Assassino",
+"size": 6066607
+},
+{
+"id": "158ztE7i5eslYENXFcVsSIlm_gSBYL17c",
+"folder": false,
+"name": "Batman - Bruce Wayne - Assassino # 10 de 12.cbr",
+"path": "22 - Bruce Wayne - Assassino",
+"size": 7635265
+},
+{
+"id": "152mIg2xLQyJqGUO2LA4apdsLtbYnEOKF",
+"folder": false,
+"name": "Batman - Bruce Wayne - Assassino # 11 de 12.cbr",
+"path": "22 - Bruce Wayne - Assassino",
+"size": 5558689
+},
+{
+"id": "150WeGuu0PpWhXg8MDI8gm7LyARyTEi2w",
+"folder": false,
+"name": "Batman - Bruce Wayne - Assassino # 12 de 12.cbr",
+"path": "22 - Bruce Wayne - Assassino",
+"size": 6454541
+},
+{
+"id": "15_pV6yV-oQF-4j7i-B6EyG3yP0X7kWU8",
+"folder": false,
+"name": "01 Batman_600_Bruce_Wayne_Fugitivo_01_de_18_HQ_BR_02FEV08_Os_Impossiveis.cbr",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 21026883
+},
+{
+"id": "15xBtZvJYwQtXVEvEBDD_p-lSeaJcFNpk",
+"folder": false,
+"name": "02 Aves de Rapina v1 041.cbr",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 8785167
+},
+{
+"id": "15w3VP89yRM1NxB_qBPdvg9UGSLMoLjeI",
+"folder": false,
+"name": "03 Batman_601_Bruce_Wayne_Fugitivo_03_de_18_HQ_BR_02FEV08_Os_Impossiveis.cbr",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 5046573
+},
+{
+"id": "15sn3JGxUp0patEYLgsEgvngjGQHkpqBy",
+"folder": false,
+"name": "04 Detective Comics v1 0769 Bruce Wayne - Fugitivo 04 de 18.cbz",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 17026759
+},
+{
+"id": "15qL1j45BWdoUR5k4IgiKZpgkCd2JPvP7",
+"folder": false,
+"name": "05 Batgirl.27.Bruce.Wayne.-.Fugitivo.05.de.18.pdf",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 8364451
+},
+{
+"id": "15paNLPqpc9xMAf_jFGkiFsxtkLdKMyi2",
+"folder": false,
+"name": "06 Asa Noturna - 068 de 153.cbr",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 9380483
+},
+{
+"id": "15fuwT-jtRDRED2wL4XwjOZ3ZdD5kD-m6",
+"folder": false,
+"name": "07 Batman - Cavaleiros de Gotham 28 HQ BR Os Impossiveis.cbr",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 8993570
+},
+{
+"id": "16arbtwvsfxHgkK74ojPAJ38Ka_I1-cQl",
+"folder": false,
+"name": "08 Detective Comics v1 0770 Bruce Wayne - Fugitivo 08 de 18.cbz",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 13411153
+},
+{
+"id": "16afE0Tj-z5MaxMM6QZT0oEFDMLkpH0-w",
+"folder": false,
+"name": "09 Asa Noturna - 069 de 153.cbr",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 8078550
+},
+{
+"id": "16_jiz2paqVQ2xMKMoObr95AiRv9JxzFf",
+"folder": false,
+"name": "10 Aves de Rapina v1 043.cbr",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 6742580
+},
+{
+"id": "16Ti_bVLcYK8Wd4KO1jAzd6iNcs9oEWPh",
+"folder": false,
+"name": "11 Batman_603_Bruce_Wayne_Fugitivo_11_de_18_HQ_BR_02FEV08_Os_Impossiveis.cbr",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 12985565
+},
+{
+"id": "16QON1et9FHRDeyW3YrBxej-IWIMIkmjK",
+"folder": false,
+"name": "12 Detective Comics v1 0771 Bruce Wayne - Fugitivo 12 de 18.cbz",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 9548180
+},
+{
+"id": "16LNmMk4slO8MNut1uzvMEvmFYCdElgQn",
+"folder": false,
+"name": "13 Batgirl.29.Bruce.Wayne.-.Fugitivo.13.de.18..pdf",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 10500989
+},
+{
+"id": "16KwgGKekNtKKeGzao4Yt326DEoMFGO8F",
+"folder": false,
+"name": "14 Batman - Cavaleiros de Gotham 30 HQ BR Os Impossiveis.cbr",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 6587433
+},
+{
+"id": "16EGsuN4hLuRZjSkzDyCmTUHhZI6WBDfx",
+"folder": false,
+"name": "15 Azrael.091 - Bruce Wayne - Fugitivo 15 de 18.cbr",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 4889920
+},
+{
+"id": "167-5RbqH1J2zcXo3t3VzP7y7qlE75Ddk",
+"folder": false,
+"name": "16 Detective Comics v1 0772 Bruce Wayne - Fugitivo 16 de 18.cbz",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 10995771
+},
+{
+"id": "164IodVW4AicmHVHBIengTDAYpHmBwVlm",
+"folder": false,
+"name": "17 Batman _ Cavaleiros de Gotham 31 HQ BR Os Impossiveis Bruce Way.cbr",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 10386012
+},
+{
+"id": "1646ie3Y9cPv_UEvCi5mhOfl8p1qs8seq",
+"folder": false,
+"name": "18 Batman 605.cbz",
+"path": "23 - Bruce Wayne - Fugitivo",
+"size": 13984671
+},
+{
+"id": "16gu_DOZskBb3Nly6dcOR__reoq-Kyu4l",
+"folder": false,
+"name": "01 Detective Comics v1 0773 Penitencia 01 de 03.cbr",
+"path": "24 - Consequências",
+"size": 16030113
+},
+{
+"id": "16g6Kk9aeGzoW2l1iv1Vl6nABWR9DQVlP",
+"folder": false,
+"name": "02 Detective Comics v1 0774 Penitencia 02 de 03.cbr",
+"path": "24 - Consequências",
+"size": 15952279
+},
+{
+"id": "16fWh5NFdkrAzbPgzIr4xGPpi8-0mL4xs",
+"folder": false,
+"name": "03 Detective Comics v1 0775 Penitencia 03 de 03.cbr",
+"path": "24 - Consequências",
+"size": 15256765
+},
+{
+"id": "16uuIgHSNNSClajFx8mHBvJqL30EeZBvj",
+"folder": false,
+"name": "4 Batman 606 - Desejo de Morte Para Dois 01 de 02.cbz",
+"path": "24 - Consequências",
+"size": 7463616
+},
+{
+"id": "16ozQ1n1kR8-_xZlmRvJGYgalk_Srcw9L",
+"folder": false,
+"name": "5 Batman 607 - Desejo de Morte Para Dois 02 de 02 HQ.BR.GibiHQ.cbr",
+"path": "24 - Consequências",
+"size": 7085939
+},
+{
+"id": "16jVU0ATSTz8L7tP_Uuq23q7BLH1uSuim",
+"folder": false,
+"name": "6 Batgirl.33_DarkseidClub.cbr",
+"path": "24 - Consequências",
+"size": 7514838
+},
+{
+"id": "176ZNYjTC2q8_wPZiNVxFFpNXDTWbvYAw",
+"folder": false,
+"name": "11 BATMAN_GuerraAoCrime_[batmanguide.wordpress.com].cbr",
+"path": "25 - Batman: Guerra ao Crime",
+"size": 10824374
+},
+{
+"id": "1cTrzFAvRV94dGdpUXUY5GRn800tluwtY",
+"folder": false,
+"name": "HQ - Batman - Contágio - Vol.01.pdf",
+"path": "26 - Batman: Contágio",
+"size": 10149782
+},
+{
+"id": "1OL8kiakluBHvrSTExz1lq6jl7noAb5cV",
+"folder": false,
+"name": "HQ - Batman - Contágio - Vol.02.pdf",
+"path": "26 - Batman: Contágio",
+"size": 10253605
+},
+{
+"id": "10odGNSSLS1XETXcos_9ECmmUuoc5RMvu",
+"folder": false,
+"name": "HQ - Batman - Contágio - Vol.03.pdf",
+"path": "26 - Batman: Contágio",
+"size": 11094525
+},
+{
+"id": "1_GZ0XNFy6NTcounFQemF0OAVtrRSnCFe",
+"folder": false,
+"name": "HQ - Batman - Contágio - Vol.04.pdf",
+"path": "26 - Batman: Contágio",
+"size": 11724054
+},
+{
+"id": "1DzAGfnLQrMI538RWmNbvaa-2eiH5hw5l",
+"folder": false,
+"name": "HQ - Batman - Contágio - Vol.05.pdf",
+"path": "26 - Batman: Contágio",
+"size": 9525100
+},
+{
+"id": "1CN5VdlEWoKB5cp2Y1jq3R3DwosPY--Bl",
+"folder": false,
+"name": "HQ - Batman - Contágio - Vol.06.pdf",
+"path": "26 - Batman: Contágio",
+"size": 6839887
+},
+{
+"id": "1ODXE7Sa5hEwFyPzGlvA_48IPyss95-qB",
+"folder": false,
+"name": "HQ - Batman - Contágio - Vol.07.pdf",
+"path": "26 - Batman: Contágio",
+"size": 17106233
+},
+{
+"id": "1xAkPsknyk78XOTGgMhmBNqmf5Fy6qMwe",
+"folder": false,
+"name": "HQ - Batman - Contágio - Vol.08.pdf",
+"path": "26 - Batman: Contágio",
+"size": 11660916
+},
+{
+"id": "1ajIC0lYSlFHfGUqkS8ROgG0_ivf1kAin",
+"folder": false,
+"name": "HQ - Batman - Contágio - Vol.09.pdf",
+"path": "26 - Batman: Contágio",
+"size": 9775800
+},
+{
+"id": "1ckRVIeu8EeadvyariwI9RHR2s51_EDn9",
+"folder": false,
+"name": "HQ - Batman - Contágio - Vol.10.pdf",
+"path": "26 - Batman: Contágio",
+"size": 6814449
+},
+{
+"id": "1f2A4XtR30GYhdpmTNCsUsO7kHEia0NzS",
+"folder": false,
+"name": "HQ - Batman - Contágio - Vol.11.pdf",
+"path": "26 - Batman: Contágio",
+"size": 9224690
+},
+{
+"id": "1KMFgO7I63eUJgwalG_rEdcOFhzfx0hQ7",
+"folder": false,
+"name": "HQ - Batman - Contágio - Vol.12.pdf",
+"path": "26 - Batman: Contágio",
+"size": 8366579
+},
+{
+"id": "18gbMe2MerbjqqfuuTTWWZeq6bRsZct7O",
+"folder": false,
+"name": "Batman Terremoto.cbr",
+"path": "27 - Batman: Terremoto",
+"size": 262443953
+},
+{
+"id": "19eOqq5CIvE0WfBIV9RXgjC_Hk2dqq5_V",
+"folder": false,
+"name": "01 Batman - Terra de Ninguém 01.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 15840420
+},
+{
+"id": "19a6NCDd_rTzZ3h0AaCeQbm39JCvo06dd",
+"folder": false,
+"name": "02 Batman Shadow of the Bat 83.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 8203161
+},
+{
+"id": "19Z5O4lGSIAbV_xIB43s9rOFXJCmi3o3b",
+"folder": false,
+"name": "03 Batman 563.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 8465167
+},
+{
+"id": "19WIMASdWl9Rn5EPxRp6wpadiRdjUTuCi",
+"folder": false,
+"name": "04 Detective Comics 730.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 8748876
+},
+{
+"id": "19Swg0GIBGxQpw6JiC8TI7Bj6tz8Jgu7Q",
+"folder": false,
+"name": "05 Azrael V1 050 (Terra de Ninguem 05 de 90).cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 8609806
+},
+{
+"id": "19OK7juloWD0QmJt0Wf3olUC51u9ZatA4",
+"folder": false,
+"name": "06 Batman - Legends of the Dark Knight 116.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 10128959
+},
+{
+"id": "19I5qzWcMX_Ju5egV5QyOfLM5vBgGcoSK",
+"folder": false,
+"name": "07 Batman Shadow of the Bat 84.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 12537427
+},
+{
+"id": "19FtdbAzzhGNU4iuaDovw3_XhE91wl__b",
+"folder": false,
+"name": "08 Batman 564.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 14995426
+},
+{
+"id": "19Edkkb_2698HlAaI1MnJhsv1_XvnDCoA",
+"folder": false,
+"name": "09 Detective Comics 731.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 14933709
+},
+{
+"id": "19ECUXYY6Jgomy6sVC0Y4xXx7s_meFrTf",
+"folder": false,
+"name": "10 Azrael V1 051.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 9337026
+},
+{
+"id": "19DiG6zX9JMyFtCwIpkT6mIWOi9pVRJBR",
+"folder": false,
+"name": "11 Batman Chronicles #16.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 23015423
+},
+{
+"id": "19AVypaYPNJsdEkLSetd0vg1NpfvfKn2r",
+"folder": false,
+"name": "12 Batman - Legends of the Dark Knight 117.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 10321384
+},
+{
+"id": "191u9vZ9yjpteetL8QJb9oSwqicXppukg",
+"folder": false,
+"name": "13 Batman Shadow of the Bat 85.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 10195499
+},
+{
+"id": "190HJ6d2qOTlvbGyZy07XADMxThLfOqJG",
+"folder": false,
+"name": "14 Batman 565.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 8486650
+},
+{
+"id": "18wwTH7BKKKWFUc1jc0PnmUqB-Fvq9Qk5",
+"folder": false,
+"name": "15 Detective Comics 732.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 8264104
+},
+{
+"id": "18o8NK9IUGTGApBnNY1BottWwZxcZ-HJa",
+"folder": false,
+"name": "16 Azrael 52.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 7742297
+},
+{
+"id": "18le5l2aJEq0BzNz0Wsf7AJRWLu8Acopg",
+"folder": false,
+"name": "17 Justiça Jovem Terra de Ninguém Especial 1.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 10533572
+},
+{
+"id": "1ALOAcf-D8B7hy4xj2eoUWrCfjjxUMnoM",
+"folder": false,
+"name": "18 Robin 65.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 30202004
+},
+{
+"id": "18kLc8XBbJqoveaoq8Q2A3pgO102dZXkL",
+"folder": false,
+"name": "19 Batman - Legends of the Dark Knight 118.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 7157427
+},
+{
+"id": "18hASgPw4BK676UBEMQJCA9vilrlgy2YI",
+"folder": false,
+"name": "20 Batman Shadow of the Bat 86.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 9978939
+},
+{
+"id": "1A6e2HWisXTvYn0DOKMWYWVM0vL_cb0mT",
+"folder": false,
+"name": "21 Batman 566.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 7644013
+},
+{
+"id": "1A3B4gfQEtRJsVqeWKKFhtlDiWlymmGfz",
+"folder": false,
+"name": "22 Dectetive Comics #733.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 15477429
+},
+{
+"id": "1A2lqy7ahSJp8yJzMDf87Au3YGtVLfqIp",
+"folder": false,
+"name": "23 Azrael 53.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 9168116
+},
+{
+"id": "1A13OquAG_jLuVL_BDWmKUow2kSl8EYXQ",
+"folder": false,
+"name": "24 Batman Chronicles #17 (1999).cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 20657703
+},
+{
+"id": "1A-_D9EVzMUnZ2K3UpEZK9q-3A2NFUWFe",
+"folder": false,
+"name": "25 Batman - Legends of the Dark Knight 119.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 12084311
+},
+{
+"id": "19sd2SrEz38W6xkpr2fDRCYJchdFcGmPJ",
+"folder": false,
+"name": "26 Robin 66.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 34770409
+},
+{
+"id": "19ij0_MhNVDvZFu7aYyV4GTCcq1SH_nw6",
+"folder": false,
+"name": "27 Batman Shadow of the Bat 87.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 12135479
+},
+{
+"id": "1BND1R_a-fa9h0nu8ZVE-JoLAPRX42I-m",
+"folder": false,
+"name": "28 Batman 567.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 11979689
+},
+{
+"id": "1BLg8L0wSNA_448bYspt05sCSq0duBEB2",
+"folder": false,
+"name": "29 Detective Comics 734.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 10118682
+},
+{
+"id": "1BKVxKoHTm_9ArnjxwN1IyZyuesKgGKKC",
+"folder": false,
+"name": "30 Azrael 54.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 8814215
+},
+{
+"id": "1BKI9DWrAz_IRRKxgqXbOXMDq0rmm9Njt",
+"folder": false,
+"name": "31 LJA v3 32.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 12123585
+},
+{
+"id": "1BGw85MyOkIH3t0KSuNdv1N2FOtHoMsix",
+"folder": false,
+"name": "32 Robin 67.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 14424324
+},
+{
+"id": "1BDH0fUWmEiyCxZBNkb5ivAHrr_rAOVHK",
+"folder": false,
+"name": "33 Batman - Legends of the Dark Knight 120.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 10159204
+},
+{
+"id": "1BAYpS5zMmgAo9OfvTnpw7eBn4cjnKd0m",
+"folder": false,
+"name": "34 Batman Shadow of the Bat 88.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 11270858
+},
+{
+"id": "1B2EpUThNR7IOiat2s20K4-KVHkXk1Zrh",
+"folder": false,
+"name": "35 Batman 568.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 8758998
+},
+{
+"id": "1B1DIO099K70__0bTNuH4DeiCK31stkhL",
+"folder": false,
+"name": "36 Detective Comics 735.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 12136134
+},
+{
+"id": "1Ax0NpLVqK_T9Z-U66FVJnNwQXgJZIPha",
+"folder": false,
+"name": "37 Azrael V1 055.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 13247707
+},
+{
+"id": "1Atl84bVLR8WphVrXqvX2QV4J48E4Vi0m",
+"folder": false,
+"name": "38 Robin 68.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 14816153
+},
+{
+"id": "1Amz-SjVv6PpAWoshu3RYiXN7Tn3pRLfo",
+"folder": false,
+"name": "39 Mulher-Gato v1 72.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 11443488
+},
+{
+"id": "1Akm8_S8fbw1jkbfnQ6_JYi_uoet8WJxO",
+"folder": false,
+"name": "40 Batman - Legends of the Dark Knight 121.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 12031200
+},
+{
+"id": "1Afxjo9oC574f3OvtVM8GIw6llb00ZzMv",
+"folder": false,
+"name": "41 Batman - Shadow of the Bat 89.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 12873310
+},
+{
+"id": "1Aeefb4XBT5PbVdGvcv4oy_n11Ghna4mM",
+"folder": false,
+"name": "42 Batman 569.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 10114485
+},
+{
+"id": "1AZ9PvmwR3pX8oe45w0J9KMzRKR5tjbuv",
+"folder": false,
+"name": "43 Detective Comics 736.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 11831580
+},
+{
+"id": "1AUvTAwUMfj5_qWpR8wxmwFM3Ww9_im8t",
+"folder": false,
+"name": "44 Azrael 56.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 14053518
+},
+{
+"id": "1AP69OTNDQkKlun3p9_LytFL63Hn-Q6Gh",
+"folder": false,
+"name": "45 Asa Noturna 35.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 9281450
+},
+{
+"id": "1CJoouNdqZ1O0AW29nypCRgP3G46aSoLq",
+"folder": false,
+"name": "46 Robin 69.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 13547825
+},
+{
+"id": "1CJVXQU-nz6hjCwZZVxipdX32p3Ow3RTW",
+"folder": false,
+"name": "47 Mulher-Gato v1 73.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 13250551
+},
+{
+"id": "1CIjP0dTsZ9U38-LkLI3eSwXoye3OuasH",
+"folder": false,
+"name": "48 Legends of the Dark Knight 122.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 11664536
+},
+{
+"id": "1CIghijgY6WqZYLlgpmmlYEJxFExQE6iX",
+"folder": false,
+"name": "49 Batman Shadow of The Bat 90.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 13420795
+},
+{
+"id": "1CEn3jZcT4gggh98vvQ3G4VxlGhZtf-7Y",
+"folder": false,
+"name": "50 Batman - Arlequina.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 28930249
+},
+{
+"id": "1CDkDGp9hRsW8b0-Dl--_sbvPIakgPfaM",
+"folder": false,
+"name": "51 Batman 570.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 9414250
+},
+{
+"id": "1CBicdHWO2kOO1OaTh5HtniSOFvyO15hM",
+"folder": false,
+"name": "52 Detective Comics 737.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 12859279
+},
+{
+"id": "1CAZl0QiYGZeGKThL8ddocZrPKNnpIW4x",
+"folder": false,
+"name": "53 Azrael 57.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 12240910
+},
+{
+"id": "1C8OcHDYEmiBg7neXXKWcei3Xy_YISAEF",
+"folder": false,
+"name": "54 Batman Chronicles 18.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 17511131
+},
+{
+"id": "1C7pYz03fEBxRJjIuUw2kfDMnC1esFxbc",
+"folder": false,
+"name": "55 Asa Noturna #036.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 8481938
+},
+{
+"id": "1BzvuxTKIbBFx8iX6I7n_D8jp_cA8oqde",
+"folder": false,
+"name": "56 Robin 70.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 15226963
+},
+{
+"id": "1BjmUjOgvnuMzAUrzxYlQSQUbq0coVlKw",
+"folder": false,
+"name": "57 Mulher-Gato v1 74.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 15620034
+},
+{
+"id": "1BieLPNIpKUd26gE_dOzjd8c-rhVzDDHY",
+"folder": false,
+"name": "58 Batman - Legends of the Dark Knight 123.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 17571242
+},
+{
+"id": "1BWCg52LsTosAmDbGtcwxIxkc5_njBRXW",
+"folder": false,
+"name": "59 Batman Shadow of the Bat 91.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 11546050
+},
+{
+"id": "1BTupjQb-4EadjoPecJt5qZAS_N-Hf0-w",
+"folder": false,
+"name": "60 Batman 571.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 7291416
+},
+{
+"id": "1DMqqU8mCFcrenYnQ6mA82Br5aV68f_xs",
+"folder": false,
+"name": "61 Detective Comics 738.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 9842446
+},
+{
+"id": "1DKC9_FT_NHCKiAa1Y5_a0xzM1amwlp5h",
+"folder": false,
+"name": "62 Azrael 58.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 6886242
+},
+{
+"id": "1DI3p-5dZjQYROibzSEqKN9QE1V9C4K7_",
+"folder": false,
+"name": "63 Asa Noturna #037.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 8866795
+},
+{
+"id": "1DGHFwzaA4oQSh_PsClkyk8eR3oVKD8sT",
+"folder": false,
+"name": "64 Robin 71 (1993).cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 7240880
+},
+{
+"id": "1D4_C_FxYoNuiK73Wq7Y_6_L--Y14H8FU",
+"folder": false,
+"name": "65 Mulher-Gato v1 75.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 19674045
+},
+{
+"id": "1D4JwwtYITs7YrwLChhshQufcMDsn7Arx",
+"folder": false,
+"name": "66 Batman - Legends of the Dark Knight 124.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 7037923
+},
+{
+"id": "1D3IdE6e99JOzaef8eeY5gvtZOsJPrkwI",
+"folder": false,
+"name": "67 Batman Shadow of the Bat 92.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 10274282
+},
+{
+"id": "1D33y8O00cKedNlL-GW_gccASFriEJXOh",
+"folder": false,
+"name": "68 Batman 572.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 9815396
+},
+{
+"id": "1D-mabc5cQytt5Z54Bd5q5U_xzYkFrajY",
+"folder": false,
+"name": "69 Detective Comics 739.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 12147173
+},
+{
+"id": "1D-BtY_trs22MVM0dQtvGL-BNzAWVM529",
+"folder": false,
+"name": "70 Terra de Ninguém 0.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 22972089
+},
+{
+"id": "1Ct85RaRraS_LZtr4L_q1GpdUUiuXLMSJ",
+"folder": false,
+"name": "71 Azrael V1 059.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 12820792
+},
+{
+"id": "1CrplmPAiXUf0Pu5XJ-5miGXuyz7C3eLc",
+"folder": false,
+"name": "72 Asa Noturna 38.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 8175441
+},
+{
+"id": "1Cp9coYgXJhTVoampLmkHSWkwSfsBuLz7",
+"folder": false,
+"name": "73 Robin 72.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 7047965
+},
+{
+"id": "1CltDY8YH_BhebMk3CsKFLGde_3XtFn6A",
+"folder": false,
+"name": "74 Mulher-Gato v1 76.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 10510225
+},
+{
+"id": "1CamEzDhdedaQoGeLghRQvhiv64NDIZsT",
+"folder": false,
+"name": "75 Batman - Legends of the Dark Knight 125.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 6886508
+},
+{
+"id": "1CYoXZZslGT_9PD08CYela5Qoc7uBe1j9",
+"folder": false,
+"name": "76 Batman Shadow of the Bat 93.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 6798638
+},
+{
+"id": "1CXyaYHRE363Ix7BS4M29a9bkOd7z2byq",
+"folder": false,
+"name": "77 Batman 573.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 10179556
+},
+{
+"id": "1CSc3C9dpQgrIB0_m9jljUU84bkUZSi3C",
+"folder": false,
+"name": "78 Detective Comics 740.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 24283280
+},
+{
+"id": "1DpZDu1gDyi05o4jVxQVIJEfJPF_2IgCZ",
+"folder": false,
+"name": "79 Azrael 60.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 10665444
+},
+{
+"id": "1DfUaSoMhCFJjO4zzj9RKLKaEAXvW85Uj",
+"folder": false,
+"name": "80 Asa Noturna 39.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 9891117
+},
+{
+"id": "1D_KC6_wTG_HS7bWvZRBnneGivi6johBq",
+"folder": false,
+"name": "81 Batman - Legends of the Dark Knight 126.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 11225407
+},
+{
+"id": "1DU2G3IswZ6LUnjyueJQGbsJ0UHjpehbM",
+"folder": false,
+"name": "82 Batman 574.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 16494588
+},
+{
+"id": "1DQtF1vI-cywncDkpoWWbGViV1RetZEPu",
+"folder": false,
+"name": "83 Detective Comics 741.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 8955119
+},
+{
+"id": "1CK93CmqXRiI9AbK8CX7EBrzqrwdhRTeX",
+"folder": false,
+"name": "84 Azrael 61.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 5722334
+},
+{
+"id": "1DQ_mtUdBzJ0ZSEkzvYU6DNMkfRN62Az7",
+"folder": false,
+"name": "85 Mulher-Gato #77 (2000).cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 17722500
+},
+{
+"id": "19emTlaAS1_l9FOD-5x4yG_RhP4kW-P-I",
+"folder": false,
+"name": "86 Robin 73 (1993).cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 4443584
+},
+{
+"id": "1DPZh5cNpOwyN_YgC_6XhqE2O4yoCmWRN",
+"folder": false,
+"name": "87 Batman - Shadow of the Bat 94.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 7122550
+},
+{
+"id": "1DO-EXXQLNhBKuvaZI_0E7TGKe3Ne4cKp",
+"folder": false,
+"name": "88 Azrael V1 062.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 11032026
+},
+{
+"id": "1DNZp4B-nb4TfmnUXtZAV0xqLoiCNt9G9",
+"folder": false,
+"name": "89 Batman - Galeria Terra de Ninguém.cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 11126935
+},
+{
+"id": "1DN-Mo8YTc4fMP6skTeYHvSypYyzAkFTB",
+"folder": false,
+"name": "90 Arquivos Secretos e Origens #1 - Batman - Terra de Ninguém (1999).cbr",
+"path": "28 - Batman: Terra de Ninguém",
+"size": 33694659
+},
+{
+"id": "17_ryDz7TlK80fYXwXjBImxqpqsNshXWt",
+"folder": false,
+"name": "Batman_Louco_Amor_e_Outras_Histórias_Paul_Dini_e_Bruce_Timm.cbr",
+"path": "29 - Batman: Louco Amor e Outras Histórias",
+"size": 149482706
+},
+{
+"id": "11uB7TX_Anm-of4mEmLMurCelyO4JDDk0",
+"folder": false,
+"name": "Batman _ Os Homens Monstros # 01.cbr",
+"path": "3 - Batman e Os Homens Monstros",
+"size": 4487381
+},
+{
+"id": "11svABb9sZhg87G94l12545CRwBcrkScQ",
+"folder": false,
+"name": "Batman _ Os Homens Monstros # 02.cbr",
+"path": "3 - Batman e Os Homens Monstros",
+"size": 6025974
+},
+{
+"id": "11m2EvXYRNn2gOK9CTvqcODp9iup7Nnjd",
+"folder": false,
+"name": "Batman _ Os Homens Monstros # 03.cbr",
+"path": "3 - Batman e Os Homens Monstros",
+"size": 5085690
+},
+{
+"id": "11e42pSlRv9BoLRj3b13bXuYh60NuCmBU",
+"folder": false,
+"name": "Batman _ Os Homens Monstros # 04.cbr",
+"path": "3 - Batman e Os Homens Monstros",
+"size": 11491408
+},
+{
+"id": "11XCK8aTIQ3ZDWvkCv5-6wIeBnZR3xwa_",
+"folder": false,
+"name": "Batman _ Os Homens Monstros # 05.cbr",
+"path": "3 - Batman e Os Homens Monstros",
+"size": 5458055
+},
+{
+"id": "11WL_23-JJ5v5yWHtYlfG29UkoQoQwtwI",
+"folder": false,
+"name": "Batman _ Os Homens Monstros # 06.cbr",
+"path": "3 - Batman e Os Homens Monstros",
+"size": 5614264
+},
+{
+"id": "17LnrZ-Qw5XfZq-G1gEdU865T6OAzieSY",
+"folder": false,
+"name": "Batman Silêncio.cbr",
+"path": "30 - Batman: Silêncio",
+"size": 107323429
+},
+{
+"id": "17mjE4Jvuf2GAPNYGKbHvNrGOUQVgwZiY",
+"folder": false,
+"name": "Batman - A Morte e as Donzelas # 01 de 09.PDF",
+"path": "31 - Batman: A Morte e As Donzelas",
+"size": 8442208
+},
+{
+"id": "17rkTvD6ar7zalXYN8lLGMiASA4-NEaTr",
+"folder": false,
+"name": "Batman - A Morte e as Donzelas # 02 de 09.PDF",
+"path": "31 - Batman: A Morte e As Donzelas",
+"size": 8258677
+},
+{
+"id": "17s1Kraw_Bwrrax923m0iLyv0Ho8Q7_QY",
+"folder": false,
+"name": "Batman - A Morte e as Donzelas # 03 de 09.PDF",
+"path": "31 - Batman: A Morte e As Donzelas",
+"size": 9020452
+},
+{
+"id": "17xUrOadva7F1o1HY-7pWd4OSKD_nFqxL",
+"folder": false,
+"name": "Batman - A Morte e as Donzelas # 04 de 09.pdf",
+"path": "31 - Batman: A Morte e As Donzelas",
+"size": 8649514
+},
+{
+"id": "1804AZ9YxMr3izoV827HqE99A15uh3HU1",
+"folder": false,
+"name": "Batman - A Morte e as Donzelas # 05 de 09.PDF",
+"path": "31 - Batman: A Morte e As Donzelas",
+"size": 9064907
+},
+{
+"id": "187HyvOA0b5sgGzELGdz8tNdEtNO_-iRk",
+"folder": false,
+"name": "Batman - A Morte e as Donzelas # 06 de 09.PDF",
+"path": "31 - Batman: A Morte e As Donzelas",
+"size": 8997078
+},
+{
+"id": "18AKivynCYclO0J06GToP1V07bLjxahZG",
+"folder": false,
+"name": "Batman - A Morte e as Donzelas # 07 de 09.PDF",
+"path": "31 - Batman: A Morte e As Donzelas",
+"size": 8868021
+},
+{
+"id": "18CBaOtCwnSNBRVSiw2vVXT4UPavziDVo",
+"folder": false,
+"name": "Batman - A Morte e as Donzelas # 08 de 09.PDF",
+"path": "31 - Batman: A Morte e As Donzelas",
+"size": 5951708
+},
+{
+"id": "17iEBDHqj58-mjLEIRZS-lT6RSD5_5rcI",
+"folder": false,
+"name": "Batman - A Morte e as Donzelas # 09 de 09.PDF",
+"path": "31 - Batman: A Morte e As Donzelas",
+"size": 6366988
+},
+{
+"id": "18HLozoLAJyVVPMOTquNKC9gqDQleF7pq",
+"folder": false,
+"name": "Cidade Castigada 01 - Batman 620.pdf",
+"path": "32 - Batman: Cidade Castigada",
+"size": 3211852
+},
+{
+"id": "18KTApJVUd4qYc78_ArMCjnPp1TxwA_g1",
+"folder": false,
+"name": "Cidade Castigada 02 - Batman 621.pdf",
+"path": "32 - Batman: Cidade Castigada",
+"size": 3514796
+},
+{
+"id": "18KX-YrrKTIynerW4N3l5uLjaFg4lvbDr",
+"folder": false,
+"name": "Cidade Castigada 03 - Batman 622.pdf",
+"path": "32 - Batman: Cidade Castigada",
+"size": 3639616
+},
+{
+"id": "18WSqy8S4pSCY9jF_lsXRy58Y1Fa6ZxEO",
+"folder": false,
+"name": "Cidade Castigada 04 - Batman 623.pdf",
+"path": "32 - Batman: Cidade Castigada",
+"size": 4873820
+},
+{
+"id": "18ZMPDFoUJrB4EfeIWDjyHENslwN7TPDH",
+"folder": false,
+"name": "Cidade Castigada 05 - Batman 624.pdf",
+"path": "32 - Batman: Cidade Castigada",
+"size": 4965064
+},
+{
+"id": "18FWiTsKYwXtKOLV4DtxEVCTq1AB3MHp3",
+"folder": false,
+"name": "Cidade Castigada 06 - Batman 625.pdf",
+"path": "32 - Batman: Cidade Castigada",
+"size": 5167921
+},
+{
+"id": "1EsMj5Vo8V8xQz4t5_7qmkYoPhnBlPD5M",
+"folder": false,
+"name": "01 Detective Comics v1 0790 Escarificação.cbr",
+"path": "33 - Batman: Jogos de Guerra/1 - Tambores de Guerra",
+"size": 15328677
+},
+{
+"id": "1F0KbYHej8MQ0yR5qdhtV_uYdXBUZB0lJ",
+"folder": false,
+"name": "02 Detective Comics v1 0791 A Hospedeira 01 de 03.cbr",
+"path": "33 - Batman: Jogos de Guerra/1 - Tambores de Guerra",
+"size": 15392684
+},
+{
+"id": "1Eug1p_5ORQE_oZgszG1SqJjuCm76eS-p",
+"folder": false,
+"name": "03 Detective Comics v1 0792 A Hospedeira 02 de 03.cbr",
+"path": "33 - Batman: Jogos de Guerra/1 - Tambores de Guerra",
+"size": 14638918
+},
+{
+"id": "1EuZS_fpU69Dh8bEQMZS0cSG8M5fHLMA7",
+"folder": false,
+"name": "04 Detective Comics v1 0793 A Hospedeira 03 de 03.cbr",
+"path": "33 - Batman: Jogos de Guerra/1 - Tambores de Guerra",
+"size": 9245623
+},
+{
+"id": "1EuIYv2ZVpbOjTqLnO4BIHQWUefW63Q3w",
+"folder": false,
+"name": "05 Detective Comics v1 0794 Podridão 01 de 02.cbr",
+"path": "33 - Batman: Jogos de Guerra/1 - Tambores de Guerra",
+"size": 8054908
+},
+{
+"id": "1FQH2C8KshoZRv0KwsU3DDFSNxSACoN-d",
+"folder": false,
+"name": "06 Detective Comics v1 0795 Podridão 02 de 02.cbr",
+"path": "33 - Batman: Jogos de Guerra/1 - Tambores de Guerra",
+"size": 15331632
+},
+{
+"id": "1FQ9FgRZ7I4LvfSg24JXgJhPtVQb8QoSa",
+"folder": false,
+"name": "07 Detective Comics v1 0796 E Tudo Vermelho.cbr",
+"path": "33 - Batman: Jogos de Guerra/1 - Tambores de Guerra",
+"size": 16947861
+},
+{
+"id": "1FN-IClIOXcgIH--HRNHcv3MNaGSNESnz",
+"folder": false,
+"name": "08 Robin.v2.126.cbr",
+"path": "33 - Batman: Jogos de Guerra/1 - Tambores de Guerra",
+"size": 7454052
+},
+{
+"id": "1FJL42vtVXTwYZrdy_PlifceF-iP_H1Yh",
+"folder": false,
+"name": "09 Robin.v2.127.cbr",
+"path": "33 - Batman: Jogos de Guerra/1 - Tambores de Guerra",
+"size": 7648597
+},
+{
+"id": "1F6_tH5Tm3SR5NQPQbScqEDJCf_rk9hM7",
+"folder": false,
+"name": "10 Robin.v2.128_(2004).cbz",
+"path": "33 - Batman: Jogos de Guerra/1 - Tambores de Guerra",
+"size": 7533875
+},
+{
+"id": "1GX84e2GSJoguHaxwnFJ_VgXUKp6hYuL_",
+"folder": false,
+"name": "Batman Jogos de Guerra 00.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 7248245
+},
+{
+"id": "1GWC1JjpykdoL7fixtfkD8ZP6wSuHKr8B",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato1 01.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 5470266
+},
+{
+"id": "1GUd6PR9SEQ1SovUmmbf3wuCWJvn5Ltt2",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato1 02.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 5724905
+},
+{
+"id": "1GOln5-QovCHEphcgiDlXVxgbNv_R2Ree",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato1 03.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 4694048
+},
+{
+"id": "1GFfR8JyTex2QSL5FdkPSJ6deHBTo-YME",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato1 04.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 5811109
+},
+{
+"id": "1GDPSW9gDUDSv6ihD-hqnPxMY4vGhOsVt",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato1 05.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 6111363
+},
+{
+"id": "1GCQyL-Q1TMVg9Biig64f4E3oo2Hg-Aur",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato1 06 @QUADRINHOVIRTUALBR.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 5423309
+},
+{
+"id": "1G9S392XJwVDbqMwB40_O8BMFKA-mQunM",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato1 07.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 6913181
+},
+{
+"id": "1G6ry4gfKCukG0asHOoYG34AbRd99riI_",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato1 08.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 5593813
+},
+{
+"id": "1Fww9Xe5ygc2afzYMKLz-nX50WPfS_Qjv",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato2 01.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 5950654
+},
+{
+"id": "1FwubOW8GC7ZDEBr2H-kCxgAgSNu8vDOb",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato2 02.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 7179682
+},
+{
+"id": "1Fwfl1JEGLhqQK1KQgUOQI_mCcbQMXcdZ",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato2 03.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 8462262
+},
+{
+"id": "1Fpq0EYhbMKhmQF8a51hoONBL29v8K8cs",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato2 04.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 6336023
+},
+{
+"id": "1Fjk8rMtpov8Dn201eFqv7tDf6nSNBZnG",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato2 05.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 7140061
+},
+{
+"id": "1Feo_UuEs6ukzc-jCr0mhuCyQNgHTVwto",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato2 06.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 7019053
+},
+{
+"id": "1FX7-EYGF_Fi8zduG2Daj7W7oszuKL_nv",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato2 07.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 6038208
+},
+{
+"id": "1FWKNg7nfSptybPf3fcpmZP_bq1_VCX5q",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato2 08.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 6482984
+},
+{
+"id": "1FVckPF6PW3axf43EuJb-q_T8wVjWvzFx",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato3 01.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 6570941
+},
+{
+"id": "1HLH6YDr_ZQF9LYFLo2-5DTcPiesBO4bk",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato3 02.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 8089014
+},
+{
+"id": "1HKu3wK9KPPWuTA3Vd7sThSQw8z42FJoA",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato3 03.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 7895905
+},
+{
+"id": "1H9985E5xEggBQk23uC2p5pbw1-lb-LE1",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato3 04.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 7689267
+},
+{
+"id": "1H2jjz1OiCAf4hK1dMsRcQZq_GVewA3ag",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato3 05.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 6882404
+},
+{
+"id": "1Grlmu7GRirQhh328aluEcoft3mHUCMkQ",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato3 06.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 5933389
+},
+{
+"id": "1GkDAbM0Xkh4kar-MHDq6CtmmPsfCdE64",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato3 07.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 7017889
+},
+{
+"id": "1GfllKFYc9N53NjUP3R-Ikjf5N0UEX9FL",
+"folder": false,
+"name": "Batman Jogos de Guerra Ato3 08.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 8698636
+},
+{
+"id": "1Gd6r0qgk-gVQfYArCJzKPtn0FZZ8QHnc",
+"folder": false,
+"name": "Batman Jogos de Guerra Epilogo.cbr",
+"path": "33 - Batman: Jogos de Guerra/2 - Jogos de Guerra",
+"size": 7133252
+},
+{
+"id": "1HXdISOeKJ-oIt6_h1hNCIbyp5nqgk3z7",
+"folder": false,
+"name": "Detective Comics v1 0809A Crimes de Guerra 01 de 04.cbr",
+"path": "33 - Batman: Jogos de Guerra/3 - Crimes de Guerra",
+"size": 17036145
+},
+{
+"id": "1HUVdQrEB3olbNtAsRKB-3FVySPn2c77S",
+"folder": false,
+"name": "Detective Comics v1 0809B Crimes de Guerra 02 de 04.cbr",
+"path": "33 - Batman: Jogos de Guerra/3 - Crimes de Guerra",
+"size": 9184449
+},
+{
+"id": "1HR8G5d6sA40Zsa1zrP3cALrH_a9p8Pu-",
+"folder": false,
+"name": "Detective Comics v1 0810A Crimes de Guerra 03 de 04.cbr",
+"path": "33 - Batman: Jogos de Guerra/3 - Crimes de Guerra",
+"size": 15936835
+},
+{
+"id": "1HR0Ucrrkgf1zW4nxFc3ybVniR8Wfu3oO",
+"folder": false,
+"name": "Detective Comics v1 0810B Crimes de Guerra 04 de 04.cbr",
+"path": "33 - Batman: Jogos de Guerra/3 - Crimes de Guerra",
+"size": 8212555
+},
+{
+"id": "1DrdeRr930YVMIz7i2TXseklfB5kEwG9r",
+"folder": false,
+"name": "01 Batman Sob o Capuz #01.PDF",
+"path": "34 - Batman: Sob o Capuz",
+"size": 7585247
+},
+{
+"id": "1ELVlAcsHyBpxS79nwKhxe0LxIo833ebD",
+"folder": false,
+"name": "02 Batman Sob o Capuz #2.PDF",
+"path": "34 - Batman: Sob o Capuz",
+"size": 7438827
+},
+{
+"id": "1E6fOVChs4kulIcGhQQcC1ejqM5AO9_wo",
+"folder": false,
+"name": "03 Batman Sob o Capuz #03.PDF",
+"path": "34 - Batman: Sob o Capuz",
+"size": 8212120
+},
+{
+"id": "1DurtJn6B5FPFaS7KBdAin1kzE542Bcbj",
+"folder": false,
+"name": "04 Batman Sob o Capuz #4.PDF",
+"path": "34 - Batman: Sob o Capuz",
+"size": 7025248
+},
+{
+"id": "1EXYC27gjhGozaJqyuswpe1vyc293F9tH",
+"folder": false,
+"name": "05 Batman Reuni╞o de Família #01.PDF",
+"path": "34 - Batman: Sob o Capuz",
+"size": 7632837
+},
+{
+"id": "1EOuc6fYm12H6OMNaOFEEHuXvSM_7sT4E",
+"folder": false,
+"name": "06 Batman Reuni╞o de Família #2.PDF",
+"path": "34 - Batman: Sob o Capuz",
+"size": 5639877
+},
+{
+"id": "1ELwaSbt1sZz40fT1-PmJwZau6JO24ZkZ",
+"folder": false,
+"name": "07 Batman Reuni╞o de Família #3.PDF",
+"path": "34 - Batman: Sob o Capuz",
+"size": 5289207
+},
+{
+"id": "1HbwUz8mmpZQGeigTQfbMvl-YdEd24nvf",
+"folder": false,
+"name": "Cara à Cara 1 - Detective Comics 817.pdf",
+"path": "35 - Batman: Cara à Cara",
+"size": 6632941
+},
+{
+"id": "1Hf5nkipAX1qX_Ro16VMQqT6FzVNjSanV",
+"folder": false,
+"name": "Cara à Cara 2 - Batman 651.PDF",
+"path": "35 - Batman: Cara à Cara",
+"size": 7614340
+},
+{
+"id": "1HgobMOBIncbxBw9VusIRWigXxU-7J__9",
+"folder": false,
+"name": "Cara à Cara 3 - Detective Comics 818.pdf",
+"path": "35 - Batman: Cara à Cara",
+"size": 9507068
+},
+{
+"id": "1HlDpC0m7IYN3TEL-rNNTllgfPCEn-ZtF",
+"folder": false,
+"name": "Cara à Cara 4 - Batman 652.PDF",
+"path": "35 - Batman: Cara à Cara",
+"size": 10332267
+},
+{
+"id": "1HpXzQ-blaLNkVXIq-LoepamcIXjEkvvb",
+"folder": false,
+"name": "Cara à Cara 5 - Detective Comics 819.pdf",
+"path": "35 - Batman: Cara à Cara",
+"size": 9133145
+},
+{
+"id": "1HuIcdDZHDyOzy5jYyMdHqWmSdA20mM-3",
+"folder": false,
+"name": "Cara à Cara 6 - Batman 653.PDF",
+"path": "35 - Batman: Cara à Cara",
+"size": 11803428
+},
+{
+"id": "1HyK0LffPMWnMWNMcG7Ej3s2TZ5mcQ-i3",
+"folder": false,
+"name": "Cara à Cara 7 - Detective Comics 820.pdf",
+"path": "35 - Batman: Cara à Cara",
+"size": 10298866
+},
+{
+"id": "1I2L59kupJPCKXDYUKr70rlKYJFU4SILT",
+"folder": false,
+"name": "Cara à Cara 8 - Batman 654.PDF",
+"path": "35 - Batman: Cara à Cara",
+"size": 11140192
+},
+{
+"id": "1KAii120zsfUuDrPQEFoPm596zfNN0y5D",
+"folder": false,
+"name": "BTM - Grant Morrison, Omnibus V1 By Pedro Jorge.cbr",
+"path": "36 - Batman por Grant Morrison Vol. 1",
+"size": 515961734
+},
+{
+"id": "1KjJ4j099qytB67VyrSskioyUSJXhwFXo",
+"folder": false,
+"name": "Batman e Filho.cbz",
+"path": "37 - Batman e Filho",
+"size": 88042012
+},
+{
+"id": "1KntjQccWNyblFlNr1kPA0U7WCXmaIX5B",
+"folder": false,
+"name": "A Ressureição de Ra's Al Ghul.cbr",
+"path": "38 - Batman: A Ressureição de Ra's Al Ghul",
+"size": 62756043
+},
+{
+"id": "1Kvnf5IqmOw4XWzGEK381o6nQL0ICDqW1",
+"folder": false,
+"name": "Batman: A Luva Negra.cbr",
+"path": "39 - Batman: A Luva Negra",
+"size": 60946099
+},
+{
+"id": "11OgZNPKdvwD0mqsiHUP_0956bs-sNDRG",
+"folder": false,
+"name": "Batman e o Monge Louco # 01.cbr",
+"path": "4 - Batman e O Monge Louco",
+"size": 8808588
+},
+{
+"id": "11MEcYgk-qDJINk6hQYh4nUXJDpJ_mVlK",
+"folder": false,
+"name": "Batman e o Monge Louco # 02.cbr",
+"path": "4 - Batman e O Monge Louco",
+"size": 10503877
+},
+{
+"id": "11E22d8d5fMWNmt-_C9KxDk-Ajm-8cxIf",
+"folder": false,
+"name": "Batman e o Monge Louco # 03.PDF",
+"path": "4 - Batman e O Monge Louco",
+"size": 11133072
+},
+{
+"id": "11Dd0HXBlBBsmZHZOJIWyNWowH0hjzRCH",
+"folder": false,
+"name": "Batman e o Monge Louco # 04.cbr",
+"path": "4 - Batman e O Monge Louco",
+"size": 10035357
+},
+{
+"id": "115tEi_lmDhPNtpU6xGids94lI5j0IB6Q",
+"folder": false,
+"name": "Batman e o Monge Louco #05 de 06 (Os Impossiveis br GibiHQ).cbr",
+"path": "4 - Batman e O Monge Louco",
+"size": 10463704
+},
+{
+"id": "114IOk-lIAKzM2uCblEhVFiASnL8bJRBl",
+"folder": false,
+"name": "Batman e o Monge Louco #06 de 06 (Os Impossiveis br GibiHQ).cbr",
+"path": "4 - Batman e O Monge Louco",
+"size": 11397623
+},
+{
+"id": "1b0z21TChnZFF93C5cpOQPJgGoNbhu5T-",
+"folder": false,
+"name": "1a16 RIP Descanse Em Paz @QUADRINHOVIRTUALBR.cbr",
+"path": "40 - Batman: Descanse em Paz",
+"size": 154986089
+},
+{
+"id": "1N1M4sRNbN6ICSQNPthIqn1DbR1ff_-6U",
+"folder": false,
+"name": "089 - Batman_OTempoEOBatman.pdf",
+"path": "41 - Batman e o Tempo",
+"size": 12549563
+},
+{
+"id": "1LMOMlOrwO1cFNI1DwLSPymzANL4GOSIj",
+"folder": false,
+"name": "Batman - O que aconteceu ao Cavaleiro das Trevas (2009) DC Comics.PDF.pdf",
+"path": "42 - Batman: O Que Aconteceu ao Cavaleiro das Trevas",
+"size": 49099142
+},
+{
+"id": "1LiQSuDh_anRLeuPIiaSABah_L1HJ0d3T",
+"folder": false,
+"name": "Batman - Batalha pelo Manto # 01.pdf",
+"path": "43 - Batman: Batalha pelo Manto",
+"size": 14210711
+},
+{
+"id": "1LlViHO0L55NT11HOcOm8bBDO5cYD7eXn",
+"folder": false,
+"name": "Batman - Batalha pelo Manto # 02.pdf",
+"path": "43 - Batman: Batalha pelo Manto",
+"size": 13114363
+},
+{
+"id": "1Lmd0lfatelyBQakuDUt347e68z6f0Qn5",
+"folder": false,
+"name": "Batman - Batalha pelo Manto # 03.pdf",
+"path": "43 - Batman: Batalha pelo Manto",
+"size": 8240903
+},
+{
+"id": "1Lmgg3DJ4gBTZW5Hl4XyA6HdydhkPjrms",
+"folder": false,
+"name": "Batman - Batalha pelo Manto # 04.pdf",
+"path": "43 - Batman: Batalha pelo Manto",
+"size": 15481031
+},
+{
+"id": "1LmuFMiVm9LHu_JMbewL6oefwkrNatoBq",
+"folder": false,
+"name": "Batman - Batalha pelo Manto # 05.pdf",
+"path": "43 - Batman: Batalha pelo Manto",
+"size": 9682990
+},
+{
+"id": "1LpGWMyehVeU7Wo7hS9IFf5K9aPzqfL3J",
+"folder": false,
+"name": "Batman - Batalha pelo Manto # 06.pdf",
+"path": "43 - Batman: Batalha pelo Manto",
+"size": 12708667
+},
+{
+"id": "1LqDVD3Vzau0kqivBQrIhdW6s9cSp2R8B",
+"folder": false,
+"name": "Batman - Batalha pelo Manto # 07.pdf",
+"path": "43 - Batman: Batalha pelo Manto",
+"size": 16795869
+},
+{
+"id": "1LrRAySAph6BsZtp0MsY7LOoCZ7e_zffv",
+"folder": false,
+"name": "Batman - Batalha pelo Manto # 08.pdf",
+"path": "43 - Batman: Batalha pelo Manto",
+"size": 8399877
+},
+{
+"id": "1LwFjZ3FuIXhkUXGK3oHFvfb2V5jw6lax",
+"folder": false,
+"name": "Batman - Batalha pelo Manto # 09.pdf",
+"path": "43 - Batman: Batalha pelo Manto",
+"size": 9518466
+},
+{
+"id": "1M-pNk_UQjqvKiP4URmwNS-GO7ZlPLD3U",
+"folder": false,
+"name": "Batman - Batalha pelo Manto # 10.pdf",
+"path": "43 - Batman: Batalha pelo Manto",
+"size": 9359690
+},
+{
+"id": "1M02gpLySEv8bKxF84BAg0KQtUoJO47kN",
+"folder": false,
+"name": "Batman - Batalha pelo Manto # 11.pdf",
+"path": "43 - Batman: Batalha pelo Manto",
+"size": 13888647
+},
+{
+"id": "1M88Awh9Rmb9h99c_2SpAKWjxju7e79ED",
+"folder": false,
+"name": "Batman - Batalha pelo Manto # 12.pdf",
+"path": "43 - Batman: Batalha pelo Manto",
+"size": 10724531
+},
+{
+"id": "1MCvS00XFG_paj2EHLXZXOtjCkXhIhdwY",
+"folder": false,
+"name": "Batman - Batalha pelo Manto # 13.pdf",
+"path": "43 - Batman: Batalha pelo Manto",
+"size": 9072561
+},
+{
+"id": "1MDNCodSVPud2Nn7SfAsGq1ufZqoF4886",
+"folder": false,
+"name": "Batman - Batalha pelo Manto # 14.pdf",
+"path": "43 - Batman: Batalha pelo Manto",
+"size": 16507429
+},
+{
+"id": "1MFPeI7HNh2dEow_Caq6koAjLVsdnM_4Q",
+"folder": false,
+"name": "Batman - Batalha pelo Manto # 15.pdf",
+"path": "43 - Batman: Batalha pelo Manto",
+"size": 12666658
+},
+{
+"id": "1LbDaajir5A2xj_rZYKzGsEbyXd0om7Lq",
+"folder": false,
+"name": "Batman - Batalha pelo Manto # 16.pdf",
+"path": "43 - Batman: Batalha pelo Manto",
+"size": 13047305
+},
+{
+"id": "1KdYnfurWy3ZdIXO6C_h91qhqR-hEWK4s",
+"folder": false,
+"name": "BTM - Grant Morrison, Omnibus V2 By Pedro Jorge .cbr",
+"path": "44 - Batman por Grant Morrison Vol. 2",
+"size": 335137176
+},
+{
+"id": "1MSIpFy6-lsIoziRuo3GduB3mBpR41tdp",
+"folder": false,
+"name": "Batman - O Retorno de Bruce Wayne # 01 .PDF",
+"path": "45 - Batman: O Retorno de Bruce Wayne",
+"size": 20080131
+},
+{
+"id": "1Mdo7xhxQ0Bd4caQnG21wLpm-SanJIyfP",
+"folder": false,
+"name": "Batman - O Retorno de Bruce Wayne # 02 .PDF",
+"path": "45 - Batman: O Retorno de Bruce Wayne",
+"size": 10095304
+},
+{
+"id": "1MgbLCM1kV4en2BxPYKT9C2u7DahzWW4s",
+"folder": false,
+"name": "Batman - O Retorno de Bruce Wayne # 03 .PDF",
+"path": "45 - Batman: O Retorno de Bruce Wayne",
+"size": 19536070
+},
+{
+"id": "1Mm-Y1CSETS6c2A2FRCZ0w_ViYmw1p_R2",
+"folder": false,
+"name": "Batman - O Retorno de Bruce Wayne # 04 .PDF",
+"path": "45 - Batman: O Retorno de Bruce Wayne",
+"size": 18376168
+},
+{
+"id": "1Mo9XfnT_vHV2ykj-xFVZMJ5LRtutEN_n",
+"folder": false,
+"name": "Batman - O Retorno de Bruce Wayne # 05 .PDF",
+"path": "45 - Batman: O Retorno de Bruce Wayne",
+"size": 12690114
+},
+{
+"id": "1MODcvgGf_3re3qRGQb4KTZTNme-Eb1p5",
+"folder": false,
+"name": "Batman - O Retorno de Bruce Wayne # 06 .PDF",
+"path": "45 - Batman: O Retorno de Bruce Wayne",
+"size": 12059057
+},
+{
+"id": "1xD4YSRiBCAKi-Q_-Dx8f-ifS9CzKxkfL",
+"folder": false,
+"name": "Batman & Robin #17 (2011) (Fugitivos-SQ).cbr",
+"path": "46 - Batman por Grant Morrison Vol. 3/Batman e Robin (ao mesmo tempo que corp. batman)",
+"size": 14232685
+},
+{
+"id": "1oFWoG3U1HHdpJxJv20AzjfMafyR0o9MK",
+"folder": false,
+"name": "Batman & Robin #18.cbr",
+"path": "46 - Batman por Grant Morrison Vol. 3/Batman e Robin (ao mesmo tempo que corp. batman)",
+"size": 12696218
+},
+{
+"id": "1mMvWwtn2ptwvnFJbYWer7xLPE_aoeEVC",
+"folder": false,
+"name": "Batman & Robin #19 (2011) (Fugitivos).cbr",
+"path": "46 - Batman por Grant Morrison Vol. 3/Batman e Robin (ao mesmo tempo que corp. batman)",
+"size": 11273843
+},
+{
+"id": "1Ws1Ru3a5AckA4nOhyauiKKN6HD8eHdkL",
+"folder": false,
+"name": "Batman & Robin #20 (2011) (Fugitivos SQ).cbr",
+"path": "46 - Batman por Grant Morrison Vol. 3/Batman e Robin (ao mesmo tempo que corp. batman)",
+"size": 11567505
+},
+{
+"id": "1nNOJ4z1yyV_l9ESwgMFkv96v9AdYiovq",
+"folder": false,
+"name": "Batman & Robin #21 (2011) (Fugitivos - SQ).cbr",
+"path": "46 - Batman por Grant Morrison Vol. 3/Batman e Robin (ao mesmo tempo que corp. batman)",
+"size": 23646480
+},
+{
+"id": "1tdYZVFpbhGDOcpuXY_l1u6EAYfkj2e9d",
+"folder": false,
+"name": "Batman & Robin #22 (2011) (Fugitivos - SQ).cbr",
+"path": "46 - Batman por Grant Morrison Vol. 3/Batman e Robin (ao mesmo tempo que corp. batman)",
+"size": 21993033
+},
+{
+"id": "14uPPKpUSoybWy5dApeHb20UNGbtIUl1O",
+"folder": false,
+"name": "Batman & Robin #23 (2011) (Satelite - SQ).cbr",
+"path": "46 - Batman por Grant Morrison Vol. 3/Batman e Robin (ao mesmo tempo que corp. batman)",
+"size": 15926515
+},
+{
+"id": "16ESigu2VukgQrRooUlJUW5bMUdXEB8cU",
+"folder": false,
+"name": "Batman & Robin #24 HQ BR DarkseiDClub.cbr",
+"path": "46 - Batman por Grant Morrison Vol. 3/Batman e Robin (ao mesmo tempo que corp. batman)",
+"size": 25629851
+},
+{
+"id": "1PdF6jDjn-MGZuomed2NJ1Xh3et5eJyUH",
+"folder": false,
+"name": "Batman & Robin #25 (DSC).cbr",
+"path": "46 - Batman por Grant Morrison Vol. 3/Batman e Robin (ao mesmo tempo que corp. batman)",
+"size": 21235723
+},
+{
+"id": "18ImhXMLStCB7o9n4QgrlLSTX2CnvbIcy",
+"folder": false,
+"name": "Batman and Robin #26 (DSC).cbr",
+"path": "46 - Batman por Grant Morrison Vol. 3/Batman e Robin (ao mesmo tempo que corp. batman)",
+"size": 25821153
+},
+{
+"id": "1NCPEvhGFvZ_W3R-q8CEBcpyHrpdRo5Kc",
+"folder": false,
+"name": "BTM - Grant Morrison, Omnibus V3 By Pedro Jorge .cbr",
+"path": "46 - Batman por Grant Morrison Vol. 3",
+"size": 432218282
+},
+{
+"id": "1NS47pKJmH3jPH3Vd5dXx70AeyZRoNQ69",
+"folder": false,
+"name": "Batman Portões de Gotham (HqsManíacos).cbr",
+"path": "47 - Batman: Portões de Gotham",
+"size": 595546316
+},
+{
+"id": "1LOhwY54ELSKoET640Or5sWpS2ZYwVplV",
+"folder": false,
+"name": "Batman - Espelho Sombrio 01 Detective Comics 871.pdf",
+"path": "48 - Batman: Espelho Sombrio",
+"size": 11913629
+},
+{
+"id": "1LVo0P3pqGv8kSI2dItFY2utFWHCorc5F",
+"folder": false,
+"name": "Batman - Espelho Sombrio 02 Detective Comics 872.pdf",
+"path": "48 - Batman: Espelho Sombrio",
+"size": 13463679
+},
+{
+"id": "1LO_8ToIs9Yl6_Wzk2208XsB2Un3PsRQF",
+"folder": false,
+"name": "Batman - Espelho Sombrio 03 Detective Comics 873.pdf",
+"path": "48 - Batman: Espelho Sombrio",
+"size": 10873633
+},
+{
+"id": "1NliWRJZpSw2nr9d8NOSq-X_EkIpjHSq-",
+"folder": false,
+"name": "Batman & Robin V2 - Os Novos 52 [Amazing-Comics].zip",
+"path": "49 - Batman N52",
+"size": 926930148
+},
+{
+"id": "1NYrDJdLT1899V-BxYa6Hj6GTxiDeIvk8",
+"folder": false,
+"name": "BTM - Scott Snyder Omnibus V1.zip",
+"path": "49 - Batman N52",
+"size": 1016607669
+},
+{
+"id": "1NZJWel-130npTrnPCHU18RaQYpucQj9U",
+"folder": false,
+"name": "BTM - Scott Snyder Omnibus V2.zip",
+"path": "49 - Batman N52",
+"size": 795989816
+},
+{
+"id": "11T0YmmKQ6rwB_iZjhLNyOBuCCOJ25_LH",
+"folder": false,
+"name": "Batman O Homem que Ri.cbr",
+"path": "5 - Batman: O Homem que Ri",
+"size": 13912426
+},
+{
+"id": "1CEq33zO3tqJDqPo-eRLiIla-4eBMsCeUup6LJ8f2y-A",
+"folder": false,
+"name": "50 - CONTINUAÇÃO DO DRIVE",
+"path": "50 - Continuação do Drive",
+"size": null
+},
+{
+"id": "11zdtuR7xBz6C1vFVm9D6MCqLNigLbbRk",
+"folder": false,
+"name": "Batman - Gótico.cbr",
+"path": "6 - Batman: Gótico",
+"size": 157039106
+},
+{
+"id": "12P7bDoe0Qr-rPJxgsm2nJmj-2rGi0U5A",
+"folder": false,
+"name": "Batman - Veneno.cbr",
+"path": "7 - Batman: Veneno",
+"size": 272188001
+},
+{
+"id": "12DcpIKDsMAQV7phrf12-YQl5gc9kKWWu",
+"folder": false,
+"name": "HQ - Batman - Ano Dois - Vol.01.PDF",
+"path": "8 - Batman: Ano Dois",
+"size": 4506145
+},
+{
+"id": "12IHeJb1_4P2YqJ1cRXTGFMFP4eotgggS",
+"folder": false,
+"name": "HQ - Batman - Ano Dois - Vol.02.PDF",
+"path": "8 - Batman: Ano Dois",
+"size": 4763521
+},
+{
+"id": "12LaogLpgxU-as9OePrvidFdxemwlS60_",
+"folder": false,
+"name": "HQ - Batman - Ano Dois - Vol.03.PDF",
+"path": "8 - Batman: Ano Dois",
+"size": 4572336
+},
+{
+"id": "126n4chqHgMEfSxGLgAUdCZ6feB73aPB7",
+"folder": false,
+"name": "HQ - Batman - Ano Dois - Vol.04.PDF",
+"path": "8 - Batman: Ano Dois",
+"size": 4994309
+},
+{
+"id": "12zA8E35UrGi-TG8CadwL9TQfZxuJFmYe",
+"folder": false,
+"name": "Batman - O Longo dia das Bruxas (Edição Definitiva).cbz",
+"path": "9 - Batman: O Longo Dia das Bruxas",
+"size": 186394799
+}
+],
+"bytes": 12341183694
+}
