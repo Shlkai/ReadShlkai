@@ -635,6 +635,14 @@ F('Scooby Apocalipse (2016)', o='Scooby Apocalypse', a='2016–2019', n=36, t=SM
   s='Scooby e a turma num mundo tomado por monstros criados por nanotecnologia.')
 F('Noites de Trevas: Metal (ordem de leitura)', o='Dark Nights: Metal', a='2017–2018', n=6, t=EV, r='Scott Snyder', d='Greg Capullo',
   s='Batman descobre o Multiverso das Trevas e Barbatos solta os Cavaleiros das Trevas, versões malignas do Batman liderados pelo Batman Que Ri. Prelúdios, minissérie e tie-ins na ordem de leitura.')
+F('Noites de Trevas: Death Metal (ordem de leitura)', o='Dark Nights: Death Metal', a='2020–2021', n=7, t=EV, r='Scott Snyder', d='Greg Capullo',
+  s='O Batman Que Ri reina sobre a Terra arrasada e Perpétua quer apagar o Multiverso. Mulher-Maravilha lidera a resistência. Minissérie, Doom Metal (Liga da Justiça #53-57) e especiais na ordem de leitura.',
+  c='O final leva à Fronteira Infinita, que devolve toda a história da DC à continuidade.')
+F('O Batman Que Ri (2018)', o='The Batman Who Laughs', a='2018–2019', n=7, t=MS, r='Scott Snyder', d='Jock',
+  s='O Batman Que Ri chega à Terra principal e quer transformar Bruce Wayne nele mesmo; o Batman Sombrio de Gotham aparece pela primeira vez.')
+F('Contos do Multiverso Sombrio (2019)', o='Tales from the Dark Multiverse', a='2019', n=5, t=ES,
+  r='vários', d='vários',
+  s='Especiais que imaginam versões sombrias de sagas clássicas: A Queda do Morcego, A Morte do Superman, O Contrato de Judas, A Noite Mais Densa e Crise Infinita.')
 F('Batman: Ano Um (1987)', o='Batman: Year One (Batman #404–407)', a='1987', n=4, t=MS, r='Frank Miller', d='David Mazzucchelli', s='O primeiro ano de Bruce Wayne como Batman e de Jim Gordon em Gotham.')
 F('Batman: O Longo Dia das Bruxas (1996)', o='Batman: The Long Halloween', a='1996–1997', n=13, t=MS, r='Jeph Loeb', d='Tim Sale', s='O assassino Feriado mata uma vítima por feriado; nasce o Duas-Caras.')
 F('Batman: Vitória Sombria (1999)', o='Batman: Dark Victory', a='1999–2000', n=14, t=MS, r='Jeph Loeb', d='Tim Sale', s='Continuação do Longo Dia das Bruxas; chega Dick Grayson.')

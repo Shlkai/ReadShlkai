@@ -40,6 +40,7 @@ BN52 = DC + 'Batman/Séries Mensais Completas (1940 - 2026)/Os Novos 52 - Batman
 SUP23 = DC + 'Superman/Séries Mensais Completas (1938 - 2026)/Superman (2023-Atual)'
 N52 = DC + 'Os Novos 52/'
 MT = DC + 'Crises/Noites de Trevas: Metal (ordem de leitura)'
+DMT = DC + 'Crises/Noites de Trevas: Death Metal (ordem de leitura)'
 
 
 def r(p, de=None, ate=None, **k):
@@ -87,7 +88,7 @@ saga('linha-dc', 'dc-crises', 'Linha do tempo do Universo DC', 'DC Universe time
       ('main', 'DC Renascimento', '2016', r(DC + 'DC Renascimento')),
       ('main', 'Heróis em Crise', '2018-19', r(DC + 'Crises/Heróis em Crise (2018)')),
       ('main', 'Noites de Trevas: Metal', '2017-18', r(MT)),
-      ('main', 'Death Metal', '2020-21', None),
+      ('main', 'Death Metal', '2020-21', r(DMT)),
       ('main', 'Fronteira Infinita', '2021', r(DC + 'Supergirl/Supergirl: Mulher do Amanhã')),
       ('main', 'Amanhecer DC', '2023', r(SUP23, 1, 12)),
       ('main', 'Poder Absoluto', '2024', None),
@@ -186,10 +187,28 @@ saga('metal', 'dc-crises', 'Multiverso Sombrio: Metal ao Fronteira Infinita', 'D
       ('main', 'Noites de Trevas: Metal #5', '', r(MT, 24, 24)),
       ('tie', 'A Ascensão dos Cavaleiros das Trevas: Caçada Selvagem', '', r(MT, 25, 25)),
       ('main', 'Noites de Trevas: Metal #6', 'o final', r(MT, 26, 26)),
-      ('main', 'O Batman que Ri (minissérie)', '2018-19 · Scott Snyder e Jock, fora do acervo', None),
+      ('main', 'O Batman Que Ri', '2018-19 · minissérie de Scott Snyder e Jock (#1-6; #7 e o especial Cavaleiro Sombrio fora do acervo)', r(DC + 'Batman/O Batman Que Ri (2018)')),
+      ('par', 'Contos do Multiverso Sombrio', '2019 · e se as grandes sagas tivessem dado errado? A Queda do Morcego, A Morte do Superman, O Contrato de Judas, A Noite Mais Densa e Crise Infinita', r(DC + 'Contos do Multiverso Sombrio (2019)')),
       ('tie', 'Batman/Superman (2019)', '#1-6 · Quem são os Batmen infectados?', r(DC + 'Batman-Superman V2 (2019-2020)', 1, 6)),
       ('par', 'Batman/Superman (2019)', '#7-9', r(DC + 'Batman-Superman V2 (2019-2020)', 7, 9)),
-      ('main', 'Death Metal', '2020-21', None),
+      ('main', 'Noites de Trevas: Death Metal #1', 'Scott Snyder e Greg Capullo', r(DMT, 1, 1)),
+      ('tie', 'Doom Metal (Liga da Justiça #53)', '', r(DMT, 2, 2)),
+      ('tie', 'Lendas dos Cavaleiros das Trevas', '', r(DMT, 3, 3)),
+      ('main', 'Noites de Trevas: Death Metal #2', '', r(DMT, 4, 4)),
+      ('tie', 'Doom Metal (Liga da Justiça #54) e Crise da Trindade', '', r(DMT, 5, 6)),
+      ('main', 'Noites de Trevas: Death Metal #3', '', r(DMT, 7, 7)),
+      ('tie', 'Doom Metal (Liga da Justiça #55), Speed Metal, O Fim do Multiverso e A Ascensão do Novo Deus', '', r(DMT, 8, 11)),
+      ('main', 'Noites de Trevas: Death Metal #4', '', r(DMT, 12, 12)),
+      ('tie', 'Doom Metal (Liga da Justiça #56)', '', r(DMT, 13, 13)),
+      ('tie', 'Rei Robin e O Guia', 'one-shots fora do acervo', None),
+      ('tie', 'A Hora Infinita Exxxtrema', '', r(DMT, 16, 16)),
+      ('main', 'Noites de Trevas: Death Metal #5', '', r(DMT, 17, 17)),
+      ('tie', 'Doom Metal (Liga da Justiça #57), O Multiverso Que Ri e A Origem Secreta', '', r(DMT, 18, 20)),
+      ('main', 'Noites de Trevas: Death Metal #6', '', r(DMT, 21, 21)),
+      ('tie', 'Os Últimos 52: Guerra do Multiverso', '', r(DMT, 22, 22)),
+      ('main', 'Noites de Trevas: Death Metal #7', 'o final', r(DMT, 23, 23)),
+      ('pos', 'As Últimas Histórias do Universo DC', 'epílogo', r(DMT, 24, 24)),
+      ('pos', 'Fronteira Infinita #0 e a minissérie Fronteira Infinita', '2021 · fora do acervo', None),
       ('pos', 'Supergirl: Mulher do Amanhã', '2021-22 · Tom King, na Fronteira Infinita', r(DC + 'Supergirl/Supergirl: Mulher do Amanhã'))],
      antes=['renascimento'], depois=['amanhecer'])
 
