@@ -596,8 +596,10 @@ F('Lanterna Verde: Amanhecer Esmeralda II (1991)', o='Emerald Dawn II', a='1991'
 F('Lanterna Verde: A Nova Tropa', o='Green Lantern: The New Corps', a='1999', n=2, t=MS, r='Judd Winick')
 F('Ion (2006)', o='Ion: Guardian of the Universe', a='2006–2007', n=12, t=MS, r='Ron Marz', s='Kyle Rayner como Ion.')
 F('Lanterna Verde: Guerreiros Esmeralda (2010)', o='Green Lantern: Emerald Warriors', a='2010–2011', n=13, t=SM, r='Peter J. Tomasi', d='Fernando Pasarin', s='Guy Gardner monta sua própria equipe depois da Noite Mais Densa.')
-F('A Noite Mais Densa (ordem de leitura)', o='Blackest Night', a='2009–2010', t=EV, r='Geoff Johns, Peter J. Tomasi e outros', d='Ivan Reis, Patrick Gleason e outros',
-  s='Nekron e os Lanternas Negros levantam os heróis mortos. Minissérie, Lanterna Verde, Tropa e tie-ins já na ordem de leitura.')
+F('A Noite Mais Densa (2009)', o='Blackest Night', a='2009–2010', n=8, t=EV, r='Geoff Johns', d='Ivan Reis',
+  s='Nekron e os Lanternas Negros levantam os heróis mortos. Os tie-ins estão na pasta ao lado, na ordem de leitura.')
+F('A Noite Mais Densa - Tie-ins (ordem de leitura)', o='Blackest Night tie-ins', a='2009–2010', t=EV, r='Geoff Johns, Peter J. Tomasi e outros', d='Ivan Reis, Patrick Gleason e outros',
+  s='Lanterna Verde, Tropa dos Lanternas Verdes e os outros tie-ins da Noite Mais Densa, numerados na ordem de leitura.')
 F('Tropa dos Lanternas Verdes (2006)', o='Green Lantern Corps (vol. 2)', a='2006–2011', t=SM, r='Dave Gibbons, Peter J. Tomasi', d='Patrick Gleason e outros')
 F('Tropa dos Lanternas Verdes (2011)', o='Green Lantern Corps (vol. 3)', a='2011–2015', t=SM, r='Peter J. Tomasi, Robert Venditti, Van Jensen', d='Fernando Pasarin e outros')
 F('Lanternas Vermelhos (2011)', o='Red Lanterns', a='2011–2015', t=SM, r='Peter Milligan, Charles Soule e outros', s='Atrocitus e a tropa movida pela fúria.')
@@ -633,11 +635,19 @@ F('Superchoque: Sombras de Dakota (2023)', o='Static: Shadows of Dakota', e='DC/
 F('Novos Titãs (2003)', o='Teen Titans (vol. 3)', a='2003–2011', n=100, t=SM, r='Geoff Johns e outros', d='Mike McKone e outros')
 F('Scooby Apocalipse (2016)', o='Scooby Apocalypse', a='2016–2019', n=36, t=SM, r='Keith Giffen, J.M. DeMatteis', d='Howard Porter',
   s='Scooby e a turma num mundo tomado por monstros criados por nanotecnologia.')
-F('Noites de Trevas: Metal (ordem de leitura)', o='Dark Nights: Metal', a='2017–2018', n=6, t=EV, r='Scott Snyder', d='Greg Capullo',
-  s='Batman descobre o Multiverso das Trevas e Barbatos solta os Cavaleiros das Trevas, versões malignas do Batman liderados pelo Batman Que Ri. Prelúdios, minissérie e tie-ins na ordem de leitura.')
-F('Noites de Trevas: Death Metal (ordem de leitura)', o='Dark Nights: Death Metal', a='2020–2021', n=7, t=EV, r='Scott Snyder', d='Greg Capullo',
-  s='O Batman Que Ri reina sobre a Terra arrasada e Perpétua quer apagar o Multiverso. Mulher-Maravilha lidera a resistência. Minissérie, Doom Metal (Liga da Justiça #53-57) e especiais na ordem de leitura.',
+F('Noites de Trevas: Metal (2017)', o='Dark Nights: Metal', a='2017–2018', n=6, t=EV, r='Scott Snyder', d='Greg Capullo',
+  s='Batman descobre o Multiverso das Trevas e Barbatos solta os Cavaleiros das Trevas, versões malignas do Batman liderados pelo Batman Que Ri. A ordem com os tie-ins está na saga Multiverso Sombrio.')
+F('Dias de Trevas (2017)', o='Dark Days: The Forge · The Casting', a='2017', n=2, t=ES, r='Scott Snyder, James Tynion IV', d='Jim Lee, Andy Kubert, John Romita Jr.',
+  s='Os dois prelúdios de Noites de Trevas: Metal. Batman investiga o metal Nth e os segredos dos Gaviões.')
+F('Noites de Trevas: Os Cavaleiros das Trevas (2017)', o='Dark Knights one-shots (Batman: The Red Death, The Murder Machine, The Dawnbreaker, The Drowned, The Merciless, The Devastator, The Batman Who Laughs)', a='2017', n=7, t=ES, r='vários', d='vários',
+  s='Um especial para cada Batman maligno do Multiverso das Trevas, mais a origem do Batman Que Ri.')
+F('Noites de Trevas: Metal - Tie-ins', o='Dark Nights: Metal tie-ins', a='2017–2018', n=8, t=ES, r='vários', d='vários',
+  s='Resistência de Gotham, Batman Perdido, Gavião Negro Encontrado, Morcegos Fora do Inferno e Caçada Selvagem, numerados na ordem de leitura.')
+F('Noites de Trevas: Death Metal (2020)', o='Dark Nights: Death Metal', a='2020–2021', n=7, t=EV, r='Scott Snyder', d='Greg Capullo',
+  s='O Batman Que Ri reina sobre a Terra arrasada e Perpétua quer apagar o Multiverso. Mulher-Maravilha lidera a resistência. A ordem com o Doom Metal (Liga da Justiça #53-57) e os especiais está na saga Multiverso Sombrio.',
   c='O final leva à Fronteira Infinita, que devolve toda a história da DC à continuidade.')
+F('Noites de Trevas: Death Metal - Especiais', o='Dark Nights: Death Metal one-shots', a='2020–2021', n=12, t=ES, r='vários', d='vários',
+  s='Os especiais do Death Metal, numerados na ordem de leitura: de Lendas dos Cavaleiros das Trevas até As Últimas Histórias do Universo DC.')
 F('O Batman Que Ri (2018)', o='The Batman Who Laughs', a='2018–2019', n=7, t=MS, r='Scott Snyder', d='Jock',
   s='O Batman Que Ri chega à Terra principal e quer transformar Bruce Wayne nele mesmo; o Batman Sombrio de Gotham aparece pela primeira vez.')
 F('Contos do Multiverso Sombrio (2019)', o='Tales from the Dark Multiverse', a='2019', n=5, t=ES,

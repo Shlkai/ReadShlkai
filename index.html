@@ -1878,7 +1878,7 @@ html.touch .dsk-only { display: none !important; }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 47</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 49</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -2904,10 +2904,12 @@ async function syncDrive({ quiet = false } = {}) {
           old.path = f.path || '';
           const pg = pubFromPath(old.path);
           if (pg && old.series === pg) old.series = parseName(old.source.name || old.title, '').series;
+          // arquivo que mudou de pasta (ex.: a pasta de ordem de leitura virou uma pasta por série): vai para a pilha da pasta nova
+          if (f.ser !== undefined && !old.metaSet) { old.series = f.ser; old.volume = f.vol; old.title = parseName(f.name, f.folder || '').title || old.title; }
           await saveBook(old); moved++;
         }
       }
-      if (moved) scheduleRender();
+      if (moved) { sgMemo = null; scheduleRender(); }
       const skip = new Set(S.skip || []);
       const t0 = Date.now(); let k = 0;
       SP.phase = 'save'; SP.n = list.length; SP.i = 0; syncProg();
@@ -2917,6 +2919,7 @@ async function syncDrive({ quiet = false } = {}) {
         if (old) {
           let ch = false;
           if (old.remote && f.thumbnailLink) { old.thumb = bigThumb(f.thumbnailLink); if (!old.size && f.size) old.size = +f.size; ch = true; }
+          if (old.source.name !== f.name) { old.source.name = f.name; if (!old.metaSet) { old.title = parseName(f.name, f.folder || '').title || old.title; if (old.format !== 'epub') old.kind = guessKind(f.name, (f.path || '') + ' ' + (f.folder || '')); } ch = true; } // arquivo renomeado no Drive: nome, título e tipo lidos de novo
           // nome e número lidos de novo com as regras novas (não mexe no que o Vitor editou à mão)
           if (f.ser !== undefined && !old.metaSet && (old.series !== f.ser || String(old.volume || '') !== f.vol)) {
             const fold = f.folder && f.folder !== pubFromPath(f.path) ? f.folder : '';
