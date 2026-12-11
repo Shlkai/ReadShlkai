@@ -31,7 +31,7 @@ F(['(1) X-Men - 001-113', 'X-Men - 001-113'], o='X-Men (vol. 2) #1–113', a='19
   c='X-Men #1 (1991), de Claremont e Jim Lee, é o gibi mais vendido da história: cerca de 8 milhões de cópias.')
 F(['(2) X-Men (Novos X-men) - 114-156', 'X-Men (Novos X-men) - 114-156'], o='New X-Men #114–156', a='2001–2004', n=43, t=SM,
   r='Grant Morrison', d='Frank Quitely, Ethan Van Sciver, Igor Kordey, Phil Jimenez, Marc Silvestri',
-  s='Morrison reinventa os X-Men como professores e celebridades: Genosha destruída, Cassandra Nova, a escola em crise e Planeta X.')
+  s='Morrison reinventa os X-Men como professores e celebridades, numa escola em crise e diante de ameaças que ninguém viu chegar.')
 F(['(3) X-Men - 157-207', 'X-Men - 157-207'], o='X-Men #157–207', a='2004–2008', n=51, t=SM,
   r='Chuck Austen, Peter Milligan, Mike Carey', d='Salvador Larroca, Chris Bachalo e outros',
   s='A fase entre Novos X-Men e a Dizimação, passando por Dinastia M e Complexo de Messias.')
@@ -68,7 +68,7 @@ F('X-Men - A Ressurreição de Magneto', o='Resurrection of Magneto', a='2024', 
 F('X-Men - A Saga da Fênix Negra (1980)', o='The Dark Phoenix Saga (Uncanny X-Men #129–137)', a='1980', n=9, t='Arco', r='Chris Claremont, John Byrne', d='John Byrne',
   s='Jean Grey é corrompida pelo poder da Força Fênix. Uma das histórias mais famosas dos quadrinhos.')
 F('X-Men - Atrações Fatais (1993)', o='Fatal Attractions', a='1993', n=6, t=EV, r='Fabian Nicieza, Scott Lobdell, Larry Hama, Peter David e outros',
-  s='Magneto volta e arranca o adamantium do Wolverine. Crossover dos 30 anos dos X-Men.')
+  s='Magneto ressurge com um refúgio para mutantes no espaço, e o confronto com os X-Men vai longe demais. Crossover dos 30 anos dos X-Men.')
 F('X-Men - Baile do Inferno (2023)', o='X-Men: Hellfire Gala (2023)', a='2023', n=1, t=ES, r='Gerry Duggan', s='O baile de gala de Krakoa termina em tragédia.')
 F('X-Men - Deus Ama o Homem Mata (1982)', o='X-Men: God Loves, Man Kills', a='1982', n=1, t=GN, r='Chris Claremont', d='Brent Anderson',
   s='Um pastor fanático usa a fé para perseguir mutantes. Base do filme X-Men 2.')
@@ -123,7 +123,7 @@ F('Cavaleiro da Lua (2016)', o='Moon Knight (vol. 8)', a='2016–2018', n=27, t=
 F('Cavaleiro da Lua (2021)', o='Moon Knight (vol. 9)', a='2021–2023', n=30, t=SM, r='Jed MacKay', d='Alessandro Cappuccio', s='A Missão da Meia-Noite: Marc ajuda quem anda pela noite.')
 F('Cavaleiro da Lua - Cidade dos Mortos (2023)', o='Moon Knight: City of the Dead', a='2023', n=5, t=MS, r='David Pepose', d='Marcelo Ferreira')
 F('Cavaleiro da Lua - Preto, Branco e Sangue', o='Moon Knight: Black, White & Blood', a='2022', n=4, t='Antologia', s='Histórias curtas de vários autores em preto, branco e vermelho.')
-F('A Vingança do Cavaleiro da Lua (2024)', o='Vengeance of the Moon Knight (vol. 2)', a='2024', n=9, t=SM, r='Jed MacKay', d='Alessandro Cappuccio', s='Um novo e violento Cavaleiro da Lua aparece depois da morte de Marc.')
+F('A Vingança do Cavaleiro da Lua (2024)', o='Vengeance of the Moon Knight (vol. 2)', a='2024', n=9, t=SM, r='Jed MacKay', d='Alessandro Cappuccio', s='Um novo e violento Cavaleiro da Lua aparece em Nova York, e ninguém sabe quem está por baixo da máscara.')
 F('Cavaleiro da Lua: Punhos de Khonshu (2024)', o='Moon Knight: Fist of Khonshu', a='2024–2025', t=SM, r='Jed MacKay', d='Alessandro Cappuccio', s='Marc Spector volta dos mortos.')
 F('As Fases do Cavaleiro da Lua (2024)', o='Phases of the Moon Knight', a='2024', t='Antologia')
 F('Cavaleiro da Lua (2026)', o='Marc Spector: Moon Knight', a='2026–', t=SM, r='Jed MacKay', d='Devmalya Pramanik', w='web')
@@ -134,7 +134,7 @@ F('Demolidor (2011-2014)', o='Daredevil (vol. 3)', a='2011–2014', n=36, t=SM, 
   s='Matt Murdock tenta ser um herói mais leve e otimista. Ganhou o Eisner de melhor série.')
 F('Demolidor (2014-2015)', o='Daredevil (vol. 4)', a='2014–2015', n=18, t=SM, r='Mark Waid', d='Chris Samnee', s='Matt revela sua identidade e se muda para San Francisco.')
 F('Demolidor (2015-2018)', o='Daredevil (vol. 5) / #595–612', a='2015–2018', n=46, t=SM, r='Charles Soule', d='Ron Garney e outros', s='Matt volta a Nova York como promotor e ganha um parceiro, Blindspot.')
-F('Demolidor (2019-2021)', o='Daredevil (vol. 6)', a='2019–2021', n=36, t=SM, r='Chip Zdarsky', d='Marco Checchetto', s='Matt mata um homem por acidente e questiona tudo. Elogiadíssima.')
+F('Demolidor (2019-2021)', o='Daredevil (vol. 6)', a='2019–2021', n=36, t=SM, r='Chip Zdarsky', d='Marco Checchetto', s='Depois de um erro trágico numa noite de patrulha, Matt questiona tudo o que acredita. Elogiadíssima.')
 F('Demolidor (2022-2023)', o='Daredevil (vol. 7)', a='2022–2023', n=14, t=SM, r='Chip Zdarsky', d='Marco Checchetto', s='Continuação de Zdarsky: Matt e Elektra lideram o Punho contra o Tentáculo.')
 F('Demolidor (2023-2025)', o='Daredevil (vol. 8)', a='2023–2025', t=SM, r='Saladin Ahmed', d='Aaron Kuder')
 F('Demolidor (2026)', o='Daredevil (vol. 9)', a='2026–', t=SM, r='Stephanie Phillips', d='Lee Garbett', w='web')
@@ -162,10 +162,10 @@ F('Darkweb', o='Dark Web', a='2022–2023', t=EV, r='Zeb Wells', s='Ben Reilly (
 F('Ultimate Homem-Aranha (2000)', o='Ultimate Spider-Man', a='2000–2009', n=133, t=SM, r='Brian Michael Bendis', d='Mark Bagley, Stuart Immonen',
   s='Peter Parker recomeçado do zero no universo Ultimate. Bendis e Bagley fizeram 111 edições juntos, recorde na Marvel.')
 F('Ultimate Comics Homem-Aranha (2009)', o='Ultimate Comics Spider-Man (vol. 1) / #150–160', a='2009–2011', n=26, t=SM, r='Brian Michael Bendis', d='David Lafuente, Mark Bagley',
-  s='A fase final de Peter Parker no universo Ultimate, até a Morte do Homem-Aranha.')
+  s='A fase final de Peter Parker no universo Ultimate, com a vida pessoal e a de herói cada vez mais difíceis de separar.')
 F(['Ultimate Homem-Aranha Vol.2 (2011)', 'Ultimate Homem-Aranha v2 (2011) - Ultimate Comics Homem-Aranha V2', 'Ultimate Homem-Aranha v2 (2011) - Ultimate Comics Homem-Aranha V3'],
   o='Ultimate Comics Spider-Man (vol. 2)', a='2011–2013', n=28, t=SM, r='Brian Michael Bendis', d='Sara Pichelli, David Marquez',
-  s='Miles Morales vira o novo Homem-Aranha depois da morte de Peter.')
+  s='Miles Morales, um garoto do Brooklyn, ganha poderes de aranha e precisa decidir se vai carregar o legado do Homem-Aranha.')
 F(['Ultimate Homem-Aranha (2014)', 'O Ultimate Homem-Aranha (2015)'], o='Miles Morales: Ultimate Spider-Man', a='2014–2015', n=12, t=SM, r='Brian Michael Bendis', d='David Marquez')
 F(['Miles Morales: Homem-Aranha (2016)', 'Homem-Aranha (2016)'], o='Spider-Man (2016)', a='2016–2018', n=28, t=SM, r='Brian Michael Bendis', d='Sara Pichelli, Oscar Bazaldua',
   s='Miles no universo principal da Marvel depois de Guerras Secretas.')
@@ -194,7 +194,7 @@ F('Protetor Letal', o='Venom: Lethal Protector', a='1993', n=6, t=MS, r='David M
 F('Venom (2011)', o='Venom (vol. 2)', a='2011–2013', n=42, t=SM, r='Rick Remender, Cullen Bunn', d='Tony Moore, Tom Fowler e outros', s='Flash Thompson veste o simbionte como agente secreto do governo.')
 F('Venom (2017)', o='Venom (vol. 3) / #150+', a='2016–2018', t=SM, r='Mike Costa', d='Gerardo Sandoval')
 F('Venom (2018)', o='Venom (vol. 4)', a='2018–2021', n=35, t=SM, r='Donny Cates', d='Ryan Stegman', s='Eddie Brock descobre Knull, o deus dos simbiontes.')
-F('Venom (2021)', o='Venom (vol. 5)', a='2021–2025', t=SM, r='Al Ewing, Ram V', d='Bryan Hitch', s='Dylan Brock assume o simbionte enquanto Eddie vira o Rei de Preto.')
+F('Venom (2021)', o='Venom (vol. 5)', a='2021–2025', t=SM, r='Al Ewing, Ram V', d='Bryan Hitch', s='Dylan Brock assume o simbionte enquanto Eddie enfrenta uma nova responsabilidade cósmica.')
 F('Venomverse (2017)', o='Venomverse', a='2017', n=5, t=MS, r='Cullen Bunn', d='Iban Coello', s='Venoms de vários universos contra os Poisons.')
 F('2017 - Edge Of Venomverse', o='Edge of Venomverse', a='2017', n=5, t=MS)
 F('Venomizados - 2018', o='Venomized', a='2018', n=5, t=MS, r='Cullen Bunn', d='Iban Coello')
@@ -254,7 +254,7 @@ F('Era de Ultron (2013)', o='Age of Ultron', a='2013', n=10, t=EV, r='Brian Mich
 F('Dinastia M', o='House of M', a='2005', n=8, t=EV, r='Brian Michael Bendis', d='Olivier Coipel', s='Wanda refaz a realidade e termina com a frase "Chega de mutantes".')
 F('Dizimação - Herdeiro M', o='Son of M', a='2006', n=6, t=MS, r='David Hine', d='Roy Allan Martinez', s='Mercúrio, sem poderes, tenta devolver os poderes aos mutantes.')
 F('Essência do Medo (2010)', o='Fear Itself', a='2011', n=7, t=EV, r='Matt Fraction', d='Stuart Immonen', s='A Serpente, deus do medo, toma a Terra com seus Dignos.')
-F('Guerras Secretas (2015)', o='Secret Wars (2015)', a='2015–2016', n=9, t=EV, r='Jonathan Hickman', d='Esad Ribić', s='O multiverso acaba e Destino vira deus do Mundo Bélico.')
+F('Guerras Secretas (2015)', o='Secret Wars (2015)', a='2015–2016', n=9, t=EV, r='Jonathan Hickman', d='Esad Ribić', s='Depois que os universos colidem, só resta o Mundo Bélico, um retalho de realidades governado por Destino.')
 F('Guerra Silenciosa (2007)', o='Silent War', a='2007', n=6, t=MS, r='David Hine', d='Frazer Irving', s='Os Inumanos declaram guerra aos Estados Unidos.')
 F('Guerra Sinistra', o='Sinister War', a='2021', n=4, t=MS, r='Nick Spencer', d='Mark Bagley')
 F('Illuminati (2007)', o='New Avengers: Illuminati', a='2006–2008', n=5, t=MS, r='Brian Michael Bendis, Brian Reed', d='Jim Cheung', s='As reuniões secretas de Xavier, Reed, Tony, Strange, Raio Negro e Namor.')
@@ -335,7 +335,7 @@ F('Batman: O Cavaleiro das Trevas', o='Batman: The Dark Knight (vol. 2)', a='201
 F('Batman & Robin (2009)', o='Batman and Robin', a='2009–2011', n=26, t=SM, r='Grant Morrison, Peter Tomasi', d='Frank Quitely, Philip Tan e outros', s='Dick Grayson vira Batman e Damian, Robin.')
 F('Batman - O Retorno de Bruce Wayne (2010)', o='Batman: The Return of Bruce Wayne', a='2010', n=6, t=MS, r='Grant Morrison', d='Chris Sprouse, Frazer Irving, Yanick Paquette e outros', s='Bruce atravessa a história da Pré-história ao presente.')
 F(['Batman A Queda do Morcego', 'Detective Comics Knightfall', 'A Queda do Morcego (1993)'], o='Batman: Knightfall', a='1993', t=EV, r='Chuck Dixon, Doug Moench, Alan Grant', d='Jim Aparo, Graham Nolan, Norm Breyfogle e outros',
-  s='Bane solta os loucos do Arkham e quebra as costas do Batman.')
+  s='Bane solta os loucos do Arkham para esgotar o Batman antes de enfrentá-lo.')
 F('Batman: O Cavaleiro das Trevas (1986)', o='Batman: The Dark Knight Returns', a='1986', n=4, t=MS, r='Frank Miller', d='Frank Miller, Klaus Janson', s='Um Bruce Wayne de 55 anos volta à ativa. Clássico absoluto.')
 F('Batman: O Filho do Demônio (1987)', o='Batman: Son of the Demon', a='1987', n=1, t=GN, r='Mike W. Barr', d='Jerry Bingham', s='Bruce e Talia al Ghul se casam: a história que gerou Damian.')
 F('Batman - O Último Cavaleiro da Terra (2019)', o='Batman: Last Knight on Earth', a='2019', n=3, t=MS, r='Scott Snyder', d='Greg Capullo', s='Bruce acorda num futuro devastado, com a cabeça do Coringa como companhia.')
@@ -415,8 +415,8 @@ F('Lanterna Verde (1990)', o='Green Lantern (vol. 3)', a='1990–2004', n=181, t
 F('Lanterna Verde: Amanhecer Esmeralda I (1989)', o='Green Lantern: Emerald Dawn', a='1989–1990', n=6, t=MS, r='Keith Giffen, Gerard Jones', d='M. D. Bright', s='Como Hal Jordan ganhou o anel.')
 F('Lanterna Verde: Mosaico (1992)', o='Green Lantern: Mosaic', a='1992–1993', n=18, t=SM, r='Gerard Jones', d='Cully Hamner e outros', s='John Stewart cuida de um planeta feito de pedaços de outros mundos.')
 F('Lanterna Verde: Crepúsculo Esmeralda (1994)', o='Green Lantern: Emerald Twilight (#48–50)', a='1994', n=3, t='Arco', r='Ron Marz', d='Bill Willingham, Fred Haynes, Darryl Banks',
-  s='Hal Jordan enlouquece, destrói a Tropa e Kyle Rayner herda o último anel.')
-F('Lanterna Verde: Renascimento (2004)', o='Green Lantern: Rebirth', a='2004–2005', n=6, t=MS, r='Geoff Johns', d='Ethan Van Sciver', s='A volta de Hal Jordan e a revelação de Parallax.')
+  s='Depois de uma tragédia, Hal Jordan toma uma decisão que muda a Tropa para sempre, e um novato herda o último anel.')
+F('Lanterna Verde: Renascimento (2004)', o='Green Lantern: Rebirth', a='2004–2005', n=6, t=MS, r='Geoff Johns', d='Ethan Van Sciver', s='Hal Jordan volta, e a verdade sobre o que aconteceu com ele vem à tona.')
 F('Lanterna Verde (2005)', o='Green Lantern (vol. 4)', a='2005–2011', n=67, t=SM, r='Geoff Johns', d='Ivan Reis, Doug Mahnke e outros', s='A Guerra dos Anéis, A Noite Mais Densa e o espectro emocional.')
 F('Lanterna Verde', o='Green Lantern (vol. 5)', a='2011–2016', n=52, t=SM, r='Geoff Johns, Robert Venditti', d='Doug Mahnke, Billy Tan e outros')
 F('Lanterna Verde: Os Novos Guardiões', o='Green Lantern: New Guardians', a='2011–2015', n=40, t=SM, r='Tony Bedard, Justin Jordan', d='Tyler Kirkham e outros', s='Kyle Rayner lidera um portador de cada cor.')
@@ -450,7 +450,7 @@ F('LJA: Origens Secretas (2002)', o='JLA: Secret Origins', a='2002', n=1, t=ES, 
 F('Origens Secretas (1961)', o='Secret Origins (1961)', a='1961', n=1, t=ES)
 F('Origens Secretas (1986)', o='Secret Origins (vol. 2)', a='1986–1990', n=50, t=SM, s='Cada edição conta a origem de um herói da DC.')
 F('Origens Secretas (2014)', o='Secret Origins (vol. 3)', a='2014–2015', n=11, t=SM)
-F('Crise nas Infinitas Terras (1985)', o='Crisis on Infinite Earths', a='1985–1986', n=12, t=EV, r='Marv Wolfman', d='George Pérez', s='O multiverso DC é destruído e vira uma Terra só. A primeira grande saga da DC.')
+F('Crise nas Infinitas Terras (1985)', o='Crisis on Infinite Earths', a='1985–1986', n=12, t=EV, r='Marv Wolfman', d='George Pérez', s='Uma onda de antimatéria ameaça apagar todos os universos da DC. A primeira grande saga da editora.')
 F('Crise no Tempo - Zero Hora (1994)', o='Zero Hour: Crisis in Time!', a='1994', n=5, t=EV, r='Dan Jurgens', d='Dan Jurgens', s='O tempo está sendo apagado e Parallax é o culpado.')
 F('Crise Infinita (2005)', o='Infinite Crisis', a='2005–2006', n=7, t=EV, r='Geoff Johns', d='Phil Jimenez e outros', s='Superboy Primordial e Alexander Luthor querem refazer o multiverso.')
 F('Crise Infinita - Especiais', o='Infinite Crisis (especiais)', a='2005–2006', t=ES)
@@ -466,7 +466,7 @@ F('Dceased: Imortais', o='DCeased: Unkillables', a='2020', n=3, t=MS, r='Tom Tay
 F('Dceased: Planeta Morto', o='DCeased: Dead Planet', a='2020', n=7, t=MS, r='Tom Taylor', d='Trevor Hairsine')
 F('Dceased: Esperança no Fim do Mundo', o='DCeased: Hope at World\'s End', a='2020–2021', n=15, t=MS, r='Tom Taylor', d='Dustin Nguyen e outros')
 F('Dceased: A Guerra dos Deuses Desmortos', o='DCeased: War of the Undead Gods', a='2022–2023', n=8, t=MS, r='Tom Taylor', d='Trevor Hairsine')
-F('Injustiça - Deuses Entre Nós Ano 1 (2013)', o='Injustice: Gods Among Us – Year One', a='2013', n=12, t=MS, r='Tom Taylor', d='Jheremy Raapack e outros', s='O Coringa faz o Superman matar Lois; o Superman vira tirano. Prelúdio do jogo.')
+F('Injustiça - Deuses Entre Nós Ano 1 (2013)', o='Injustice: Gods Among Us – Year One', a='2013', n=12, t=MS, r='Tom Taylor', d='Jheremy Raapack e outros', s='O Coringa leva o Superman a uma tragédia, e o herói decide impor a paz à força. Prelúdio do jogo.')
 F('Adão Negro - A Era Negra (2007-2008)', o='Black Adam: The Dark Age', a='2007–2008', n=6, t=MS, r='Geoff Johns', d='Doug Mahnke')
 F('A Liga Jurássica (2022)', o='Jurassic League', a='2022', n=6, t=MS, r='Daniel Warren Johnson, Juan Gedeon', d='Juan Gedeon', s='A Liga da Justiça como dinossauros.')
 F('A Ira de Espectro (1988)', o='Wrath of the Spectre', a='1988', n=4, t=MS, r='Michael Fleisher', d='Jim Aparo', s='Reúne as histórias do Espectro de Adventure Comics (1974–75).')
@@ -609,6 +609,166 @@ F('tokyo revengers', o='東京卍リベンジャーズ', e='Kodansha', a='2017�
 F('vagabond', o='バガボンド', e='Kodansha', a='1998– (em hiato desde 2015)', n='37 volumes', t=MG, r='Takehiko Inoue', d='Takehiko Inoue', s='A vida do espadachim Miyamoto Musashi.')
 
 
+# Sinopse geral sem spoiler das séries que estavam sem (chave = título original 'o' da ficha).
+SINO = {
+ 'Cyclops': 'Ciclope lidera os X-Men no Alasca quando é emboscado pelos Carniceiros de Donald Pierce. Com o visor destruído e quase cego, ele precisa contar com uma mutante fugitiva para sobreviver à caçada.',
+ 'Rogue': 'Vampira deixa a vida tranquila com Gambit para encarar o passado na Irmandade de Mutantes, quando lembranças antigas voltam à tona, e vai atrás de Mística e Sina em busca de respostas.',
+ 'Magik and Colossus': 'Colossus vive escondido na Rússia, protegendo moradores de monstros e assombrado pelo que foi obrigado a fazer. Quando a irmã Illyana o encontra, os dois viram alvo de uma bruxa que caça usuários de magia.',
+ 'Generation X-23': 'Laura Kinney e a jovem Gabby seguem a pista de um plano perigoso e encontram um grupo novo de cobaias mutantes, que podem virar aliados ou inimigos.',
+ 'Marc Spector: Moon Knight': 'Marc Spector é sequestrado por gente que não sabe quem ele é de verdade. Começa um novo mistério para o Cavaleiro da Lua.',
+ 'Moon Knight: City of the Dead': 'Um jovem atacado por um culto da morte aparece quase sem vida na porta da Missão da Meia-Noite. Para salvá-lo, o Cavaleiro da Lua desce à Cidade dos Mortos, onde reencontra velhos inimigos.',
+ 'Daredevil (vol. 8)': 'Matt Murdock volta às ruas de Hell\'s Kitchen numa fase com romance, intriga e ação, ao lado de rostos conhecidos da Marvel.',
+ 'Daredevil (vol. 9)': 'Matt Murdock vira professor de Direito e divide o tempo entre as aulas e a vida de vigilante, enquanto um inimigo misterioso, Presságio, tem contas a acertar com ele.',
+ 'Daredevil: Woman Without Fear': 'Elektra assume o manto de Demolidor e precisa provar que pode proteger Hell\'s Kitchen do jeito dela.',
+ 'Daredevil vs. Punisher: Means and Ends': 'O Justiceiro decide eliminar um chefão do crime e o Demolidor fica no caminho: dois métodos de justiça em rota de colisão.',
+ 'Daredevil: Ninja': 'Matt Murdock vai ao Japão e se envolve numa guerra antiga entre o Tentáculo e a ordem de Stick, que o treinou.',
+ 'Spectacular Spider-Man (vol. 2)': 'Histórias de Peter Parker entre a sala de aula, onde virou professor, e a vida de herói, com vilões clássicos como Venom e Doutor Octopus.',
+ 'Friendly Neighborhood Spider-Man': 'Peter David escreve um Homem-Aranha mais de bairro, com humor e drama, na época em que Peter vive com os Vingadores.',
+ 'The Amazing Spider-Man (vol. 7)': 'Peter Parker está desempregado e procurando trabalho, mas o ataque do Rino atrapalha os planos e mostra que ameaças maiores se movem nas sombras.',
+ 'Miles Morales: Spider-Man (vol. 1)': 'Miles equilibra escola, família e a vida de Homem-Aranha no Brooklyn, enquanto novos inimigos aparecem no caminho.',
+ 'Miles Morales: Spider-Man (vol. 3)': 'Miles está de volta ao Brooklyn numa história de super-herói direta e cheia de ação, com problemas próximos e bem humanos.',
+ 'The Ultimates (2024)': 'Num mundo em que o Criador impediu o surgimento dos heróis, um grupo de rebeldes forma os Supremos para desfazer o que ele fez e derrubar seu Conselho.',
+ 'Ultimate Wolverine': 'No novo Universo Ultimate, Logan é o Soldado Invernal, um assassino controlado a serviço da República Eurasiana do Criador.',
+ 'Ultimate Origins': 'A história secreta do Universo Ultimate: como surgiram os supersoldados, os mutantes e os segredos por trás dos heróis.',
+ 'Ultimates 3': 'Os Supremos voltam a se reunir em meio a brigas internas e a um ataque que abala a equipe.',
+ 'What If...?': 'Histórias que mudam um detalhe do passado da Marvel e mostram como tudo teria sido diferente.',
+ 'Venom (vol. 3) / #150+': 'Um ex-soldado chamado Lee Price encontra o simbionte, e a parceria entre os dois é bem mais perigosa do que a de Eddie Brock.',
+ 'Edge of Venomverse': 'Heróis de outros mundos ganham um simbionte e viram versões de Venom.',
+ 'Venomized': 'Os Venenos, criaturas que se alimentam de simbiontes, invadem a Terra e começam a infectar os heróis.',
+ 'Extreme Venomverse': 'Antologia com versões de outros mundos de heróis que se unem a simbiontes.',
+ 'Carnage (2022)': 'O simbionte Carnificina, agora sem Cletus Kasady, procura um novo hospedeiro e um novo propósito.',
+ 'The Mighty Thor (2011)': 'Uma semente da Árvore do Mundo cai na Terra, perto de Asgard, e atrai a fome de Galactus.',
+ 'Thor: Ages of Thunder': 'Histórias míticas de Thor no tempo dos deuses nórdicos, lutando contra gigantes e defendendo Asgard.',
+ 'Thor: For Asgard': 'Thor, agora rei, tenta manter de pé uma Asgard em decadência, ameaçada por dentro e por fora, num conto épico nórdico.',
+ 'Guardians of the Galaxy (vol. 3)': 'Peter Quill e os Guardiões viram alvo depois que a Terra é declarada protegida pelos impérios da galáxia, e o pai de Peter, rei de Spartax, entra em cena.',
+ 'Guardians of the Galaxy (vol. 4)': 'Os Guardiões, agora com o Coisa e Kitty Pryde, seguem defendendo a galáxia enquanto Peter vive o peso de ter virado rei.',
+ 'All-New Guardians of the Galaxy': 'Os Guardiões, sem Peter no centro de tudo, saem pela galáxia atrás de um artefato poderoso e de novos problemas.',
+ 'Guardians of the Galaxy (vol. 5)': 'Uma nova ameaça cósmica força Peter Quill a reunir os Guardiões, velhos e novos, numa missão de proporções enormes.',
+ 'Guardians of the Galaxy (vol. 6)': 'Os Guardiões viram os protetores de uma galáxia em reconstrução, com Peter Quill tentando segurar a paz.',
+ 'Guardians of the Galaxy (vol. 7)': 'Expulsos e caçados, os Guardiões se escondem na Grootfall, uma cidade nascida do corpo de Groot, e tentam sobreviver como foras da lei.',
+ 'Annihilation: Conquest – Starlord': 'Peter Quill lidera um esquadrão de desajustados numa missão quase suicida contra uma invasão que domina o espaço Kree. É a origem dos Guardiões modernos.',
+ 'Legendary Star-Lord': 'Peter Quill vive como um ladrão espacial charmoso, sempre atrás de um último golpe e fugindo de inimigos e do próprio pai.',
+ 'Kitty Pryde and Star-Lord': 'Kitty Pryde e o Senhor das Estrelas se reencontram no Mundo Bélico das Guerras Secretas.',
+ 'Thanos (2019)': 'O começo da relação entre Thanos e Gamora, a filha adotiva que ele escolheu e a única que o obriga a encarar a própria loucura.',
+ 'Dark Avengers #175–190': 'Os Thunderbolts, agora Vingadores Sombrios, ficam presos num mundo estranho enquanto a equipe na Terra tenta trazê-los de volta.',
+ 'Sinister War': 'Um inimigo misterioso junta quase todos os vilões do Homem-Aranha para um ataque ao mesmo tempo.',
+ 'Secret Invasion (2022)': 'Os Skrulls voltam a se infiltrar na Terra, e Maria Hill e Nick Fury precisam descobrir em quem ainda dá para confiar.',
+ 'Young Avengers (vol. 2)': 'Wiccano, Hulkling, Loki e companhia enfrentam uma ameaça interdimensional que se alimenta de quem eles amam, numa aventura pop e cheia de estilo.',
+ 'Civil War: Young Avengers & Runaways': 'Os Jovens Vingadores e os Fugitivos se veem no meio da Guerra Civil, perseguidos pela S.H.I.E.L.D.',
+ 'Secret Invasion: Runaways/Young Avengers': 'Durante a invasão Skrull, os Jovens Vingadores e os Fugitivos se juntam, e os alienígenas têm interesse especial em um deles.',
+ 'Young Avengers Presents': 'Histórias solo de cada Jovem Vingador, mostrando quem eles são fora da equipe.',
+ 'Dark Reign: Young Avengers': 'No Reinado Sombrio, um grupo novo de jovens heróis, os Jovens Mestres, cruza o caminho dos Jovens Vingadores.',
+ 'Magneto: Not a Hero': 'Magneto descobre que alguém está se passando por ele e cometendo atrocidades em seu nome.',
+ 'U.S.Agent (2020)': 'John Walker vai a uma pequena cidade dos EUA para investigar uma morte e descobre uma conspiração ligada a uma grande empresa.',
+ 'Iron Man (vol. 7)': 'Madame Máscara manda a I.M.A. criar não uma nova armadura, mas um novo Tony Stark. Enquanto isso, Tony não faz ideia, e Melinda May fica de olho nele.',
+ 'Doctor Strange (vol. 7)': 'Stephen Strange e Clea, casados, dividem a tarefa de proteger a Terra das ameaças místicas.',
+ 'Gold Goblin': 'Norman Osborn, livre dos seus pecados, tenta de verdade ser um herói como o Duende Dourado.',
+ 'Red Goblin': 'O pequeno Normie Osborn se une a um simbionte e vira o Duende Vermelho, tentando ser um herói apesar do sobrenome.',
+ 'Hulk/Wolverine: 6 Hours': 'Hulk e Wolverine têm seis horas para atravessar a selva e salvar um garoto picado por uma cobra.',
+ 'Infernal Hulk': 'O Hulk e Bruce Banner foram separados, e algo antigo e terrível tomou o corpo do gigante. Sem poderes, Banner precisa impedir esse monstro de espalhar destruição.',
+ 'Marvel Boy': 'Noh-Varr, um jovem soldado Kree, cai na Terra e declara guerra à humanidade e a uma corporação viva e perigosa.',
+ 'The Thing (vol. 2)': 'Ben Grimm, rico de repente, tenta aproveitar a vida de milionário em Manhattan, sem deixar de ser o Coisa.',
+ 'Predator vs. The Planet of the Apes': 'Um Predador cai no Planeta dos Macacos, um mundo em que os humanos são servos. Uma astronauta presa nessa sociedade fica no meio de uma guerra entre humanos, macacos e caçadores Yautja.',
+ 'Marvel Zombies 2': 'Os heróis zumbis, depois de devorar o cosmos, voltam à Terra décadas depois, ainda famintos.',
+ 'Squadron Supreme (2006)': 'Os heróis superpoderosos de Poder Supremo agora trabalham para o governo, e o mundo começa a perceber o que isso significa.',
+ 'Squadron Supreme (2015)': 'Sobreviventes de mundos destruídos formam um novo Esquadrão Supremo, decididos a proteger a Terra com punho de ferro.',
+ 'Warhammer 40,000: Marneus Calgar': 'A história de Marneus Calgar, mestre dos Ultramarines, e das batalhas que forjaram o maior dos Space Marines.',
+ 'Warhammer 40,000: Sisters of Battle': 'As Irmãs de Batalha, guerreiras sagradas do Imperium, encaram uma missão de fé e guerra num planeta ameaçado.',
+ 'Batman (vol. 4)': 'Um novo começo para o Batman, com traje azul e cinza, Batmóvel novo e personagens inéditos, em aventuras que se fecham a cada edição.',
+ 'Batman: The Dark Knight (vol. 2)': 'Uma fuga em massa do Arkham deixa Gotham em caos, e o Batman precisa caçar os fugitivos enquanto novos vilões aparecem.',
+ 'Batman: Three Jokers': 'Batman, Batgirl e Capuz Vermelho descobrem que existem três Coringas ao mesmo tempo.',
+ 'All-Star Batman': 'O Batman precisa levar o Duas-Caras através do país enquanto assassinos, vilões e caçadores de recompensa tentam impedir.',
+ 'Barbara Gordon: Breakout': 'Barbara Gordon é presa por ajudar a família Batman e mandada para uma prisão de segurança máxima controlada por Vandal Savage, onde nada é o que parece.',
+ 'Red Hood/Arsenal': 'Jason Todd e Roy Harper abrem um negócio de heróis de aluguel, e as coisas saem do controle rapidinho.',
+ 'Nightwing (vol. 3)': 'Dick Grayson volta a ser o Asa Noturno e reencontra o circo onde cresceu, junto com um assassino ligado ao seu passado.',
+ 'Harley Quinn (vol. 1)': 'Arlequina tenta viver por conta própria longe do Coringa, com sua própria gangue e muito caos.',
+ 'Harley Quinn (vol. 3)': 'Arlequina segue a vida em Coney Island, entre o trabalho de psiquiatra, o roller derby e confusões absurdas.',
+ 'Harley Quinn (vol. 4)': 'Arlequina volta a Gotham decidida a ser heroína e reparar o mal que causou.',
+ 'Poison Ivy': 'Hera Venenosa cruza os Estados Unidos com um plano para acabar com a humanidade e salvar o planeta.',
+ 'Superman (vol. 3)': 'O Superman dos Novos 52: um Clark Kent mais jovem, solteiro e ainda aprendendo seu lugar no mundo.',
+ 'Superman: Earth One': 'Um jovem Clark Kent chega a Metrópolis sem saber o que fazer com seus poderes, até uma ameaça do espaço obrigá-lo a escolher.',
+ 'Batman/Superman (vol. 2)': 'Batman e Superman caçam heróis que foram secretamente infectados pelo Batman que Ri.',
+ 'Supergirl (vol. 8)': 'Kara volta a Midvale, a cidade onde começou como Supergirl, para recomeçar a vida, e encontra uma impostora que vinha protegendo o lugar no lugar dela.',
+ 'Absolute Catwoman': 'Selina Kyle deixou Gotham para trás e virou uma das maiores ladras do mundo. Quando alguém do passado aparece, ela parte atrás de um mistério que atravessa o planeta.',
+ 'Absolute Cassandra Cain: The Shadow\'s Hand': 'A origem de Cassandra Cain, a assassina mais perigosa do Universo Absoluto, criada à sombra da mãe, Lady Shiva.',
+ 'Absolute Green Lantern': 'A cidade de Evergreen fica presa dentro de uma estrutura alienígena verde, e um ser chamado Abin Sur começa a julgar os moradores. Jo Mullein, Hal Jordan e John Stewart precisam achar uma saída.',
+ 'Green Arrow (vol. 4)': 'Uma floresta misteriosa surge no meio de Star City, e o Arqueiro Verde vira o protetor desse lugar.',
+ 'The Flash (vol. 3)': 'Barry Allen volta à ativa como Flash e à rotina de perito criminal, enquanto um grupo do futuro aparece em Central City.',
+ 'The Flash (vol. 4)': 'O Flash dos Novos 52: Barry descobre novos jeitos de usar a velocidade e enfrenta os Vilões de sempre, reinventados.',
+ 'The Flash (vol. 6)': 'Wally West descobre que a Força de Aceleração esconde coisas muito mais estranhas do que ele imaginava.',
+ 'Green Lantern (vol. 3)': 'Os anos 90 do Lanterna Verde, com Hal Jordan e, depois, um novo portador do anel, Kyle Rayner.',
+ 'Green Lantern (vol. 5)': 'O Lanterna Verde dos Novos 52, com Hal Jordan, Sinestro e as ameaças às Tropas de todas as cores.',
+ 'Green Lantern: Blackstars': 'O universo mudou e os Lanternas Verdes viraram coisa do passado, substituídos pelas Estrelas Negras.',
+ 'Green Lantern: Earth One': 'Hal Jordan é um astronauta que trabalha minerando asteroides quando encontra um anel que vai mudar sua vida.',
+ 'Green Lantern 80th Anniversary 100-Page Super Spectacular': 'Antologia comemorativa com histórias dos Lanternas Verdes de várias épocas.',
+ 'Green Lantern Corps: Recharge': 'Kyle Rayner e Guy Gardner ajudam a reconstruir a Tropa dos Lanternas Verdes e treinar uma nova geração.',
+ 'Green Lantern Corps (vol. 4)': 'A Tropa dos Lanternas Verdes se reorganiza e enfrenta uma ameaça que pode espalhar o caos pela galáxia, com John Stewart, Hal, Guy, Kyle e Jessica Cruz.',
+ 'Green Lantern Corps (vol. 1)': 'Hal Jordan comanda um grupo de Lanternas Verdes que ficam na Terra.',
+ 'The Green Team: Teen Trillionaires': 'Um grupo de adolescentes trilionários usa sua fortuna para bancar aventuras e virar heróis.',
+ 'Constantine': 'John Constantine no Universo DC dos Novos 52, um mago trambiqueiro que defende o mundo mesmo que ninguém saiba.',
+ 'Constantine: The Hellblazer': 'John Constantine volta a Londres e a Nova York, perseguido pelos fantasmas das pessoas que deixou para trás.',
+ 'Suicide Squad (vol. 4)': 'Amanda Waller força vilões a cumprir missões suicidas para o governo, com uma bomba na cabeça de cada um.',
+ 'New Gods (2025)': 'O equilíbrio entre Nova Gênese e Apokolips se rompeu depois de grandes mudanças no universo, e Órion vê sua fé no Pai Celestial ser testada.',
+ 'Lobo (vol. 4)': 'Lobo pega a moto e parte numa jornada sangrenta pelo cosmos, até o fim do universo, decidido a gravar o próprio nome no Muro da Fonte.',
+ 'Zatanna (vol. 4)': 'Zatanna vira a primeira Prima Maga em milênios, responsável por guiar a magia no mundo todo, enquanto perigos esquecidos voltam à tona.',
+ 'Deathstroke: The Terminator': 'Slade Wilson descobre que um dos seus muitos inimigos colocou um preço na sua cabeça e está desmontando sua vida pedaço por pedaço.',
+ 'The Fury of Firestorm': 'O Nuclear chega à pacata Bedford, no Colorado, e seus experimentos começam a transformar a cidade e os moradores. O que aconteceu com ele?',
+ 'JLA: Secret Origins': 'As origens dos membros da Liga da Justiça contadas em páginas pintadas por Alex Ross.',
+ 'Secret Origins (1961)': 'Especial que reconta as origens de heróis clássicos da DC.',
+ 'Secret Origins (vol. 3)': 'Cada edição conta a origem de heróis da DC na fase dos Novos 52.',
+ 'Infinite Crisis (especiais)': 'Especiais que fecham as minisséries que prepararam a Crise Infinita.',
+ 'DCeased: Unkillables': 'No meio do apocalipse zumbi da DC, um grupo de vilões, como Exterminador e Cara-de-Barro, protege um orfanato.',
+ 'DCeased: Dead Planet': 'Anos depois do apocalipse zumbi, os heróis sobreviventes voltam à Terra para tentar salvar quem restou.',
+ 'DCeased: Hope at World\'s End': 'Histórias paralelas do apocalipse zumbi da DC, mostrando como outros heróis enfrentaram o fim do mundo.',
+ 'DCeased: War of the Undead Gods': 'A ameaça zumbi chega aos deuses do Universo DC.',
+ 'Black Adam: The Dark Age': 'Adão Negro, sem poderes, atravessa o mundo atrás dos restos de Ísis numa busca desesperada.',
+ 'The Shadow (1973)': 'O Sombra, o justiceiro das trevas dos anos 30, combate o crime em histórias de clima pulp.',
+ 'Peacemaker (1988)': 'Christopher Smith, o Pacificador, é um homem que ama tanto a paz que está disposto a matar por ela.',
+ 'Peacemaker: Disturbing the Peace': 'Uma sessão com um psiquiatra revela o passado e a mente perturbada do Pacificador.',
+ 'The Vigilante': 'Adrian Chase, promotor que perdeu a família para o crime, vira o Vigilante e faz justiça com as próprias mãos.',
+ 'Static Shock!: Rebirth of the Cool': 'Virgil Hawkins, o Super Choque, volta à ativa e enfrenta problemas na escola, na vida e nas ruas.',
+ 'Mortal Kombat: Blood & Thunder': 'Os guerreiros do torneio de Mortal Kombat correm atrás de um livro antigo cheio de segredos e poder.',
+ 'Titans (vol. 2)': 'Os Titãs originais, já adultos, voltam a se reunir para enfrentar uma ameaça ligada ao passado da equipe.',
+ 'WildC.A.T.s (2023)': 'Os WildC.A.T.s, agora no Universo DC, viram uma equipe de operações secretas a serviço de uma corporação poderosa.',
+ 'The Trenchcoat Brigade': 'John Constantine, o Vingador Fantasma, Senhor E e Doutor Oculto se unem para investigar uma ameaça mágica.',
+ 'Guarding the Globe': 'Os Guardiões do Globo, a equipe de heróis do mundo de Invencível, se reorganizam e enfrentam novas ameaças.',
+ 'Invincible Presents: Atom Eve': 'A origem de Samantha Eve Wilkins, a Átomo Eva, e como ela descobriu seus poderes.',
+ 'Invincible Presents: Atom Eve & Rex Splode': 'Átomo Eva e Rex Splode numa aventura que mostra o passado dos dois.',
+ 'Tech Jacket': 'Um adolescente ganha uma armadura alienígena e vira o protetor da Terra numa guerra que vem do espaço.',
+ 'Hellboy in Love': 'Em 1979, uma investigação aproxima Hellboy de uma arqueóloga, e o herói descobre um lado inesperado de si mesmo.',
+ 'Aliens vs. Predator: Three World War': 'Uma guerreira humana que já caçou com os Predadores volta a enfrentar os Aliens, numa guerra que envolve três mundos.',
+ 'Predator (1989)': 'Um detetive de Nova York, irmão de um soldado que já enfrentou o Predador, descobre que há um caçador alienígena solto na cidade.',
+ 'Predator: Life and Death': 'Fuzileiros coloniais em um planeta distante se veem caçados por Predadores.',
+ 'God of War (2010)': 'Kratos, a serviço dos deuses do Olimpo, cumpre missões brutais em busca de libertação dos seus pesadelos.',
+ 'TMNT: The Last Ronin – The Lost Years': 'Os anos que faltavam na história do Último Ronin, num futuro sombrio de Nova York.',
+ 'Teenage Mutant Ninja Turtles (IDW)': 'Uma nova versão da origem das Tartarugas Ninja, ligando os quatro irmãos e Splinter a vidas passadas no Japão feudal.',
+ 'TMNT (especiais IDW)': 'Especiais e edições paralelas das Tartarugas Ninja da IDW.',
+ 'Transformers (2019)': 'Em Cybertron, antes da guerra, a paz entre Autobots e Decepticons começa a ruir.',
+ 'Transformers: The War Within – The Dark Ages': 'Cybertron depois da primeira guerra: a paz é frágil e novos conflitos surgem.',
+ 'The Terminator (Dynamite)': 'Histórias fechadas no mundo do primeiro filme: em cada edição, o T-800 caça alguém em uma época diferente.',
+ 'Thundercats (Dynamite)': 'Os guerreiros felinos de Thundera fogem do planeta que está morrendo e vão parar no misterioso Terceiro Mundo.',
+ 'Power Rangers Prime': 'Numa Terra dominada pelos Eltarianos, os Rangers são tratados como inimigos. Os VR Troopers, enviados para caçá-los, começam a duvidar do regime que servem.',
+ 'Dark Souls': 'Um cavaleiro morto-vivo atravessa um mundo sombrio e decadente atrás de respostas.',
+ 'Grifter': 'Cole Cash, o Grifter, ex-agente, enfrenta conspirações e alienígenas infiltrados.',
+ 'Hit-Girl': 'Mindy McCready, a Hit-Girl, tenta levar uma vida normal na escola enquanto treina Kick-Ass.',
+ 'Kick-Ass 2': 'Kick-Ass entra para uma equipe de heróis amadores, enquanto um novo vilão quer vingança.',
+ 'Ghost Rider (vol. 10)': 'Johnny Blaze leva uma vida tranquila numa cidadezinha, até o Motoqueiro Fantasma voltar a chamar.',
+ 'Thanos: A God Up There Listening': 'Thane, o filho de Thanos, descobre sua herança e o peso de ser filho do Titã Louco.',
+ 'Nightwing (1995)': 'Dick Grayson pensa em pendurar o uniforme, mas uma pista sobre a morte dos pais o leva a um pequeno país da Europa.',
+ "Nightwing: Alfred's Return": 'Alfred deixou a Batcaverna e voltou para a Inglaterra, e Dick Grayson vai até lá atrás dele.',
+ 'Vengeance of the Moon Knight': 'Marc Spector volta a Nova York decidido a ser um herói sem matar, em plena era do Reinado Sombrio.',
+ 'Silver Surfer: Rebirth': 'Uma aventura do Surfista Prateado na sua fase clássica, de volta ao tempo em que enfrentava Thanos.',
+ 'Ultimate Universe (one-shots)': 'Especiais que apresentam o novo Universo Ultimate e seus heróis.',
+ 'Batman: Secret Files': 'Arquivos secretos do Batman sobre aliados e vilões, em histórias curtas.',
+ 'Batman: Gotham War – Red Hood': 'Jason Todd fica entre o Batman e a Mulher-Gato na guerra pelo crime de Gotham.',
+ 'Daredevil: Gang War': 'Elektra, como Demolidor, protege Hell\'s Kitchen durante a guerra de gangues que toma Nova York.',
+ 'The Sentry (vol. 2)': 'Robert Reynolds tenta entender quem é de verdade enquanto enfrenta o Vácuo, seu lado mais sombrio.',
+}
+
+for _f in FICHAS:
+    if not _f.get('s') and _f.get('o') in SINO: _f['s'] = SINO[_f['o']]
+
+
 def norm(t):
     t = unicodedata.normalize('NFD', str(t).lower())
     t = ''.join(ch for ch in t if not unicodedata.combining(ch))
@@ -626,7 +786,7 @@ def main():
             if nk in idx and idx[nk] != i:
                 raise SystemExit(f'chave repetida: {k}')
             idx[nk] = i
-    data = {'v': 1, 'gerado': '2026-12-10', 'f': out, 'k': idx}
+    data = {'v': 1, 'gerado': '2026-12-11', 'f': out, 'k': idx}
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     with open(os.path.join(root, 'fichas.json'), 'w', encoding='utf-8') as fp:
         json.dump(data, fp, ensure_ascii=False, separators=(',', ':'))
