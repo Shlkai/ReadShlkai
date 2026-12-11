@@ -1,9 +1,11 @@
 // Shikai: guarda o app e as bibliotecas para abrir sem internet.
-const CACHE = 'shikai-v44';
+const CACHE = 'shikai-v45';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './lib/unrar.bundle.js',
   'lib/pdf.min.js',
   'lib/pdf.worker.min.js',
-  'lib/jszip.min.js'];
+  'lib/jszip.min.js',
+  'lib/anime4k/Anime4K_Upscale_Denoise_CNN_x2_M.glsl',
+  'lib/anime4k/Anime4K_Upscale_Denoise_CNN_x2_L.glsl'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
