@@ -1859,7 +1859,7 @@ html.touch .dsk-only { display: none !important; }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 41</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 43</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -2113,7 +2113,8 @@ let SCI = {};
 try { SCI = JSON.parse(localStorage.getItem('shikai.covers') || '{}') || {}; } catch (e) {}
 fetch('covers/index.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => { if (!j) return; SCI = j; try { localStorage.setItem('shikai.covers', JSON.stringify(j)); } catch (e) {} if (typeof scheduleRender === 'function') scheduleRender(); }).catch(() => {});
 // mangá por volume (pasta com "Volume 01" ou série marcada como volumes nas capas) diz Vol., capítulo avulso diz Cap.
-function unitOf(b) { return b && b.kind === 'manga' && !/\b(vol|volume|tomo)\b/i.test(b.title || '') && (sciOf(b) || {}).mode !== 'volumes' ? 'Cap. ' : 'Vol. '; }
+const isCapT = b => /\bcap(?:[íi]tulo)?\b/i.test(b?.title || '');
+function unitOf(b) { return b && b.kind === 'manga' && (isCapT(b) || !/\b(vol|volume|tomo)\b/i.test(b.title || '') && (sciOf(b) || {}).mode !== 'volumes') ? 'Cap. ' : 'Vol. '; }
 function unitsOf(l) { return l.some(b => unitOf(b) === 'Cap. ') ? (l.some(b => unitOf(b) === 'Vol. ') ? 'capítulos/volumes' : 'capítulos') : 'volumes'; }
 // capas das HQs tiradas da 1ª página de cada arquivo no Drive (covers/hq/index.json) + trocas por capa oficial (hqfix em covers/index.json)
 let HQC = {}, HQP = {}, HQB = new Set();
@@ -2141,8 +2142,9 @@ function webFor(b) {
   const e = sciOf(b); if (!e) return '';
   if (b.cover && !e.force) return '';
   const n = parseFloat(b.volume); let v = '';
-  if (!isNaN(n) && e.mode === 'volumes') v = String(n);
-  if (!isNaN(n) && e.mode === 'chapters' && e.chVol?.length) {
+  const capIn = e.mode === 'volumes' && isCapT(b); // capítulo avulso numa obra em volumes (ex.: capítulos depois do último volume)
+  if (!isNaN(n) && e.mode === 'volumes' && !capIn) v = String(n);
+  if (!isNaN(n) && (e.mode === 'chapters' || capIn) && e.chVol?.length) {
     for (const [c, vv] of e.chVol) { if (c <= n) v = vv; else break; }
     if (!v) v = e.chVol[0][1];
     if (n > e.chVol[e.chVol.length - 1][0] + 1) v = '';
@@ -3323,7 +3325,7 @@ function recommend(n) {
 // capa do cartão; quando é a capa geral da obra (volume sem capa própria), mostra o número por cima
 function coverArt(b) {
   const u = cover(b); if (!u) return phCover(b);
-  const e = sciOf(b), over = (e?.main && u === e.main || hqBad(b)) && b.volume ? `<span class="volover">${e?.mode === 'chapters' ? 'Cap.' : 'Vol.'} ${esc(String(b.volume))}</span>` : '';
+  const e = sciOf(b), over = (e?.main && u === e.main || hqBad(b)) && b.volume ? `<span class="volover">${unitOf(b).trim()} ${esc(String(b.volume))}</span>` : '';
   return `<img src="${u}" alt="" loading="lazy">${over}`;
 }
 function bookCard(b) {
