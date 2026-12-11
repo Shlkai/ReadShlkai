@@ -81,6 +81,10 @@ for s in json.load(open('covers/series.json')):
     if s.get('mangadex') and e['mode'] != 'none':
         r = js('https://api.mangadex.org/manga?' + urllib.parse.urlencode({'title': s['mangadex'], 'limit': 5, 'order[relevance]': 'desc'}))
         data = r.get('data') or []
+        if s.get('exact'):  # só obras cujo título principal é exatamente o buscado (evita "Tokyo Ghoul" pegar "Tokyo Ghoul:re")
+            nt = lambda t: re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()
+            ex = [x for x in data if any(nt(t) == nt(s['mangadex']) for t in (x['attributes'].get('title') or {}).values())]
+            data = ex or data
         rank = lambda l: {'ja': 0, 'en': 1, 'pt-br': 2}.get(l, 3)
         def covers_of(mid):
             best = {}

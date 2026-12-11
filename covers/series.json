@@ -188,5 +188,38 @@
    "3": "1QwJrP6fYRzEEkk0zehhA5htFbxEdWp45"
   },
   "mangadex": "Jujutsu Kaisen Modulo"
+ },
+ {
+  "key": "tokyo ghoul",
+  "anilist": "Tokyo Ghoul",
+  "mangadex": "Tokyo Ghoul",
+  "exact": true,
+  "mode": "volumes",
+  "force": true
+ },
+ {
+  "key": "tokyo ghoul re",
+  "anilist": "Tokyo Ghoul:re",
+  "mangadex": "Tokyo Ghoul:re",
+  "exact": true,
+  "mode": "volumes",
+  "force": true
+ },
+ {
+  "key": "boku no hero academia",
+  "anilist": "Boku no Hero Academia",
+  "mangadex": "Boku no Hero Academia",
+  "exact": true,
+  "mode": "volumes",
+  "force": true,
+  "wiki": "List of My Hero Academia chapters"
+ },
+ {
+  "key": "attack on titan",
+  "anilist": "Shingeki no Kyojin",
+  "mangadex": "Shingeki no Kyojin",
+  "exact": true,
+  "mode": "volumes",
+  "force": true
  }
 ]
