@@ -1,6 +1,8 @@
 # Inventário de pastas públicas do Drive (nome, caminho, tamanho) -> inv/<nome>.json
 # Uso no Actions: IDS="id1 id2 ..." python3 tools/inv.py
 import json, os, re, sys, time, html, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+T0 = time.time(); LIMIT = float(os.environ.get('MINUTES', '40')) * 60
 UA = {'User-Agent': 'Mozilla/5.0 ShikaiInv'}
 def get(url, k=4):
     for i in range(k):
@@ -31,8 +33,18 @@ for root in os.environ['IDS'].split():
         for x in items:
             if x['folder']: crawl(x['id'], path + [x['name']]); time.sleep(0.2)
             else: acc.append({**x, 'path': '/'.join(path)})
+    if time.time() - T0 > LIMIT: print('SEM TEMPO', root); continue
     crawl(root, [])
-    for f in acc: f['size'] = size(f['id'])
+    json.dump({'root': root, 'folders': folders, 'files': acc}, open(f'inv/{root}.json', 'w'), ensure_ascii=False, indent=0)
+    print(f'-- {root}: {len(folders)} pastas, {len(acc)} arquivos listados', flush=True)
+with_size = []
+for fn in sorted(os.listdir('inv')):
+    d = json.load(open('inv/' + fn)); acc = d['files']; root = d['root']
+    if root not in os.environ['IDS'].split(): continue
+    todo = [f for f in acc if f.get('size') is None]
+    with ThreadPoolExecutor(16) as ex:
+        for f, z in zip(todo, ex.map(lambda f: size(f['id']) if time.time() - T0 < LIMIT else None, todo)): f['size'] = z
+    tot = sum(f['size'] or 0 for f in acc); folders = d['folders']
     tot = sum(f['size'] or 0 for f in acc)
     print(f'== {root}: {len(folders)} pastas, {len(acc)} arquivos, {tot/1e9:.2f} GB')
     json.dump({'root': root, 'folders': folders, 'files': acc, 'bytes': tot}, open(f'inv/{root}.json', 'w'), ensure_ascii=False, indent=0)
