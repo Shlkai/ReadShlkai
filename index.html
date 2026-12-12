@@ -1896,7 +1896,7 @@ html:not(.touch) .syncpill { left: calc(50% + var(--dsw, 0px) / 2); }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 52</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 53</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -3744,7 +3744,21 @@ $('#facetBox').addEventListener('change', e => {
   if (c.dataset.fk === 'pub') { fAll.delete('ser'); delete fQ.ser; }
   render();
 });
-$('#facetBox').addEventListener('input', e => { const k = e.target.dataset && e.target.dataset.fq; if (k) { fQ[k] = e.target.value; clearTimeout(FPAINT.qt); FPAINT.qt = setTimeout(render, 160); } });
+$('#facetBox').addEventListener('input', e => {
+  const k = e.target.dataset && e.target.dataset.fq; if (!k) return;
+  fQ[k] = e.target.value; clearTimeout(FPAINT.qt);
+  // 26.11·53: no toque, filtra a lista que já está na tela sem recriar o campo (teclado do Android perdia letras)
+  const sec = e.target.closest('.fset');
+  if (H52touch && sec && !sec.querySelector('[data-more]')) {
+    FPAINT.qt = setTimeout(() => {
+      const q = (fQ[k] || '').trim().toLowerCase(); let n = 0;
+      sec.querySelectorAll('.flist > .ck').forEach(c => { const on = !q || c.classList.contains('on') || (c.title + ' ' + c.textContent).toLowerCase().includes(q); c.hidden = !on; if (on) n++; });
+      let none = sec.querySelector('.fnone'); if (!n && q) { if (!none) { none = document.createElement('p'); none.className = 'fnone'; sec.querySelector('.flist').append(none); } none.textContent = `Nada com “${fQ[k].trim()}”.`; } else if (none) none.remove();
+    }, e.isComposing ? 250 : 120);
+    return;
+  }
+  FPAINT.qt = setTimeout(render, 160);
+});
 $('#facetBox').addEventListener('keydown', e => { if (e.key === 'Escape' && e.target.dataset && e.target.dataset.fq) { fQ[e.target.dataset.fq] = ''; render(); } });
 $('#facetBox').addEventListener('click', e => {
   const t = e.target.closest('[data-tog]'); if (t) { const k = t.dataset.tog; openFacets.has(k) ? openFacets.delete(k) : openFacets.add(k); t.closest('.fset').classList.toggle('open'); t.setAttribute('aria-expanded', t.closest('.fset').classList.contains('open')); return; }
@@ -4294,7 +4308,7 @@ function renderSagas() {
     const ms = shown.map(s => ({ s, l: s.steps.filter(x => !x.l.length || x.falta) })).filter(x => x.l.length);
     const tot = ms.reduce((a, x) => a + x.l.length, 0);
     h += `<div class="sg-miss"><div class="sg-miss-h"><p><b>${tot}</b> partes inteiras ou com edições faltando, em ${ms.length} sagas. Use esta lista para procurar e baixar.</p><button class="btn sm" data-sgcopy>Copiar lista</button></div>${ms.map(({ s, l }) => `<section style="--c:${s.c}"><button class="sg-miss-t" data-saga="${esc(s.id)}"><i></i>${esc(s.nome)} <small>${l.length} de ${s.steps.length}</small></button><ul>${l.map(x => `<li><b>${esc(x.t)}</b>${x.l.length ? ` <span>faltam ${esc(x.falta)}</span>` : x.nota ? ` <span>${esc(x.nota)}</span>` : ''}</li>`).join('')}</ul></section>`).join('')}</div>`;
-    const f = document.activeElement?.id === 'sgQ'; box.innerHTML = h; if (f) { const i = $('#sgQ'); i.focus({ preventScroll: true }); }
+    sgPaint(box, h);
     return;
   }
   if (going.length && !q && !SGF.pub) h += `<section class="sg-line" style="--c:var(--mark)"><header><i></i><div><h4>Continuar sagas</h4><p>Onde você já começou a ler.</p></div></header><div class="sg-rail">${going.map(sgCard).join('')}</div></section>`;
@@ -4310,11 +4324,19 @@ function renderSagas() {
     h += `<section class="sg-line" style="--c:${ln.cor}"><header><i></i><div><h4>${esc(ln.nome)}</h4><p>${esc(ln.desc || '')}</p></div></header><div class="sg-rail">${l.map(sgCard).join('')}</div></section>`;
   }
   if (!shown.length) h += `<p class="sg-none">Nenhuma saga com “${esc(SGF.q)}”.</p>`;
-  const f = document.activeElement?.id === 'sgQ';
-  box.innerHTML = h;
-  if (f) { const i = $('#sgQ'); i.focus({ preventScroll: true }); i.setSelectionRange(i.value.length, i.value.length); }
+  sgPaint(box, h);
 }
-$('#sagaSec').addEventListener('input', e => { if (e.target.id === 'sgQ') { SGF.q = e.target.value; clearTimeout(SGF.t); SGF.t = setTimeout(renderSagas, 120); } });
+// 26.11·53: a caixa de busca das sagas nunca é recriada enquanto se digita (no teclado do Android, trocar o campo
+// no meio da palavra perde letras e repete o que já foi digitado); só o que está em volta dela é redesenhado
+function sgPaint(box, h) {
+  const live = box.querySelector(':scope > .sg-tools'), a = h.indexOf('<div class="sg-tools">'), b = a < 0 ? -1 : h.indexOf('</label></div>', a);
+  if (!live || b < 0) { box.innerHTML = h; return; }
+  for (const n of [...box.childNodes]) if (n !== live) n.remove();
+  live.insertAdjacentHTML('beforebegin', h.slice(0, a));
+  live.insertAdjacentHTML('afterend', h.slice(b + 14));
+  const i = live.querySelector('#sgQ'); if (i && document.activeElement !== i && i.value !== SGF.q) i.value = SGF.q;
+}
+$('#sagaSec').addEventListener('input', e => { if (e.target.id === 'sgQ') { SGF.q = e.target.value; clearTimeout(SGF.t); SGF.t = setTimeout(renderSagas, e.isComposing ? 320 : 200); } });
 $('#sagaSec').addEventListener('click', e => {
   const p = e.target.closest('[data-sgpub]'); if (p) { SGF.pub = p.dataset.sgpub; renderSagas(); return; }
   const kd = e.target.closest('[data-sgkind]'); if (kd) { SGF.kind = kd.dataset.sgkind; renderSagas(); return; }
