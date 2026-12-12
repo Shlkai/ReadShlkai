@@ -1896,7 +1896,7 @@ html:not(.touch) .syncpill { left: calc(50% + var(--dsw, 0px) / 2); }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 50</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 52</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -3454,9 +3454,13 @@ function renderHome() {
   if (done.length) rows.push({ t: 'Para ler de novo', list: done });
   $('#rows').innerHTML = rows.map(r => `<section class="rowsec"><h2>${esc(r.t)}${r.sub ? ` <small>${esc(r.sub)}</small>` : ''}${r.prog ? ` <small class="sprog">${esc(r.prog)}</small>` : ''}</h2>
     <div class="rail-wrap"><button class="rarrow l" aria-label="Voltar" data-rail="-1" disabled><svg class="i"><use href="#i-back"/></svg></button>
-    <div class="rail">${r.list.slice(0, 24).map(bookCard).join('')}</div>
+    <div class="rail" data-hr="${rows.indexOf(r)}">${r.list.slice(0, 10).map(bookCard).join('')}</div>
     <button class="rarrow r" aria-label="Mais" data-rail="1"><svg class="i"><use href="#i-next"/></svg></button></div></section>`).join('');
-  $$('#rows .rail').forEach(rl => { railArrows(rl); rl.addEventListener('scroll', () => railArrows(rl), { passive: true }); });
+  const rls = $$('#rows .rail');
+  // cada prateleira começa com 10 capas; as outras (até 24) entram quando ela é rolada
+  const more = rl => { const r = rows[+rl.dataset.hr]; if (!r || rl._full) return; rl._full = true; if (r.list.length > 10) rl.insertAdjacentHTML('beforeend', r.list.slice(10, 24).map(bookCard).join('')); };
+  rls.forEach(rl => rl.addEventListener('scroll', () => { if (!rl._ra) rl._ra = requestAnimationFrame(() => { rl._ra = 0; if (!rl._full && rl.scrollLeft + rl.clientWidth > rl.scrollWidth - 700) more(rl); railArrows(rl); }); }, { passive: true }));
+  requestAnimationFrame(() => { const m = rls.map(rl => [rl, rl.scrollLeft, rl.clientWidth, rl.scrollWidth]); m.forEach(([rl, l, w, sw]) => { const p = rl.parentElement; $('.rarrow.l', p).disabled = l < 8; $('.rarrow.r', p).disabled = l + w >= sw - 8; }); });
 }
 function seriesProgress(l) {
   if (!l || !l.length) return '';
@@ -3498,15 +3502,48 @@ function showHero(i) {
   if (heroList.length > 1 && !matchMedia('(prefers-reduced-motion: reduce)').matches)
     heroT = setTimeout(() => { if (!$('#hero').hidden && rd.hidden && document.visibilityState === 'visible') showHero((heroIdx + 1) % heroList.length); }, 9000);
 }
+/* ---- 26.11·52: desempenho (busca e estante sem travar em celular fraco) ---- */
+const pfIdle = f => (window.requestIdleCallback ? requestIdleCallback(f, { timeout: 1200 }) : setTimeout(f, 40));
+const FPAINT = { parts: null, dirty: false, qt: 0 };
+function pfPaintFacets() {
+  if (!FPAINT.made && FPAINT.make) FPAINT.make();
+  FPAINT.dirty = false;
+  const parts = FPAINT.parts || [], narrow = fNarrow(), box = $('#facetBox');
+  const ks = parts.map(p => p[0]);
+  if (ks.length && !ks.includes(fCur)) fCur = ks.find(k => SEL[k].size) || (ks.includes('pub') ? 'pub' : ks[0]);
+  const hadFocus = document.activeElement && document.activeElement.dataset && document.activeElement.dataset.fq ? document.activeElement.id : '';
+  const keepScroll = $('#side').scrollTop, keepBox = box.scrollTop;
+  // no celular só a categoria aberta vira tela; as outras entram quando forem escolhidas
+  box.innerHTML = parts.map(p => narrow && p[0] !== fCur ? `<section class="fset" data-fk="${p[0]}" data-lazy></section>` : p[2]()).join('') || '<p class="hint">Quando a estante crescer, os filtros aparecem aqui.</p>';
+  $('#side').scrollTop = keepScroll; box.scrollTop = keepBox;
+  facetChrome();
+  if (hadFocus) { const i = document.getElementById(hadFocus); if (i) { i.focus({ preventScroll: true }); i.setSelectionRange(i.value.length, i.value.length); } }
+}
+// texto de busca de cada volume, normalizado uma vez só (refeito quando o volume muda)
+const pfHayMemo = new WeakMap();
+function pfHay(b) {
+  const f = fichaOf(b), k = b.title + '|' + b.series + '|' + b.author + '|' + b.publisher + '|' + b.path + '|' + b.kind + '|' + (b.tags || []).join(',');
+  const m = pfHayMemo.get(b); if (m && m.k === k && m.f === f) return m.h;
+  const h = nrm([b.title, b.series, b.author, pubOf(b), KL[b.kind], ...(b.tags || []), f ? [f.o, f.r, f.d].filter(Boolean).join(' ') : ''].join(' '));
+  pfHayMemo.set(b, { k, f, h, tn: nrm(b.title), sn: nrm(b.series || '') }); return h;
+}
+const pfNorm = b => { pfHay(b); return pfHayMemo.get(b); };
+// sugestões de série e categoria do formulário de detalhes: só quando ele abre
+let pfDlKey = '';
+function pfDatalists() {
+  const ser = [...new Set(books.map(b => b.series).filter(Boolean))], tags = [...new Set(books.flatMap(b => b.tags || []))];
+  const k = ser.join('\n') + '§' + tags.join('\n'); if (k === pfDlKey) return; pfDlKey = k;
+  $('#tagList').innerHTML = tags.sort(natural).map(t => `<option value="${esc(t)}">`).join('');
+  $('#serieList').innerHTML = ser.sort(natural).map(s => `<option value="${esc(s)}">`).join('');
+}
 function renderGrid() {
   const titles = { inicio: 'Resultados', manga: 'Mangás', hq: 'HQs', livro: 'Livros', fav: 'Favoritos', tudo: 'Estante' };
   $('#libTitle').textContent = query ? 'Busca' : titles[view];
-  $('#tagList').innerHTML = [...new Set(books.flatMap(b => b.tags || []))].sort(natural).map(t => `<option value="${esc(t)}">`).join('');
-  $('#serieList').innerHTML = [...new Set(books.map(b => b.series).filter(Boolean))].sort(natural).map(s => `<option value="${esc(s)}">`).join('');
   $('#sortSel').value = S.sort;
   const q = query.toLowerCase();
   const byId = LIST ? new Map(books.map(b => [b.id, b])) : null;
-  const base = LIST ? LIST.ids.map(id => byId.get(id)).filter(Boolean) : books.filter(b => (F === 'tudo' || b.kind === F || (F === 'fav' && b.fav)) && (!q || nrm([b.title, b.series, b.author, pubOf(b), KL[b.kind], ...(b.tags || []), fichaHay(b)].join(' ')).includes(nrm(q))));
+  const nq0 = q ? nrm(q) : '';
+  const base = LIST ? LIST.ids.map(id => byId.get(id)).filter(Boolean) : books.filter(b => (F === 'tudo' || b.kind === F || (F === 'fav' && b.fav)) && (!q || pfHay(b).includes(nq0)));
   const FD = [
     { k: 'kind', t: 'Tipo', of: b => [b.kind], lab: v => ({ manga: 'Mangás', hq: 'HQs', livro: 'Livros' })[v], show: F === 'tudo' || F === 'fav' },
     { k: 'pub', t: 'Editora', of: b => [pubOf(b)], lab: v => v || 'Sem editora', search: 'editora', top: 8 },
@@ -3518,30 +3555,37 @@ function renderGrid() {
     { k: 'st', t: 'Leitura', of: b => [state(b)], lab: v => ({ novos: 'Não lidos', lendo: 'Lendo', lidos: 'Lidos' })[v], order: ['lendo', 'novos', 'lidos'] },
     { k: 'loc', t: 'Ler offline', of: b => [saved(b) ? 'salvo' : b.remote ? 'nuvem' : 'aparelho'], lab: v => ({ salvo: 'Salvos para offline', aparelho: 'Baixados (temporário)', nuvem: 'Só no Drive' })[v], order: ['salvo', 'aparelho', 'nuvem'] }
   ];
-  const pass = (b, except) => FD.every(f => f.k === except || !SEL[f.k].size || f.of(b).some(v => SEL[f.k].has(v)));
-  let html = '', active = 0, pills = [];
+  const FDs = FD.filter(f => f.show !== false && SEL[f.k].size), ofMemo = new Map(FD.map(f => [f.k, new Map()]));
+  const ofv = (f, b) => { const m = ofMemo.get(f.k); let v = m.get(b); if (!v) m.set(b, v = f.of(b)); return v; };
+  const pass = (b, except) => { for (const f of FDs) if (f.k !== except && !ofv(f, b).some(v => SEL[f.k].has(v))) return false; return true; };
+  let active = 0; const pills = [], fParts = [], nar = fNarrow();
+  for (const f of FD) {
+    if (f.show === false) { SEL[f.k].clear(); continue; }
+    SEL[f.k].forEach(v => { active++; if ((f.k === 'per' || f.k === 'eq') && F === 'hq') return; pills.push(`<button class="pill" data-unf="${f.k}" data-v="${esc(v)}">${esc(f.k === 'ser' && v ? serParts(v).name : f.lab(v))}<svg class="i"><use href="#i-x"/></svg></button>`); });
+  }
+  // contagens dos filtros: no celular, com a folha fechada, ficam para depois que a estante aparece
+  const facetsNow = () => {
   const firstOf = new Map();
   base.forEach(b => { if (!b.series) return; const c = firstOf.get(b.series); if (!c || (!cover(c) && cover(b)) || (!!cover(c) === !!cover(b) && (b.volume || 1e9) < (c.volume || 1e9))) firstOf.set(b.series, b); });
   for (const f of FD) {
-    if (f.show === false) { SEL[f.k].clear(); continue; }
+    if (f.show === false) continue;
     const cnt = new Map();
-    base.forEach(b => { if (pass(b, f.k)) f.of(b).forEach(v => cnt.set(v, (cnt.get(v) || 0) + 1)); });
+    for (const b of base) if (pass(b, f.k)) for (const v of ofv(f, b)) cnt.set(v, (cnt.get(v) || 0) + 1);
     SEL[f.k].forEach(v => { if (!cnt.has(v)) cnt.set(v, 0); });
     let vals = [...cnt.keys()];
     if (vals.length < 2 && !SEL[f.k].size) continue;
     vals.sort(f.order ? (a, b) => f.order.indexOf(a) - f.order.indexOf(b) : f.k === 'ser' ? (a, b) => (a === '') - (b === '') || natural(a, b) : (a, b) => (a === '') - (b === '') || cnt.get(b) - cnt.get(a) || natural(a, b));
-    SEL[f.k].forEach(v => { active++; if ((f.k === 'per' || f.k === 'eq') && F === 'hq') return; pills.push(`<button class="pill" data-unf="${f.k}" data-v="${esc(v)}">${esc(f.k === 'ser' && v ? serParts(v).name : f.lab(v))}<svg class="i"><use href="#i-x"/></svg></button>`); });
     // marcados primeiro; o resto na ordem do grupo
     vals = [...vals.filter(v => SEL[f.k].has(v)), ...vals.filter(v => !SEL[f.k].has(v))];
     const q = (fQ[f.k] || '').trim().toLowerCase();
     const hay = v => (f.lab(v) + ' ' + (f.k === 'ser' ? serParts(v).name : '')).toLowerCase();
     let shown = q ? vals.filter(v => SEL[f.k].has(v) || hay(v).includes(q)) : vals;
-    const cut = f.top && !fAll.has(f.k) && !q && shown.length > f.top + 2 && !fNarrow();
+    const cut = f.top && !fAll.has(f.k) && !q && shown.length > f.top + 2 && !nar;
     if (cut) shown = shown.filter((v, i) => i < f.top || SEL[f.k].has(v));
     const open = openFacets.has(f.k) || SEL[f.k].size > 0;
     const thumb = v => { if (!f.thumbs || !v) return ''; const b0 = firstOf.get(v); const u = b0 && cover(b0); return `<span class="ft">${u ? `<img src="${u}" alt="" loading="lazy">` : `<i style="--h:${hashStr(v) % 360}"></i>`}</span>`; };
     const label = v => { if (f.k !== 'ser' || !v) return `<span class="lb">${esc(f.lab(v))}</span>`; const sp = serParts(v); return `<span class="lb">${esc(sp.name)}${sp.sub ? `<small>${esc(sp.sub)}</small>` : ''}</span>`; };
-    html += `<section class="fset${open ? ' open' : ''}" data-fk="${f.k}">
+    fParts.push([f.k, vals.length, () => `<section class="fset${open ? ' open' : ''}" data-fk="${f.k}">
       <button class="fhead" data-tog="${f.k}" aria-expanded="${open}"><span>${f.t}</span><em>${vals.length}</em>${SEL[f.k].size ? `<span class="fn">${SEL[f.k].size}</span>` : ''}<svg class="i"><use href="#i-next"/></svg></button>
       <div class="fbody">
         ${f.search && vals.length > (f.top || 99) + 2 ? `<label class="fsearch"><svg class="i"><use href="#i-search"/></svg><input id="fq-${f.k}" data-fq="${f.k}" placeholder="Procurar ${f.search}…" value="${esc(fQ[f.k] || '')}" autocomplete="off"></label>` : ''}
@@ -3550,14 +3594,14 @@ function renderGrid() {
         ${q && !shown.length ? `<p class="fnone">Nada com “${esc(fQ[f.k])}”.</p>` : ''}
         </div>
         ${cut ? `<button class="fmore" data-more="${f.k}">Ver todas (${vals.length})<svg class="i"><use href="#i-next"/></svg></button>` : fAll.has(f.k) && !q && vals.length > (f.top || 99) + 2 ? `<button class="fmore" data-less="${f.k}">Mostrar menos</button>` : ''}
-      </div></section>`;
+      </div></section>`]);
   }
-  const hadFocus = document.activeElement && document.activeElement.dataset && document.activeElement.dataset.fq ? document.activeElement.id : '';
-  const keepScroll = $('#side').scrollTop, keepBox = $('#facetBox').scrollTop;
-  $('#facetBox').innerHTML = html || '<p class="hint">Quando a estante crescer, os filtros aparecem aqui.</p>';
-  $('#side').scrollTop = keepScroll; $('#facetBox').scrollTop = keepBox;
-  facetChrome();
-  if (hadFocus) { const i = document.getElementById(hadFocus); if (i) { i.focus({ preventScroll: true }); i.setSelectionRange(i.value.length, i.value.length); } }
+  // a lista de filtros só vira tela quando aparece (no celular fica numa folha fechada; antes eram ~8.000 elementos a cada toque)
+  FPAINT.parts = fParts; FPAINT.made = true;
+  };
+  const tok = FPAINT.tok = {}; FPAINT.make = facetsNow; FPAINT.made = false; FPAINT.dirty = true;
+  if (!nar || $('#side').classList.contains('open')) pfPaintFacets();
+  else setTimeout(() => pfIdle(() => { if (FPAINT.tok === tok && !FPAINT.made) { facetsNow(); facetChrome(); } }), 0);
   $('#pills').innerHTML = pills.join('');
   // atalhos de personagem e de equipe na aba HQs (deslizar para o lado)
   for (const [k, of, el, lbl] of [['per', charsOf, '#perBar', 'Personagens'], ['eq', teamsOf, '#eqBar', 'Equipes']]) {
@@ -3578,7 +3622,7 @@ function renderGrid() {
     serie: (a, b) => natural(a.series || a.title, b.series || b.title) || (+a.volume || 0) - (+b.volume || 0) || natural(a.title, b.title)
   };
   if (!LIST) list.sort(serie ? sorters.serie : (sorters[S.sort] || sorters.added));
-  if (q && !LIST && !serie) { const nq = nrm(q), sc = new Map(list.map(b => [b, Math.max(qScore(b.title, nq), qScore(b.series || '', nq) + .5)])); list.sort((a, b) => sc.get(b) - sc.get(a) || sorters.serie(a, b)); }
+  if (q && !LIST && !serie) { const nq = nrm(q), sc = new Map(list.map(b => { const m = pfNorm(b); return [b, Math.max(qScoreT(m.tn, nq), qScoreT(m.sn, nq) + .5)]; })); list.sort((a, b) => sc.get(b) - sc.get(a) || sorters.serie(a, b)); }
   // sagas: volumes da mesma série viram uma pilha só; tocar nela abre a série em ordem
   const grouped = ['manga', 'hq', 'livro', 'tudo'].includes(F) && !SEL.ser.size && !q && !LIST;
   let items = list.map(b => ({ b }));
@@ -3690,7 +3734,7 @@ document.addEventListener('click', e => {
   }
   const c = e.target.closest('[data-close]'); if (c) c.closest('dialog').close();
 });
-const sideOpen = on => { $('#side').classList.toggle('open', on); $('#sideVeil').classList.toggle('on', on); document.body.classList.toggle('sidelock', on && innerWidth < 1000); };
+const sideOpen = on => { if (on && FPAINT.dirty) pfPaintFacets(); $('#side').classList.toggle('open', on); $('#sideVeil').classList.toggle('on', on); document.body.classList.toggle('sidelock', on && innerWidth < 1000); };
 $('#sideBtn').onclick = () => { if (innerWidth >= 1000) { $('#side').classList.toggle('hidden'); } else sideOpen(true); };
 $('#sideX').onclick = $('#sideOk').onclick = $('#sideVeil').onclick = () => sideOpen(false);
 $('#fClear').onclick = () => { clearSel(); render(); };
@@ -3700,7 +3744,7 @@ $('#facetBox').addEventListener('change', e => {
   if (c.dataset.fk === 'pub') { fAll.delete('ser'); delete fQ.ser; }
   render();
 });
-$('#facetBox').addEventListener('input', e => { const k = e.target.dataset && e.target.dataset.fq; if (k) { fQ[k] = e.target.value; render(); } });
+$('#facetBox').addEventListener('input', e => { const k = e.target.dataset && e.target.dataset.fq; if (k) { fQ[k] = e.target.value; clearTimeout(FPAINT.qt); FPAINT.qt = setTimeout(render, 160); } });
 $('#facetBox').addEventListener('keydown', e => { if (e.key === 'Escape' && e.target.dataset && e.target.dataset.fq) { fQ[e.target.dataset.fq] = ''; render(); } });
 $('#facetBox').addEventListener('click', e => {
   const t = e.target.closest('[data-tog]'); if (t) { const k = t.dataset.tog; openFacets.has(k) ? openFacets.delete(k) : openFacets.add(k); t.closest('.fset').classList.toggle('open'); t.setAttribute('aria-expanded', t.closest('.fset').classList.contains('open')); return; }
@@ -3766,7 +3810,8 @@ async function toggleFav(id) {
   render();
 }
 $('#sortSel').onchange = e => { S.sort = e.target.value; saveS(); render(); };
-let qT; $('#q').addEventListener('input', e => { query = e.target.value; clearTimeout(qT); qT = setTimeout(render, 220); });
+let qT; $('#q').addEventListener('input', e => { query = e.target.value; clearTimeout(qT); qT = setTimeout(render, H52touch ? 340 : 220); });
+const H52touch = document.documentElement.classList.contains('touch');
 // Histórico de navegação (aba, série, busca, filtros) para o botão Voltar do celular
 const NAV = [];
 function navPush() {
@@ -3818,6 +3863,7 @@ function segVal(el) { return $('button[aria-pressed="true"]', el)?.dataset.v; }
 function segBind(el, fn) { el.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; segSet(el, b.dataset.v); fn && fn(b.dataset.v); }); }
 segBind($('#eKind'));
 function openEdit(id) {
+  pfDatalists();
   editing = books.find(b => b.id === id); if (!editing) return;
   $('#eTitle').value = nice(editing); $('#eSerie').value = editing.series || ''; $('#eVol').value = editing.volume || ''; $('#eAuthor').value = editing.author || ''; $('#ePub').value = pubOf(editing); $('#pubList').innerHTML = [...new Set(books.map(pubOf).filter(Boolean))].sort(natural).map(x => `<option value="${esc(x)}">`).join(''); $('#eTags').value = (editing.tags || []).join(', '); syncEditFav();
   segSet($('#eKind'), editing.kind);
@@ -4144,13 +4190,16 @@ function sgIndex() {
   const byPath = new Map(), loose = [];
   for (const b of books) { if (b.kind === 'manga' || b.kind === 'livro') continue; const p = kNorm(b.path); if (!p) { loose.push(b); continue; } let a = byPath.get(p); if (!a) byPath.set(p, a = []); a.push(b); }
   const paths = [...byPath.keys()];
+  // 26.11·52: pastas por final de caminho (antes cada passo de cada saga percorria todas as pastas)
+  const bySuf = new Map();
+  for (const p of paths) { let i = -1; do { const suf = p.slice(i + 1); let a = bySuf.get(suf); if (!a) bySuf.set(suf, a = []); a.push(p); i = p.indexOf(' ', i + 1); } while (i !== -1); }
   const bookRefs = new Map(), lines = new Map((SAGA.linhas || []).map(l => [l.id, l]));
   const sagas = SAGA.sagas.map((s, si) => {
     const steps = s.passos.map((st, i) => {
       let l = [];
       if (st.m) for (const m of st.m) {
         const np = m._np || (m._np = kNorm(m.p)), got = [];
-        for (const p of paths) if (p === np || p.endsWith(' ' + np) || (m.sub && (' ' + p + ' ').includes(' ' + np + ' '))) for (const b of byPath.get(p)) if (sgHit(b, m, p)) got.push(b);
+        for (const p of (m.sub ? paths : bySuf.get(np) || [])) if (p === np || p.endsWith(' ' + np) || (m.sub && (' ' + p + ' ').includes(' ' + np + ' '))) for (const b of byPath.get(p)) if (sgHit(b, m, p)) got.push(b);
         for (const b of loose) if (sgHit(b, m, '')) got.push(b);
         sgTidy(got, m.desc);
         if (st.alt && l.length) break;
@@ -6587,12 +6636,14 @@ const F_SHORT = { kind: 'Tipo', pub: 'Editora', ser: 'Série', per: 'Personagem'
 // abre a folha de filtros direto numa categoria
 function openFacet(k) { fCur = k; render(); if (fNarrow()) sideOpen(true); else { $('#side').classList.remove('hidden'); const s = $(`#facetBox .fset[data-fk="${k}"]`); if (s) { s.classList.add('open'); openFacets.add(k); s.scrollIntoView({ block: 'nearest' }); } } }
 function facetChrome() {
-  const secs = $$('#facetBox .fset');
-  if (!secs.length) { $('#fRail').innerHTML = ''; $('#fQuick').innerHTML = ''; return; }
-  const ks = secs.map(s => s.dataset.fk);
+  const parts = FPAINT.parts || [];
+  if (!parts.length) { $('#fRail').innerHTML = ''; $('#fQuick').innerHTML = ''; return; }
+  const ks = parts.map(p => p[0]);
   if (!ks.includes(fCur)) fCur = ks.find(k => SEL[k].size) || (ks.includes('pub') ? 'pub' : ks[0]);
+  const secs = $$('#facetBox .fset');
   secs.forEach(s => s.classList.toggle('cur', s.dataset.fk === fCur));
-  const cnt = k => { const e = $(`#facetBox .fset[data-fk="${k}"] .fhead em`); return e ? e.textContent : ''; };
+  { const lz = $(`#facetBox .fset[data-lazy][data-fk="${fCur}"]`), p = parts.find(x => x[0] === fCur); if (lz && p) { lz.outerHTML = p[2](); $(`#facetBox .fset[data-fk="${fCur}"]`).classList.add('cur'); } }
+  const cnt = k => String(parts.find(p => p[0] === k)?.[1] ?? '');
   $('#fRail').innerHTML = ks.map(k => `<button data-fcat="${k}" class="${k === fCur ? 'cur' : ''}" aria-pressed="${k === fCur}"><span>${F_SHORT[k] || k}</span><small>${SEL[k].size ? `<b>${SEL[k].size}</b>` : cnt(k)}</small></button>`).join('');
   $('#fQuick').innerHTML = ks.filter(k => k !== 'kind').map(k => `<button data-fq-open="${k}" class="${SEL[k].size ? 'on' : ''}">${F_SHORT[k] || k}${SEL[k].size ? ` <b>${SEL[k].size}</b>` : ''}<svg class="i"><use href="#i-next"/></svg></button>`).join('');
 }
@@ -6600,25 +6651,54 @@ $('#fRail').addEventListener('click', e => { const b = e.target.closest('[data-f
 $('#fQuick').addEventListener('click', e => { const b = e.target.closest('[data-fq-open]'); if (b) openFacet(b.dataset.fqOpen); });
 
 /* ---- busca com sugestões por categoria ---- */
-let QIX = null, QIXk = '';
-function qIndex() {
-  const key = books.length + '|' + (books[0]?.id || '') + '|' + (SAGA ? SAGA.sagas.length : 0);
-  if (QIX && QIXk === key) return QIX;
+let QIX = null, QIXk = '', QW = null, QIX_WARM_T = 0;
+const qKey = () => books.length + '|' + (books[0]?.id || '') + '|' + (books[books.length - 1]?.id || '') + '|' + (SAGA ? SAGA.sagas.length : 0) + '|' + (FICHA ? 1 : 0);
+// índice montado aos pedaços (cede a vez ao toque a cada ~8 ms); textos já normalizados para comparar rápido
+function* qBuild() {
   const mk = () => new Map();
   const ix = { ser: mk(), per: mk(), eq: mk(), aut: mk(), pub: mk(), tag: mk() };
-  const add = (m, v, b) => { if (!v) return; let e = m.get(v); if (!e) m.set(v, e = { n: 0, b, k: {} }); e.n++; e.k[b.kind] = (e.k[b.kind] || 0) + 1; if (!cover(e.b) && cover(b)) e.b = b; };
+  const add = (m, v, b) => { if (!v) return; let e = m.get(v); if (!e) m.set(v, e = { n: 0, b, k: {} }); e.n++; e.k[b.kind] = (e.k[b.kind] || 0) + 1; if (!e.cv) { if (cover(e.b)) e.cv = 1; else if (cover(b)) { e.b = b; e.cv = 1; } } };
+  let i = 0;
   for (const b of books) {
     add(ix.ser, b.series, b); add(ix.pub, pubOf(b), b);
     for (const v of charsOf(b)) add(ix.per, v, b);
     for (const v of teamsOf(b)) add(ix.eq, v, b);
     for (const v of creatorsOf(b)) add(ix.aut, v, b);
     for (const v of b.tags || []) add(ix.tag, v, b);
+    if (++i % 150 === 0) yield;
   }
-  ix.saga = SAGA ? SAGA.sagas.map(s => ({ id: s.id, nome: s.nome, ano: s.ano })) : [];
-  QIX = ix; QIXk = key; return ix;
+  ix.saga = SAGA ? SAGA.sagas.map(s => ({ id: s.id, nome: s.nome, ano: s.ano, orig: s.orig || '' })) : [];
+  ix.L = { saga: ix.saga.map(s => ({ v: s.id, s, t: nrm(s.orig && s.orig !== s.nome ? s.nome + ' · ' + s.orig : s.nome) })) };
+  for (const k of ['ser', 'per', 'eq', 'aut', 'pub', 'tag']) {
+    const l = ix.L[k] = []; let j = 0;
+    for (const [v, e] of ix[k]) { const sp = k === 'ser' ? serParts(v) : null; l.push({ v, e, sp, t: nrm(sp ? cleanTitle(sp.name) + ' ' + v : v) }); if (++j % 300 === 0) yield; }
+  }
+  const top = (m, n) => [...m.entries()].sort((a, b) => b[1].n - a[1].n).slice(0, n);
+  ix.top = { pub: top(ix.pub, 6), per: top(ix.per, 10), eq: top(ix.eq, 6), aut: top(ix.aut, 8) };
+  return ix;
+}
+function qIndex() {
+  const key = qKey();
+  if (QIX && QIXk === key) return QIX;
+  if (!QW || QW.key !== key) QW = { key, g: qBuild() };
+  let r; while (!(r = QW.g.next()).done); QIX = r.value; QIXk = key; QW = null; QS.ix = null;
+  return QIX;
+}
+function qWarm() {
+  if (!books.length) return;
+  const key = qKey(); if ((QIX && QIXk === key) || (QW && QW.key === key && QW.on)) return;
+  if (!QW || QW.key !== key) QW = { key, g: qBuild() };
+  QW.on = true;
+  const step = () => { if (!QW || QW.key !== key) return; const t0 = performance.now(); while (performance.now() - t0 < 8) { const r = QW.g.next(); if (r.done) { QIX = r.value; QIXk = key; QW = null; QS.ix = null; return; } } pfIdle(step); };
+  pfIdle(step);
 }
 const QG = [['ser', 'Séries'], ['per', 'Personagens'], ['eq', 'Equipes'], ['saga', 'Sagas'], ['aut', 'Autores'], ['pub', 'Editoras'], ['tag', 'Categorias']];
-function qScore(label, q) { const t = nrm(label); if (t === q) return 4; if (t.startsWith(q)) return 3; if (new RegExp('(^|[^a-z0-9])' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(t)) return 2; return t.includes(q) ? 1 : 0; }
+let qReQ = null, qRe = null;
+const qReOf = q => { if (qReQ !== q) { qReQ = q; qRe = new RegExp('(^|[^a-z0-9])' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')); } return qRe; };
+function qScoreT(t, q) { if (t === q) return 4; if (t.startsWith(q)) return 3; if (qReOf(q).test(t)) return 2; return t.includes(q) ? 1 : 0; }
+function qScore(label, q) { return qScoreT(nrm(label), q); }
+// candidatos da última busca: ao acrescentar letras, procura só entre eles
+const QS = { ix: null, q: '', c: null };
 function qSuggest() {
   const box = $('#qSug'), raw = $('#q').value.trim(), q = nrm(raw);
   if (!books.length || !$('#top').classList.contains('searching') || document.activeElement !== $('#q')) { box.hidden = true; return; }
@@ -6626,26 +6706,38 @@ function qSuggest() {
   const kindName = e => { const k = Object.entries(e.k).sort((a, b) => b[1] - a[1])[0]?.[0]; return KL[k] || ''; };
   let html = '';
   if (!q) {
-    const top = (m, n) => [...m.entries()].sort((a, b) => b[1].n - a[1].n).slice(0, n);
     html = `<div class="qs-h">Explorar por categoria</div>
-      <div class="qs-cats">${[['Editoras', 'pub', 6], ['Personagens', 'per', 10], ['Equipes', 'eq', 6], ['Autores', 'aut', 8]].map(([t, k, n]) => { const l = top(ix[k], n); return l.length ? `<div class="qs-cat"><b>${t}</b><div>${l.map(([v, e]) => `<button data-qs="${k}" data-v="${esc(v)}">${esc(v)} <small>${e.n}</small></button>`).join('')}</div></div>` : ''; }).join('')}</div>`;
+      <div class="qs-cats">${[['Editoras', 'pub'], ['Personagens', 'per'], ['Equipes', 'eq'], ['Autores', 'aut']].map(([t, k]) => { const l = ix.top[k]; return l.length ? `<div class="qs-cat"><b>${t}</b><div>${l.map(([v, e]) => `<button data-qs="${k}" data-v="${esc(v)}">${esc(v)} <small>${e.n}</small></button>`).join('')}</div></div>` : ''; }).join('')}</div>`;
+    QS.ix = null;
   } else {
+    const narrow = QS.ix === ix && QS.q && q.startsWith(QS.q), cand = {};
     let any = 0;
     for (const [k, t] of QG) {
-      let l;
-      if (k === 'saga') l = ix.saga.map(s => [s.id, { s, sc: qScore(s.nome, q) }]).filter(x => x[1].sc).sort((a, b) => b[1].sc - a[1].sc).slice(0, 3);
-      else l = [...ix[k].entries()].map(([v, e]) => [v, { ...e, sc: qScore(k === 'ser' ? cleanTitle(serParts(v).name) + ' ' + v : v, q) }]).filter(x => x[1].sc).sort((a, b) => b[1].sc - a[1].sc || b[1].n - a[1].n).slice(0, k === 'ser' ? 5 : 4);
-      if (!l.length) continue; any++;
-      html += `<div class="qs-h">${t}</div>` + l.map(([v, e]) => {
-        if (k === 'saga') return `<button class="qs-it" data-qs="saga" data-v="${esc(v)}"><span class="qs-ic"><svg class="i"><use href="#i-saga"/></svg></span><span class="qs-t">${esc(e.s.nome)}<small>Saga${e.s.ano ? ' · ' + esc(e.s.ano) : ''}</small></span></button>`;
-        const sp = k === 'ser' ? serParts(v) : null, u = k === 'ser' ? cover(e.b) : '';
-        return `<button class="qs-it" data-qs="${k}" data-v="${esc(v)}"><span class="qs-ic${u ? ' cv' : ''}">${u ? `<img src="${u}" alt="" loading="lazy">` : `<svg class="i"><use href="#${({ per: 'i-hq', eq: 'i-hq', aut: 'i-info', pub: 'i-shelf', tag: 'i-list', ser: 'i-book' })[k]}"/></svg>`}</span><span class="qs-t">${esc(sp ? cleanTitle(sp.name) : v)}<small>${[sp && sp.sub, kindName(e), `${e.n} ${e.n === 1 ? 'arquivo' : 'arquivos'}`].filter(Boolean).map(esc).join(' · ')}</small></span><svg class="i qs-go"><use href="#i-next"/></svg></button>`;
+      const src = narrow ? QS.c[k] : ix.L[k], got = cand[k] = [];
+      for (const x of src) if (x.t.includes(q)) got.push(x);
+      const max = k === 'ser' ? 5 : k === 'saga' ? 3 : 4, best = [];
+      for (const x of got) {
+        const sc = qScoreT(x.t, q), n = x.e ? x.e.n : 0;
+        if (best.length === max && (sc < best[max - 1].sc || (sc === best[max - 1].sc && (k === 'saga' || n <= best[max - 1].n)))) continue;
+        let j = best.length; while (j > 0 && (best[j - 1].sc < sc || (k !== 'saga' && best[j - 1].sc === sc && best[j - 1].n < n))) j--;
+        best.splice(j, 0, { x, sc, n }); if (best.length > max) best.pop();
+      }
+      if (!best.length) continue; any++;
+      html += `<div class="qs-h">${t}</div>` + best.map(({ x }) => {
+        if (k === 'saga') return `<button class="qs-it" data-qs="saga" data-v="${esc(x.v)}"><span class="qs-ic"><svg class="i"><use href="#i-saga"/></svg></span><span class="qs-t">${esc(x.s.nome)}<small>Saga${x.s.ano ? ' · ' + esc(x.s.ano) : ''}</small></span></button>`;
+        const e = x.e, sp = x.sp, u = k === 'ser' ? cover(e.b) : '';
+        return `<button class="qs-it" data-qs="${k}" data-v="${esc(x.v)}"><span class="qs-ic${u ? ' cv' : ''}">${u ? `<img src="${u}" alt="" loading="lazy">` : `<svg class="i"><use href="#${({ per: 'i-hq', eq: 'i-hq', aut: 'i-info', pub: 'i-shelf', tag: 'i-list', ser: 'i-book' })[k]}"/></svg>`}</span><span class="qs-t">${esc(sp ? cleanTitle(sp.name) : x.v)}<small>${[sp && sp.sub, kindName(e), `${e.n} ${e.n === 1 ? 'arquivo' : 'arquivos'}`].filter(Boolean).map(esc).join(' · ')}</small></span><svg class="i qs-go"><use href="#i-next"/></svg></button>`;
       }).join('');
     }
+    Object.assign(QS, { ix, q, c: cand });
     html += any ? `<button class="qs-all" data-qs="all">Ver todos os resultados de “${esc(raw)}”</button>` : `<p class="qs-none">Nenhuma série, personagem ou autor com “${esc(raw)}”. Os volumes que combinam aparecem embaixo.</p>`;
   }
+  if (html === QS.html && !box.hidden) return; QS.html = html;
   box.innerHTML = html; box.hidden = false; box.scrollTop = 0;
 }
+// primeira letra responde na hora; as seguintes esperam um instante (quem digita rápido não paga cada letra)
+let qsT = 0, qsLast = 0;
+function qSuggestSoon() { clearTimeout(qsT); qsT = setTimeout(() => { qsLast = performance.now(); qSuggest(); }, performance.now() - qsLast > 300 ? 0 : 90); }
 function qApply(k, v) {
   $('#qSug').hidden = true; $('#q').blur();
   if (k === 'all') return;
@@ -6655,7 +6747,7 @@ function qApply(k, v) {
   view = F = (k === 'per' || k === 'eq') ? 'hq' : (Object.keys(e?.k || {}).length > 1 && k !== 'ser') ? 'tudo' : main;
   SEL[k].add(v); render(); scrollTo({ top: 0 });
 }
-$('#q').addEventListener('input', () => requestAnimationFrame(qSuggest));
+$('#q').addEventListener('input', qSuggestSoon);
 $('#q').addEventListener('focus', qSuggest);
 $('#q').addEventListener('blur', () => setTimeout(() => { if (document.activeElement !== $('#q')) $('#qSug').hidden = true; }, 180));
 $('#q').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); $('#qSug').hidden = true; $('#q').blur(); } });
@@ -6917,8 +7009,9 @@ if ('serviceWorker' in navigator && document.querySelector('link[rel="manifest"]
   addEventListener('scroll', () => {
     const y = scrollY, d = y - lastY; lastY = y;
     if (!isPhone()) return;
-    if (y < 80 || d < -6) html.classList.remove('top-hide');
-    else if (d > 6 && !$('#top').classList.contains('searching')) html.classList.add('top-hide');
+    const hid = html.classList.contains('top-hide');
+    if (y < 80 || d < -6) { if (hid) html.classList.remove('top-hide'); }
+    else if (d > 6 && !hid && !$('#top').classList.contains('searching')) html.classList.add('top-hide');
   }, { passive: true });
 
   // segurar o dedo numa capa abre as informações (ficha técnica) da série ou do volume
@@ -7618,6 +7711,9 @@ $('#syncDot').onclick = () => {
 };
 $('#syncPill').onclick = () => { SP.peek = false; $('#syncPill').classList.remove('on'); };
 
+
+/* 26.11·52: depois de desenhar, prepara o índice da busca aos pedaços, com o aparelho livre */
+{ const base = render; render = function () { const r = base.apply(this, arguments); if (books.length > 0 && !QIX_WARM_T) QIX_WARM_T = setTimeout(() => { QIX_WARM_T = 0; qWarm(); }, 700); return r; }; }
 })();
 </script>
 
