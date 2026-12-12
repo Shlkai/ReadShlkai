@@ -408,7 +408,7 @@ label.f textarea { height: auto; min-height: 84px; padding: 10px 12px; resize: v
 .reader[data-layout="dupla"] { --maxw: 50vw; }
 .reader .loading { width: min(60vw, 420px); aspect-ratio: 2/3; max-height: 90dvh; display: grid; place-items: center; color: #8a8f8c; font-size: 14px; }
 .vscroll { position: absolute; inset: 0; overflow-y: auto; overscroll-behavior: contain; }
-.vscroll .pg { width: min(100%, 900px); margin: 0 auto; background: #151716; position: relative; }
+.vscroll .pg { width: min(100%, calc(900px * var(--vz, 1))); margin: 0 auto; background: #151716; position: relative; }
 .vscroll .pg img { width: 100%; display: block; }
 .vscroll .pg .num { position: absolute; inset: 0; display: grid; place-items: center; color: #6b706d; font-size: 14px; }
 
@@ -1717,6 +1717,24 @@ html.touch .dsk-only { display: none !important; }
 .jobs li .acj { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
 .jobs li .acj span { flex: 1; min-width: 0; }
 .jobs li .acj button { flex: none; height: 26px; padding: 0 10px; border-radius: 99px; border: 1px solid #E0A82F; background: transparent; color: #E0A82F; font: 600 12px var(--font-body); }
+
+/* ---------- 26.11·51: progresso do Drive discreto (anel no topo; detalhes só ao tocar) ---------- */
+.syncdot { position: relative; flex: none; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--seal); display: grid; place-items: center; cursor: pointer; opacity: 0; transform: scale(.6); transition: opacity .3s ease, transform .35s cubic-bezier(.3,1.5,.5,1); }
+.syncdot.on { opacity: 1; transform: none; }
+.syncdot[hidden] { display: none; }
+.syncdot svg:first-child { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+.syncdot .sd-bg { fill: none; stroke: color-mix(in srgb, var(--ink) 14%, transparent); stroke-width: 2.4; }
+.syncdot .sd-fg { fill: none; stroke: var(--seal); stroke-width: 2.6; stroke-linecap: round; stroke-dasharray: var(--p, 0) 100; transition: stroke-dasharray .5s ease; filter: drop-shadow(0 0 3px color-mix(in srgb, var(--seal) 60%, transparent)); }
+.syncdot .sd-ic { width: 15px; height: 15px; animation: spin 1.6s linear infinite; transition: opacity .2s; }
+.syncdot .sd-n { position: absolute; font: 800 10.5px/1 var(--font-body); color: var(--ink); font-variant-numeric: tabular-nums; opacity: 0; transition: opacity .2s; }
+.syncdot:hover .sd-ic, .syncdot:focus-visible .sd-ic { opacity: 0; }
+.syncdot:hover .sd-n, .syncdot:focus-visible .sd-n { opacity: 1; }
+.syncdot.done .sd-ic { animation: none; }
+/* o cartão de detalhes desce do topo, curto, e some sozinho */
+.syncpill { left: 50%; right: auto; bottom: auto; top: calc(var(--toph, 64px) + env(safe-area-inset-top, 0px) + 8px); transform: translate(-50%, -10px) scale(.97); pointer-events: auto; z-index: 75; max-width: min(440px, calc(100vw - 24px)); width: max-content; }
+.syncpill.on { transform: translate(-50%, 0); }
+html:not(.touch) .syncpill { left: calc(50% + var(--dsw, 0px) / 2); }
+@media (prefers-reduced-motion: reduce) { .syncdot .sd-ic { animation: none; } }
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -1762,7 +1780,7 @@ html.touch .dsk-only { display: none !important; }
     <a class="brand" href="#" id="home" aria-label="Shikai, início"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="mkG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#262020"/><stop offset="1" stop-color="#0A0808"/></linearGradient><clipPath id="mkUp"><path d="M-10 -10H58V10.7L-10 41.3Z"/></clipPath><clipPath id="mkDn"><path d="M-10 41.3L58 10.7V58H-10Z"/></clipPath><path id="mkS" transform="translate(24 24.4) scale(1.62) translate(-19.85 -18.1)" d="M25.6 12.6c-1.2-1.3-2.9-1.9-4.8-1.9-3 0-5.2 1.6-5.2 4 0 2.3 1.8 3.2 4.6 3.8 2 .4 2.6.8 2.6 1.6 0 .9-.9 1.5-2.4 1.5-1.6 0-2.9-.6-3.9-1.7l-2.1 2.4c1.4 1.6 3.5 2.4 5.9 2.4 3.4 0 5.7-1.7 5.7-4.3 0-2.4-1.7-3.3-4.6-3.9-1.9-.4-2.6-.7-2.6-1.5 0-.7.8-1.2 2-1.2 1.2 0 2.3.4 3.2 1.2z"/></defs><rect class="mk-bg" x="2" y="2" width="44" height="44" rx="11"/><rect class="mk-rim" x="2.4" y="2.4" width="43.2" height="43.2" rx="10.6"/><g class="mk-dn" clip-path="url(#mkDn)"><use class="mk-s" href="#mkS"/></g><g class="mk-up"><g clip-path="url(#mkUp)"><use class="mk-s" href="#mkS"/></g></g><path class="mk-cut" d="M-2 37.7 L24 25.3 L50 14.3 L24 26.7 Z"/><path class="mk-gl" d="M9 32.6 L38 19.6"/></svg><span class="wm"><span class="wm-a">shi</span><span class="wm-b">kai</span></span><span class="hanko" aria-hidden="true">始解</span><span class="tagline">leitor de quadrinhos</span></a>
     <nav class="tabs" id="tabs" aria-label="Seções"><button data-view="inicio">Início</button><button data-view="manga">Mangás</button><button data-view="hq">HQs</button><button data-view="livro">Livros</button><button data-view="fav">Favoritos</button><button data-view="tudo">Estante</button><button data-view="descobrir">Descobrir</button><button data-view="diario">Diário</button><span class="tabink" id="tabInk" aria-hidden="true"></span></nav>
     <button class="btn icon ghost" id="qBtn" aria-label="Buscar"><svg class="i"><use href="#i-search"/></svg></button>
-    <label class="search" for="q"><svg class="i"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Buscar série, personagem, autor, saga…" autocomplete="off" enterkeyhint="search"></label><div class="qsug" id="qSug" role="listbox" aria-label="Sugestões" hidden></div>
+    <button class="syncdot" id="syncDot" type="button" hidden aria-label="Lendo o Drive" title="Lendo o Drive"><svg viewBox="0 0 36 36" aria-hidden="true"><circle class="sd-bg" cx="18" cy="18" r="15.5"/><circle class="sd-fg" cx="18" cy="18" r="15.5" pathLength="100"/></svg><svg class="i sd-ic"><use href="#i-sync"/></svg><b class="sd-n" id="syncDotN">0</b></button><label class="search" for="q"><svg class="i"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Buscar série, personagem, autor, saga…" autocomplete="off" enterkeyhint="search"></label><div class="qsug" id="qSug" role="listbox" aria-label="Sugestões" hidden></div>
     <button class="btn primary" id="addBtn"><svg class="i"><use href="#i-plus"/></svg><span class="hide-sm">Adicionar</span></button>
     <button class="btn icon" id="setBtn" aria-label="Configurações"><svg class="i"><use href="#i-gear"/></svg></button>
   </div>
@@ -2037,7 +2055,7 @@ html.touch .dsk-only { display: none !important; }
     <div class="cOpt bubOpt" id="oBubMore"><div class="lb">Detecção do balão</div><div class="seg" id="oBubSens"><button data-v="baixa">Só balões claros</button><button data-v="normal">Normal</button><button data-v="alta">Mais solta</button></div></div>
     <div class="cOpt bubOpt" id="oBubMore2"><div class="lb">Tamanho do balão ampliado</div><div class="seg" id="oBubZoom"><button data-v="2">Médio</button><button data-v="2.8">Grande</button><button data-v="4">Máximo</button></div></div>
     <div class="osec cOpt">Imagem</div>
-    <div class="cOpt"><div class="lb">Realce de qualidade</div><div class="seg" id="oEnh"><button data-v="off">Original</button><button data-v="auto">Realçado</button><button data-v="max">Máximo</button></div><p class="hint sm">Deixa as páginas mais nítidas, com pretos mais firmes, brancos mais limpos e cores mais vivas, sem mudar nada do desenho. Páginas pequenas ganham mais resolução. "Máximo" é o efeito mais forte e prepara para o zoom, mas pesa um pouco mais. Toque no botão Realce, embaixo, para comparar com o original.</p></div>
+    <div class="cOpt"><div class="lb">Realce de qualidade</div><div class="seg" id="oEnh"><button data-v="off">Original</button><button data-v="auto">Realçado</button><button data-v="max">Máximo</button></div><p class="hint sm">Amplia as páginas de verdade para o tamanho da sua tela, refazendo as bordas dos traços e das letras para ficarem finas e firmes, e tira o chuvisco de compressão. Não muda as cores. "Máximo" prepara a página para o zoom e pesa um pouco mais. Toque no botão Realce, embaixo, para comparar com o original.</p></div>
     <div class="cOpt"><div class="lb">Fundo</div><div class="seg" id="oBg"><button data-v="preto">Preto</button><button data-v="grafite">Grafite</button><button data-v="papel">Papel</button></div></div>
     <div class="bOpt"><div class="lb">Tamanho da letra</div><div class="sz"><button class="rbtn" id="bkMinus" aria-label="Diminuir letra">A−</button><span id="bkSizeTxt">19</span><button class="rbtn" id="bkPlus" aria-label="Aumentar letra">A+</button></div></div>
     <div class="bOpt"><div class="lb">Fonte</div><div class="seg" id="bkFont"><button data-v="serif">Clássica</button><button data-v="sans">Moderna</button></div></div>
@@ -2045,7 +2063,7 @@ html.touch .dsk-only { display: none !important; }
     <div class="bOpt"><div class="lb">Tema da página</div><div class="seg" id="bkTheme"><button data-v="papel">Papel</button><button data-v="sepia">Sépia</button><button data-v="noite">Noite</button><button data-v="preto">Preto</button></div></div>
     <div class="bOpt"><div class="lb">Colunas</div><div class="seg" id="bkCols"><button data-v="auto">Automático</button><button data-v="1">Uma</button><button data-v="2">Duas</button></div></div>
     <div class="bOpt" id="tocWrap"><div class="lb">Sumário</div><div class="toc" id="toc"></div></div>
-    <p class="hint">No computador: setas, espaço ou a rodinha do mouse viram a página; Ctrl + rodinha, + e − dão zoom (0 volta ao normal); duplo clique amplia onde você clicou e, com zoom, é só arrastar a página. F para tela cheia, Esc para sair. No celular, toque nas bordas ou deslize.</p>
+    <p class="hint">No computador: setas, espaço ou a rodinha do mouse viram a página. Ctrl + rodinha (ou pinça no touchpad) dá zoom suave onde está o mouse; + e − (com ou sem Ctrl) também, 0 volta ao normal e Z alterna 200%. Com zoom, setas e espaço andam pela página e só viram quando chegam na borda; arraste com o mouse para mover. Duplo clique amplia onde você clicou. F para tela cheia, Esc para sair. Botão direito abre as opções.</p>
   </div>
   <div class="rbot rchrome">
     <div class="rbar">
@@ -2781,11 +2799,12 @@ const SP = { on: false, seen: 0, done: 0, files: 0, i: 0, n: 0, phase: 'list' };
 let spT = 0;
 function syncProg(final) {
   const el = $('#syncPill'); if (!el) return;
-  if (!SP.on) { el.classList.remove('on'); clearTimeout(spT); spT = setTimeout(() => { if (!SP.on) el.hidden = true; }, 400); $('#syncLine').style.setProperty('--p', 0); $('#syncLine').classList.remove('on'); return; }
+  if (!SP.on) { syncDot(-1); el.classList.remove('on'); clearTimeout(spT); spT = setTimeout(() => { if (!SP.on) el.hidden = true; }, 400); $('#syncLine').style.setProperty('--p', 0); $('#syncLine').classList.remove('on'); return; }
   const listP = SP.seen ? Math.min(1, SP.done / SP.seen) : 0;
   const saveP = SP.n ? SP.i / SP.n : 0;
   const pct = Math.round((SP.phase === 'list' ? listP * .8 : .8 + saveP * .2) * 100);
-  el.hidden = false; requestAnimationFrame(() => el.classList.add('on'));
+  syncDot(pct);
+  if (SP.peek) { el.hidden = false; requestAnimationFrame(() => el.classList.add('on')); } else { el.classList.remove('on'); }
   $('#syncPct').textContent = Math.min(99, pct) + '%';
   $('#syncTxt').textContent = SP.phase === 'list' ? `Lendo o Drive · ${SP.done}/${SP.seen} pastas` : `Organizando · ${SP.i.toLocaleString('pt-BR')}/${SP.n.toLocaleString('pt-BR')}`;
   $('#syncBar').style.width = pct + '%';
@@ -5059,6 +5078,7 @@ function setMode(m) {
 function applyPrefs(rerender) {
   const p = prefs(), scroll = p.layout === 'rolagem';
   Object.assign(rd.dataset, { layout: p.layout, dir: p.dir, fit: p.fit, bg: p.bg, turn: S.turn, gap: S.vgap ? '1' : '0' });
+  rd.style.setProperty('--vz', S.vz || 1); if (scroll) $('#zTxt').textContent = Math.round((S.vz || 1) * 100) + '%';
   segSet($('#oMode'), scroll ? 'rolagem' : 'paginas'); segSet($('#oLayout'), p.layout); segSet($('#oDir'), p.dir); segSet($('#oFit'), p.fit); segSet($('#oBg'), p.bg); segSet($('#oTurn'), S.turn); segSet($('#oEnh'), S.enh); segSet($('#oGap'), S.vgap ? '1' : '0'); syncBubOpts();
   $('#oFitWrap').hidden = $('#oLayoutWrap').hidden = $('#oTurnWrap').hidden = scroll; $('#oGapWrap').hidden = !scroll;
   syncDock();
@@ -5114,7 +5134,7 @@ function viewBox() {
   if (p.layout === 'rolagem') w = Math.min(w, 900);
   else if (p.layout === 'dupla') w = w / 2;
   const desk = !document.documentElement.classList.contains('touch');
-  return { w: Math.round(w * d), h: Math.round(h * d), fit: p.layout === 'rolagem' ? 'largura' : p.fit, k: desk ? (S.enh === 'max' ? 1.25 : 1) : 0 };
+  return { w: Math.round(w * d), h: Math.round(h * d), fit: p.layout === 'rolagem' ? 'largura' : p.fit, k: desk ? (S.enh === 'max' ? 1.25 : 1) : 0, base: new URL('lib/anime4k/', location.href).href };
 }
 function targetW() {
   const v = viewBox(), k = S.enh === 'max' ? 1.6 : S.enh === 'auto' ? 1.15 : 1;
@@ -5271,6 +5291,158 @@ function usm(d, w, h, amt) {
   const b = blur(d, w, h);
   for (let i = 0; i < d.length; i += 4) for (let c = 0; c < 3; c++) { const k = i + c, df = d[k] - b[k]; if (df > 3 || df < -3) d[k] = d[k] + df * amt; }
 }
+// 26.11·51: ampliação de verdade para traço e letra (algoritmo de "empurrar o gradiente", tipo Anime4K):
+// depois de ampliar 2x, cada pixel de borda é puxado para o lado liso mais próximo, então a borda volta a ser
+// fina e firme em vez de borrada. Não mexe na cor: só decide de que lado da linha cada pixel fica.
+function lumOf(d, n) { const L = new Uint8Array(n); for (let i = 0, k = 0; k < n; i += 4, k++) L[k] = (d[i] * 77 + d[i + 1] * 150 + d[i + 2] * 29) >> 8; return L; }
+function sobelInv(L, w, h) {
+  const G = new Uint8Array(w * h).fill(255);
+  for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) {
+    const k = y * w + x, tl = L[k - w - 1], tc = L[k - w], tr = L[k - w + 1], ml = L[k - 1], mr = L[k + 1], bl = L[k + w - 1], bc = L[k + w], br = L[k + w + 1];
+    const gx = (tr + 2 * mr + br) - (tl + 2 * ml + bl), gy = (bl + 2 * bc + br) - (tl + 2 * tc + tr);
+    const g = Math.sqrt(gx * gx + gy * gy); G[k] = g >= 255 ? 0 : 255 - g;
+  }
+  return G;
+}
+// passa pelos 8 sentidos (horizontal, vertical, duas diagonais, cada um nos dois lados); onde um lado é todo
+// "mais claro" na chave K que o outro, mistura o pixel com a média desse lado (força s)
+function push(d, K, w, h, s, needMid) {
+  const src = new Uint8ClampedArray(d), n = w * 4;
+  for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) {
+    const k = y * w + x, o = k * 4;
+    const tl = K[k - w - 1], tc = K[k - w], tr = K[k - w + 1], ml = K[k - 1], mc = K[k], mr = K[k + 1], bl = K[k + w - 1], bc = K[k + w], br = K[k + w + 1];
+    let a = -1, b = -1, c = -1, best = -1;
+    const pick = (p, q, r) => { const v = (K[p] + K[q] + K[r]) / 3; if (v > best) { best = v; a = p; b = q; c = r; } };
+    let mxD, mnL;
+    // vertical
+    mxD = Math.max(br, bc, bl); mnL = Math.min(tl, tc, tr);
+    if (mnL > maxv(mc, needMid) && mnL > mxD) pick(k - w - 1, k - w, k - w + 1);
+    else { mxD = Math.max(tl, tc, tr); mnL = Math.min(br, bc, bl); if (mnL > maxv(mc, needMid) && mnL > mxD) pick(k + w - 1, k + w, k + w + 1); }
+    // diagonal 1
+    mxD = Math.max(mc, ml, bc); mnL = Math.min(mr, tc, tr);
+    if (mnL > mxD) pick(k + 1, k - w, k - w + 1);
+    else { mxD = Math.max(mc, mr, tc); mnL = Math.min(bl, ml, bc); if (mnL > mxD) pick(k + w - 1, k - 1, k + w); }
+    // horizontal
+    mxD = Math.max(ml, tl, bl); mnL = Math.min(mr, br, tr);
+    if (mnL > maxv(mc, needMid) && mnL > mxD) pick(k + 1, k + w + 1, k - w + 1);
+    else { mxD = Math.max(mr, br, tr); mnL = Math.min(ml, tl, bl); if (mnL > maxv(mc, needMid) && mnL > mxD) pick(k - 1, k - w - 1, k + w - 1); }
+    // diagonal 2
+    mxD = Math.max(mc, ml, tc); mnL = Math.min(mr, br, bc);
+    if (mnL > mxD) pick(k + 1, k + w + 1, k + w);
+    else { mxD = Math.max(mc, mr, bc); mnL = Math.min(tc, ml, tl); if (mnL > mxD) pick(k - w, k - 1, k - w - 1); }
+    if (a < 0) continue;
+    for (let ch = 0; ch < 3; ch++) { const v = (src[a * 4 + ch] + src[b * 4 + ch] + src[c * 4 + ch]) / 3; d[o + ch] = src[o + ch] + (v - src[o + ch]) * s; }
+  }
+}
+function maxv(v, need) { return need ? v : -1; }
+// 26.11·51: super-resolução por rede neural (Anime4K CNN x2, MIT, feita para desenho/traço), rodando na placa de
+// vídeo via WebGL2 dentro do worker. Amplia 2x de verdade: a rede reconstrói o detalhe (traço, letra, textura) e
+// soma ao original ampliado, então as cores ficam as mesmas. Se o aparelho não tiver WebGL2 com float, volta ao
+// caminho antigo.
+const SR = { gl: null, cv: null, ok: null, models: {}, vb: null };
+function srInit() {
+  if (SR.ok !== null) return SR.ok;
+  try {
+    if (typeof OffscreenCanvas === 'undefined') return SR.ok = false;
+    const cv = new OffscreenCanvas(16, 16), gl = cv.getContext('webgl2', { premultipliedAlpha: false, preserveDrawingBuffer: false, antialias: false });
+    if (!gl || !(gl.getExtension('EXT_color_buffer_float') || gl.getExtension('EXT_color_buffer_half_float'))) return SR.ok = false;
+    SR.gl = gl; SR.cv = cv;
+    const vb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, vb); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW); SR.vb = vb;
+    SR.max = gl.getParameter(gl.MAX_TEXTURE_SIZE);
+    return SR.ok = true;
+  } catch (e) { return SR.ok = false; }
+}
+const SR_VS = '#version 300 es\\nin vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+function srCompile(src) {
+  const gl = SR.gl, mk = (t, s) => { const sh = gl.createShader(t); gl.shaderSource(sh, s); gl.compileShader(sh); if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(sh)); return sh; };
+  const pr = gl.createProgram(); gl.attachShader(pr, mk(gl.VERTEX_SHADER, SR_VS)); gl.attachShader(pr, mk(gl.FRAGMENT_SHADER, src)); gl.bindAttribLocation(pr, 0, 'p'); gl.linkProgram(pr);
+  if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(pr));
+  return pr;
+}
+// lê o arquivo .glsl no formato de "hooks" do mpv e monta um programa por passo
+function srParse(txt) {
+  const passes = []; let cur = null;
+  for (const line of txt.split('\\n')) {
+    const m = line.match(/^\\/\\/!(\\w+)\\s*(.*)$/);
+    if (m) {
+      if (m[1] === 'DESC' || (cur && cur.body.length)) { cur = { bind: [], save: 'MAIN', w: 'MAIN.w', h: 'MAIN.h', body: [] }; passes.push(cur); }
+      if (m[1] === 'BIND') cur.bind.push(m[2].trim()); else if (m[1] === 'SAVE') cur.save = m[2].trim(); else if (m[1] === 'WIDTH') cur.w = m[2].trim(); else if (m[1] === 'HEIGHT') cur.h = m[2].trim();
+    } else if (cur) cur.body.push(line);
+  }
+  const gl = SR.gl;
+  for (const p of passes) {
+    let h = '#version 300 es\\nprecision highp float;\\nprecision highp sampler2D;\\nout vec4 srOut;\\nuniform vec2 srOutSize;\\nvec2 srPos;\\n';
+    for (const b of p.bind) h += 'uniform sampler2D ' + b + '_raw;\\nuniform vec2 ' + b + '_sz;\\n#define ' + b + '_pos srPos\\n#define ' + b + '_size ' + b + '_sz\\n#define ' + b + '_pt (1.0/' + b + '_sz)\\n#define ' + b + '_tex(q) texture(' + b + '_raw, q)\\n#define ' + b + '_texOff(o) texture(' + b + '_raw, srPos + (1.0/' + b + '_sz) * (o))\\n';
+    h += p.body.join('\\n') + '\\nvoid main(){ srPos = gl_FragCoord.xy / srOutSize; srOut = hook(); }\\n';
+    p.prog = srCompile(h);
+    p.loc = { out: gl.getUniformLocation(p.prog, 'srOutSize'), b: p.bind.map(b => [gl.getUniformLocation(p.prog, b + '_raw'), gl.getUniformLocation(p.prog, b + '_sz')]) };
+  }
+  return passes;
+}
+async function srModel(url) {
+  if (!SR.models[url]) SR.models[url] = fetch(url).then(r => { if (!r.ok) throw new Error('modelo ' + r.status); return r.text(); }).then(srParse);
+  return SR.models[url];
+}
+function srTex(w, h, f) {
+  const gl = SR.gl, t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+  if (f) gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA16F, w, h, 0, gl.RGBA, gl.HALF_FLOAT, null);
+  return t;
+}
+const srDim = (expr, T) => { const st = []; for (const tk of expr.split(/\\s+/)) { if (/^[\\d.]+$/.test(tk)) st.push(+tk); else if ('+-*/'.includes(tk) && tk.length === 1) { const b = st.pop(), a = st.pop(); st.push(tk === '+' ? a + b : tk === '-' ? a - b : tk === '*' ? a * b : a / b); } else { const [n, k] = tk.split('.'); st.push(T[n][k]); } } return Math.round(st[0]); };
+// roda a rede inteira num pedaço (bitmap ou canvas) e devolve um canvas 2x maior com o resultado
+function srRun(passes, src, sw, sh) {
+  const gl = SR.gl, made = [];
+  const T = { MAIN: { t: srTex(sw, sh, false), w: sw, h: sh } }; made.push(T.MAIN.t);
+  gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false);
+  gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, src);
+  const fb = gl.createFramebuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, SR.vb); gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+  for (const p of passes) {
+    const w = srDim(p.w.replace(/\\b(\\w+)\\.(w|h)\\b/g, '$1.$2'), T), h = srDim(p.h, T);
+    const out = srTex(w, h, true); made.push(out);
+    gl.bindFramebuffer(gl.FRAMEBUFFER, fb); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, out, 0);
+    gl.viewport(0, 0, w, h); gl.useProgram(p.prog); gl.uniform2f(p.loc.out, w, h);
+    p.bind.forEach((b, k) => { gl.activeTexture(gl.TEXTURE0 + k); gl.bindTexture(gl.TEXTURE_2D, T[b].t); gl.uniform1i(p.loc.b[k][0], k); gl.uniform2f(p.loc.b[k][1], T[b].w, T[b].h); });
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    T[p.save] = { t: out, w, h };
+  }
+  const R = T.MAIN, px = new Uint8Array(R.w * R.h * 4);
+  gl.bindFramebuffer(gl.FRAMEBUFFER, fb); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, R.t, 0);
+  // o alvo é float: converte num passo simples para 8 bits
+  if (!SR.cp) SR.cp = srCompile('#version 300 es\\nprecision highp float;uniform sampler2D s;uniform vec2 z;out vec4 o;void main(){o=vec4(clamp(texture(s,gl_FragCoord.xy/z).rgb,0.,1.),1.);}');
+  const t8 = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t8); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, R.w, R.h, 0, gl.RGBA, gl.UNSIGNED_BYTE, null); made.push(t8);
+  gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, t8, 0);
+  gl.viewport(0, 0, R.w, R.h); gl.useProgram(SR.cp); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, R.t);
+  gl.uniform1i(gl.getUniformLocation(SR.cp, 's'), 0); gl.uniform2f(gl.getUniformLocation(SR.cp, 'z'), R.w, R.h); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+  gl.readPixels(0, 0, R.w, R.h, gl.RGBA, gl.UNSIGNED_BYTE, px);
+  gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.deleteFramebuffer(fb); made.forEach(t => gl.deleteTexture(t));
+  return { px, w: R.w, h: R.h };
+}
+// amplia 2x a imagem toda em pedaços (para caber na memória do celular), costurando sem emenda
+async function srUpscale2x(src, w, h, url) {
+  if (!srInit()) return null;
+  const passes = await srModel(url);
+  const TL = 640, PAD = 16, out = new OffscreenCanvas(w * 2, h * 2), ox = out.getContext('2d');
+  const tile = new OffscreenCanvas(TL + PAD * 2, TL + PAD * 2), tx = tile.getContext('2d');
+  for (let y = 0; y < h; y += TL) for (let x = 0; x < w; x += TL) {
+    const x0 = Math.max(0, x - PAD), y0 = Math.max(0, y - PAD), x1 = Math.min(w, x + TL + PAD), y1 = Math.min(h, y + TL + PAD), tw = x1 - x0, th = y1 - y0;
+    tile.width = tw; tile.height = th; tx.clearRect(0, 0, tw, th); tx.drawImage(src, x0, y0, tw, th, 0, 0, tw, th);
+    const r = srRun(passes, tile, tw, th);
+    // a linha 0 do framebuffer é o topo da imagem (subimos a imagem sem virar), então lê direto
+    const id = new ImageData(new Uint8ClampedArray(r.px.buffer), r.w, r.h);
+    const cx = (x - x0) * 2, cy = (y - y0) * 2, cw = Math.min(TL, w - x) * 2, ch = Math.min(TL, h - y) * 2;
+    ox.putImageData(id, x * 2 - cx, y * 2 - cy, cx, cy, cw, ch);
+  }
+  return out;
+}
+
+function refine(d, w, h, thin, sharp) {
+  const n = w * h;
+  if (thin > 0) push(d, lumOf(d, n), w, h, thin, true);
+  push(d, sobelInv(lumOf(d, n), w, h), w, h, sharp, false);
+}
 onmessage = async e => {
   const { id, blob, box, level, force } = e.data;
   if (e.data.crop) { try { await bubbleJob(e); } catch (err) { postMessage({ id, same: true, err: String(err) }); } return; }
@@ -5278,35 +5450,55 @@ onmessage = async e => {
     const bmp = await createImageBitmap(blob);
     const w = bmp.width, h = bmp.height, max = level === 'max';
     const s = box.fit === 'largura' ? box.w / w : box.fit === 'altura' ? box.h / h : Math.min(box.w / w, box.h / h);
-    // trabalha no tamanho em que a página aparece (um pouco maior, para o zoom), não no tamanho do arquivo:
-    // senão o celular reduz a imagem e a nitidez some
+    // trabalha no tamanho em que a página aparece na tela (um pouco maior no Máximo, para o zoom)
     let t = force ? 1 : s * (box.k || (max ? 1.6 : 1.2));
-    t = Math.min(t, 3, (box.big ? 6000 : 4096) / Math.max(w, h), Math.sqrt((box.big ? 1.6e7 : 9e6) / (w * h)));
+    t = Math.min(t, 4, (box.big ? 6000 : 4096) / Math.max(w, h), Math.sqrt((box.big ? 1.6e7 : 9e6) / (w * h)));
     if (t > .94 && t < 1.06) t = 1;
     const up = t > 1, tw = Math.max(1, Math.round(w * t)), th = Math.max(1, Math.round(h * t));
-    let src = bmp;
-    if (up) { // primeiro firma as bordas no tamanho original (onde o borrão tem 1-2 pixels), depois amplia
-      const o = new OffscreenCanvas(w, h), ox = o.getContext('2d', { willReadFrequently: true });
-      ox.drawImage(bmp, 0, 0); const od = ox.getImageData(0, 0, w, h);
-      calm(od.data, w, h); cas(od.data, w, h, max ? .9 : .75); ox.putImageData(od, 0, 0); src = o;
+    let src = bmp, cw = w, ch = h, ai = false;
+    // ampliação por IA: a partir de 1,15x (página menor que a tela) ou sempre no Máximo
+    if (up && t > 1.15 && box.base && box.ai !== false && (!SR.slow || max || box.big)) {
+      const t0 = performance.now();
+      try {
+        const url = box.base + (max || box.big ? 'Anime4K_Upscale_Denoise_CNN_x2_L.glsl' : 'Anime4K_Upscale_Denoise_CNN_x2_M.glsl');
+        let cur = bmp;
+        while (cw < tw * .99 && cw * 2 <= Math.min(SR.max || 4096, 8192) && ch * 2 <= Math.min(SR.max || 4096, 8192)) {
+          const o = await srUpscale2x(cur, cw, ch, url); if (!o) break;
+          cur = o; cw *= 2; ch *= 2; ai = true;
+        }
+        if (performance.now() - t0 > 6000) SR.slow = true; // aparelho fraco: no Realçado volta ao caminho rápido
+        if (ai) { src = cur; while (cw / tw > 2.05) { const nw = Math.round(cw / 2), nh = Math.round(ch / 2); const m = new OffscreenCanvas(nw, nh), mx = m.getContext('2d'); mx.imageSmoothingQuality = 'high'; mx.drawImage(src, 0, 0, nw, nh); src = m; cw = nw; ch = nh; } }
+      } catch (err) { ai = false; cw = w; ch = h; src = bmp; SR.ok = false; }
     }
-    // reduzir/ampliar em etapas de no máximo 2x fica mais limpo que um salto grande
-    let cw = src.width, ch = src.height;
-    while (cw / tw > 2.05 || tw / cw > 2.05) {
-      const nw = Math.round(cw > tw ? cw / 2 : cw * 2), nh = Math.round(ch > th ? ch / 2 : ch * 2);
-      const m = new OffscreenCanvas(nw, nh), mx = m.getContext('2d'); mx.imageSmoothingQuality = 'high'; mx.drawImage(src, 0, 0, nw, nh); src = m; cw = nw; ch = nh;
+    if (ai) { /* já ampliada pela rede */ }
+    else if (up) {
+      // tira só o chuvisco de compressão (áreas quase lisas), depois amplia de 2 em 2 vezes refazendo as bordas
+      const o = new OffscreenCanvas(w, h), ox = o.getContext('2d', { willReadFrequently: true });
+      ox.drawImage(bmp, 0, 0); const od = ox.getImageData(0, 0, w, h); calm(od.data, w, h); ox.putImageData(od, 0, 0); src = o;
+      while (cw < tw * .99) {
+        const nw = Math.min(cw * 2, tw), nh = Math.min(ch * 2, th);
+        const m = new OffscreenCanvas(nw, nh), mx = m.getContext('2d', { willReadFrequently: true });
+        mx.imageSmoothingEnabled = true; mx.imageSmoothingQuality = 'high'; mx.drawImage(src, 0, 0, nw, nh);
+        const md = mx.getImageData(0, 0, nw, nh); refine(md.data, nw, nh, max ? .12 : 0, max ? 1 : .85); mx.putImageData(md, 0, 0);
+        src = m; cw = nw; ch = nh;
+      }
+    } else {
+      // reduzir em etapas de no máximo 2x fica mais limpo que um salto grande
+      while (cw / tw > 2.05) {
+        const nw = Math.round(cw / 2), nh = Math.round(ch / 2);
+        const m = new OffscreenCanvas(nw, nh), mx = m.getContext('2d'); mx.imageSmoothingQuality = 'high'; mx.drawImage(src, 0, 0, nw, nh); src = m; cw = nw; ch = nh;
+      }
     }
     const c = new OffscreenCanvas(tw, th), x = c.getContext('2d', { willReadFrequently: true });
     x.imageSmoothingEnabled = true; x.imageSmoothingQuality = 'high';
     x.drawImage(src, 0, 0, tw, th);
     bmp.close();
     const im = x.getImageData(0, 0, tw, th), d = im.data;
-    paper(d, max ? .95 : .8); levels(d, max ? 1 : .75); vibrance(d, max ? .22 : .14);
-    usm(d, tw, th, max ? .75 : .5);
-    cas(d, tw, th, max ? .8 : .6);
+    // nitidez adaptativa só nas bordas (não mexe em cor nem em área lisa)
+    if (!ai) cas(d, tw, th, up ? (max ? .45 : .3) : (max ? .7 : .5));
     x.putImageData(im, 0, 0);
-    const out = await c.convertToBlob({ type: 'image/jpeg', quality: .93 });
-    postMessage({ id, blob: out });
+    const out = await c.convertToBlob({ type: 'image/jpeg', quality: .95 });
+    postMessage({ id, blob: out, ai });
   } catch (err) { postMessage({ id, same: true, err: String(err) }); }
 };`;
 const ENH = { pool: [], jobs: new Map(), q: [], seq: 0, ok: typeof OffscreenCanvas !== 'undefined' && typeof createImageBitmap === 'function' && typeof Worker === 'function' };
@@ -5317,7 +5509,7 @@ function enhWorker() {
     const n = (navigator.hardwareConcurrency || 4) >= 6 ? 2 : 1;
     for (let k = 0; k < n; k++) {
       const w = new Worker(url); w.busy = false;
-      w.onmessage = e => { const j = ENH.jobs.get(e.data.id); ENH.jobs.delete(e.data.id); w.busy = false; if (j) j.res(e.data.bmp || e.data.blob || (j.crop ? null : j.blob)); enhPump(); };
+      w.onmessage = e => { if (e.data.ai) ENH.ai = (ENH.ai || 0) + 1; if (e.data.err) ENH.err = e.data.err; const j = ENH.jobs.get(e.data.id); ENH.jobs.delete(e.data.id); w.busy = false; if (j) j.res(e.data.bmp || e.data.blob || (j.crop ? null : j.blob)); enhPump(); };
       w.onerror = () => { w.busy = false; ENH.ok = false; for (const j of ENH.jobs.values()) j.res(j.crop ? null : j.blob); ENH.jobs.clear(); ENH.q.forEach(j => j.res(j.crop ? null : j.blob)); ENH.q = []; };
       ENH.pool.push(w);
     }
@@ -5849,7 +6041,7 @@ function closeReader() {
 }
 $('#rClose').onclick = closeReader;
 $('#rOptBtn').onclick = () => { const o = $('#rOpts'); o.hidden = !o.hidden; $('#rOptBtn').setAttribute('aria-pressed', String(!o.hidden)); rd.classList.remove('calm'); clearTimeout(R.calmT); };
-$('#rFull').onclick = () => { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); else rd.requestFullscreen?.().catch(() => toast('Tela cheia não está disponível aqui.')); };
+$('#rFull').onclick = () => { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); else (document.documentElement.requestFullscreen ? document.documentElement.requestFullscreen({ navigationUI: 'hide' }) : Promise.reject()).catch(() => toast('Tela cheia não está disponível aqui.')); };
 const visualStep = side => { const rtl = R.mode !== 'epub' && prefs().dir === 'rtl'; step(side === 'left' ? (rtl ? 1 : -1) : (rtl ? -1 : 1), R.mode === 'epub' ? undefined : side); };
 $('#rPrevBtn').onclick = () => visualStep('left');
 $('#rNextBtn').onclick = () => visualStep('right');
@@ -5972,20 +6164,28 @@ function bindGestures(el) {
 // zoom no computador: Ctrl + rodinha, + e −, duplo clique; com zoom, arraste a página com o mouse
 let zoom = 1;
 function setZoom(z, cx, cy) {
-  const st = $('#stage'), old = zoom;
-  zoom = Math.max(1, Math.min(4, Math.round(z * 100) / 100));
-  const fx = cx == null ? .5 : (st.scrollLeft + cx) / Math.max(1, st.scrollWidth), fy = cy == null ? .5 : (st.scrollTop + cy) / Math.max(1, st.scrollHeight);
+  // 26.11·51: o ponto da página que está sob o mouse continua sob o mouse (sem pulo), no mesmo quadro
+  const st = $('#stage'), sp = $('#spread'), old = zoom;
+  zoom = Math.max(1, Math.min(5, Math.round(z * 1000) / 1000));
+  if (old === zoom) return;
+  const sr = st.getBoundingClientRect();
+  if (cx == null) { cx = st.clientWidth / 2; cy = st.clientHeight / 2; }
+  const a = sp.getBoundingClientRect(), cl = v => v < 0 ? 0 : v > 1 ? 1 : v;
+  const px = a.width ? cl((sr.left + cx - a.left) / a.width) : .5, py = a.height ? cl((sr.top + cy - a.top) / a.height) : .5;
   if (old === 1 && zoom > 1) $$('#spread img').forEach(im => im.style.setProperty('--fh', im.offsetHeight + 'px'));
   rd.style.setProperty('--z', zoom); rd.classList.toggle('zoomed', zoom > 1);
   $('#zTxt').textContent = Math.round(zoom * 100) + '%';
-  if (old !== zoom) requestAnimationFrame(() => { st.scrollLeft = fx * st.scrollWidth - (cx == null ? st.clientWidth / 2 : cx); st.scrollTop = fy * st.scrollHeight - (cy == null ? st.clientHeight / 2 : cy); });
+  if (zoom === 1) { st.scrollLeft = 0; st.scrollTop = 0; return; }
+  const b = sp.getBoundingClientRect(); // força o layout já com o zoom novo
+  st.scrollLeft += (b.left + px * b.width) - (sr.left + cx);
+  st.scrollTop += (b.top + py * b.height) - (sr.top + cy);
 }
-$('#zIn').onclick = () => setZoom(zoom + .25);
-$('#zOut').onclick = () => setZoom(zoom - .25);
-$('#zTxt').onclick = () => setZoom(1);
+$('#zIn').onclick = () => zoomTo(zoom * 1.25);
+$('#zOut').onclick = () => zoomTo(zoom / 1.25);
+$('#zTxt').onclick = () => zoomTo(1);
 $('#sideL').onclick = () => visualStep('left');
 $('#sideR').onclick = () => visualStep('right');
-$('#stage').addEventListener('dblclick', e => { if (e.pointerType === 'touch') return; const r = $('#stage').getBoundingClientRect(); setZoom(zoom > 1 ? 1 : 2, e.clientX - r.left, e.clientY - r.top); });
+$('#stage').addEventListener('dblclick', e => { if (e.pointerType === 'touch') return; const r = $('#stage').getBoundingClientRect(); zoomTo(zoom > 1 ? 1 : 2, e.clientX - r.left, e.clientY - r.top); });
 { // arrastar para mover com zoom
   let pan = null;
   $('#stage').addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' || e.button !== 0 || zoom <= 1) return; pan = { x: e.clientX, y: e.clientY, sl: $('#stage').scrollLeft, st: $('#stage').scrollTop, moved: false }; });
@@ -6001,8 +6201,7 @@ $('#stage').addEventListener('dblclick', e => { if (e.pointerType === 'touch') r
 let whAcc = 0, whT = 0, whLock = 0;
 function onWheel(e) {
   const el = e.currentTarget;
-  if (e.ctrlKey && el.id === 'stage') { e.preventDefault(); const r = el.getBoundingClientRect(); setZoom(zoom * (e.deltaY < 0 ? 1.12 : 1 / 1.12), e.clientX - r.left, e.clientY - r.top); return; }
-  if (e.ctrlKey || S.wheel === false) return;
+  if (e.ctrlKey || e.metaKey || S.wheel === false) return;
   if (el.id === 'stage' && zoom > 1) return;
   if (el.id === 'stage' && prefs().layout === 'rolagem') return;
   const d = Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
@@ -6012,7 +6211,7 @@ function onWheel(e) {
   }
   e.preventDefault();
   const now = Date.now();
-  if (now < whLock) return;
+  if (now < whLock || now < zoomQuiet) return;
   if (now - whT > 220) whAcc = 0;
   whT = now; whAcc += e.deltaMode === 1 ? d * 30 : d;
   if (Math.abs(whAcc) >= 60) { const dir = whAcc > 0 ? 1 : -1; whAcc = 0; whLock = now + 320; if (!$('#bub').hidden) closeBubble(true); step(dir); }
@@ -6025,10 +6224,20 @@ addEventListener('keydown', e => {
   const k = e.key;
   if (k === 'Escape' && !$('#bub').hidden) { closeBubble(); return; }
   if (k === 'Escape') { if (!$('#rOpts').hidden) { $('#rOpts').hidden = true; } else if (!document.fullscreenElement) closeReader(); return; }
-  if (R.mode !== 'epub' && (k === '+' || k === '=')) { e.preventDefault(); setZoom(zoom + .25); return; }
-  if (R.mode !== 'epub' && (k === '-' || k === '_')) { e.preventDefault(); setZoom(zoom - .25); return; }
-  if (R.mode !== 'epub' && k === '0') { e.preventDefault(); setZoom(1); return; }
-  if (R.mode !== 'epub' && zoom > 1 && (k === 'ArrowUp' || k === 'ArrowDown')) { return; }
+  if (R.mode !== 'epub' && (k === '+' || k === '=' || e.code === 'NumpadAdd')) { e.preventDefault(); zoomKey(1.25); return; }
+  if (R.mode !== 'epub' && (k === '-' || k === '_' || e.code === 'NumpadSubtract')) { e.preventDefault(); zoomKey(1 / 1.25); return; }
+  if (R.mode !== 'epub' && (k === '0' || e.code === 'Numpad0')) { e.preventDefault(); zoomKey(0); return; }
+  if (R.mode !== 'epub' && (k === 'z' || k === 'Z') && !e.ctrlKey && !e.metaKey && prefs().layout !== 'rolagem') { e.preventDefault(); zoomTo(zoom > 1 ? 1 : 2); return; }
+  // com zoom, setas e espaço andam pela página; só viram a página quando já chegou na borda
+  if (R.mode !== 'epub' && zoom > 1 && prefs().layout !== 'rolagem' && ['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', ' '].includes(k)) {
+    const st = $('#stage'), dx = k === 'ArrowLeft' ? -1 : k === 'ArrowRight' ? 1 : 0, dy = k === 'ArrowUp' ? -1 : k === 'ArrowDown' ? 1 : k === ' ' ? (e.shiftKey ? -1 : 1) : 0;
+    const edgeX = dx < 0 ? st.scrollLeft <= 1 : st.scrollLeft + st.clientWidth >= st.scrollWidth - 2, edgeY = dy < 0 ? st.scrollTop <= 1 : st.scrollTop + st.clientHeight >= st.scrollHeight - 2;
+    e.preventDefault();
+    if ((dx && !edgeX) || (dy && !edgeY)) { st.scrollBy({ left: dx * st.clientWidth * .4, top: dy * st.clientHeight * .4, behavior: 'smooth' }); return; }
+    if (e.repeat) return; // segurando a tecla não vira página sem querer
+    if (dx) visualStep(dx < 0 ? 'left' : 'right'); else step(dy);
+    return;
+  }
   if (R.mode !== 'epub' && prefs().layout !== 'rolagem' && (k === 'ArrowDown' || k === 'ArrowUp')) { const st = $('#stage'); if (!canScroll(st, 'y') || (k === 'ArrowDown' ? st.scrollTop + st.clientHeight >= st.scrollHeight - 2 : st.scrollTop <= 1)) { e.preventDefault(); step(k === 'ArrowDown' ? 1 : -1); } return; }
   if (k === 'ArrowLeft') { e.preventDefault(); visualStep('left'); }
   else if (k === 'ArrowRight') { e.preventDefault(); visualStep('right'); }
@@ -6041,7 +6250,64 @@ addEventListener('keydown', e => {
   else if (k === 'f' || k === 'F') $('#rFull').click();
   else if (k === 'm' || k === 'M') toggleChrome();
 });
-let rsT; addEventListener('resize', () => { if (rd.hidden) return; clearTimeout(rsT); rsT = setTimeout(() => { if (R.mode === 'epub') bkRelayout(); else if (prefs().layout !== 'rolagem') showPage(R.page); }, 250); });
+let rsT; addEventListener('resize', () => { if (rd.hidden) return; clearTimeout(rsT); rsT = setTimeout(async () => {
+  if (R.mode === 'epub') { bkRelayout(); return; }
+  if (prefs().layout === 'rolagem') return;
+  // entrar ou sair da tela cheia não perde o zoom nem o lugar
+  const st = $('#stage'), z = zoom, fx = (st.scrollLeft + st.clientWidth / 2) / Math.max(1, st.scrollWidth), fy = (st.scrollTop + st.clientHeight / 2) / Math.max(1, st.scrollHeight);
+  await showPage(R.page);
+  if (z > 1) { setZoom(z); st.scrollLeft = fx * st.scrollWidth - st.clientWidth / 2; st.scrollTop = fy * st.scrollHeight - st.clientHeight / 2; }
+}, 200); });
+// 26.11·51: zoom fluido. Ctrl/Cmd + rodinha (ou pinça do touchpad) em qualquer lugar do leitor dá zoom só na
+// página, nunca no navegador; a rodinha comum fica sem virar página um instante depois do zoom.
+let zoomQuiet = 0, zAnim = 0;
+function zoomTo(z, cx, cy) { // animado (botões, teclas, duplo clique)
+  cancelAnimationFrame(zAnim);
+  const from = zoom, to = Math.max(1, Math.min(5, z)), t0 = performance.now(), D = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 170;
+  const tick = now => { const k = D ? Math.min(1, (now - t0) / D) : 1, e2 = 1 - Math.pow(1 - k, 3); setZoom(from + (to - from) * e2, cx, cy); if (k < 1) zAnim = requestAnimationFrame(tick); };
+  zAnim = requestAnimationFrame(tick);
+  zoomQuiet = Date.now() + 500;
+}
+function zoomKey(f) {
+  if (prefs().layout === 'rolagem') { vZoom(f ? (S.vz || 1) * f : 1); return; }
+  zoomTo(f ? zoom * f : 1);
+}
+// rolar para baixo: o zoom muda a largura da coluna, mantendo o ponto sob o mouse
+function vZoom(z, cy) {
+  const v = $('#vscroll'); z = Math.max(.5, Math.min(2.4, Math.round(z * 1000) / 1000));
+  if (cy == null) cy = v.clientHeight / 2;
+  const f = (v.scrollTop + cy) / Math.max(1, v.scrollHeight);
+  S.vz = z; rd.style.setProperty('--vz', z); $('#zTxt').textContent = Math.round(z * 100) + '%';
+  v.scrollTop = f * v.scrollHeight - cy;
+  clearTimeout(vZoom.t); vZoom.t = setTimeout(saveS, 400);
+}
+let wz = null;
+addEventListener('wheel', e => {
+  if (rd.hidden || !(e.ctrlKey || e.metaKey)) return;
+  e.preventDefault(); e.stopPropagation();
+  if (R.mode === 'epub') return;
+  const dy = e.deltaMode === 1 ? e.deltaY * 33 : e.deltaMode === 2 ? e.deltaY * 400 : e.deltaY;
+  const f = Math.exp(-Math.max(-300, Math.min(300, dy)) * .0022);
+  zoomQuiet = Date.now() + 600; cancelAnimationFrame(zAnim);
+  if (!wz) {
+    wz = { f: 1, x: e.clientX, y: e.clientY };
+    requestAnimationFrame(() => {
+      const q = wz; wz = null;
+      if (prefs().layout === 'rolagem') { const r = $('#vscroll').getBoundingClientRect(); vZoom((S.vz || 1) * q.f, q.y - r.top); }
+      else { const r = $('#stage').getBoundingClientRect(); setZoom(zoom * q.f, q.x - r.left, q.y - r.top); }
+    });
+  }
+  wz.f *= f; wz.x = e.clientX; wz.y = e.clientY;
+}, { passive: false, capture: true });
+// Ctrl/Cmd + teclas também ficam no leitor (sem dar zoom na página do navegador)
+addEventListener('keydown', e => {
+  if (rd.hidden || !(e.ctrlKey || e.metaKey) || R.mode === 'epub') return;
+  const k = e.key;
+  if (k === '+' || k === '=' || e.code === 'NumpadAdd') { e.preventDefault(); e.stopImmediatePropagation(); zoomKey(1.25); }
+  else if (k === '-' || k === '_' || e.code === 'NumpadSubtract') { e.preventDefault(); e.stopImmediatePropagation(); zoomKey(1 / 1.25); }
+  else if (k === '0' || e.code === 'Numpad0') { e.preventDefault(); e.stopImmediatePropagation(); zoomKey(0); }
+}, true);
+
 
 
 /* ---------------- balões de diálogo ---------------- */
@@ -7049,7 +7315,7 @@ function readerMenu(e) {
   }
   it.push({ t: 'Próxima página', icon: 'next', kbd: '→', on: () => epub ? bkStep(1) : step(1) }, { t: 'Página anterior', icon: 'back', kbd: '←', on: () => epub ? bkStep(-1) : step(-1) });
   if (!epub) {
-    it.push('-', { lab: 'Zoom' }, { row: [{ t: '−', title: 'Diminuir zoom', on: () => setZoom(zoom - .25) }, { html: Math.round(zoom * 100) + '%', cls: 'cx-z', title: 'Tamanho normal', on: () => setZoom(1) }, { t: '+', title: 'Aumentar zoom', on: () => setZoom(zoom + .25) }] });
+    it.push('-', { lab: 'Zoom' }, { row: [{ t: '−', title: 'Diminuir zoom', on: () => zoomKey(1 / 1.25) }, { html: Math.round((prefs().layout === 'rolagem' ? S.vz || 1 : zoom) * 100) + '%', cls: 'cx-z', title: 'Tamanho normal (0)', on: () => zoomKey(0) }, { t: '+', title: 'Aumentar zoom', on: () => zoomKey(1.25) }] });
     it.push({ lab: 'Modo de leitura' }, { row: [{ t: 'Uma', checked: p.layout === 'unica', on: () => setPref('layout', 'unica') }, { t: 'Duas', checked: p.layout === 'dupla', on: () => setPref('layout', 'dupla') }, { t: 'Rolar', checked: p.layout === 'rolagem', on: () => setMode('rolagem') }] });
     it.push({ lab: 'Realce de qualidade' }, { row: [{ t: 'Original', checked: S.enh === 'off', on: () => { setEnh('off'); chip('Imagem original'); } }, { t: 'Realçado', checked: S.enh === 'auto', on: () => { setEnh('auto'); chip('Realce de qualidade ligado'); } }, { t: 'Máximo', checked: S.enh === 'max', on: () => { setEnh('max'); chip('Realce máximo'); } }] });
   }
@@ -7428,6 +7694,22 @@ async function acWeb(b) {
   await saveBook(b); fichaMemo.clear(); autMemo.clear();
   if (wf) scheduleRender();
 }
+
+/* 26.11·51: progresso do Drive no anel do topo; tocar no anel mostra os detalhes por alguns segundos */
+function syncDot(pct) {
+  const d = $('#syncDot'); if (!d) return;
+  if (pct < 0) { d.classList.add('done'); d.style.setProperty('--p', 100); setTimeout(() => { d.classList.remove('on'); setTimeout(() => { if (!d.classList.contains('on')) d.hidden = true; }, 350); }, 600); return; }
+  const v = Math.max(2, Math.min(99, pct));
+  d.classList.remove('done'); if (d.hidden) { d.hidden = false; requestAnimationFrame(() => d.classList.add('on')); }
+  d.style.setProperty('--p', v); $('#syncDotN').textContent = v;
+  d.setAttribute('aria-label', 'Lendo o Drive, ' + v + '%. Toque para ver os detalhes'); d.title = 'Lendo o Drive · ' + v + '%';
+}
+$('#syncDot').onclick = () => {
+  SP.peek = !SP.peek; clearTimeout(syncDot.t);
+  if (SP.peek) syncDot.t = setTimeout(() => { SP.peek = false; $('#syncPill').classList.remove('on'); }, 4000);
+  const el = $('#syncPill'); if (SP.peek) { el.hidden = false; requestAnimationFrame(() => el.classList.add('on')); } else el.classList.remove('on');
+};
+$('#syncPill').onclick = () => { SP.peek = false; $('#syncPill').classList.remove('on'); };
 
 
 /* 26.11·52: depois de desenhar, prepara o índice da busca aos pedaços, com o aparelho livre */
