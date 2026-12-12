@@ -39,8 +39,13 @@ B16 = DC + 'Batman/Séries Mensais Completas (1940 - 2026)/Batman (2016-2025)'
 BN52 = DC + 'Batman/Séries Mensais Completas (1940 - 2026)/Os Novos 52 - Batman'
 SUP23 = DC + 'Superman/Séries Mensais Completas (1938 - 2026)/Superman (2023-Atual)'
 N52 = DC + 'Os Novos 52/'
-MT = DC + 'Crises/Noites de Trevas: Metal (ordem de leitura)'
-DMT = DC + 'Crises/Noites de Trevas: Death Metal (ordem de leitura)'
+MT = DC + 'Crises/Noites de Trevas: Metal (2017)'
+MTD = DC + 'Crises/Dias de Trevas (2017)'
+MTC = DC + 'Crises/Noites de Trevas: Os Cavaleiros das Trevas (2017)'
+MTI = DC + 'Crises/Noites de Trevas: Metal - Tie-ins'
+DMT = DC + 'Crises/Noites de Trevas: Death Metal (2020)'
+DME = DC + 'Crises/Noites de Trevas: Death Metal - Especiais'
+LJ18 = DC + 'Liga da Justiça/Liga da Justiça (2018)'
 
 
 def r(p, de=None, ate=None, **k):
@@ -81,7 +86,7 @@ saga('linha-dc', 'dc-crises', 'Linha do tempo do Universo DC', 'DC Universe time
       ('main', 'Crise Infinita', '2005-06', r(DC + 'Crises/Crise Infinita (2005)')),
       ('main', '52', '2006-07', None),
       ('main', 'Crise Final', '2008', None),
-      ('main', 'A Noite Mais Densa', '2009-10', r(DC + 'Lanterna Verde/A Noite Mais Densa (ordem de leitura)')),
+      ('main', 'A Noite Mais Densa', '2009-10', r(DC + 'Lanterna Verde/A Noite Mais Densa (2009)', 1, 8)),
       ('main', 'Ponto de Ignição (Flashpoint)', '2011', r(DC + 'Flash/Flashpoint')),
       ('main', 'Os Novos 52', '2011-16', r(BN52, 1, 11)),
       ('main', 'Convergência', '2015', None),
@@ -174,40 +179,21 @@ saga('renascimento', 'dc-crises', 'DC Renascimento', 'DC Rebirth', 2016,
 
 saga('metal', 'dc-crises', 'Multiverso Sombrio: Metal ao Fronteira Infinita', 'Dark Nights: Metal · Death Metal · Infinite Frontier', 2017,
      'Batman descobre o Multiverso das Trevas e solta o Batman que Ri. Os "Batmen" infectados continuam em Batman/Superman, até o Death Metal refazer tudo na Fronteira Infinita.',
-     [('pre', 'Dias de Trevas: A Forja e A Fundição', '2017 · os prelúdios', r(MT, 1, 2)),
-      ('main', 'Noites de Trevas: Metal #1', 'Scott Snyder e Greg Capullo', r(MT, 3, 3)),
-      ('tie', 'Resistência de Gotham', 'Novos Titãs #12, Asa Noturna #29, Esquadrão Suicida #26 e Arqueiro Verde #32', [r(MT, 4, 7), r(DC + 'Asa Noturna/Asa Noturna (2016 - Atualmente)', 29, 29)]),
-      ('main', 'Noites de Trevas: Metal #2', '', r(MT, 8, 8)),
-      ('tie', 'Os Cavaleiros das Trevas', 'A Morte Rubra, A Máquina da Morte, O Crepúsculo, O Afogado, O Impiedoso e O Devastador', r(MT, 9, 14)),
-      ('tie', 'Noites de Trevas: O Batman Que Ri', 'especial · a origem do vilão', r(MT, 15, 15)),
-      ('main', 'Noites de Trevas: Metal #3', '', r(MT, 16, 16)),
-      ('tie', 'Batman Perdido e Gavião Negro Encontrado', '', r(MT, 17, 18)),
-      ('main', 'Noites de Trevas: Metal #4', '', r(MT, 19, 19)),
-      ('tie', 'Morcegos Fora do Inferno', 'The Flash #33, Hal Jordan e a Tropa #32 e Liga da Justiça #32-33', [r(DC + 'Flash/Flash (2016)', 33, 33), r(DC + 'Lanterna Verde/Hal Jordan e a Tropa dos Lanternas Verdes (2016)', 32, 32), r(MT, 22, 23)]),
-      ('main', 'Noites de Trevas: Metal #5', '', r(MT, 24, 24)),
-      ('tie', 'A Ascensão dos Cavaleiros das Trevas: Caçada Selvagem', '', r(MT, 25, 25)),
-      ('main', 'Noites de Trevas: Metal #6', 'o final', r(MT, 26, 26)),
-      ('main', 'O Batman Que Ri', '2018-19 · minissérie de Scott Snyder e Jock (#1-6; #7 e o especial Cavaleiro Sombrio fora do acervo)', r(DC + 'Batman/O Batman Que Ri (2018)')),
-      ('par', 'Contos do Multiverso Sombrio', '2019 · e se as grandes sagas tivessem dado errado? A Queda do Morcego, A Morte do Superman, O Contrato de Judas, A Noite Mais Densa e Crise Infinita', r(DC + 'Contos do Multiverso Sombrio (2019)')),
+     [('pre', 'Dias de Trevas: A Forja e A Fundição', '2017 · os prelúdios', r(MTD, 1, 2)),
+      ('main', 'Noites de Trevas: Metal #1-6', 'a minissérie completa · Scott Snyder e Greg Capullo', r(MT, 1, 6)),
+      ('tie', 'Resistência de Gotham', 'leia entre o Metal #1 e o #2 · Novos Titãs #12, Asa Noturna #29, Esquadrão Suicida #26 e Arqueiro Verde #32', [r(MTI, 1, 1), r(DC + 'Asa Noturna/Asa Noturna (2016 - Atualmente)', 29, 29), r(MTI, 2, 3)]),
+      ('tie', 'Os Cavaleiros das Trevas', 'leia entre o Metal #2 e o #3 · os 6 Batmen malignos e o especial O Batman Que Ri', r(MTC, 1, 7)),
+      ('tie', 'Batman Perdido e Gavião Negro Encontrado', 'leia entre o Metal #3 e o #4', r(MTI, 4, 5)),
+      ('tie', 'Morcegos Fora do Inferno', 'leia entre o Metal #4 e o #5 · The Flash #33, Hal Jordan e a Tropa #32 e Liga da Justiça #32-33', [r(DC + 'Flash/Flash (2016)', 33, 33), r(DC + 'Lanterna Verde/Hal Jordan e a Tropa dos Lanternas Verdes (2016)', 32, 32), r(MTI, 6, 7)]),
+      ('tie', 'A Ascensão dos Cavaleiros das Trevas: Caçada Selvagem', 'leia entre o Metal #5 e o #6', r(MTI, 8, 8)),
+      ('main', 'O Batman Que Ri', '2018-19 · minissérie de Scott Snyder e Jock, #1-7', r(DC + 'Batman/O Batman Que Ri (2018)', 1, 7)),
+      ('par', 'Contos do Multiverso Sombrio', '2019 · e se as grandes sagas tivessem dado errado? A Queda do Morcego, A Morte do Superman, O Contrato de Judas, A Noite Mais Densa e Crise Infinita', r(DC + 'Contos do Multiverso Sombrio (2019)', 1, 5)),
       ('tie', 'Batman/Superman (2019)', '#1-6 · Quem são os Batmen infectados?', r(DC + 'Batman-Superman V2 (2019-2020)', 1, 6)),
       ('par', 'Batman/Superman (2019)', '#7-9', r(DC + 'Batman-Superman V2 (2019-2020)', 7, 9)),
-      ('main', 'Noites de Trevas: Death Metal #1', 'Scott Snyder e Greg Capullo', r(DMT, 1, 1)),
-      ('tie', 'Doom Metal (Liga da Justiça #53)', '', r(DMT, 2, 2)),
-      ('tie', 'Lendas dos Cavaleiros das Trevas', '', r(DMT, 3, 3)),
-      ('main', 'Noites de Trevas: Death Metal #2', '', r(DMT, 4, 4)),
-      ('tie', 'Doom Metal (Liga da Justiça #54) e Crise da Trindade', '', r(DMT, 5, 6)),
-      ('main', 'Noites de Trevas: Death Metal #3', '', r(DMT, 7, 7)),
-      ('tie', 'Doom Metal (Liga da Justiça #55), Speed Metal, O Fim do Multiverso e A Ascensão do Novo Deus', '', r(DMT, 8, 11)),
-      ('main', 'Noites de Trevas: Death Metal #4', '', r(DMT, 12, 12)),
-      ('tie', 'Doom Metal (Liga da Justiça #56)', '', r(DMT, 13, 13)),
-      ('tie', 'Rei Robin e O Guia', 'one-shots fora do acervo', None),
-      ('tie', 'A Hora Infinita Exxxtrema', '', r(DMT, 16, 16)),
-      ('main', 'Noites de Trevas: Death Metal #5', '', r(DMT, 17, 17)),
-      ('tie', 'Doom Metal (Liga da Justiça #57), O Multiverso Que Ri e A Origem Secreta', '', r(DMT, 18, 20)),
-      ('main', 'Noites de Trevas: Death Metal #6', '', r(DMT, 21, 21)),
-      ('tie', 'Os Últimos 52: Guerra do Multiverso', '', r(DMT, 22, 22)),
-      ('main', 'Noites de Trevas: Death Metal #7', 'o final', r(DMT, 23, 23)),
-      ('pos', 'As Últimas Histórias do Universo DC', 'epílogo', r(DMT, 24, 24)),
+      ('main', 'Noites de Trevas: Death Metal #1-7', 'a minissérie completa · Scott Snyder e Greg Capullo', r(DMT, 1, 7)),
+      ('tie', 'Doom Metal: Liga da Justiça #53-57', 'leia uma edição depois de cada número do Death Metal, do #1 ao #5', r(LJ18, 53, 57)),
+      ('tie', 'Especiais do Death Metal', 'Lendas dos Cavaleiros das Trevas (depois do #1) · Crise da Trindade (depois do #2) · Speed Metal, O Fim do Multiverso e A Ascensão do Novo Deus (depois do #3) · Rei Robin, O Guia e A Hora Infinita Exxxtrema (depois do #4) · O Multiverso Que Ri e A Origem Secreta (depois do #5) · Os Últimos 52 (depois do #6)', r(DME, 1, 11)),
+      ('pos', 'As Últimas Histórias do Universo DC', 'epílogo, depois do Death Metal #7', r(DME, 12, 12)),
       ('pos', 'Fronteira Infinita #0 e a minissérie Fronteira Infinita', '2021 · fora do acervo', None),
       ('pos', 'Supergirl: Mulher do Amanhã', '2021-22 · Tom King, na Fronteira Infinita', r(DC + 'Supergirl/Supergirl: Mulher do Amanhã'))],
      antes=['renascimento'], depois=['amanhecer'])
@@ -325,7 +311,8 @@ saga('lv-johns', 'dc-lanterna', 'Lanterna Verde de Geoff Johns', 'Green Lantern 
       ('main', 'Origem Secreta', 'Lanterna Verde #29-35', r(DC + 'Lanterna Verde/Lanterna Verde (2005)', 29, 35)),
       ('main', 'A Fúria dos Lanternas Vermelhos', 'Lanterna Verde #36-38', r(DC + 'Lanterna Verde/Lanterna Verde (2005)', 36, 38)),
       ('main', 'Agente Laranja', 'Lanterna Verde #39-42', r(DC + 'Lanterna Verde/Lanterna Verde (2005)', 39, 42)),
-      ('main', 'A Noite Mais Densa (ordem de leitura)', 'partes #14-88 · minissérie, Lanterna Verde #43-52, Tropa e tie-ins já na ordem; as 13 primeiras partes não estão no acervo', r(DC + 'Lanterna Verde/A Noite Mais Densa (ordem de leitura)')),
+      ('main', 'A Noite Mais Densa #1-8', 'a minissérie completa · Geoff Johns e Ivan Reis', r(DC + 'Lanterna Verde/A Noite Mais Densa (2009)', 1, 8)),
+      ('tie', 'A Noite Mais Densa: tie-ins na ordem', 'Lanterna Verde #43-52, Tropa e os outros tie-ins, numerados na ordem de leitura (partes #14-88; as 13 primeiras não estão no acervo)', r(DC + 'Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)')),
       ('main', 'O Dia Mais Claro', 'Lanterna Verde #53-62', r(DC + 'Lanterna Verde/Lanterna Verde (2005)', 53, 62)),
       ('main', 'A Guerra dos Lanternas Verdes', 'Lanterna Verde #63-67', r(DC + 'Lanterna Verde/Lanterna Verde (2005)', 63, 67)),
       ('pos', 'Flashpoint', '2011', r(DC + 'Flash/Flashpoint')),

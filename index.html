@@ -1717,6 +1717,24 @@ html.touch .dsk-only { display: none !important; }
 .jobs li .acj { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
 .jobs li .acj span { flex: 1; min-width: 0; }
 .jobs li .acj button { flex: none; height: 26px; padding: 0 10px; border-radius: 99px; border: 1px solid #E0A82F; background: transparent; color: #E0A82F; font: 600 12px var(--font-body); }
+
+/* ---------- 26.11·51: progresso do Drive discreto (anel no topo; detalhes só ao tocar) ---------- */
+.syncdot { position: relative; flex: none; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--seal); display: grid; place-items: center; cursor: pointer; opacity: 0; transform: scale(.6); transition: opacity .3s ease, transform .35s cubic-bezier(.3,1.5,.5,1); }
+.syncdot.on { opacity: 1; transform: none; }
+.syncdot[hidden] { display: none; }
+.syncdot svg:first-child { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+.syncdot .sd-bg { fill: none; stroke: color-mix(in srgb, var(--ink) 14%, transparent); stroke-width: 2.4; }
+.syncdot .sd-fg { fill: none; stroke: var(--seal); stroke-width: 2.6; stroke-linecap: round; stroke-dasharray: var(--p, 0) 100; transition: stroke-dasharray .5s ease; filter: drop-shadow(0 0 3px color-mix(in srgb, var(--seal) 60%, transparent)); }
+.syncdot .sd-ic { width: 15px; height: 15px; animation: spin 1.6s linear infinite; transition: opacity .2s; }
+.syncdot .sd-n { position: absolute; font: 800 10.5px/1 var(--font-body); color: var(--ink); font-variant-numeric: tabular-nums; opacity: 0; transition: opacity .2s; }
+.syncdot:hover .sd-ic, .syncdot:focus-visible .sd-ic { opacity: 0; }
+.syncdot:hover .sd-n, .syncdot:focus-visible .sd-n { opacity: 1; }
+.syncdot.done .sd-ic { animation: none; }
+/* o cartão de detalhes desce do topo, curto, e some sozinho */
+.syncpill { left: 50%; right: auto; bottom: auto; top: calc(var(--toph, 64px) + env(safe-area-inset-top, 0px) + 8px); transform: translate(-50%, -10px) scale(.97); pointer-events: auto; z-index: 75; max-width: min(440px, calc(100vw - 24px)); width: max-content; }
+.syncpill.on { transform: translate(-50%, 0); }
+html:not(.touch) .syncpill { left: calc(50% + var(--dsw, 0px) / 2); }
+@media (prefers-reduced-motion: reduce) { .syncdot .sd-ic { animation: none; } }
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -1762,7 +1780,7 @@ html.touch .dsk-only { display: none !important; }
     <a class="brand" href="#" id="home" aria-label="Shikai, início"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="mkG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#262020"/><stop offset="1" stop-color="#0A0808"/></linearGradient><clipPath id="mkUp"><path d="M-10 -10H58V10.7L-10 41.3Z"/></clipPath><clipPath id="mkDn"><path d="M-10 41.3L58 10.7V58H-10Z"/></clipPath><path id="mkS" transform="translate(24 24.4) scale(1.62) translate(-19.85 -18.1)" d="M25.6 12.6c-1.2-1.3-2.9-1.9-4.8-1.9-3 0-5.2 1.6-5.2 4 0 2.3 1.8 3.2 4.6 3.8 2 .4 2.6.8 2.6 1.6 0 .9-.9 1.5-2.4 1.5-1.6 0-2.9-.6-3.9-1.7l-2.1 2.4c1.4 1.6 3.5 2.4 5.9 2.4 3.4 0 5.7-1.7 5.7-4.3 0-2.4-1.7-3.3-4.6-3.9-1.9-.4-2.6-.7-2.6-1.5 0-.7.8-1.2 2-1.2 1.2 0 2.3.4 3.2 1.2z"/></defs><rect class="mk-bg" x="2" y="2" width="44" height="44" rx="11"/><rect class="mk-rim" x="2.4" y="2.4" width="43.2" height="43.2" rx="10.6"/><g class="mk-dn" clip-path="url(#mkDn)"><use class="mk-s" href="#mkS"/></g><g class="mk-up"><g clip-path="url(#mkUp)"><use class="mk-s" href="#mkS"/></g></g><path class="mk-cut" d="M-2 37.7 L24 25.3 L50 14.3 L24 26.7 Z"/><path class="mk-gl" d="M9 32.6 L38 19.6"/></svg><span class="wm"><span class="wm-a">shi</span><span class="wm-b">kai</span></span><span class="hanko" aria-hidden="true">始解</span><span class="tagline">leitor de quadrinhos</span></a>
     <nav class="tabs" id="tabs" aria-label="Seções"><button data-view="inicio">Início</button><button data-view="manga">Mangás</button><button data-view="hq">HQs</button><button data-view="livro">Livros</button><button data-view="fav">Favoritos</button><button data-view="tudo">Estante</button><button data-view="descobrir">Descobrir</button><button data-view="diario">Diário</button><span class="tabink" id="tabInk" aria-hidden="true"></span></nav>
     <button class="btn icon ghost" id="qBtn" aria-label="Buscar"><svg class="i"><use href="#i-search"/></svg></button>
-    <label class="search" for="q"><svg class="i"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Buscar série, personagem, autor, saga…" autocomplete="off" enterkeyhint="search"></label><div class="qsug" id="qSug" role="listbox" aria-label="Sugestões" hidden></div>
+    <button class="syncdot" id="syncDot" type="button" hidden aria-label="Lendo o Drive" title="Lendo o Drive"><svg viewBox="0 0 36 36" aria-hidden="true"><circle class="sd-bg" cx="18" cy="18" r="15.5"/><circle class="sd-fg" cx="18" cy="18" r="15.5" pathLength="100"/></svg><svg class="i sd-ic"><use href="#i-sync"/></svg><b class="sd-n" id="syncDotN">0</b></button><label class="search" for="q"><svg class="i"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Buscar série, personagem, autor, saga…" autocomplete="off" enterkeyhint="search"></label><div class="qsug" id="qSug" role="listbox" aria-label="Sugestões" hidden></div>
     <button class="btn primary" id="addBtn"><svg class="i"><use href="#i-plus"/></svg><span class="hide-sm">Adicionar</span></button>
     <button class="btn icon" id="setBtn" aria-label="Configurações"><svg class="i"><use href="#i-gear"/></svg></button>
   </div>
@@ -1878,7 +1896,7 @@ html.touch .dsk-only { display: none !important; }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 47</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 50</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -2781,11 +2799,12 @@ const SP = { on: false, seen: 0, done: 0, files: 0, i: 0, n: 0, phase: 'list' };
 let spT = 0;
 function syncProg(final) {
   const el = $('#syncPill'); if (!el) return;
-  if (!SP.on) { el.classList.remove('on'); clearTimeout(spT); spT = setTimeout(() => { if (!SP.on) el.hidden = true; }, 400); $('#syncLine').style.setProperty('--p', 0); $('#syncLine').classList.remove('on'); return; }
+  if (!SP.on) { syncDot(-1); el.classList.remove('on'); clearTimeout(spT); spT = setTimeout(() => { if (!SP.on) el.hidden = true; }, 400); $('#syncLine').style.setProperty('--p', 0); $('#syncLine').classList.remove('on'); return; }
   const listP = SP.seen ? Math.min(1, SP.done / SP.seen) : 0;
   const saveP = SP.n ? SP.i / SP.n : 0;
   const pct = Math.round((SP.phase === 'list' ? listP * .8 : .8 + saveP * .2) * 100);
-  el.hidden = false; requestAnimationFrame(() => el.classList.add('on'));
+  syncDot(pct);
+  if (SP.peek) { el.hidden = false; requestAnimationFrame(() => el.classList.add('on')); } else { el.classList.remove('on'); }
   $('#syncPct').textContent = Math.min(99, pct) + '%';
   $('#syncTxt').textContent = SP.phase === 'list' ? `Lendo o Drive · ${SP.done}/${SP.seen} pastas` : `Organizando · ${SP.i.toLocaleString('pt-BR')}/${SP.n.toLocaleString('pt-BR')}`;
   $('#syncBar').style.width = pct + '%';
@@ -2904,10 +2923,12 @@ async function syncDrive({ quiet = false } = {}) {
           old.path = f.path || '';
           const pg = pubFromPath(old.path);
           if (pg && old.series === pg) old.series = parseName(old.source.name || old.title, '').series;
+          // arquivo que mudou de pasta (ex.: a pasta de ordem de leitura virou uma pasta por série): vai para a pilha da pasta nova
+          if (f.ser !== undefined && !old.metaSet) { old.series = f.ser; old.volume = f.vol; old.title = parseName(f.name, f.folder || '').title || old.title; }
           await saveBook(old); moved++;
         }
       }
-      if (moved) scheduleRender();
+      if (moved) { sgMemo = null; scheduleRender(); }
       const skip = new Set(S.skip || []);
       const t0 = Date.now(); let k = 0;
       SP.phase = 'save'; SP.n = list.length; SP.i = 0; syncProg();
@@ -2917,10 +2938,11 @@ async function syncDrive({ quiet = false } = {}) {
         if (old) {
           let ch = false;
           if (old.remote && f.thumbnailLink) { old.thumb = bigThumb(f.thumbnailLink); if (!old.size && f.size) old.size = +f.size; ch = true; }
+          if (old.source.name !== f.name) { old.source.name = f.name; if (!old.metaSet) { old.title = parseName(f.name, f.folder || '').title || old.title; if (old.format !== 'epub') old.kind = guessKind(f.name, (f.path || '') + ' ' + (f.folder || '')); } ch = true; } // arquivo renomeado no Drive: nome, título e tipo lidos de novo
           // nome e número lidos de novo com as regras novas (não mexe no que o Vitor editou à mão)
           if (f.ser !== undefined && !old.metaSet && (old.series !== f.ser || String(old.volume || '') !== f.vol)) {
             const fold = f.folder && f.folder !== pubFromPath(f.path) ? f.folder : '';
-            if (old.series === fold || old.series === f.ser || !fold || (old.series && kNorm(nameKey(f.name)).endsWith(kNorm(old.series)))) { old.series = f.ser; old.volume = f.vol; ch = true; renamed++; }
+            if (old.series === fold || old.series === f.ser || !fold || (old.series && kNorm(nameKey(f.name)).endsWith(kNorm(old.series))) || (old.series && !(' ' + kNorm(f.path || '') + ' ').includes(' ' + kNorm(old.series) + ' '))) { /* a série antiga era de uma pasta que o arquivo deixou (pasta reorganizada): vai para a pilha nova */ old.series = f.ser; old.volume = f.vol; ch = true; renamed++; }
           }
           if (ch) await saveBook(old);
           continue;
@@ -5220,7 +5242,7 @@ function usm(d, w, h, amt) {
   const b = blur(d, w, h);
   for (let i = 0; i < d.length; i += 4) for (let c = 0; c < 3; c++) { const k = i + c, df = d[k] - b[k]; if (df > 3 || df < -3) d[k] = d[k] + df * amt; }
 }
-// 26.11·48: ampliação de verdade para traço e letra (algoritmo de "empurrar o gradiente", tipo Anime4K):
+// 26.11·51: ampliação de verdade para traço e letra (algoritmo de "empurrar o gradiente", tipo Anime4K):
 // depois de ampliar 2x, cada pixel de borda é puxado para o lado liso mais próximo, então a borda volta a ser
 // fina e firme em vez de borrada. Não mexe na cor: só decide de que lado da linha cada pixel fica.
 function lumOf(d, n) { const L = new Uint8Array(n); for (let i = 0, k = 0; k < n; i += 4, k++) L[k] = (d[i] * 77 + d[i + 1] * 150 + d[i + 2] * 29) >> 8; return L; }
@@ -5264,7 +5286,7 @@ function push(d, K, w, h, s, needMid) {
   }
 }
 function maxv(v, need) { return need ? v : -1; }
-// 26.11·48: super-resolução por rede neural (Anime4K CNN x2, MIT, feita para desenho/traço), rodando na placa de
+// 26.11·51: super-resolução por rede neural (Anime4K CNN x2, MIT, feita para desenho/traço), rodando na placa de
 // vídeo via WebGL2 dentro do worker. Amplia 2x de verdade: a rede reconstrói o detalhe (traço, letra, textura) e
 // soma ao original ampliado, então as cores ficam as mesmas. Se o aparelho não tiver WebGL2 com float, volta ao
 // caminho antigo.
@@ -6093,7 +6115,7 @@ function bindGestures(el) {
 // zoom no computador: Ctrl + rodinha, + e −, duplo clique; com zoom, arraste a página com o mouse
 let zoom = 1;
 function setZoom(z, cx, cy) {
-  // 26.11·48: o ponto da página que está sob o mouse continua sob o mouse (sem pulo), no mesmo quadro
+  // 26.11·51: o ponto da página que está sob o mouse continua sob o mouse (sem pulo), no mesmo quadro
   const st = $('#stage'), sp = $('#spread'), old = zoom;
   zoom = Math.max(1, Math.min(5, Math.round(z * 1000) / 1000));
   if (old === zoom) return;
@@ -6187,7 +6209,7 @@ let rsT; addEventListener('resize', () => { if (rd.hidden) return; clearTimeout(
   await showPage(R.page);
   if (z > 1) { setZoom(z); st.scrollLeft = fx * st.scrollWidth - st.clientWidth / 2; st.scrollTop = fy * st.scrollHeight - st.clientHeight / 2; }
 }, 200); });
-// 26.11·48: zoom fluido. Ctrl/Cmd + rodinha (ou pinça do touchpad) em qualquer lugar do leitor dá zoom só na
+// 26.11·51: zoom fluido. Ctrl/Cmd + rodinha (ou pinça do touchpad) em qualquer lugar do leitor dá zoom só na
 // página, nunca no navegador; a rodinha comum fica sem virar página um instante depois do zoom.
 let zoomQuiet = 0, zAnim = 0;
 function zoomTo(z, cx, cy) { // animado (botões, teclas, duplo clique)
@@ -7579,6 +7601,22 @@ async function acWeb(b) {
   await saveBook(b); fichaMemo.clear(); autMemo.clear();
   if (wf) scheduleRender();
 }
+
+/* 26.11·51: progresso do Drive no anel do topo; tocar no anel mostra os detalhes por alguns segundos */
+function syncDot(pct) {
+  const d = $('#syncDot'); if (!d) return;
+  if (pct < 0) { d.classList.add('done'); d.style.setProperty('--p', 100); setTimeout(() => { d.classList.remove('on'); setTimeout(() => { if (!d.classList.contains('on')) d.hidden = true; }, 350); }, 600); return; }
+  const v = Math.max(2, Math.min(99, pct));
+  d.classList.remove('done'); if (d.hidden) { d.hidden = false; requestAnimationFrame(() => d.classList.add('on')); }
+  d.style.setProperty('--p', v); $('#syncDotN').textContent = v;
+  d.setAttribute('aria-label', 'Lendo o Drive, ' + v + '%. Toque para ver os detalhes'); d.title = 'Lendo o Drive · ' + v + '%';
+}
+$('#syncDot').onclick = () => {
+  SP.peek = !SP.peek; clearTimeout(syncDot.t);
+  if (SP.peek) syncDot.t = setTimeout(() => { SP.peek = false; $('#syncPill').classList.remove('on'); }, 4000);
+  const el = $('#syncPill'); if (SP.peek) { el.hidden = false; requestAnimationFrame(() => el.classList.add('on')); } else el.classList.remove('on');
+};
+$('#syncPill').onclick = () => { SP.peek = false; $('#syncPill').classList.remove('on'); };
 
 })();
 </script>
