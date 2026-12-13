@@ -1896,7 +1896,7 @@ html:not(.touch) .syncpill { left: calc(50% + var(--dsw, 0px) / 2); }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 53</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 54</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -2162,7 +2162,7 @@ try { hqLoad(JSON.parse(localStorage.getItem('shikai.hqc') || '{}') || {}); } ca
 fetch('covers/hq/index.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => { if (!j || !j.files) return; const k = { files: j.files, pick: j.pick, bad: j.bad }; hqLoad(k); try { localStorage.setItem('shikai.hqc', JSON.stringify(k)); } catch (e) {} if (typeof scheduleRender === 'function') scheduleRender(); }).catch(() => {});
 function hqId(b) { return b && b.kind !== 'manga' ? (b.source?.type === 'drive' ? b.source.fileId : b.cid || '') : ''; } // cid: a mesma edição no Drive, para um arquivo adicionado à mão usar a capa conferida
 // HQ cuja 1ª página não é capa (créditos do scan, página de dentro) e sem capa certa: usa a capa geral da série com o número por cima
-function hqBad(b) { const id = hqId(b); if (!id || HQP[id] || SCI.hqfix?.[id]) return false; return HQB.has(id) || (!HQC[id] && !b.cover && !b.thumb && !b.webCover); }
+function hqBad(b) { const id = hqId(b); if (!id || lvFor(b) || HQP[id] || SCI.hqfix?.[id]) return false; return HQB.has(id) || (!HQC[id] && !b.cover && !b.thumb && !b.webCover); }
 function hqOwn(b) { const id = hqId(b); if (!id) return ''; return SCI.hqfix?.[id] || HQP[id] || (HQB.has(id) ? '' : b.cover ? '' : HQC[id] || ''); }
 function hqSeriesCover(b) {
   const k = b.series || b.title; if (hqMemo.has(k) && hqMemo.get(k).n === books.length) return hqMemo.get(k).u;
@@ -2175,7 +2175,14 @@ function hqFor(b) {
   return hqBad(b) ? hqSeriesCover(b) : hqOwn(b);
 }
 function sciOf(b) { return b && b.kind === 'manga' ? SCI[kNorm(seriesName(b))] || null : null; }
+// 26.11·54: capa conferida de cada livro (covers/livros/index.json: nome do arquivo normalizado -> imagem), vale para o Drive e para o botão +
+let LVC = {}; try { LVC = JSON.parse(localStorage.getItem('shikai.lvc') || '{}') || {}; } catch (e) {}
+fetch('covers/livros/index.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => { if (!j || !j.t) return; LVC = j.t; try { localStorage.setItem('shikai.lvc', JSON.stringify(LVC)); } catch (e) {} if (typeof scheduleRender === 'function') scheduleRender(); }).catch(() => {});
+function lvFor(b) { if (!b || (b.kind !== 'livro' && b.format !== 'epub')) return ''; const n = String(b.source?.name || b.title || ''); return LVC[kNorm(n.replace(/\.epub$/i, ''))] || LVC[kNorm(b.title)] || ''; }
+// autor do livro pela ficha conferida (o EPUB às vezes traz quem montou o arquivo no lugar do autor)
+function lvAuthor(b) { if (b.kind !== 'livro') return; const f = fichaOf(b); if (f && f.r) b.author = splitNames(f.r).slice(0, 2).join(', '); }
 function webFor(b) {
+  const l = lvFor(b); if (l) return l;
   const h = hqFor(b); if (h) return h;
   const e = sciOf(b); if (!e) return '';
   if (b.cover && !e.force) return '';
@@ -2580,7 +2587,7 @@ async function importBlob(blob, name, meta = {}, j = job(name)) {
     if (meta.into) {
       const b = meta.into;
       Object.assign(b, { format: fmt, size: blob.size, pages: count, cover: coverBlob || b.cover, orig: meta.orig || b.orig || '', remote: false, thumb: '', author: b.author || epMeta?.author || '' });
-      if (fmt === 'epub') b.kind = 'livro';
+      if (fmt === 'epub') { b.kind = 'livro'; lvAuthor(b); }
       if (coverURL.has(b.id)) { URL.revokeObjectURL(coverURL.get(b.id)); coverURL.delete(b.id); }
       await dbPut('files', { id: b.id, blob });
       await saveBook(b);
@@ -2590,13 +2597,16 @@ async function importBlob(blob, name, meta = {}, j = job(name)) {
     }
     const pubGuess = pubFromPath(meta.path);
     const p = parseName(name, meta.folder && meta.folder !== pubGuess ? meta.folder : '');
-    if (epMeta) { if (epMeta.title) p.title = epMeta.title; if (!meta.folder) p.series = ''; }
+    // 26.11·54: livro conhecido (covers/livros) fica com o nome do arquivo, para entrar na série certa com o número do livro
+    const lvKnown = epMeta && LVC[kNorm(name.replace(/\.epub$/i, ''))];
+    if (epMeta && !lvKnown) { if (epMeta.title) p.title = epMeta.title; if (!meta.folder) p.series = ''; }
     const b = {
       id: uid(), title: meta.title || p.title, series: meta.series ?? p.series, volume: p.volume,
       kind: meta.kind || (fmt === 'epub' ? 'livro' : guessKind(name, (meta.path || '') + ' ' + (meta.folder || ''))), author: epMeta?.author || '', tags: [], fav: false, pos: 0, format: fmt, size: blob.size, pages: count,
       cover: coverBlob, addedAt: Date.now(), lastReadAt: 0, page: 0, finished: false,
       source: meta.source || { type: 'local', name }, path: meta.path || '', publisher: '', sample: !!meta.sample, orig: meta.orig || '', prefs: {}, coverGen
     };
+    lvAuthor(b);
     await dbPut('files', { id: b.id, blob });
     await saveBook(b);
     // 47: adicionado à mão se encaixa sozinho (série, edição, capa, saga e ficha)
@@ -4044,7 +4054,12 @@ const fichaMemo = new Map(), autMemo = new Map();
 fetch('fichas.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => { if (!j || !j.f) return; FICHA = j; fichaMemo.clear(); autMemo.clear(); try { localStorage.setItem('shikai.fichas', JSON.stringify(j)); } catch (e) {} if (typeof scheduleRender === 'function') scheduleRender(); }).catch(() => {});
 function fichaOf(b) {
   if (!b) return null;
-  if (!FICHA || b.kind === 'livro') return b.wf || null;
+  if (!FICHA) return b.wf || null;
+  if (b.kind === 'livro') { // 26.11·54: livro procura a ficha pelo nome do arquivo (cada livro da série tem a sua) e depois pela série
+    const k = 'L|' + b.title + '|' + (b.series || ''); if (fichaMemo.has(k)) return fichaMemo.get(k);
+    let f = null; for (const c of [b.title, cleanTitle(b.title), b.series]) { if (!c) continue; const i = FICHA.k[kNorm(c)]; if (i != null) { f = FICHA.f[i]; break; } }
+    f = f || b.wf || null; fichaMemo.set(k, f); return f;
+  }
   const s = b.series || '', key = s + '|' + (b.path || '');
   if (fichaMemo.has(key)) return fichaMemo.get(key);
   const folder = String(b.path || '').split('/').filter(Boolean).pop() || '';
@@ -4123,7 +4138,7 @@ function openInfo(o) {
   $('#infoBody').innerHTML = `<div class="edhead ifhead"><div class="edcv">${art}</div><div class="edtx">${kick ? `<small class="ifk">${esc(kick)}</small>` : ''}<b>${esc(one ? nice(b0) : cleanTitle(serParts(sn).name))}</b>${meta ? `<small>${esc(meta)}</small>` : ''}${bar}</div></div>
     <div class="ifbtns"><button class="btn primary big" type="button" data-if="go"><svg class="i fill"><use href="#i-play"/></svg>${lab}${goTxt}</button>${sn && (!one || serie !== sn) ? `<button class="btn big" type="button" data-if="ser">Ver ${one ? 'a série' : 'volumes'}</button>` : ''}${one ? `<button class="btn big icon ifmore" type="button" data-if="edit" aria-label="Opções do volume" title="Opções do volume"><svg class="i"><use href="#i-dots"/></svg></button>` : ''}</div>
     ${f ? `<div class="fx ifx"><div class="ifsec"><span class="ic"><svg class="i"><use href="#i-info"/></svg></span><div><small>Ficha técnica</small><b>${esc(f.o || cleanTitle(serParts(sn || '').name) || nice(b0))}</b></div></div>${fichaInner(f, list)}</div>`
-        : `<p class="ifnone">${(b0 || list[0]).kind === 'livro' ? 'Livros ainda não têm ficha técnica.' : 'Ainda não tenho a ficha técnica desta série.'}</p>`}`;
+        : `<p class="ifnone">${(b0 || list[0]).kind === 'livro' ? 'Ainda não tenho a ficha técnica deste livro.' : 'Ainda não tenho a ficha técnica desta série.'}</p>`}`;
   infoCur = { go, sn, b0, kind: list[0].kind };
   const d = $('#infoDlg'); if (!d.open) d.showModal(); d.scrollTop = 0;
 }
