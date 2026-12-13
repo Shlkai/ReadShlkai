@@ -6540,6 +6540,12 @@
 "path": "DC Comics/Cara de Barro (2026)"
 },
 {
+"id": "1QuFSMbEh0vK10cwHN-2ky1qsStjn5tlk",
+"folder": false,
+"name": "Cara-de-Barro - Fama Suja #04 (2026).cbr",
+"path": "DC Comics/Cara de Barro (2026)"
+},
+{
 "id": "1ZFFPN0nOe6QbZOrQpyJpxNIgdfTnhvCs",
 "folder": false,
 "name": "Cvlrs Trvs Aç II #1 (2026).cbr",
@@ -6732,6 +6738,18 @@
 "path": "DC Comics/Crises/Crise no Tempo - Zero Hora (1994)"
 },
 {
+"id": "1I3l74dhymyZ6mWjhzZLMUEYtMzD9utgB",
+"folder": false,
+"name": "Dias de Trevas #1 - A Forja.cbr",
+"path": "DC Comics/Crises/Dias de Trevas (2017)"
+},
+{
+"id": "10_vNDBNFhDWcAcTjQ7wWIcKusUICu5FY",
+"folder": false,
+"name": "Dias de Trevas #2 - A Fundição.cbr",
+"path": "DC Comics/Crises/Dias de Trevas (2017)"
+},
+{
 "id": "1BFgBp_AMPLHCZ9ymmeSkRmJu9ho7jl-G",
 "folder": false,
 "name": "Herois Em Crise #1 (de 9) (2018).cbr",
@@ -6788,284 +6806,242 @@
 {
 "id": "1MZwqsRjUqsHTAyYjn1wKv0pA7EL2I3h8",
 "folder": false,
-"name": "Death Metal #01 - Noites de Trevas Death Metal 1.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
-},
-{
-"id": "1o-6Qfjzh42jj3sXju1LWCiqnLKp-e_vg",
-"folder": false,
-"name": "Death Metal #02 - Liga da Justiça 53 (Doom Metal parte 1).cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
-},
-{
-"id": "1XQNytLLsCfMAeWyOnh5rEknc2wvJg9wq",
-"folder": false,
-"name": "Death Metal #03 - Lendas dos Cavaleiros das Trevas.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
+"name": "Noites de Trevas: Death Metal #1.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal (2020)"
 },
 {
 "id": "1q7yuGPSPXf_HpxW4x79ex2DypkqUXfuL",
 "folder": false,
-"name": "Death Metal #04 - Noites de Trevas Death Metal 2.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
-},
-{
-"id": "1rOCHMerd5dBi05jopEWdlmQodU3amhxo",
-"folder": false,
-"name": "Death Metal #05 - Liga da Justiça 54 (Doom Metal parte 2).cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
-},
-{
-"id": "1E0QHjgCEM0z8jBrTKwhN8RDemUlOTSp7",
-"folder": false,
-"name": "Death Metal #06 - Crise da Trindade.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
+"name": "Noites de Trevas: Death Metal #2.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal (2020)"
 },
 {
 "id": "1c79yiespclPoC5slFoauiVC5xECF8Jmz",
 "folder": false,
-"name": "Death Metal #07 - Noites de Trevas Death Metal 3.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
-},
-{
-"id": "1NG56Z3E8riV22pVBbEc2QBzeoILWmc2h",
-"folder": false,
-"name": "Death Metal #08 - Liga da Justiça 55 (Doom Metal parte 3).cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
-},
-{
-"id": "1sfAsV-sBD2rX4jeYigheXSvzCaH-BRuF",
-"folder": false,
-"name": "Death Metal #09 - Speed Metal.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
-},
-{
-"id": "18RzUq1Uhq9m8g9kzYQXttvJksFp5W7Zo",
-"folder": false,
-"name": "Death Metal #10 - O Fim do Multiverso.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
-},
-{
-"id": "1dM_mm394yM_osiLR-P4cxJSO61B8rWYV",
-"folder": false,
-"name": "Death Metal #11 - A Ascensão do Novo Deus.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
+"name": "Noites de Trevas: Death Metal #3.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal (2020)"
 },
 {
 "id": "1bLxpakpJL05h2eM5I6QxGiOTsDCjf8e8",
 "folder": false,
-"name": "Death Metal #12 - Noites de Trevas Death Metal 4.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
-},
-{
-"id": "1KAnRksubX-QQudG3n7j3Y5HJWJYl4qeA",
-"folder": false,
-"name": "Death Metal #13 - Liga da Justiça 56 (Doom Metal parte 4).cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
-},
-{
-"id": "1KjORyrkJLUrAxiSKFss3vPruToq7YVwG",
-"folder": false,
-"name": "Death Metal #14 - Rei Robin.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
-},
-{
-"id": "1cmlRQDez5MmwS8EkgnhIi9pBOjkhlI0P",
-"folder": false,
-"name": "Death Metal #15 - O Livro Guia.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
-},
-{
-"id": "1gToHF81RtNhm7fjzrHWT9mXKiF3UiLUW",
-"folder": false,
-"name": "Death Metal #16 - A Hora Infinita Exxxtrema.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
+"name": "Noites de Trevas: Death Metal #4.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal (2020)"
 },
 {
 "id": "1VD2xrdJdfv76DvB9FQ25fRIVt7lyFuz2",
 "folder": false,
-"name": "Death Metal #17 - Noites de Trevas Death Metal 5.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
-},
-{
-"id": "197fA_llhxUkYQ0bEO5yXsmXLlIV2gK4t",
-"folder": false,
-"name": "Death Metal #18 - Liga da Justiça 57 (Doom Metal parte 5).cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
-},
-{
-"id": "15nMCxtrkeyBWZNHGjv_3BXVU0fPN_xlD",
-"folder": false,
-"name": "Death Metal #19 - O Multiverso Que Ri.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
-},
-{
-"id": "1bBysry20U9_uE5h_gpBckesJFoj7ikTV",
-"folder": false,
-"name": "Death Metal #20 - A Origem Secreta.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
+"name": "Noites de Trevas: Death Metal #5.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal (2020)"
 },
 {
 "id": "1HnDYZdDAUVK7ap3L0fabZAugafuv7dLa",
 "folder": false,
-"name": "Death Metal #21 - Noites de Trevas Death Metal 6.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
-},
-{
-"id": "1vPz7ipzO_QxCp6jHVw6dS3LHSuYqLqxQ",
-"folder": false,
-"name": "Death Metal #22 - Os Últimos 52 Guerra do Multiverso.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
+"name": "Noites de Trevas: Death Metal #6.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal (2020)"
 },
 {
 "id": "1r5IKueZXX7x5kREk1UwPHuCLCTqNH9OC",
 "folder": false,
-"name": "Death Metal #23 - Noites de Trevas Death Metal 7.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
+"name": "Noites de Trevas: Death Metal #7.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal (2020)"
+},
+{
+"id": "1XQNytLLsCfMAeWyOnh5rEknc2wvJg9wq",
+"folder": false,
+"name": "Especial #01 - Lendas dos Cavaleiros das Trevas.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal - Especiais"
+},
+{
+"id": "1E0QHjgCEM0z8jBrTKwhN8RDemUlOTSp7",
+"folder": false,
+"name": "Especial #02 - Crise da Trindade.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal - Especiais"
+},
+{
+"id": "1sfAsV-sBD2rX4jeYigheXSvzCaH-BRuF",
+"folder": false,
+"name": "Especial #03 - Speed Metal.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal - Especiais"
+},
+{
+"id": "18RzUq1Uhq9m8g9kzYQXttvJksFp5W7Zo",
+"folder": false,
+"name": "Especial #04 - O Fim do Multiverso.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal - Especiais"
+},
+{
+"id": "1dM_mm394yM_osiLR-P4cxJSO61B8rWYV",
+"folder": false,
+"name": "Especial #05 - A Ascensão do Novo Deus.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal - Especiais"
+},
+{
+"id": "1KjORyrkJLUrAxiSKFss3vPruToq7YVwG",
+"folder": false,
+"name": "Especial #06 - Rei Robin.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal - Especiais"
+},
+{
+"id": "1cmlRQDez5MmwS8EkgnhIi9pBOjkhlI0P",
+"folder": false,
+"name": "Especial #07 - O Guia.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal - Especiais"
+},
+{
+"id": "1gToHF81RtNhm7fjzrHWT9mXKiF3UiLUW",
+"folder": false,
+"name": "Especial #08 - A Hora Infinita Exxxtrema.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal - Especiais"
+},
+{
+"id": "15nMCxtrkeyBWZNHGjv_3BXVU0fPN_xlD",
+"folder": false,
+"name": "Especial #09 - O Multiverso Que Ri.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal - Especiais"
+},
+{
+"id": "1bBysry20U9_uE5h_gpBckesJFoj7ikTV",
+"folder": false,
+"name": "Especial #10 - A Origem Secreta.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal - Especiais"
+},
+{
+"id": "1vPz7ipzO_QxCp6jHVw6dS3LHSuYqLqxQ",
+"folder": false,
+"name": "Especial #11 - Os Últimos 52 Guerra do Multiverso.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal - Especiais"
 },
 {
 "id": "1W63r-E0JVvKxWfY7J2-aHR_uJhQEmAg3",
 "folder": false,
-"name": "Death Metal #24 - As Últimas Histórias do Universo DC.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Death Metal (ordem de leitura)"
-},
-{
-"id": "1I3l74dhymyZ6mWjhzZLMUEYtMzD9utgB",
-"folder": false,
-"name": "Metal #01 - Dias de Trevas A Forja.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
-},
-{
-"id": "10_vNDBNFhDWcAcTjQ7wWIcKusUICu5FY",
-"folder": false,
-"name": "Metal #02 - Dias de Trevas A Fundição.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
+"name": "Especial #12 - As Últimas Histórias do Universo DC.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Death Metal - Especiais"
 },
 {
 "id": "1NKUg3vjyjcy5itUewa_YtorprMSco508",
 "folder": false,
-"name": "Metal #03 - Noites de Trevas Metal 1.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
-},
-{
-"id": "12L9DEWgtvtCeu1a7bgcpZT3gytiEaHS4",
-"folder": false,
-"name": "Metal #04 - Novos Titãs 12 (Resistência de Gotham parte 1).cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
-},
-{
-"id": "1LaxBqSJc6Hh1FxYY6MLhkhXAV9VjqrJA",
-"folder": false,
-"name": "Metal #06 - Esquadrão Suicida 26 (Resistência de Gotham parte 3).cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
-},
-{
-"id": "19AoUEFJfsp_VhDdeXYgveqgljveA0YAl",
-"folder": false,
-"name": "Metal #07 - Arqueiro Verde 32 (Resistência de Gotham parte 4).cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
+"name": "Noites de Trevas: Metal #1.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Metal (2017)"
 },
 {
 "id": "19ZtPIExxcMT2om9HSoHx2SYD_SO2SMVZ",
 "folder": false,
-"name": "Metal #08 - Noites de Trevas Metal 2.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
-},
-{
-"id": "1RahWuAUE8XX3S4uEng1CZ4wvEztglUKc",
-"folder": false,
-"name": "Metal #09 - Batman A Morte Rubra.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
-},
-{
-"id": "1krRPmPa1x-_q92yPC01_WXWuCoh2Yd8N",
-"folder": false,
-"name": "Metal #10 - Batman A Máquina da Morte.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
-},
-{
-"id": "1Xw0taQOCLGW4Xm11qucf0n9dqNUxmSBY",
-"folder": false,
-"name": "Metal #11 - Batman O Crepúsculo.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
-},
-{
-"id": "109omruuTslk7KnUZyrVe-pi-JVX3azQ2",
-"folder": false,
-"name": "Metal #12 - Batman O Afogado.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
-},
-{
-"id": "1Nm02O_esl-FiHmztjP4O0fsixWYHOKES",
-"folder": false,
-"name": "Metal #13 - Batman O Impiedoso.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
-},
-{
-"id": "1gm7u-kspQytYM7zVfnK17BDec0AITaIb",
-"folder": false,
-"name": "Metal #14 - Batman O Devastador.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
-},
-{
-"id": "13cCFQzyqbaE_2wSd5f-GqznzOFc4y-_i",
-"folder": false,
-"name": "Metal #15 - O Batman Que Ri (especial).cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
+"name": "Noites de Trevas: Metal #2.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Metal (2017)"
 },
 {
 "id": "1j-aY7sdyJhWrX6fIDKN023Jp0rcFLrIc",
 "folder": false,
-"name": "Metal #16 - Noites de Trevas Metal 3.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
-},
-{
-"id": "1dVHSOMnduTOMMbdjCBo3j4r-iYkCqyy3",
-"folder": false,
-"name": "Metal #17 - Batman Perdido.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
-},
-{
-"id": "1toIfQozIemR3X6yRJILlBE-6z61-ID5i",
-"folder": false,
-"name": "Metal #18 - Gavião Negro Encontrado.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
+"name": "Noites de Trevas: Metal #3.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Metal (2017)"
 },
 {
 "id": "1fPZWetHcODu2Yn7DpnsPWoAXpWyvvx7H",
 "folder": false,
-"name": "Metal #19 - Noites de Trevas Metal 4.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
-},
-{
-"id": "13pC5-jd2Kxo8Ew8qGwgAs2Ed76A0mgrQ",
-"folder": false,
-"name": "Metal #22 - Liga da Justiça 32 (Morcegos Fora do Inferno parte 3).cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
-},
-{
-"id": "1gBG7RIJC5d30-cbbFv_Le8bK1giQKjgT",
-"folder": false,
-"name": "Metal #23 - Liga da Justiça 33 (Morcegos Fora do Inferno parte 4).cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
+"name": "Noites de Trevas: Metal #4.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Metal (2017)"
 },
 {
 "id": "1rbhHY52e4UEizbWrqxhshqhM4wUtTUFN",
 "folder": false,
-"name": "Metal #24 - Noites de Trevas Metal 5.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
-},
-{
-"id": "1oqNQz9_6CFQxo4i2HY0F7v-_rGwTUJE1",
-"folder": false,
-"name": "Metal #25 - A Ascensão dos Cavaleiros das Trevas Caçada Selvagem.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
+"name": "Noites de Trevas: Metal #5.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Metal (2017)"
 },
 {
 "id": "18Xpue3oWVnhZ0mfM_l6UQLBccVHjrQU7",
 "folder": false,
-"name": "Metal #26 - Noites de Trevas Metal 6.cbr",
-"path": "DC Comics/Crises/Noites de Trevas: Metal (ordem de leitura)"
+"name": "Noites de Trevas: Metal #6.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Metal (2017)"
+},
+{
+"id": "12L9DEWgtvtCeu1a7bgcpZT3gytiEaHS4",
+"folder": false,
+"name": "Tie-in #01 - Novos Titãs 12 (Resistência de Gotham parte 1).cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Metal - Tie-ins"
+},
+{
+"id": "1LaxBqSJc6Hh1FxYY6MLhkhXAV9VjqrJA",
+"folder": false,
+"name": "Tie-in #02 - Esquadrão Suicida 26 (Resistência de Gotham parte 3).cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Metal - Tie-ins"
+},
+{
+"id": "19AoUEFJfsp_VhDdeXYgveqgljveA0YAl",
+"folder": false,
+"name": "Tie-in #03 - Arqueiro Verde 32 (Resistência de Gotham parte 4).cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Metal - Tie-ins"
+},
+{
+"id": "1dVHSOMnduTOMMbdjCBo3j4r-iYkCqyy3",
+"folder": false,
+"name": "Tie-in #04 - Batman Perdido.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Metal - Tie-ins"
+},
+{
+"id": "1toIfQozIemR3X6yRJILlBE-6z61-ID5i",
+"folder": false,
+"name": "Tie-in #05 - Gavião Negro Encontrado.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Metal - Tie-ins"
+},
+{
+"id": "13pC5-jd2Kxo8Ew8qGwgAs2Ed76A0mgrQ",
+"folder": false,
+"name": "Tie-in #06 - Liga da Justiça 32 (Morcegos Fora do Inferno parte 3).cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Metal - Tie-ins"
+},
+{
+"id": "1gBG7RIJC5d30-cbbFv_Le8bK1giQKjgT",
+"folder": false,
+"name": "Tie-in #07 - Liga da Justiça 33 (Morcegos Fora do Inferno parte 4).cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Metal - Tie-ins"
+},
+{
+"id": "1oqNQz9_6CFQxo4i2HY0F7v-_rGwTUJE1",
+"folder": false,
+"name": "Tie-in #08 - A Ascensão dos Cavaleiros das Trevas Caçada Selvagem.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Metal - Tie-ins"
+},
+{
+"id": "1RahWuAUE8XX3S4uEng1CZ4wvEztglUKc",
+"folder": false,
+"name": "Cavaleiros das Trevas #1 - Batman A Morte Rubra.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Os Cavaleiros das Trevas (2017)"
+},
+{
+"id": "1krRPmPa1x-_q92yPC01_WXWuCoh2Yd8N",
+"folder": false,
+"name": "Cavaleiros das Trevas #2 - Batman A Máquina da Morte.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Os Cavaleiros das Trevas (2017)"
+},
+{
+"id": "1Xw0taQOCLGW4Xm11qucf0n9dqNUxmSBY",
+"folder": false,
+"name": "Cavaleiros das Trevas #3 - Batman O Crepúsculo.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Os Cavaleiros das Trevas (2017)"
+},
+{
+"id": "109omruuTslk7KnUZyrVe-pi-JVX3azQ2",
+"folder": false,
+"name": "Cavaleiros das Trevas #4 - Batman O Afogado.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Os Cavaleiros das Trevas (2017)"
+},
+{
+"id": "1Nm02O_esl-FiHmztjP4O0fsixWYHOKES",
+"folder": false,
+"name": "Cavaleiros das Trevas #5 - Batman O Impiedoso.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Os Cavaleiros das Trevas (2017)"
+},
+{
+"id": "1gm7u-kspQytYM7zVfnK17BDec0AITaIb",
+"folder": false,
+"name": "Cavaleiros das Trevas #6 - Batman O Devastador.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Os Cavaleiros das Trevas (2017)"
+},
+{
+"id": "13cCFQzyqbaE_2wSd5f-GqznzOFc4y-_i",
+"folder": false,
+"name": "Cavaleiros das Trevas #7 - O Batman Que Ri.cbr",
+"path": "DC Comics/Crises/Noites de Trevas: Os Cavaleiros das Trevas (2017)"
 },
 {
 "id": "1QssXU1x3dWa1aMuBUReDaYPpqI-QL4lM",
@@ -10878,454 +10854,454 @@
 "path": "DC Comics/John Constantine - A Brigada dos Encapotados"
 },
 {
+"id": "1dbIHBZf4HMAOHp5cFxFs3XhkyFmYJGwp",
+"folder": false,
+"name": "A Noite Mais Densa #1.cbr",
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (2009)"
+},
+{
+"id": "1bvx1YUC4Jnm6UxL6f7Ax-pyrLhUMLoRs",
+"folder": false,
+"name": "A Noite Mais Densa #2.cbr",
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (2009)"
+},
+{
+"id": "1zbzIjj5rtJxzaSCdHhRv3u2DEHlgkmwF",
+"folder": false,
+"name": "A Noite Mais Densa #3.cbr",
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (2009)"
+},
+{
+"id": "1IXgJzRBqmCV0Ynls3Rsy4QFdhBZJ89GS",
+"folder": false,
+"name": "A Noite Mais Densa #4.cbr",
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (2009)"
+},
+{
+"id": "19-ZGkityl4B7LQD2woKKEA1vJGSzAm8o",
+"folder": false,
+"name": "A Noite Mais Densa #5.cbr",
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (2009)"
+},
+{
+"id": "1QJc6nqK8QPPZvqilnP02H8Q603T0B__W",
+"folder": false,
+"name": "A Noite Mais Densa #6.cbr",
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (2009)"
+},
+{
+"id": "1-p-18GQWdb5Wh1zwNWF3N2iUhPCu8quz",
+"folder": false,
+"name": "A Noite Mais Densa #7.cbr",
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (2009)"
+},
+{
+"id": "1d0SnYGVWBY0zLgIfWC3fxWuSg-297f7q",
+"folder": false,
+"name": "A Noite Mais Densa #8.cbz",
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (2009)"
+},
+{
 "id": "1ukrXDIOh4XmlsB1IzivkCPHFtvqUi-R4",
 "folder": false,
 "name": "Noite Mais Densa #014 - Lanterna Verde 043.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
-},
-{
-"id": "1dbIHBZf4HMAOHp5cFxFs3XhkyFmYJGwp",
-"folder": false,
-"name": "Noite Mais Densa #015 - Noite Mais Densa 001.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1rv8fZ3kMQzKMutoDbU38Cm9-rtrCD0TT",
 "folder": false,
 "name": "Noite Mais Densa #016 - Contos das Tropas 001.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "14OxEpcqxIw0IZ5NrbAXTr6qgLDJH9IMr",
 "folder": false,
 "name": "Noite Mais Densa #017 - Contos das Tropas 002.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1SuVl366PAEMmdF4sHKt3stgVkKe7nqZT",
 "folder": false,
 "name": "Noite Mais Densa #018 - Contos das Tropas 003.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1gPv0CcGigRYxUPFcoVvxKmWxrUHjIu5N",
 "folder": false,
 "name": "Noite Mais Densa #019 - Lanterna Verde 044.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
-},
-{
-"id": "1bvx1YUC4Jnm6UxL6f7Ax-pyrLhUMLoRs",
-"folder": false,
-"name": "Noite Mais Densa #020 - Noite mais Densa 002.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1yc9GK-c-g46q1qFKU-Kts2Wta1C4cWyT",
 "folder": false,
 "name": "Noite Mais Densa #021 - Lanterna Verde V5 #45 (2009).cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1UU9741ROs68tZ1pt8_YywA9nbfTKwFlu",
 "folder": false,
 "name": "Noite Mais Densa #022 - Tropa dos Lanternas Verdes 039.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1kWOvTe28HkXWu1IgUZ_AWlyUsxWF5dWT",
 "folder": false,
 "name": "Noite Mais Densa #023 - Batman 001.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1pLWcQty0Siro0W9HOr2m-SB3vB9SsU4Z",
 "folder": false,
 "name": "Noite Mais Densa #024 - Superman 001.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1C427Sr3rX0YZgRDdMFocDhs4pfJrjeZI",
 "folder": false,
 "name": "Noite Mais Densa #025 - Titans 001.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
-},
-{
-"id": "1zbzIjj5rtJxzaSCdHhRv3u2DEHlgkmwF",
-"folder": false,
-"name": "Noite Mais Densa #026 - Noite Mais Densa 003.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1EbZGXKRJx-YTVbL0B7Tpe-1ANTBUKElh",
 "folder": false,
 "name": "Noite Mais Densa #027 - Lanterna Verde V5 #46 (2009).cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "17r9qlRd2Eo8RCxPI1Wgk72b_zSG7kLL0",
 "folder": false,
 "name": "Noite Mais Densa #028 - Tropa dos Lanternas Verdes 040.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "106ZtnO-2GveH1NK_O_hgZ07NoRU33Ab4",
 "folder": false,
 "name": "Noite Mais Densa #029 - Batman 002.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1S3pJPzS4GjnqdEKen3V5Ia1gTXm0B88D",
 "folder": false,
 "name": "Noite Mais Densa #030 - Superman 002.CBR",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1m-OVCgQRIu6Wke0eEr7ZVmoT0hLNNIU0",
 "folder": false,
 "name": "Noite Mais Densa #031 - Titans 002.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
-},
-{
-"id": "1IXgJzRBqmCV0Ynls3Rsy4QFdhBZJ89GS",
-"folder": false,
-"name": "Noite Mais Densa #032 - Noite Mais Densa 004.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1IO2lvTJknumCAU3vk_su5NuUIrh6oO6Z",
 "folder": false,
 "name": "Noite Mais Densa #033 - Lanterna Verde 047.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1WeXtmYrhBuHmyXbfbdPbNPabb5ur2sZK",
 "folder": false,
 "name": "Noite Mais Densa #034 - Tropa dos Lanternas Verdes 041.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1KnCVx_b59QWthUa1kbdVLcSQOyMOo9nA",
 "folder": false,
 "name": "Noite Mais Densa #035 - Batman #003 (2009).cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1RJahaNbJcPzji2KZJ55UD-QOvOZRRLjo",
 "folder": false,
 "name": "Noite Mais Densa #036 - Superman 003.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1UTasD9FS39bLXO0VVAn_QkKqjY0wmGUd",
 "folder": false,
 "name": "Noite Mais Densa #037 - Titans 003.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
-},
-{
-"id": "19-ZGkityl4B7LQD2woKKEA1vJGSzAm8o",
-"folder": false,
-"name": "Noite Mais Densa #038 - Noite Mais Densa 005.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1Z78nWDnuXIqQTSeF41YkYQmKDmj8xf96",
 "folder": false,
 "name": "Noite Mais Densa #039 - Lanterna Verde 048.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1fl2xS0EgX1bC_DydkAHHvRyKHrzjiWj1",
 "folder": false,
 "name": "Noite Mais Densa #040 - Tropa dos Lanternas Verdes 042.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "18CNqHRrm9CPa_0FvYX09QGQudNYtoTxY",
 "folder": false,
 "name": "Noite Mais Densa #041 - Liga da Justiça da América 039.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1Qgi3RxsMU3jRH376Ze8Y8a6c5sQt7Qpy",
 "folder": false,
 "name": "Noite Mais Densa #042 - Superman & Batman #66 (RLC) (2010).cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1m-seVPsJS07V5HzSMM6yoTnc5TrpZgaD",
 "folder": false,
 "name": "Noite Mais Densa #043 - Patrulha do Destino V5 #04 (2010).cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "12O8xC6fWsSnSbjn4OIkvfhdUTl4NxuYT",
 "folder": false,
 "name": "Noite Mais Densa #044 - Gladiador Dourado 026.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1qufUJh70-9M429pLFtM9ozRnkRcngg0J",
 "folder": false,
 "name": "Noite Mais Densa #045 - R.E.B.E.L.D.E.S 010.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1GSzxkApT3nvOGqfnZ1QISeRX2o-CXBLh",
 "folder": false,
 "name": "Noite Mais Densa #046 - Novos Titãs 077.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1FAe1Ilom6AMfKgSYLwVX2D6jP8EPAzdU",
 "folder": false,
 "name": "Noite Mais Densa #047 - Adventure Comics 004.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1BircRFJBfdLzfvHVsmaOIyokMH6xGyJr",
 "folder": false,
 "name": "Noite Mais Densa #048 - Renegados 024.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
-},
-{
-"id": "1QJc6nqK8QPPZvqilnP02H8Q603T0B__W",
-"folder": false,
-"name": "Noite Mais Densa #049 - Noite Mais Densa #006 (2010) (RLC-SQ).cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1JfCCit6eyg_Y1RvkZFGuSSNKebRDPvMx",
 "folder": false,
 "name": "Noite Mais Densa #050 - Lanterna Verde 049.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1CRcCMTLwaLlSeVAJ6JjTgAVP3svbZvJV",
 "folder": false,
 "name": "Noite Mais Densa #051 - Tropa dos Lanternas Verdes 043.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1CKQoWWYW04-Xi7G1cGgELJPA0Rq17ZfS",
 "folder": false,
 "name": "Noite Mais Densa #052 - Flash 001.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "14KMjJsgvaEJhCcmZSr9MGdMnS070ZynX",
 "folder": false,
 "name": "Noite Mais Densa #053 - Mulher-Maravilha 001.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1q5j8xtJE8uc6mHrqTzSf08tZZgOftrxv",
 "folder": false,
 "name": "Noite Mais Densa #054 - SJA 001.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1IGpwljdB1QHB-AedB9eCp1ODL5-57WJp",
 "folder": false,
 "name": "Noite Mais Densa #055 - LJA 040.CBR",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1exNQR-U_sFxvldmJJ5AGLCg9fqcxkA3x",
 "folder": false,
 "name": "Noite Mais Densa #056 - Superman & Batman 67 (RLC) (2010).cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1MfEAhqiPoTABvJUXVv5SONfyFPUY4wgZ",
 "folder": false,
 "name": "Noite Mais Densa #057 - Patrulha do Destino V5 #05 (2010).cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1m9dkKdHOnmoAuuiKGgvqnitMIY0-6ppz",
 "folder": false,
 "name": "Noite Mais Densa #058 - Gladiador Dourado 027.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "14y61-9KacpsEy8-iJdjTosqRXemaS0Or",
 "folder": false,
 "name": "Noite Mais Densa #059 - R.E.B.E.L.D.E.S. #011 (2010).cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1nWkH4Wu20bauPVK7pymmAXEO_xScAxcB",
 "folder": false,
 "name": "Noite Mais Densa #060 - Novos Titãs V3 078.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1D6Twtzoz9w3_PAwv7Ge8g-Wxf6D2hXVQ",
 "folder": false,
 "name": "Noite Mais Densa #061 - Adventure Comics #05.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1rZdLS8MVjyOEOA_XUB2CInMGdnyIu_Kn",
 "folder": false,
 "name": "Noite Mais Densa #062 - Renegados 025.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1z79Krn3K3lXEOW_4vu0o6jepK6iAORAw",
 "folder": false,
 "name": "Noite Mais Densa #063 - Lanterna Verde 050.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1gZAmlT6Gg8se5ltLEVismIW2T5dkpUAP",
 "folder": false,
 "name": "Noite Mais Densa #064 - Tropa dos Lanternas Verdes 044.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1234wApQthnddbzc5q8Xu5hmBi1sK12gz",
 "folder": false,
 "name": "Noite Mais Densa #065 - Flash 002.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1JO8Ad2Djb1tpe36qLSLMu5m_vWAJ_mXl",
 "folder": false,
 "name": "Noite Mais Densa #066 - Mulher-Maravilha 002.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1R5IRyG5jopQrzaHMm2IqnVUZwN-35VQv",
 "folder": false,
 "name": "Noite Mais Densa #067 - SJA 002.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1RV4K3ec8mI62yiZHRXNVFXIRWePyvVMK",
 "folder": false,
 "name": "Noite Mais Densa #068 - Eléktron e Gavião Negro 046.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1_OyddBpQ8xuge2uIPppkF9bagW_QT1PN",
 "folder": false,
 "name": "Noite Mais Densa #069 - Vingador Fantasma 044.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1FZa2tJS-glKsMHMjXQG7Kr3GsH9RPe5a",
 "folder": false,
 "name": "Noite Mais Densa #070 - Starman 081.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1zsAnz2mAPz6RKUF_0N4U-DHrKn7d9Qop",
 "folder": false,
 "name": "Noite Mais Densa #071 - The Power of SHAZAM! 048.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1XhX-vd0CJKZMF03f6u6i5uSry8aDthyt",
 "folder": false,
 "name": "Noite Mais Densa #072 - O Questão #037 (2010).cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1mfGRsF71p3D4VeEz-qXVEAQQWX6rtpOj",
 "folder": false,
 "name": "Noite Mais Densa #073 - Mulher-Gato 083.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "11GM8IxBbEClhDTEvnZ_8tEJwfZQ-pEeu",
 "folder": false,
 "name": "Noite Mais Densa #074 - Estranhos Contos do Oeste 071.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1VuJjUAkaLJs3NHH6Qu14-LYGMLUJ4uRH",
 "folder": false,
 "name": "Noite Mais Densa #075 - Esquadrão Suicida #67 (2010).cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1SN1pQcnSWkZY-3XbOLHBXdhe6Ai9xEl0",
 "folder": false,
 "name": "Noite Mais Densa #076 - Sexteto Secreto #017 (RLC) (2010).cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
-},
-{
-"id": "1-p-18GQWdb5Wh1zwNWF3N2iUhPCu8quz",
-"folder": false,
-"name": "Noite Mais Densa #077 - Noite Mais Densa 007.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "17jlUzWfgMkmYKsI_Lb7Jr7lgkNdbcPl3",
 "folder": false,
 "name": "Noite Mais Densa #078 - Lanterna Verde 051.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1qwb5Sr0cQtJAkgmwRoRbNKWi14E4JP1e",
 "folder": false,
 "name": "Noite Mais Densa #079 - Tropa dos Lanternas Verdes 045.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1ZUNSx5XHPtj_4wQVunNap2jEPwoR-_lw",
 "folder": false,
 "name": "Noite Mais Densa #080 - Flash 003.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1Y0TGVUaadDrO1HW5hYl-Tu2Bz-wrjtcb",
 "folder": false,
 "name": "Noite Mais Densa #081 - Mulher-Maravilha 003.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1-q6v_X4F3-KeVluTASa7MgrVN_CkAsEd",
 "folder": false,
 "name": "Noite Mais Densa #082 - SJA 003.cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1Ec_pJI2Co4o7oGCqhrW8CJ_GzgOWM9aJ",
 "folder": false,
 "name": "Noite Mais Densa #083 - Arqueiro Verde 030.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1ibWwiMvU67DjubnuRrNowG7CX9imTviM",
 "folder": false,
 "name": "Noite Mais Densa #084 - Adventure Comics 007.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1VBzGDCNs3DaUNBw41MmN6G1rpu5Wnh-h",
 "folder": false,
 "name": "Noite Mais Densa #085 - Sexteto Secreto #18 (RLC) (2010).cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1jcmrNlIVxe5IlBbZKr2POxwYx0E29DMp",
 "folder": false,
 "name": "Noite Mais Densa #086 - Tropa dos Lanternas Verdes 046.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1q0BJ83Q0EY0y4YJTJV-0kslfXpA0n6Ut",
 "folder": false,
 "name": "Noite Mais Densa #087 - Lanterna Verde 052.cbr",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
-},
-{
-"id": "1d0SnYGVWBY0zLgIfWC3fxWuSg-297f7q",
-"folder": false,
-"name": "Noite Mais Densa #088 - Noite Mais Densa #08 (2010).cbz",
-"path": "DC Comics/Lanterna Verde/A Noite Mais Densa (ordem de leitura)"
+"path": "DC Comics/Lanterna Verde/A Noite Mais Densa - Tie-ins (ordem de leitura)"
 },
 {
 "id": "1MtAhIyNsTw7lJe4qGaWmi0BkexDtBDsy",
@@ -15520,6 +15496,36 @@
 "folder": false,
 "name": "Legião dos Super-Heróis #01 (2026) (SoQuadrinhos).cbz",
 "path": "DC Comics/Legião de Super Heróis (2026)"
+},
+{
+"id": "1o-6Qfjzh42jj3sXju1LWCiqnLKp-e_vg",
+"folder": false,
+"name": "Liga da Justiça #53 (2020).cbr",
+"path": "DC Comics/Liga da Justiça/Liga da Justiça (2018)"
+},
+{
+"id": "1rOCHMerd5dBi05jopEWdlmQodU3amhxo",
+"folder": false,
+"name": "Liga da Justiça #54 (2020).cbr",
+"path": "DC Comics/Liga da Justiça/Liga da Justiça (2018)"
+},
+{
+"id": "1NG56Z3E8riV22pVBbEc2QBzeoILWmc2h",
+"folder": false,
+"name": "Liga da Justiça #55 (2020).cbr",
+"path": "DC Comics/Liga da Justiça/Liga da Justiça (2018)"
+},
+{
+"id": "1KAnRksubX-QQudG3n7j3Y5HJWJYl4qeA",
+"folder": false,
+"name": "Liga da Justiça #56 (2020).cbr",
+"path": "DC Comics/Liga da Justiça/Liga da Justiça (2018)"
+},
+{
+"id": "197fA_llhxUkYQ0bEO5yXsmXLlIV2gK4t",
+"folder": false,
+"name": "Liga da Justiça #57 (2020).cbr",
+"path": "DC Comics/Liga da Justiça/Liga da Justiça (2018)"
 },
 {
 "id": "1MLrPetkT0USDH_PJhdlxMxiiaWhBcTUM",
@@ -26502,6 +26508,30 @@
 "path": "Image/Mulher-Spawn (2026)"
 },
 {
+"id": "1_W1G3vRO-qpFoRZKXg_grdeRUmLxbrKw",
+"folder": false,
+"name": "O Pacto #01 (2005).cbr",
+"path": "Image/O Pacto (2005)"
+},
+{
+"id": "17ubgUmqpi2YqN7yn6UIMbpjcTG_5AXnY",
+"folder": false,
+"name": "O Pacto #02 (2005).cbr",
+"path": "Image/O Pacto (2005)"
+},
+{
+"id": "1oI23w2h-PhFknqptAADDTmGbf_aPY77U",
+"folder": false,
+"name": "O Pacto #03 (2005).cbr",
+"path": "Image/O Pacto (2005)"
+},
+{
+"id": "1BQrLMSDhPr6BBzCPiMlvIgs381aSGhEg",
+"folder": false,
+"name": "O Pacto #04 (2006).cbr",
+"path": "Image/O Pacto (2005)"
+},
+{
 "id": "1W24rUGJ9Xy4nsmaKBRm0QlarOUIEKD2I",
 "folder": false,
 "name": "Spawn - A Idade das Trevas 01 (2025).cbz",
@@ -26902,6 +26932,18 @@
 "folder": false,
 "name": "The Savage Dragon 03.cbr",
 "path": "Image/The Savage Dragon"
+},
+{
+"id": "1XJ0f_0cKq-9MABlJAcjpGEMGrTdPP_af",
+"folder": false,
+"name": "Transformers #01 (2023).cbr",
+"path": "Image/Transformers (2023)"
+},
+{
+"id": "1Nf01rI4fl9z19tckEZmgwdPZXPOWjqGN",
+"folder": false,
+"name": "Transformers #02 (2023).cbr",
+"path": "Image/Transformers (2023)"
 },
 {
 "id": "1Pm050Doi98PQHIidzPwwn9HLEsYQ6lcF",
