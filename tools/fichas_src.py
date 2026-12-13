@@ -500,6 +500,8 @@ F(['Invencível (2003)', 'Invencível (coleção completa)'], o='Invincible', a=
 F('Invencível - Guardiões do Globo (2010)', o='Guarding the Globe', a='2010–2011', n=6, t=MS, r='Phil Hester', d='Todd Nauck')
 F(['Invencível Apresenta: Atom Eve (2007)', 'Invencível (coleção completa): Atom Eve'], o='Invincible Presents: Atom Eve', a='2007–2008', n=2, t=MS, r='Benito Cereno', d='Nate Bellegarde')
 F(['Invencível Apresenta: Rex Splode e Atom Eve (2009)', 'Invencível (coleção completa): Atom Eve & Rex Splode'], o='Invincible Presents: Atom Eve & Rex Splode', a='2009', n=3, t=MS, r='Benito Cereno', d='Nate Bellegarde')
+F('O Pacto (2005)', o='The Pact (vol. 2)', a='2005', n=4, t=MS, r='Jim Valentino, Jay Faerber, Phil Hester e Robert Kirkman', d='Jim Valentino, Valentine De Landro, Andy Kuhn e Jason Howard',
+  s='Invencível, Firebreather, ShadowHawk e Zephyr se juntam numa aliança de jovens heróis. Cada edição tem um autor diferente; a #4 é de Kirkman.')
 F('Invencível (coleção completa): Science Dog', o='Science Dog Special', t=ES, r='Robert Kirkman', d='Cory Walker')
 F('Invencível - Battle Beast (2026)', o='Invincible Universe: Battle Beast', a='2025–', t=SM, r='Robert Kirkman', d='Ryan Ottley', w='web', s='Battle Beast procura alguém forte o bastante para matá-lo; se passa entre Invincible #19 e #55.')
 F('Mulher-Spawn (2026)', o='She-Spawn', a='2026', n=5, t=MS, r='Gail Simone', d='Ig Guara', w='web', s='Jessica Priest enfrenta um culto angelical que quer sacrificar uma criança.')
@@ -538,6 +540,8 @@ F('Tartarugas Ninjas - Especiais', o='TMNT (especiais IDW)', t=ES)
 F('Tartarugas Ninjas - Nexo de Batalha (2026)', o='Teenage Mutant Ninja Turtles: Battle Nexus', a='2025–2026', t=MS, r='Tom Waltz, Sophie Campbell, Erik Burnham, Paul Allor, irmãos Escorza',
   d='Ben Bishop e outros', w='web', s='Presas no Nexo de Batalha, as Tartarugas enfrentam guerreiros lendários do multiverso.')
 F('Transformers (2019)', o='Transformers (2019)', a='2019–2022', n=43, t=SM, r='Brian Ruckley', d='Angel Hernandez e outros')
+F('Transformers (2023)', o='Transformers (2023)', e='Image / Skybound', a='2023–', t=SM, r='Daniel Warren Johnson', d='Daniel Warren Johnson', w='web',
+  s='Optimus Prime e os Autobots acordam na Terra, no Energon Universe da Skybound, e encontram os humanos Spike e Carly.')
 F('Transformers - A Guerra Interior (2002)', o='Transformers: The War Within', e='Dreamwave', a='2002–2003', n=6, t=MS, r='Simon Furman', d='Don Figueroa', s='A origem da guerra em Cybertron.')
 F('Transformers - A Era das Trevas (2003)', o='Transformers: The War Within – The Dark Ages', e='Dreamwave', a='2003–2004', n=6, t=MS, r='Simon Furman', d='Joe Ng')
 F('Godzilla - Aqui Há Dragões (2023)', o='Godzilla: Here There Be Dragons', a='2023', n=5, t=MS, r='Frank Tieri', d='Inaki Miranda', s='Navegadores do século 16 descobrem monstros no mar.')
@@ -685,6 +689,15 @@ F('tokyo ghoul', o='東京喰種', e='Shueisha', a='2011–2014', n='14 volumes 
 F('tokyo ghoul re', o='東京喰種トーキョーグール:re', e='Shueisha', a='2014–2018', n='16 volumes (179 capítulos)', t=MG, r='Sui Ishida', d='Sui Ishida', s='Continuação: Haise Sasaki, investigador da CCG, carrega o passado de Kaneki.')
 F('boku no hero academia', o='僕のヒーローアカデミア (My Hero Academia)', e='Shueisha', a='2014–2024', n='42 volumes (430 capítulos)', t=MG, r='Kōhei Horikoshi', d='Kōhei Horikoshi', s='Izuku Midoriya nasce sem poderes num mundo de heróis e herda o One For All do All Might.')
 F(['attack on titan shingeki no kyojin', 'attack on titan'], o='進撃の巨人 (Shingeki no Kyojin)', e='Kodansha', a='2009–2021', n='34 volumes (139 capítulos)', t=MG, r='Hajime Isayama', d='Hajime Isayama', s='A humanidade vive cercada por muralhas para se proteger dos titãs.')
+
+# ---------------------------------------------------------------- Livros (a chave é o nome do arquivo e/ou a pasta da série)
+LV = 'Web novel'
+F(['Lord of Mysteries', 'Lord of Mysteries 1 - Lord of Mysteries'], o='诡秘之主 (Lord of Mysteries)', e='Qidian', a='2018–2020', n='1.432 capítulos (com os extras)', t=LV,
+  r='Cuttlefish That Loves Diving (爱潜水的乌贼)', s='Zhou Mingrui acorda no corpo de Klein Moretti, numa cidade vitoriana cheia de seitas e poderes ocultos, e funda em segredo o Clube do Tarô.',
+  c='Primeiro livro da série dos Mistérios. Virou anime chinês (donghua) em 2025 e manhua no Bilibili.')
+F(['Lord of Mysteries 2 - Circle of Inevitability', 'Circle of Inevitability'], o='宿命之环 (Circle of Inevitability)', e='Qidian', a='2023', n='1.180 capítulos (completo, com o posfácio do autor)', t=LV,
+  r='Cuttlefish That Loves Diving (爱潜水的乌贼)', s='Continuação de Lord of Mysteries, seis ou sete anos depois: Lumian Lee sai da vila de Cordu para Trier depois que o carmesim cai do céu em julho de 1368.',
+  c='Segundo livro da série dos Mistérios. Ler depois de Lord of Mysteries.')
 
 def norm(t):
     t = unicodedata.normalize('NFD', str(t).lower())

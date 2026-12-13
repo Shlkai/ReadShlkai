@@ -1,0 +1,9 @@
+{
+"sobre": "Capa conferida de cada livro. Chave: nome do arquivo sem .epub, normalizado (minúsculas, sem acento, só letras e números). Lord of Mysteries e Circle of Inevitability: capas oficiais da Webnovel (as mesmas que vêm dentro dos EPUBs).",
+"t": {
+"lord of mysteries 1 lord of mysteries": "covers/livros/lord-of-mysteries.jpg",
+"lord of mysteries": "covers/livros/lord-of-mysteries.jpg",
+"lord of mysteries 2 circle of inevitability": "covers/livros/circle-of-inevitability.jpg",
+"circle of inevitability": "covers/livros/circle-of-inevitability.jpg"
+}
+}
