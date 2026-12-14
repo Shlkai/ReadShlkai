@@ -1208,18 +1208,29 @@ saga('mundo-bruxo', 'livros-fantasia', 'Harry Potter e o Mundo Bruxo', 'Wizardin
 
 PJF, PJX = 'Percy Jackson e os Olimpianos', 'Percy Jackson - Extras'
 saga('semideuses', 'livros-fantasia', 'Percy Jackson e os semideuses', 'Camp Half-Blood', 2005,
-     'O mundo dos semideuses de Rick Riordan: os cinco livros de Percy, o livro de contos que entra entre o 4 e o 5, e as séries que continuam a história.',
-     [('main', 'O Ladrão de Raios', '2005 · livro 1', r(PJF, 1, 1)),
-      ('main', 'O Mar de Monstros', '2006 · livro 2', r(PJF, 2, 2)),
-      ('main', 'A Maldição do Titã', '2007 · livro 3', r(PJF, 3, 3)),
-      ('main', 'A Batalha do Labirinto', '2008 · livro 4', r(PJF, 4, 4)),
+     'O mundo dos semideuses de Rick Riordan numa história só: os cinco livros de Percy, os contos que entram entre o 4 e o 5, Os Heróis do Olimpo, As Provações de Apolo e os livros novos de Percy.',
+     [('main', 'O Ladrão de Raios', '2005 · Olimpianos, livro 1', r(PJF, 1, 1)),
+      ('main', 'O Mar de Monstros', '2006 · Olimpianos, livro 2', r(PJF, 2, 2)),
+      ('main', 'A Maldição do Titã', '2007 · Olimpianos, livro 3', r(PJF, 3, 3)),
+      ('main', 'A Batalha do Labirinto', '2008 · Olimpianos, livro 4', r(PJF, 4, 4)),
       ('par', 'Os Arquivos do Semideus', '2009 · contos · ler entre o 4 e o 5', r(PJX, n='arquivos')),
-      ('main', 'O Último Olimpiano', '2009 · livro 5, o final', r(PJF, 5, 5)),
-      ('pos', 'Os Heróis do Olimpo', '2010-14 · 5 livros, de O Herói Perdido a O Sangue do Olimpo · fora do acervo', None),
-      ('pos', 'As Provações de Apolo', '2016-20 · 5 livros · fora do acervo', None),
-      ('pos', 'Percy Jackson e o Cálice dos Deuses', '2023 · Percy volta · fora do acervo', None),
-      ('par', 'Os Diários do Semideus', '2012 · contos · fora do acervo', None),
-      ('par', 'Semideuses e Monstros', '2008 · ensaios sobre a série (não é história)', r(PJX, n='semideuses e monstros'))])
+      ('main', 'O Último Olimpiano', '2009 · Olimpianos, livro 5', r(PJF, 5, 5)),
+      ('par', 'Semideuses e Monstros', '2008 · ensaios sobre a série (não é história)', r(PJX, n='semideuses e monstros')),
+      ('main', 'O Herói Perdido', '2010 · Os Heróis do Olimpo, livro 1 · fora do acervo', None),
+      ('main', 'O Filho de Netuno', '2011 · Os Heróis do Olimpo, livro 2 · fora do acervo', None),
+      ('main', 'A Marca de Atena', '2012 · Os Heróis do Olimpo, livro 3 · fora do acervo', None),
+      ('main', 'A Casa de Hades', '2013 · Os Heróis do Olimpo, livro 4 · fora do acervo', None),
+      ('par', 'Os Diários do Semideus', '2012 · contos · ler antes de O Sangue do Olimpo · fora do acervo', None),
+      ('main', 'O Sangue do Olimpo', '2014 · Os Heróis do Olimpo, livro 5 · fora do acervo', None),
+      ('par', 'Semideuses e Magos', '2013-15 · encontro com as Crônicas dos Kane · fora do acervo', None),
+      ('par', 'Magnus Chase e os Deuses de Asgard', '2015-17 · 3 livros, mesmo universo (primo de Annabeth) · fora do acervo', None),
+      ('main', 'O Oráculo Oculto', '2016 · As Provações de Apolo, livro 1 · fora do acervo', None),
+      ('main', 'A Profecia das Sombras', '2017 · As Provações de Apolo, livro 2 · fora do acervo', None),
+      ('main', 'O Labirinto de Fogo', '2018 · As Provações de Apolo, livro 3 · fora do acervo', None),
+      ('main', 'A Tumba do Tirano', '2019 · As Provações de Apolo, livro 4 · fora do acervo', None),
+      ('main', 'A Torre de Nero', '2020 · As Provações de Apolo, livro 5 · fora do acervo', None),
+      ('pos', 'O Cálice dos Deuses', '2023 · Percy volta, livro 6 · fora do acervo', None),
+      ('pos', 'A Ira da Deusa Tríplice', '2024 · Percy, livro 7 · fora do acervo', None)])
 
 LMF = 'Lord of Mysteries'
 saga('misterios', 'livros-fantasia', 'Série dos Mistérios', 'Lord of Mysteries series', 2018,
@@ -1228,13 +1239,17 @@ saga('misterios', 'livros-fantasia', 'Série dos Mistérios', 'Lord of Mysteries
       ('main', 'Circle of Inevitability', '2023 · livro 2, seis ou sete anos depois', r(LMF, 2, 2))])
 
 saga('dragon-ball', 'mangas-shonen', 'Dragon Ball', 'Dragon Ball', 1984,
-     'Goku da infância até a luta contra Majin Boo, e depois a continuação Dragon Ball Super.',
-     [('main', 'Dragon Ball', '1984-95 · Akira Toriyama', r('Dragon Ball')),
-      ('pos', 'Dragon Ball Super', '2015- · continua depois de Majin Boo · Toyotarou', r('Dragon Ball Super'))])
+     'Goku da infância à luta contra Majin Boo (no mangá, a parte Z começa no volume 17), e a continuação Super. GT e Daima existem só em anime.',
+     [('main', 'Dragon Ball', '1984-88 · vol. 1-16 · Goku criança, Red Ribbon e Piccolo Daimaoh', r('Dragon Ball', 1, 16)),
+      ('main', 'Dragon Ball Z', '1988-95 · vol. 17-42 · Saiyajins, Freeza, Cell e Majin Boo', r('Dragon Ball', 17, 42)),
+      ('par', 'Dragon Ball Daima', '2024 · só anime, logo depois de Majin Boo · fora do acervo', None),
+      ('pos', 'Dragon Ball Super', '2015- · Toyotarou · continua depois de Majin Boo', r('Dragon Ball Super')),
+      ('par', 'Dragon Ball GT', '1996-97 · só anime, fora da cronologia do mangá · fora do acervo', None)])
 
 saga('cavaleiros', 'mangas-shonen', 'Os Cavaleiros do Zodíaco', 'Saint Seiya', 1986,
      'A história original de Seiya e a Guerra Santa contra Hades 243 anos antes, em The Lost Canvas.',
      [('main', 'Saint Seiya', '1986-90 · Masami Kurumada', r('Saint Seiya')),
+      ('par', 'Saint Seiya: Episode G', '2002-13 · os Cavaleiros de Ouro 7 anos antes · fora do acervo', None),
       ('par', 'Saint Seiya: The Lost Canvas', '2006-11 · a Guerra Santa do século 18 · ler depois da original', r('Saint Seiya - The Lost Canvas')),
       ('par', 'Saint Seiya: Next Dimension', '2008- · Kurumada · fora do acervo', None)])
 
@@ -1264,12 +1279,37 @@ saga('re-zero', 'mangas-shonen', 'Re:Zero', 'Re:Zero', 2014,
      'Os mangás de Re:Zero em ordem de arco: Um Dia na Capital, Uma Semana na Mansão e Truth of Zero.',
      [('main', 'Arco 1: Um Dia na Capital', 'vol. 1-2', r('Re Zero', 1, 2)),
       ('main', 'Arco 2: Uma Semana na Mansão', 'vol. 3-6', r('Re Zero', 3, 6)),
-      ('main', 'Arco 3: Truth of Zero', 'vol. 7-17', r('Re Zero', 7, 17))])
+      ('main', 'Arco 3: Truth of Zero', 'vol. 7-17', r('Re Zero', 7, 17)),
+      ('pos', 'Arco 4: O Santuário e a Bruxa da Ganância', '2019- · fora do acervo', None)])
 
 saga('hero-academia', 'mangas-shonen', 'My Hero Academia', 'Boku no Hero Academia', 2014,
      'Izuku Midoriya e a U.A.; Vigilantes é a história paralela dos heróis sem licença.',
      [('main', 'Boku no Hero Academia', '2014-24 · 42 volumes', r('Boku no Hero Academia')),
       ('par', 'My Hero Academia: Vigilantes', '2016-22 · fora do acervo', None)])
+
+saga('ataque-titas', 'mangas-shonen', 'Attack on Titan', 'Shingeki no Kyojin', 2009,
+     'A guerra contra os titãs em 34 volumes; os spin-offs contam o passado de Levi e a época de antes da série.',
+     [('pre', 'Attack on Titan: Before the Fall', '2013-19 · 70 anos antes da série · fora do acervo', None),
+      ('pre', 'Attack on Titan: No Regrets', '2013-14 · o passado de Levi · fora do acervo', None),
+      ('main', 'Attack on Titan', '2009-21 · Hajime Isayama · 34 volumes', r('Attack on Titan (Shingeki no Kyojin)')),
+      ('par', 'Attack on Titan: Lost Girls', '2015-16 · Annie e Mikasa · fora do acervo', None)])
+
+saga('bleach', 'mangas-shonen', 'Bleach', 'Bleach', 2001,
+     'Ichigo e a Soul Society; depois do fim, o capítulo especial No Breaths From Hell, e Burn the Witch, que se passa no mesmo mundo, em Londres.',
+     [('main', 'Bleach', '2001-16 · Tite Kubo', r('Bleach')),
+      ('pos', 'Bleach: No Breaths From Hell', '2021 · capítulo especial, 10 anos depois · fora do acervo', None),
+      ('par', 'Burn the Witch', '2018-20 · o mesmo mundo, na Soul Society do Oeste · fora do acervo', None)])
+
+saga('death-note', 'mangas-shonen', 'Death Note', 'Death Note', 2003,
+     'O duelo de Light e L; depois, as histórias curtas de outros cadernos e o romance que conta o primeiro caso de L.',
+     [('pre', 'Death Note: Another Note', '2006 · romance · o caso BB em Los Angeles, antes da série · fora do acervo', None),
+      ('main', 'Death Note', '2003-06 · Tsugumi Ohba e Takeshi Obata', r('Death Note')),
+      ('pos', 'Death Note: Short Stories', '2008-20 · C-Kira e a-Kira, anos depois · fora do acervo', None)])
+
+saga('tokyo-revengers', 'mangas-shonen', 'Tokyo Revengers', 'Tokyo Revengers', 2017,
+     'Takemichi volta no tempo para salvar Hinata; o spin-off conta a fundação da Toman pelos olhos de Baji.',
+     [('main', 'Tokyo Revengers', '2017-22 · Ken Wakui · 31 volumes', r('Tokyo Revengers')),
+      ('par', 'Tokyo Revengers: Carta de Keisuke Baji', '2021-24 · a Toman antes da série · fora do acervo', None)])
 
 for s in S:
     assert s['linha'] in {l['id'] for l in L}, s['id']
