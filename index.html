@@ -2768,7 +2768,8 @@ async function importBlob(blob, name, meta = {}, j = job(name)) {
     const pubGuess = pubFromPath(meta.path);
     const p = parseName(name, meta.folder && meta.folder !== pubGuess ? meta.folder : '');
     // 26.11·54: livro conhecido (covers/livros) fica com o nome do arquivo, para entrar na série certa com o número do livro
-    const lvKnown = epMeta && LVC[kNorm(name.replace(/\.epub$/i, ''))];
+    // 26.11·56: nome no padrão "Série N - Título.epub" também manda (mesmo sem capa conhecida), para os livros formarem série
+    const lvKnown = epMeta && (LVC[kNorm(name.replace(/\.epub$/i, ''))] || (/^.+?\s\d+(?:[.,]\d+)?\s+[-–]\s+.+\.epub$/i.test(name) && p.series));
     if (epMeta && !lvKnown) { if (epMeta.title) p.title = epMeta.title; if (!meta.folder) p.series = ''; }
     const b = {
       id: uid(), title: meta.title || p.title, series: meta.series ?? p.series, volume: p.volume,
