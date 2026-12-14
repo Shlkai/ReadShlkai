@@ -771,6 +771,7 @@ saga('invencivel', 'outros', 'Invencível', 'Invincible', 2003,
       ('par', 'Invencível Apresenta: Atom Eve e Rex Splode', '2009', [r('Image/Invencível Apresenta: Rex Splode e Atom Eve (2009)'), r('Image/Invencível (coleção completa)', n='^extras - atom eve & rex')], True),
       ('par', 'Science Dog', '2010 · especial', r('Image/Invencível (coleção completa)', n='^extras - science dog')),
       ('par', 'Guardiões do Globo', '2010-11 · #1-6', r('Image/Invencível - Guardiões do Globo (2010)')),
+      ('par', 'O Pacto', '2005 · #1-4 · Invencível, Firebreather, ShadowHawk e Zephyr', r('Image/O Pacto (2005)')),
       ('pos', 'Battle Beast', '2026', r('Image/Invencível - Battle Beast (2026)'))])
 
 saga('kickass', 'outros', 'Kick-Ass e Hit-Girl', 'Kick-Ass', 2008,
@@ -789,10 +790,11 @@ saga('tmnt', 'outros', 'Tartarugas Ninja (IDW)', 'TMNT', 2011,
       ('par', 'Tartarugas Ninja: Nexo de Batalha', '2026', r('IDW/Tartarugas Ninjas - Nexo de Batalha (2026)'))])
 
 saga('transformers', 'outros', 'Transformers', 'Transformers', 2002,
-     'A Guerra Interior mostra Cybertron antes da Terra; A Era das Trevas é a continuação. Transformers (2019) é outra continuidade.',
+     'A Guerra Interior mostra Cybertron antes da Terra; A Era das Trevas é a continuação. Transformers (2019) e Transformers (2023) são outras continuidades.',
      [('main', 'A Guerra Interior', '2002 · #0-6', r('IDW/Transformers - A Guerra Interior (2002)')),
       ('main', 'A Era das Trevas', '2003 · continuação', r('IDW/Transformers - A Era das Trevas (2003)')),
-      ('par', 'Transformers (2019)', 'outra continuidade · Brian Ruckley', r('IDW/Transformers (2019)'))])
+      ('par', 'Transformers (2019)', 'outra continuidade · Brian Ruckley', r('IDW/Transformers (2019)')),
+      ('par', 'Transformers (2023)', 'Energon Universe (Skybound) · Daniel Warren Johnson', r('Image/Transformers (2023)'))])
 
 saga('alien-predador', 'outros', 'Alien e Predador', 'Alien · Predator · AvP', 1979,
      'Os quadrinhos das duas franquias e os encontros entre elas, em ordem de publicação.',
