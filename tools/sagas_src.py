@@ -1186,6 +1186,91 @@ saga('mulher-maravilha', 'dc-classicos', 'Mulher-Maravilha', 'Wonder Woman', 200
       ('main', 'Mulher-Maravilha (2023)', 'Tom King, Tudo ou Nada · fora do acervo', None),
       ('par', 'Especial Trindade', '2024 · da fase de Tom King', r(DC + 'Mulher Maravilha/Mulher Maravilha (2023) - Especiais'))])
 
+# ───────────────────────── Livros e mangás (26.11·56) ─────────────────────────
+# Linhas "livros-*" e "mangas-*" só casam com livros e mangás (as de HQ, só com HQs). Passo sem arquivo (None) aparece como "falta".
+linha('livros-fantasia', 'Livros · Mundos de fantasia', 'Livros', '#C9A14A', 'Harry Potter, os semideuses de Rick Riordan e a série dos Mistérios, na ordem de leitura.')
+linha('mangas-shonen', 'Mangás · Universos e continuações', 'Mangás', '#E0503A', 'Mangás com continuação, história paralela ou prelúdio: o que ler antes e depois.')
+
+HPF = 'Harry Potter'
+saga('mundo-bruxo', 'livros-fantasia', 'Harry Potter e o Mundo Bruxo', 'Wizarding World', 1997,
+     'Os sete livros em ordem, a peça que se passa 19 anos depois e os livros extras de Hogwarts.',
+     [('main', 'Harry Potter e a Pedra Filosofal', '1997 · livro 1', r(HPF, 1, 1)),
+      ('main', 'Harry Potter e a Câmara Secreta', '1998 · livro 2', r(HPF, 2, 2)),
+      ('main', 'Harry Potter e o Prisioneiro de Azkaban', '1999 · livro 3', r(HPF, 3, 3)),
+      ('main', 'Harry Potter e o Cálice de Fogo', '2000 · livro 4', r(HPF, 4, 4)),
+      ('main', 'Harry Potter e a Ordem da Fênix', '2003 · livro 5', r(HPF, 5, 5)),
+      ('main', 'Harry Potter e o Enigma do Príncipe', '2005 · livro 6', r(HPF, 6, 6)),
+      ('main', 'Harry Potter e as Relíquias da Morte', '2007 · livro 7, o final', r(HPF, 7, 7)),
+      ('pos', 'Harry Potter e a Criança Amaldiçoada', '2016 · peça, 19 anos depois', r(HPF, 8, 8)),
+      ('par', 'Animais Fantásticos e Onde Habitam', '2001 · livro didático de Hogwarts · fora do acervo', None),
+      ('par', 'Quadribol Através dos Séculos', '2001 · fora do acervo', None),
+      ('par', 'Os Contos de Beedle, o Bardo', '2008 · contos do mundo bruxo · fora do acervo', None)])
+
+PJF, PJX = 'Percy Jackson e os Olimpianos', 'Percy Jackson - Extras'
+saga('semideuses', 'livros-fantasia', 'Percy Jackson e os semideuses', 'Camp Half-Blood', 2005,
+     'O mundo dos semideuses de Rick Riordan: os cinco livros de Percy, o livro de contos que entra entre o 4 e o 5, e as séries que continuam a história.',
+     [('main', 'O Ladrão de Raios', '2005 · livro 1', r(PJF, 1, 1)),
+      ('main', 'O Mar de Monstros', '2006 · livro 2', r(PJF, 2, 2)),
+      ('main', 'A Maldição do Titã', '2007 · livro 3', r(PJF, 3, 3)),
+      ('main', 'A Batalha do Labirinto', '2008 · livro 4', r(PJF, 4, 4)),
+      ('par', 'Os Arquivos do Semideus', '2009 · contos · ler entre o 4 e o 5', r(PJX, n='arquivos')),
+      ('main', 'O Último Olimpiano', '2009 · livro 5, o final', r(PJF, 5, 5)),
+      ('pos', 'Os Heróis do Olimpo', '2010-14 · 5 livros, de O Herói Perdido a O Sangue do Olimpo · fora do acervo', None),
+      ('pos', 'As Provações de Apolo', '2016-20 · 5 livros · fora do acervo', None),
+      ('pos', 'Percy Jackson e o Cálice dos Deuses', '2023 · Percy volta · fora do acervo', None),
+      ('par', 'Os Diários do Semideus', '2012 · contos · fora do acervo', None),
+      ('par', 'Semideuses e Monstros', '2008 · ensaios sobre a série (não é história)', r(PJX, n='semideuses e monstros'))])
+
+LMF = 'Lord of Mysteries'
+saga('misterios', 'livros-fantasia', 'Série dos Mistérios', 'Lord of Mysteries series', 2018,
+     'As web novels de Cuttlefish That Loves Diving: Lord of Mysteries (em duas partes) e a continuação Circle of Inevitability.',
+     [('main', 'Lord of Mysteries', '2018-20 · livro 1 (partes 1 e 2)', r(LMF, 1, 1)),
+      ('main', 'Circle of Inevitability', '2023 · livro 2, seis ou sete anos depois', r(LMF, 2, 2))])
+
+saga('dragon-ball', 'mangas-shonen', 'Dragon Ball', 'Dragon Ball', 1984,
+     'Goku da infância até a luta contra Majin Boo, e depois a continuação Dragon Ball Super.',
+     [('main', 'Dragon Ball', '1984-95 · Akira Toriyama', r('Dragon Ball')),
+      ('pos', 'Dragon Ball Super', '2015- · continua depois de Majin Boo · Toyotarou', r('Dragon Ball Super'))])
+
+saga('cavaleiros', 'mangas-shonen', 'Os Cavaleiros do Zodíaco', 'Saint Seiya', 1986,
+     'A história original de Seiya e a Guerra Santa contra Hades 243 anos antes, em The Lost Canvas.',
+     [('main', 'Saint Seiya', '1986-90 · Masami Kurumada', r('Saint Seiya')),
+      ('par', 'Saint Seiya: The Lost Canvas', '2006-11 · a Guerra Santa do século 18 · ler depois da original', r('Saint Seiya - The Lost Canvas')),
+      ('par', 'Saint Seiya: Next Dimension', '2008- · Kurumada · fora do acervo', None)])
+
+saga('tokyo-ghoul', 'mangas-shonen', 'Tokyo Ghoul', 'Tokyo Ghoul', 2011,
+     'Kaneki em Tokyo Ghoul e a continuação :re; [Jack] é o prelúdio com Arima.',
+     [('pre', 'Tokyo Ghoul [Jack]', '2013 · prelúdio · fora do acervo', None),
+      ('main', 'Tokyo Ghoul', '2011-14 · 14 volumes', r('Tokyo Ghoul')),
+      ('main', 'Tokyo Ghoul:re', '2014-18 · 16 volumes', r('Tokyo Ghoul re'))])
+
+saga('jujutsu', 'mangas-shonen', 'Jujutsu Kaisen', 'Jujutsu Kaisen', 2017,
+     'O volume 0 (Yuta Okkotsu) vem antes; depois a série e a continuação Módulo, décadas mais tarde.',
+     [('pre', 'Jujutsu Kaisen 0', '2017 · prelúdio com Yuta', r('Jujutsu Kaisen', 0, 0)),
+      ('main', 'Jujutsu Kaisen', '2018-24 · 30 volumes', r('Jujutsu Kaisen', 1, 30)),
+      ('pos', 'Jujutsu Kaisen Módulo', '2025- · décadas depois', r('Jujutsu Kaisen Módulo'))])
+
+saga('fire-force', 'mangas-shonen', 'Fire Force e Soul Eater', 'Fire Force · Soul Eater', 2015,
+     'Fire Force termina ligando o mundo dele ao de Soul Eater, do mesmo autor.',
+     [('main', 'Fire Force (Enen no Shouboutai)', '2015-22 · Atsushi Ohkubo', r('Enen no Shouboutai')),
+      ('pos', 'Soul Eater', '2004-13 · o mundo que vem depois · fora do acervo', None)])
+
+saga('chainsaw', 'mangas-shonen', 'Chainsaw Man', 'Chainsaw Man', 2018,
+     'A Parte 1 (Segurança Pública) vai até o volume 11; a Parte 2 (Escola) começa no 12.',
+     [('main', 'Parte 1: Segurança Pública', '2018-20 · vol. 1-11', r('Chainsaw Man', 1, 11)),
+      ('main', 'Parte 2: Escola', '2022- · vol. 12 em diante', r('Chainsaw Man', 12, 99))])
+
+saga('re-zero', 'mangas-shonen', 'Re:Zero', 'Re:Zero', 2014,
+     'Os mangás de Re:Zero em ordem de arco: Um Dia na Capital, Uma Semana na Mansão e Truth of Zero.',
+     [('main', 'Arco 1: Um Dia na Capital', 'vol. 1-2', r('Re Zero', 1, 2)),
+      ('main', 'Arco 2: Uma Semana na Mansão', 'vol. 3-6', r('Re Zero', 3, 6)),
+      ('main', 'Arco 3: Truth of Zero', 'vol. 7-17', r('Re Zero', 7, 17))])
+
+saga('hero-academia', 'mangas-shonen', 'My Hero Academia', 'Boku no Hero Academia', 2014,
+     'Izuku Midoriya e a U.A.; Vigilantes é a história paralela dos heróis sem licença.',
+     [('main', 'Boku no Hero Academia', '2014-24 · 42 volumes', r('Boku no Hero Academia')),
+      ('par', 'My Hero Academia: Vigilantes', '2016-22 · fora do acervo', None)])
+
 for s in S:
     assert s['linha'] in {l['id'] for l in L}, s['id']
     for k in ('junto', 'antes', 'depois'):

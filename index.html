@@ -1555,6 +1555,7 @@ html.touch .estseg:not([hidden]) { display: flex; }
 .dz-auts small { color: var(--muted); font-size: 12px; }
 .dz-saga { margin-top: 26px; width: 100%; display: flex; align-items: center; gap: 14px; padding: 16px; border-radius: 18px; border: 1px solid var(--line); background: linear-gradient(110deg, color-mix(in srgb, var(--seal) 18%, var(--surface)), var(--surface) 70%); color: var(--ink); text-align: left; }
 .dz-saga > svg.i { width: 26px; height: 26px; color: var(--seal); flex: none; }
+.lv-sglink { all: unset; cursor: pointer; color: var(--seal); font: inherit; }
 .dz-saga span { flex: 1; display: grid; } .dz-saga b { font: 800 17px var(--font-display); } .dz-saga small { color: var(--muted); font-size: 13px; }
 .dy-top { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .dy-streak, .dy-goal { position: relative; border-radius: 22px; border: 1px solid var(--line); background: var(--surface); padding: 16px; display: grid; justify-items: start; align-content: center; color: var(--ink); text-align: left; min-height: 150px; }
@@ -2066,7 +2067,7 @@ dialog.lvch[open] { display: flex; flex-direction: column; }
 
 <!-- Configurações -->
 <dialog id="setDlg" class="sheet">
-  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 54</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3>Configurações</h3><small class="appver" title="Versão do app">versão 26.11 · 56</small><button class="btn icon ghost" data-close aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div class="group">
       <h4>Aparência</h4>
@@ -3572,7 +3573,8 @@ const PAGES = {};
 function render() {
   const has = books.length > 0;
   const home = has && view === 'inicio' && !query;
-  const pg = has && !query && !(view === 'livro' && (SEL.ser.size || LIST)) && PAGES[view];
+  const tabMode = view === 'hq' ? hqMode : (XMODE[view] || 'estante');
+  const pg = has && !query && !(view === 'livro' && (SEL.ser.size || LIST || tabMode === 'sagas')) && PAGES[view];
   $('#emptySec').hidden = has; $('#pageSec').hidden = !pg;
   $('#hero').hidden = !home; $('#rows').hidden = !home; $('#libSec').hidden = !has || home || !!pg;
   const top = $('#top'); top.classList.toggle('over', home); top.classList.toggle('solid', !home || scrollY > 30);
@@ -3581,8 +3583,9 @@ function render() {
   $('#tabs').hidden = !has;
   measureTop();
   if (!has) return;
-  const sg = view === 'hq' && !query && hqMode === 'sagas' && !LIST;
-  $('#hqSeg').hidden = !(view === 'hq' && !query && !LIST && !SEL.ser.size);
+  const sgTab = view === 'hq' || ((view === 'manga' || view === 'livro') && sgHasScope(view));
+  const sg = sgTab && !query && tabMode === 'sagas' && !LIST;
+  $('#hqSeg').hidden = !(sgTab && !query && !LIST && !SEL.ser.size) || !!pg;
   $$('#hqSeg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.m === (sg ? 'sagas' : 'estante'))));
   $('#sagaSec').hidden = !sg; $('.libwrap').hidden = sg;
   { const es = ['tudo', 'fav'].includes(view) && !query && !LIST && !SEL.ser.size; $('#estSeg').hidden = !es; if (es) { const nf = books.filter(b => b.fav).length; $('#estSeg').innerHTML = [['tudo', 'Tudo', 'i-shelf', books.length], ['fav', 'Favoritos', 'i-heart', nf]].map(([v, t, ic, n]) => `<button data-ev="${v}" aria-pressed="${view === v}"><svg class="i"><use href="#${ic}"/></svg>${t} <small>${n}</small></button>`).join(''); } }
@@ -4326,7 +4329,7 @@ $('#infoDlg').addEventListener('click', e => {
 // sagas.json lista sagas/eventos com os passos em ordem; cada passo aponta para pastas do Drive (+ faixa de números)
 var SAGA = null; try { SAGA = JSON.parse(localStorage.getItem('shikai.sagas') || 'null'); } catch (e) {}
 fetch('sagas.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => { if (!j || !j.sagas) return; SAGA = j; sgMemo = null; try { localStorage.setItem('shikai.sagas', JSON.stringify(j)); } catch (e) {} if (typeof scheduleRender === 'function') scheduleRender(); }).catch(() => {});
-var hqMode = "estante", LIST = null, sgMemo = null, sgMemoKey = "", sgOpen = "";
+var hqMode = "estante", XMODE = { manga: 'estante', livro: 'estante' }, LIST = null, sgMemo = null, sgMemoKey = "", sgOpen = "";
 var SGF = { pub: '', q: '', own: false, only: false, miss: false, kind: '', mode: 'all', view: (() => { try { return localStorage.getItem('sgView') || 'eras'; } catch (e) { return 'eras'; } })() };
 // tipo de cada saga (como os guias separam): evento, era/reinício, fase de personagem, equipe, outro mundo, universo próprio, guia geral
 var SG_KINDS = { evento: 'Eventos e crossovers', era: 'Eras e reinícios', personagem: 'Fases de personagem', equipe: 'Equipes', alt: 'Outros mundos', serie: 'Universos próprios', guia: 'Guias gerais' };
@@ -4354,6 +4357,8 @@ var SG_ERAS = [
 ];
 var SG_TIPO = { pre: 'Prelúdio', main: 'Principal', tie: 'Tie-in', par: 'Paralela', pos: 'Depois' };
 var sgRe = new Map();
+// saga de livros ou de mangás (linhas "livros-*" e "mangas-*")
+function sgOther(s) { return /^(livros|mangas)\b/.test(s?.linha || ''); }
 function sgHit(b, m, bp) {
   const np = m._np || (m._np = kNorm(m.p));
   if (bp) { if (!(bp === np || bp.endsWith(' ' + np) || (m.sub && (' ' + bp + ' ').includes(' ' + np + ' ')))) return false; }
@@ -4386,14 +4391,20 @@ function sgIndex() {
   if (!SAGA) return null;
   const key = books.length + '|' + (books[0]?.id || '') + '|' + (books[books.length - 1]?.id || '') + '|' + SAGA.sagas.length;
   if (sgMemo && sgMemoKey === key) return sgMemo;
-  const byPath = new Map(), loose = [];
-  for (const b of books) { if (b.kind === 'manga' || b.kind === 'livro') continue; const p = kNorm(b.path); if (!p) { loose.push(b); continue; } let a = byPath.get(p); if (!a) byPath.set(p, a = []); a.push(b); }
-  const paths = [...byPath.keys()];
-  // 26.11·52: pastas por final de caminho (antes cada passo de cada saga percorria todas as pastas)
-  const bySuf = new Map();
-  for (const p of paths) { let i = -1; do { const suf = p.slice(i + 1); let a = bySuf.get(suf); if (!a) bySuf.set(suf, a = []); a.push(p); i = p.indexOf(' ', i + 1); } while (i !== -1); }
+  // 26.11·56: duas estantes separadas: HQs para as sagas de HQ; livros e mangás para as sagas das linhas "livros-*" e "mangas-*"
+  const mkIx = keep => {
+    const byPath = new Map(), loose = [];
+    for (const b of books) { if (!keep(b)) continue; const p = kNorm(b.path); if (!p) { loose.push(b); continue; } let a = byPath.get(p); if (!a) byPath.set(p, a = []); a.push(b); }
+    const paths = [...byPath.keys()];
+    // 26.11·52: pastas por final de caminho (antes cada passo de cada saga percorria todas as pastas)
+    const bySuf = new Map();
+    for (const p of paths) { let i = -1; do { const suf = p.slice(i + 1); let a = bySuf.get(suf); if (!a) bySuf.set(suf, a = []); a.push(p); i = p.indexOf(' ', i + 1); } while (i !== -1); }
+    return { byPath, loose, paths, bySuf };
+  };
+  const IXH = mkIx(b => b.kind !== 'manga' && b.kind !== 'livro'), IXO = mkIx(b => b.kind === 'manga' || b.kind === 'livro');
   const bookRefs = new Map(), lines = new Map((SAGA.linhas || []).map(l => [l.id, l]));
   const sagas = SAGA.sagas.map((s, si) => {
+    const { byPath, loose, paths, bySuf } = sgOther(s) ? IXO : IXH;
     const steps = s.passos.map((st, i) => {
       let l = [];
       if (st.m) for (const m of st.m) {
@@ -4472,23 +4483,29 @@ function sgEras(list) {
   }
   return h + '</div>';
 }
+// 26.11·56: cada aba (HQs, Mangás, Livros) mostra só as suas sagas
+const SG_SCOPE = { hq: { t: 'HQs', de: 'das HQs', un: 'HQs suas' }, manga: { t: 'Mangás', de: 'dos mangás: continuações, prelúdios e histórias paralelas', un: 'mangás seus' }, livro: { t: 'Livros', de: 'dos livros: séries em ordem, extras e continuações', un: 'livros seus' } };
+function sgScopeOf(s) { const l = s?.linha || ''; return /^livros\b/.test(l) ? 'livro' : /^mangas\b/.test(l) ? 'manga' : 'hq'; }
+function sgHasScope(v) { return !!SAGA && SAGA.sagas.some(s => sgScopeOf(s) === v); }
+// abre a aba certa (HQs, Mangás ou Livros) já em "Sagas e ordem"
+function sgGoTab(sc) { view = F = sc; if (sc === 'hq') hqMode = 'sagas'; else XMODE[sc] = 'sagas'; }
 function renderSagas() {
-  const box = $('#sagaSec'), ix = sgIndex();
-  $('#libTitle').textContent = 'HQs'; $('#libCount').textContent = '';
+  const box = $('#sagaSec'), ix = sgIndex(), sc = SG_SCOPE[view] ? view : 'hq', SC = SG_SCOPE[sc];
+  $('#libTitle').textContent = SC.t; $('#libCount').textContent = '';
   if (!ix) { box.innerHTML = '<p class="sg-none">Carregando as sagas…</p>'; return; }
-  const q = kNorm(SGF.q);
-  const pass = s => (!SGF.pub || s.pub === SGF.pub) && (!SGF.kind || sgKind(s) === SGF.kind) && (!SGF.own || s.steps.some(x => x.l.length)) && (!q || kNorm([s.nome, s.orig, s.resumo, s.ln.nome, ...s.steps.map(x => x.t + ' ' + (x.nota || ''))].join(' ')).includes(q));
-  const shown = ix.sagas.filter(pass);
-  const placed = new Set(); ix.sagas.forEach(s => s.steps.forEach(x => x.l.forEach(b => placed.add(b.id))));
-  const ownSteps = ix.sagas.reduce((a, s) => a + s.steps.filter(x => x.l.length).length, 0), allSteps = ix.sagas.reduce((a, s) => a + s.steps.length, 0);
-  const going = ix.sagas.filter(s => { const t = sgStats(s); return t.started && !t.done; });
-  const pubs = [...new Set(ix.sagas.map(s => s.pub).filter(Boolean))];
-  let h = `<div class="sg-intro"><h3>Sagas e ordem de leitura</h3><p>Os grandes eventos, fases e crossovers das HQs, em ordem. Toque numa saga para ver o que ler primeiro, o que acontece ao mesmo tempo e o que falta no acervo.</p>
-    <div class="sg-stats"><span><b>${ix.sagas.length}</b> sagas</span><span><b>${placed.size.toLocaleString('pt-BR')}</b> HQs suas com lugar na ordem</span><span><b>${ownSteps}</b> de ${allSteps} partes no acervo</span></div></div>
-    <div class="sg-tools"><label class="fsearch"><svg class="i"><use href="#i-search"/></svg><input id="sgQ" type="search" placeholder="Procurar saga, herói ou evento…" value="${esc(SGF.q)}" autocomplete="off"></label></div>
-    <div class="sg-chips" id="sgChips"><button data-sgpub="" aria-pressed="${!SGF.pub}">Todas</button>${pubs.map(p => `<button data-sgpub="${esc(p)}" aria-pressed="${SGF.pub === p}">${esc(p)}</button>`).join('')}<button class="tog" data-sgown aria-pressed="${SGF.own}">Só com HQs que tenho</button><button class="tog" data-sgmiss aria-pressed="${SGF.miss}">O que falta no acervo</button></div>
-    <div class="sg-view"><div class="seg" role="tablist" aria-label="Organizar sagas">${[['eras', 'Linha do tempo'], ['tipo', 'Por tipo'], ['linhas', 'Coleções']].map(([v, t]) => `<button data-sgview="${v}" aria-pressed="${SGF.view === v}">${t}</button>`).join('')}</div></div>
-    <div class="sg-chips sg-kinds"><button data-sgkind="" aria-pressed="${!SGF.kind}">Tudo</button>${Object.entries(SG_KINDS).filter(([k]) => ix.sagas.some(s => sgKind(s) === k)).map(([k, t]) => `<button data-sgkind="${k}" aria-pressed="${SGF.kind === k}"><i class="kd k-${k}"></i>${t}</button>`).join('')}</div>`;
+  const q = kNorm(SGF.q), other = sc !== 'hq';
+  const pass = s => sgScopeOf(s) === sc && (other || !SGF.pub || s.pub === SGF.pub) && (other || !SGF.kind || sgKind(s) === SGF.kind) && (true) && (!SGF.own || s.steps.some(x => x.l.length)) && (!q || kNorm([s.nome, s.orig, s.resumo, s.ln.nome, ...s.steps.map(x => x.t + ' ' + (x.nota || ''))].join(' ')).includes(q));
+  const shown = ix.sagas.filter(pass), mine = ix.sagas.filter(s => sgScopeOf(s) === sc);
+  const placed = new Set(); mine.forEach(s => s.steps.forEach(x => x.l.forEach(b => placed.add(b.id))));
+  const ownSteps = mine.reduce((a, s) => a + s.steps.filter(x => x.l.length).length, 0), allSteps = mine.reduce((a, s) => a + s.steps.length, 0);
+  const going = mine.filter(s => { const t = sgStats(s); return t.started && !t.done; });
+  const pubs = other ? [] : [...new Set(mine.map(s => s.pub).filter(Boolean))];
+  let h = `<div class="sg-intro"><h3>Sagas e ordem de leitura</h3><p>${other ? `A ordem ${SC.de}.` : 'Os grandes eventos, fases e crossovers das HQs, em ordem.'} Toque numa saga para ver o que ler primeiro, o que acontece ao mesmo tempo e o que falta no acervo.</p>
+    <div class="sg-stats"><span><b>${mine.length}</b> sagas</span><span><b>${placed.size.toLocaleString('pt-BR')}</b> ${SC.un} com lugar na ordem</span><span><b>${ownSteps}</b> de ${allSteps} partes no acervo</span></div></div>
+    <div class="sg-tools"><label class="fsearch"><svg class="i"><use href="#i-search"/></svg><input id="sgQ" type="search" placeholder="${other ? 'Procurar saga, série ou personagem…' : 'Procurar saga, herói ou evento…'}" value="${esc(SGF.q)}" autocomplete="off"></label></div>
+    <div class="sg-chips" id="sgChips"><button data-sgpub="" aria-pressed="${!SGF.pub}">Todas</button>${pubs.map(p => `<button data-sgpub="${esc(p)}" aria-pressed="${SGF.pub === p}">${esc(p)}</button>`).join('')}<button class="tog" data-sgown aria-pressed="${SGF.own}">Só com ${other ? (sc === 'livro' ? 'livros' : 'mangás') : 'HQs'} que tenho</button><button class="tog" data-sgmiss aria-pressed="${SGF.miss}">O que falta no acervo</button></div>
+    ${other ? '' : `<div class="sg-view"><div class="seg" role="tablist" aria-label="Organizar sagas">${[['eras', 'Linha do tempo'], ['tipo', 'Por tipo'], ['linhas', 'Coleções']].map(([v, t]) => `<button data-sgview="${v}" aria-pressed="${SGF.view === v}">${t}</button>`).join('')}</div></div>
+    <div class="sg-chips sg-kinds"><button data-sgkind="" aria-pressed="${!SGF.kind}">Tudo</button>${Object.entries(SG_KINDS).filter(([k]) => ix.sagas.some(s => sgKind(s) === k)).map(([k, t]) => `<button data-sgkind="${k}" aria-pressed="${SGF.kind === k}"><i class="kd k-${k}"></i>${t}</button>`).join('')}</div>`}`;
   if (SGF.miss) { // lista para procurar: cada saga com as partes que não estão no acervo
     const ms = shown.map(s => ({ s, l: s.steps.filter(x => !x.l.length || x.falta) })).filter(x => x.l.length);
     const tot = ms.reduce((a, x) => a + x.l.length, 0);
@@ -4498,8 +4515,8 @@ function renderSagas() {
   }
   if (going.length && !q && !SGF.pub) h += `<section class="sg-line" style="--c:var(--mark)"><header><i></i><div><h4>Continuar sagas</h4><p>Onde você já começou a ler.</p></div></header><div class="sg-rail">${going.map(sgCard).join('')}</div></section>`;
   const byYear = (a, b) => a.ano - b.ano || natural(a.nome, b.nome);
-  if (SGF.view === 'eras') h += sgEras(shown.slice().sort(byYear));
-  else if (SGF.view === 'tipo') for (const [k, t] of Object.entries(SG_KINDS)) {
+  if (!other && SGF.view === 'eras') h += sgEras(shown.slice().sort(byYear));
+  else if (!other && SGF.view === 'tipo') for (const [k, t] of Object.entries(SG_KINDS)) {
     const l = shown.filter(s => sgKind(s) === k).sort(byYear);
     if (l.length) h += `<section class="sg-line" style="--c:var(--accent)"><header><i></i><div><h4>${t}</h4><p>${SG_KDESC[k]}</p></div></header><div class="sg-rail">${l.map(sgCard).join('')}</div></section>`;
   }
@@ -4537,7 +4554,7 @@ $('#sagaSec').addEventListener('click', e => {
   }
 });
 document.addEventListener('click', e => { const c = e.target.closest('[data-saga]'); if (c) { e.preventDefault(); openSaga(c.dataset.saga); } });
-$$('#hqSeg button').forEach(b => b.onclick = () => { if (hqMode === b.dataset.m) return; navPush(); hqMode = b.dataset.m; LIST = null; SEL.ser.clear(); render(); scrollTo({ top: 0 }); });
+$$('#hqSeg button').forEach(b => b.onclick = () => { const cur = view === 'hq' ? hqMode : XMODE[view]; if (cur === b.dataset.m) return; navPush(); if (view === 'hq') hqMode = b.dataset.m; else XMODE[view] = b.dataset.m; LIST = null; SEL.ser.clear(); render(); scrollTo({ top: 0 }); });
 function sgThumb(st) { const b = st.l.find(x => cover(x)); return b ? `<span class="th"><img src="${cover(b)}" alt="" loading="lazy"></span>` : st.l.length ? `<span class="th">${phCover(st.l[0], st.t)}</span>` : `<span class="th no"><svg class="i"><use href="#i-cloud"/></svg></span>`; }
 
 // tema de cada saga: emblema, cores, fonte, fundo, efeito de abertura e frase.
@@ -5150,7 +5167,7 @@ function sgShowList(title, sub, ids, from) {
 }
 // dentro de uma série: em que saga ela entra, o que vem antes e depois
 function sagaBoxFor(list) {
-  const ix = sgIndex(); if (!ix || !list.length || list[0].kind === 'manga' || list[0].kind === 'livro') return '';
+  const ix = sgIndex(); if (!ix || !list.length) return '';
   const hits = new Map();
   for (const b of list) for (const r of ix.bookRefs.get(b.id) || []) { const h = hits.get(r.si) || { si: r.si, steps: new Set(), n: 0 }; h.steps.add(r.i); h.n++; hits.set(r.si, h); }
   if (!hits.size) return '';
@@ -5178,7 +5195,7 @@ function sagaBoxFor(list) {
 }
 $('#sagaBox').addEventListener('click', e => {
   const j = e.target.closest('[data-sgjump]'); if (j) { const [id, i] = j.dataset.sgjump.split('|'); const s = sgMemo?.byId.get(id); const x = s?.steps[+i]; if (x && x.l.length) sgShowList(x.t, `${s.nome} · parte ${x.i + 1} de ${s.steps.length}`, x.l.map(b => b.id), s.id); return; }
-  if (e.target.closest('[data-sgmore]')) { navPush(); view = 'hq'; F = 'hq'; clearSel(); LIST = null; hqMode = 'sagas'; SGF.q = cleanTitle(serParts(serie).name); render(); scrollTo({ top: 0 }); }
+  if (e.target.closest('[data-sgmore]')) { navPush(); const sc = ['manga', 'livro'].includes(view) ? view : 'hq'; clearSel(); LIST = null; sgGoTab(sc); SGF.q = cleanTitle(serParts(serie).name); render(); scrollTo({ top: 0 }); }
 });
 // depois de terminar uma edição: a próxima não lida na ordem da saga mais específica em que ela está
 function sgNextAfter(b) {
@@ -6950,7 +6967,7 @@ function qApply(k, v) {
   $('#qSug').hidden = true; $('#q').blur();
   if (k === 'all') return;
   navPush(); clearSel(); LIST = null; query = ''; $('#q').value = ''; $('#top').classList.remove('searching'); hqMode = 'estante';
-  if (k === 'saga') { view = 'hq'; F = 'hq'; hqMode = 'sagas'; render(); scrollTo({ top: 0 }); setTimeout(() => openSaga(v), 60); return; }
+  if (k === 'saga') { sgGoTab(sgScopeOf(SAGA?.sagas.find(x => x.id === v))); render(); scrollTo({ top: 0 }); setTimeout(() => openSaga(v), 60); return; }
   const e = qIndex()[k]?.get(v); const main = e ? Object.entries(e.k).sort((a, b) => b[1] - a[1])[0][0] : 'tudo';
   view = F = (k === 'per' || k === 'eq') ? 'hq' : (Object.keys(e?.k || {}).length > 1 && k !== 'ser') ? 'tudo' : main;
   SEL[k].add(v); render(); scrollTo({ top: 0 });
@@ -7158,7 +7175,18 @@ function pageLivro() {
   const sec = $('#pageSec');
   const lv = books.filter(b => b.kind === 'livro');
   const ord = (a, b) => (+a.volume || 0) - (+b.volume || 0) || natural(nice(a), nice(b));
-  const ser = [...bySeries(lv).entries()].map(([k, l]) => [k, l.sort(ord)]).sort((a, b) => Math.max(...b[1].map(x => x.lastReadAt || 0)) - Math.max(...a[1].map(x => x.lastReadAt || 0)) || natural(a[0], b[0]));
+  let ser = [...bySeries(lv).entries()].map(([k, l]) => [k, l.sort(ord)]);
+  // 26.11·56: séries do mesmo universo (mesma saga de livros) ficam numa estante só, na ordem da saga
+  { const ix = sgIndex(), SN = new Map();
+    if (ix) {
+      const sgOf = b => (ix.bookRefs.get(b.id) || []).find(r => sgScopeOf(ix.sagas[r.si]) === 'livro');
+      const grp = new Map(), rest = [];
+      for (const [k, l] of ser) { const r = sgOf(l[0]); if (!r) { rest.push([k, l]); continue; } let g = grp.get(r.si); if (!g) grp.set(r.si, g = []); g.push(...l); }
+      ser = rest;
+      for (const [si, l] of grp) { const pos = b => { const r = sgOf(b); return r ? r.i : 999; }; l.sort((a, b) => pos(a) - pos(b) || ord(a, b)); const k = '@' + ix.sagas[si].id; SN.set(k, ix.sagas[si]); ser.push([k, l]); }
+    }
+    pageLivro.sn = SN; }
+  ser.sort((a, b) => Math.max(...b[1].map(x => x.lastReadAt || 0)) - Math.max(...a[1].map(x => x.lastReadAt || 0)) || natural(a[0], b[0]));
   if (!lv.length) {
     sec.innerHTML = `<div class="pg-head lv-head"><span class="pg-kick">Biblioteca</span><h1>Livros</h1><p>Nenhum livro ainda. Coloque arquivos EPUB na pasta <b>Shikai/Livros</b> do Drive ou toque em <b>Adicionar</b>.</p></div>
       <div class="lv-empty">${'<i></i>'.repeat(5)}</div>`;
@@ -7170,7 +7198,7 @@ function pageLivro() {
   const chRead = lv.reduce((s, b) => s + lvChapsRead(b), 0), done = lv.filter(b => b.finished).length;
   const nSer = ser.filter(([k]) => !k.startsWith('#')).length;
   const head = `<div class="pg-head lv-head"><span class="pg-kick">Biblioteca</span><h1>Livros</h1>
-    <p>${lv.length} ${lv.length > 1 ? 'livros' : 'livro'}${nSer ? ` em ${nSer} ${nSer > 1 ? 'séries' : 'série'}` : ''}. Os capítulos ficam marcados conforme você lê.</p></div>`;
+    <p>${lv.length} ${lv.length > 1 ? 'livros' : 'livro'}${nSer ? ` em ${nSer} ${nSer > 1 ? 'séries' : 'série'}` : ''}. Os capítulos ficam marcados conforme você lê.</p>${sgHasScope('livro') ? `<button class="dz-saga lv-sagas" data-lvsagas><svg class="i"><use href="#i-saga"/></svg><span><b>Sagas e ordem de leitura</b><small>Séries em ordem, extras e o que vem depois</small></span><svg class="i"><use href="#i-next"/></svg></button>` : ''}</div>`;
   let hero = '';
   if (now) {
     const st = lvStatus(now), f = fichaOf(now), sn = now.series && !now.series.startsWith('#') ? cleanTitle(serParts(now.series).name) : '';
@@ -7207,10 +7235,11 @@ function pageLivro() {
   };
   const shelves = ser.map(([k, l], si) => {
     const solo = k.startsWith('#') || l.length < 2, f = fichaOf(l[0]);
-    const name = solo && k.startsWith('#') ? 'Livros avulsos' : cleanTitle(serParts(k).name);
+    const sg = pageLivro.sn.get(k);
+    const name = sg ? sg.nome : solo && k.startsWith('#') ? 'Livros avulsos' : cleanTitle(serParts(k).name);
     const pct = Math.round(l.reduce((s, b) => s + progress(b), 0) / l.length * 100);
     return `<section class="lv-ser" style="--si:${si}">
-      <header class="lv-ser-hd"><div><small>${solo ? 'Livro' : 'Ordem de leitura'}</small><h2>${esc(name)}</h2>${f && f.r ? `<p>${esc(splitNames(f.r).join(', '))}</p>` : ''}</div>
+      <header class="lv-ser-hd"><div><small>${sg ? `<button class="lv-sglink" data-saga="${esc(sg.id)}">Ordem de leitura da saga ›</button>` : solo ? 'Livro' : 'Ordem de leitura'}</small><h2>${esc(name)}</h2>${f && f.r ? `<p>${esc(splitNames(f.r).join(', '))}</p>` : ''}</div>
         <div class="lv-ring" style="--p:${pct}" role="img" aria-label="${pct}% da série lido"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16"/><circle class="fg" cx="20" cy="20" r="16" pathLength="100"/></svg><b>${pct}%</b></div></header>
       <div class="lv-list">${l.map((b, i) => row(b, i, solo)).join('')}</div></section>`;
   }).join('');
@@ -7219,6 +7248,7 @@ function pageLivro() {
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) $$('#pageSec [data-lvn]').forEach(el => { const to = +el.dataset.lvn; if (to < 2) return; const t0 = performance.now(), d = 900; const f = t => { const k = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - k, 3); el.textContent = lvNum(Math.round(to * e)); if (k < 1) requestAnimationFrame(f); }; el.textContent = '0'; requestAnimationFrame(f); });
 }
 PAGES.livro = pageLivro;
+document.addEventListener('click', e => { if (!e.target.closest('[data-lvsagas]')) return; navPush(); clearSel(); LIST = null; sgGoTab('livro'); render(); scrollTo({ top: 0 }); });
 
 /* sumário do livro: capítulos lidos, o atual e os que faltam; tocar abre o livro naquele capítulo */
 const LVD = document.createElement('dialog'); LVD.className = 'sheet lvch'; LVD.id = 'lvChDlg';
