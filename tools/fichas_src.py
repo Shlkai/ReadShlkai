@@ -699,6 +699,39 @@ F(['Lord of Mysteries 2 - Circle of Inevitability', 'Circle of Inevitability'], 
   r='Cuttlefish That Loves Diving (爱潜水的乌贼)', s='Continuação de Lord of Mysteries, seis ou sete anos depois: Lumian Lee sai da vila de Cordu para Trier depois que o carmesim cai do céu em julho de 1368.',
   c='Segundo livro da série dos Mistérios. Ler depois de Lord of Mysteries.')
 
+RO = 'Romance'
+HP = [
+ (1, 'Harry Potter e a Pedra Filosofal', "Harry Potter and the Philosopher's Stone", '1997', 'No aniversário de 11 anos, Harry descobre que é bruxo e vai estudar em Hogwarts.'),
+ (2, 'Harry Potter e a Câmara Secreta', 'Harry Potter and the Chamber of Secrets', '1998', 'Alunos aparecem petrificados em Hogwarts e a Câmara Secreta foi aberta de novo.'),
+ (3, 'Harry Potter e o Prisioneiro de Azkaban', 'Harry Potter and the Prisoner of Azkaban', '1999', 'Sirius Black foge de Azkaban e todos acham que ele está atrás de Harry.'),
+ (4, 'Harry Potter e o Cálice de Fogo', 'Harry Potter and the Goblet of Fire', '2000', 'Harry é escolhido para o Torneio Tribruxo sem ter se inscrito, e Voldemort volta.'),
+ (5, 'Harry Potter e a Ordem da Fênix', 'Harry Potter and the Order of the Phoenix', '2003', 'O Ministério nega a volta de Voldemort; Harry forma a Armada de Dumbledore.'),
+ (6, 'Harry Potter e o Enigma do Príncipe', 'Harry Potter and the Half-Blood Prince', '2005', 'Dumbledore mostra a Harry o passado de Voldemort e o segredo das Horcruxes.'),
+ (7, 'Harry Potter e as Relíquias da Morte', 'Harry Potter and the Deathly Hallows', '2007', 'Harry, Rony e Hermione saem atrás das Horcruxes para derrotar Voldemort.'),
+]
+for i, t, o, a, sn in HP:
+    F([f'Harry Potter {i} - {t}', t], o=o, e='Bloomsbury (Brasil: Rocco)', a=a, t=RO, r='J. K. Rowling', s=sn, c=f'Livro {i} de 7 da série principal. Tradução brasileira de Lia Wyler.')
+F(['Harry Potter 8 - Harry Potter e a Criança Amaldiçoada', 'Harry Potter e a Criança Amaldiçoada'], o='Harry Potter and the Cursed Child', e='Little, Brown (Brasil: Rocco)', a='2016', t='Peça de teatro (roteiro)',
+  r='J. K. Rowling, John Tiffany e Jack Thorne', s='Dezenove anos depois: Alvo, filho de Harry, e Escórpio, filho de Draco, mexem com o tempo.', c='Roteiro da peça em duas partes; não é romance.')
+F('Harry Potter', o='Harry Potter', e='Bloomsbury (Brasil: Rocco)', a='1997–2007', n='7 livros + a peça A Criança Amaldiçoada', t=RO, r='J. K. Rowling',
+  s='Harry, um menino bruxo, estuda em Hogwarts e enfrenta o bruxo das trevas Voldemort.', c='Ordem de leitura: do 1 ao 7; A Criança Amaldiçoada (8) se passa 19 anos depois.')
+
+PJ = [
+ (1, 'O Ladrão de Raios', 'The Lightning Thief', '2005', 'Percy descobre que é filho de Poseidon e é acusado de roubar o raio-mestre de Zeus.'),
+ (2, 'O Mar de Monstros', 'The Sea of Monsters', '2006', 'Para salvar o Acampamento Meio-Sangue, Percy navega até o Mar de Monstros atrás do Velocino de Ouro.'),
+ (3, 'A Maldição do Titã', "The Titan's Curse", '2007', 'Annabeth desaparece e Ártemis é capturada; Percy enfrenta o Titã Atlas.'),
+ (4, 'A Batalha do Labirinto', 'The Battle of the Labyrinth', '2008', 'O exército de Cronos quer invadir o acampamento pelo Labirinto de Dédalo.'),
+ (5, 'O Último Olimpiano', 'The Last Olympian', '2009', 'Cronos ataca o Olimpo em Nova York e chega a grande profecia sobre Percy.'),
+]
+for i, t, o, a, sn in PJ:
+    F([f'Percy Jackson e os Olimpianos {i} - {t}', t], o=o, e='Disney Hyperion (Brasil: Intrínseca)', a=a, t=RO, r='Rick Riordan', s=sn, c=f'Livro {i} de 5 de Percy Jackson e os Olimpianos.')
+F('Percy Jackson e os Olimpianos', o='Percy Jackson and the Olympians', e='Disney Hyperion (Brasil: Intrínseca)', a='2005–2009', n=5, t=RO, r='Rick Riordan',
+  s='Percy Jackson, filho de Poseidon, vive aventuras com os deuses gregos nos Estados Unidos de hoje.', c='Continua em Os Heróis do Olimpo. Virou filmes (2010, 2013) e série do Disney+ (2023).')
+F(['Os Arquivos do Semideus', 'Percy Jackson - Extras'], o='The Demigod Files', e='Disney Hyperion (Brasil: Intrínseca)', a='2009', t='Contos (extra)', r='Rick Riordan',
+  s='Três contos de Percy (a quadriga roubada, o dragão de bronze, a espada de Hades), entrevistas com semideuses e mapa do acampamento.', c='Ler entre A Batalha do Labirinto e O Último Olimpiano.')
+F('Semideuses e Monstros', o='Demigods and Monsters', e='BenBella (Brasil: Intrínseca)', a='2008', t='Ensaios (extra)', r='Rick Riordan (organização)',
+  s='Ensaios de vários autores sobre o mundo de Percy Jackson e a mitologia grega por trás dele.', c='Não é história; é um livro sobre a série.')
+
 def norm(t):
     t = unicodedata.normalize('NFD', str(t).lower())
     t = ''.join(ch for ch in t if not unicodedata.combining(ch))
